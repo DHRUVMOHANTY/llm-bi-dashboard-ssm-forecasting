@@ -1,0 +1,1130 @@
+{
+  "memoId": "memo-logistics-data-47dd0e-detailed",
+  "datasetId": "csv:/app/data/logistics_data.csv",
+  "type": "memo",
+  "title": "Freight Spend Has Plateaued",
+  "subtitle": "Business · Prepared July 20, 2026",
+  "audience": null,
+  "archetype": "steady_state",
+  "themeId": "boardroom_light",
+  "accent": "#a78bfa",
+  "generatedAt": "2026-07-20T15:22:32.936073",
+  "summary": "Freight Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+  "metrics": [
+    {
+      "label": "Freight Spend",
+      "value": "$551.0M",
+      "change": -1.5,
+      "format": "currency",
+      "timeframe": "YoY",
+      "figureId": "freight_spend"
+    },
+    {
+      "label": "Record Count",
+      "value": "1.2K",
+      "change": 3.3,
+      "format": "number",
+      "timeframe": "YoY",
+      "figureId": "record_count"
+    },
+    {
+      "label": "Shipment Volume",
+      "value": "9.15M",
+      "change": 6.6,
+      "format": "number",
+      "timeframe": "YoY",
+      "figureId": "shipment_volume"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Freight Spend held broadly flat year-over-year (-1.5%), essentially level with the prior period",
+      "detail": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "severity": "info"
+    }
+  ],
+  "recommendations": [],
+  "outlook": "This assumes no structural intervention — beating this scenario requires executing on the recovery plan before the period midpoint. Forecast confidence is high — 12 periods of history support this projection. Use it as a reliable planning anchor.",
+  "footer": "Prepared by AI Analytics · Business · July 20, 2026",
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Freight Spend is mixed — strength and weakness coexist.",
+      "keyTakeaways": [
+        "Freight Spend is mixed — strength and weakness coexist.",
+        "",
+        ""
+      ],
+      "confidence": 0.651
+    },
+    "drivers": [],
+    "risks": [],
+    "recommendations": [
+      {
+        "title": "Mitigate fading Freight Spend momentum",
+        "type": "mitigation",
+        "action": "Investigate what powered recent Freight Spend performance and reinforce the repeatable drivers before the trajectory cools further.",
+        "rationale": "",
+        "expectedImpact": "Moves Freight Spend toward the best case (~31,810,251) and away from the worst (~17,645,557).",
+        "urgency": "critical",
+        "confidence": 0.6,
+        "metric": "Freight Spend",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          ""
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Freight Spend",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": -40.4,
+      "horizon": 12,
+      "confidence": 0.702,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 31810251.27,
+        "worst": 17645557.24,
+        "text": "Best case 31,810,251, worst case 17,645,557."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Launch a Freight Cost Reduction Initiative",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Moves Freight Spend toward the best case (~31,810,251) and away from the worst (~17,645,557).",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "",
+      "confidence": 39.5,
+      "confidenceLabel": "Low",
+      "confidenceExplanation": {
+        "score": 39.5,
+        "label": "Low",
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (70/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "No driver-engine confidence available for this metric — driver reliability held neutral.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ],
+        "evidenceStrength": [
+          {
+            "factor": "Causal evidence",
+            "score": 35.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Forecast evidence",
+            "score": 70.2,
+            "level": "Strong"
+          },
+          {
+            "factor": "Risk evidence",
+            "score": 50.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Opportunity evidence",
+            "score": 30.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Driver reliability",
+            "score": 50.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Business traceability",
+            "score": 40.0,
+            "level": "Weak"
+          }
+        ],
+        "howToImprove": [
+          "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+          "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+          "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+        ]
+      },
+      "impact": "High",
+      "urgency": "critical",
+      "supportingEvidence": [
+        "",
+        ""
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 7.81,
+      "opportunities": [],
+      "explainabilityCard": {
+        "whatHappened": "Freight Spend Has Plateaued",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "evidence": [
+          "",
+          ""
+        ],
+        "confidence": {
+          "score": 39.5,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (70/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "No driver-engine confidence available for this metric — driver reliability held neutral.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 70.2,
+              "level": "Strong"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "businessImpact": "Moves Freight Spend toward the best case (~31,810,251) and away from the worst (~17,645,557).",
+        "recommendedAction": "Launch a Freight Cost Reduction Initiative",
+        "expectedOutcome": "Moves Freight Spend toward the best case (~31,810,251) and away from the worst (~17,645,557).",
+        "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "dataLimitations": "No material data limitations identified for this decision.",
+        "missingEvidence": [
+          "Causal evidence is weak (35.0/100).",
+          "Opportunity evidence is weak (30.0/100).",
+          "Business traceability is weak (40.0/100)."
+        ]
+      },
+      "evidenceCount": 2,
+      "evidenceChain": [
+        "Cost of inaction",
+        "",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction"
+      ],
+      "traceabilityScore": 92,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 39.5,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 70.2
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 50.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (70/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "No driver-engine confidence available for this metric — driver reliability held neutral.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Launch a Freight Cost Reduction Initiative. Across shipments, routes and carriers, throughput has held broadly flat over the period. Freight Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "",
+          ""
+        ]
+      },
+      "expectedOutcome": "Freight Spend growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "6–18 months",
+      "outcomeScenarios": {
+        "best": "Freight Spend growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Freight Spend growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement — Freight Spend remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat — Freight Spend does not grow.",
+        "No durable growth engine forms."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Launch a Freight Cost Reduction Initiative. Across shipments, routes and carriers, throughput has held broadly flat over the period. Freight Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+        "whatIfWeWait": "If we wait: The business remains flat — Freight Spend does not grow. No durable growth engine forms.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Freight Spend growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a Freight Cost Reduction Initiative",
+        "owner": "Operations",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a Freight Cost Reduction Initiative",
+            "description": "Run a time-boxed pilot before committing further investment in Freight Spend.",
+            "priority": "high",
+            "rationale": "No single emerging segment identified — validate freight spend improvement directly.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "On-time delivery improvement initiatives"
+          ],
+          "lagging": [
+            "Freight Spend growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "paragraphs": [
+        "Freight Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+      ]
+    },
+    {
+      "title": "Key Drivers",
+      "paragraphs": [
+        "No statistically reliable root cause identified.",
+        "At the same time, recent Freight Spend movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ]
+    },
+    {
+      "title": "Emerging Risks",
+      "paragraphs": [
+        "The data surfaces no concentration, deceleration, or volatility signals of sufficient magnitude to threaten the near-term outlook. The absence of a flagged risk is itself a data point: it reflects operational breadth and a lack of dangerous dependency on any single segment. This position of resilience should be actively maintained — not treated as a permanent condition — through disciplined monitoring of the leading indicators identified in the Drivers section."
+      ]
+    },
+    {
+      "title": "Growth Opportunities",
+      "paragraphs": [
+        "No entity currently shows growth momentum on a material base — the portfolio lacks an organic growth signal. This is itself the finding."
+      ]
+    },
+    {
+      "title": "Forecast Outlook",
+      "paragraphs": [
+        "Confidence in this outlook is low."
+      ]
+    },
+    {
+      "title": "Strategic Recommendations",
+      "paragraphs": [
+        "Evidence does not support a single entity-level intervention for Freight Spend; the movement is broad-based churn (no dominant members). Monitor before acting."
+      ]
+    },
+    {
+      "title": "Decision Required",
+      "paragraphs": [
+        "Recommended Action: Launch a Freight Cost Reduction Initiative.",
+        "Why: No organic growth signal exists in the current portfolio.",
+        "Expected Impact: Moves Freight Spend toward the best case (~31,810,251) and away from the worst (~17,645,557).",
+        "Expected Downside: Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "Confidence: Low (40/100)."
+      ]
+    },
+    {
+      "title": "Expected Outcomes",
+      "paragraphs": [
+        "If we act:.",
+        "Best — Freight Spend growth momentum is restored as new channels take hold. (uncertain on current evidence).",
+        "Base — Freight Spend growth resumes slowly; the flat trajectory begins to lift.",
+        "Worst — No measurable improvement — Freight Spend remains flat.",
+        "Expected — Freight Spend growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months).",
+        "Confidence is low — treat these scenarios as directional, not point estimates.",
+        "If we do nothing: The business remains flat — Freight Spend does not grow. No durable growth engine forms."
+      ]
+    },
+    {
+      "title": "Execution Plan",
+      "paragraphs": [
+        "Objective: Launch a Freight Cost Reduction Initiative — Freight Spend growth resumes slowly; the flat trajectory begins to lift.",
+        "This is a validate-first plan — prove the opportunity with a pilot before committing major investment.",
+        "What happens next: Launch a Freight Cost Reduction Initiative; Run a pilot and instrument leading indicators; Define leading and lagging success metrics; Review pilot results before committing further investment.",
+        "Who owns it: Operations (Leadership sponsors).",
+        "How success is measured: leading — On-time delivery improvement initiatives; lagging — Freight Spend growth.",
+        "When leadership reviews progress: 30-day (Execution check); 90-day (Early outcome check); 180-day (Strategy review)."
+      ]
+    },
+    {
+      "title": "Supporting Evidence",
+      "paragraphs": [
+        "Worth a closer look, 2. Cost of inaction."
+      ]
+    }
+  ],
+  "wordCount": 441,
+  "renderedFigures": [
+    {
+      "figure_id": "freight_spend",
+      "metric": "Freight Spend",
+      "value": 551031885.0,
+      "delta_pct": -1.5,
+      "forecast_value": 24727904.25,
+      "forecast_growth": -40.4,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 1200.0,
+      "delta_pct": 3.3,
+      "forecast_value": 59.49,
+      "forecast_growth": -36.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "shipment_volume",
+      "metric": "Shipment Volume",
+      "value": 9151305.0,
+      "delta_pct": 6.6,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "freight_spend",
+      "metric": "Freight Spend",
+      "value": 551031885.0,
+      "delta_pct": -1.5,
+      "forecast_value": 24727904.25,
+      "forecast_growth": -40.4,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "bundleId": "47231ecf69a6",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Freight Spend",
+      "Record Count",
+      "Shipment Volume"
+    ],
+    "recommendationMetrics": [
+      "Freight Spend",
+      "Record Count",
+      "Shipment Volume"
+    ],
+    "forecast": {
+      "metric": "Freight Spend",
+      "growthPct": -40.4,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "entityRootCause": {
+    "metric": "Freight Spend",
+    "headline": "Freight Spend: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Freight Spend change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Freight Spend; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Freight Spend Has Plateaued",
+    "executivePosition": "Across shipments, routes and carriers, throughput has held broadly flat over the period. Freight Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Freight Spend: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Launch a Freight Cost Reduction Initiative",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Launch a Freight Cost Reduction Initiative",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": []
+  },
+  "headline": "Freight Spend Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.614,
+    "signalDensity": 0.8,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "What Is Working",
+      "What Is Failing",
+      "Key Business Insights",
+      "The Recovery Path",
+      "Strategic Recommendations",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Freight Spend",
+      "Shipment Volume"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Freight Spend",
+    "sufficient": true,
+    "recommendedAction": "Launch a Freight Cost Reduction Initiative",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Freight Spend",
+      "expectedErosion": "",
+      "forecastSupport": "",
+      "riskSupport": "",
+      "severity": "critical",
+      "summary": ""
+    },
+    "decisionConfidence": {
+      "score": 39.5,
+      "label": "Low",
+      "forecastConfidence": 70.2,
+      "entityConfidence": 35.0,
+      "riskCertainty": 50.0,
+      "opportunityQuality": 30.0,
+      "driverReliability": 50.0,
+      "traceability": 40.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (70/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "No driver-engine confidence available for this metric — driver reliability held neutral.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 10.0,
+      "confidence": 3.95,
+      "urgency": 9.5,
+      "reversibility": 5.5,
+      "executionDifficulty": 5.5,
+      "strategicAlignment": 10.0,
+      "overall": 7.81
+    },
+    "expectedOutcome": "Moves Freight Spend toward the best case (~31,810,251) and away from the worst (~17,645,557).",
+    "supportingEvidence": [
+      "",
+      ""
+    ],
+    "recommendedOption": {
+      "title": "Launch a Freight Cost Reduction Initiative",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Moves Freight Spend toward the best case (~31,810,251) and away from the worst (~17,645,557).",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.4,
+      "urgency": "critical",
+      "supportingEvidence": [
+        "",
+        ""
+      ],
+      "score": 7.81,
+      "rationale": "Across shipments, routes and carriers, throughput has held broadly flat over the period. Freight Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: launch a freight cost reduction initiative.",
+      "confidence": 0.2,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [],
+    "archetype": "strategic_stagnation",
+    "headline": "Freight Spend Has Plateaued",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Freight Spend Has Plateaued",
+          "confidence": 0.4,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Launch a Freight Cost Reduction Initiative",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.4,
+          "source": "decision_package"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 40/100 (Low)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is available (70/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.; No driver-engine confidence available for this metric — driver reliability held neutral.; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.4,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 70/100",
+          "description": "",
+          "confidence": 0.7,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 50/100",
+          "description": "",
+          "confidence": 0.5,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "forecast",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": "forecast",
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "risk_inaction",
+          "forecast",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 2,
+      "traceabilityScore": 92
+    },
+    "traceability": {
+      "overall": 92,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": 1.0,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 0.67,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 0.67,
+        "decision": 1.0,
+        "forecast": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Launch a Freight Cost Reduction Initiative. Across shipments, routes and carriers, throughput has held broadly flat over the period. Freight Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": [
+        "",
+        ""
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 39.5,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 70.2
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 50.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (70/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "No driver-engine confidence available for this metric — driver reliability held neutral.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Cost of inaction"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": "forecast",
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "risk_inaction",
+        "forecast",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Freight Spend",
+    "scenario": {
+      "name": "Launch a Freight Cost Reduction Initiative",
+      "description": "Freight Spend Has Plateaued",
+      "expectedOutcome": "Freight Spend growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Freight Spend growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+      "baseCase": "Freight Spend growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement — Freight Spend remains flat.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Freight Spend growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Freight Spend growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "base",
+        "narrative": "Freight Spend growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Freight Spend growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement — Freight Spend remains flat.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Freight Spend growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Launch a Freight Cost Reduction Initiative",
+      "expectedBenefit": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+      "costOfInaction": "",
+      "expectedTimeToEffect": "6–18 months",
+      "confidence": "Low",
+      "evidenceLinks": [
+        "",
+        "Cost of inaction"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat — Freight Spend does not grow.",
+      "No durable growth engine forms."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Launch a Freight Cost Reduction Initiative. Across shipments, routes and carriers, throughput has held broadly flat over the period. Freight Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+      "whatIfWeWait": "If we wait: The business remains flat — Freight Spend does not grow. No durable growth engine forms.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Freight Spend growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+    },
+    "uncertain": true,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Launch a Freight Cost Reduction Initiative",
+      "expectedOutcome": "Freight Spend growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months",
+      "uncertain": true,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Launch a Freight Cost Reduction Initiative",
+    "objective": "Launch a Freight Cost Reduction Initiative — Freight Spend growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Operations",
+    "timeHorizon": "6–18 months",
+    "actions": [
+      {
+        "title": "Launch a Freight Cost Reduction Initiative",
+        "description": "Run a time-boxed pilot before committing further investment in Freight Spend.",
+        "priority": "high",
+        "rationale": "No single emerging segment identified — validate freight spend improvement directly.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch a Freight Cost Reduction Initiative",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "On-time delivery improvement initiatives"
+      ],
+      "lagging": [
+        "Freight Spend growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Launch a Freight Cost Reduction Initiative",
+      "nextStep": "Launch a Freight Cost Reduction Initiative",
+      "owner": "Operations",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "canonicalConfidence": {
+    "score": 39.5,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 1,
+    "supported": 1,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 98,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "memo": [
+        "forecast confidence capped to decision (Low)",
+        "neutralised contradictory/banned legacy prose"
+      ],
+      "dashboard": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -2 unsupported rec(s)"
+      ],
+      "presentation": [
+        "neutralised contradictory/banned legacy prose",
+        "pruned 1 vanity KPI tile(s)",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Freight Spend Has Plateaued",
+    "situation": {
+      "currentState": "Freight Spend is mixed — strength and weakness coexist.",
+      "trendState": "stable",
+      "confidence": 0.651
+    },
+    "supportingPoints": [
+      "Freight Spend is projected to decline 40% over the next 12 months."
+    ],
+    "businessConsequence": "Freight Spend is mixed — strength and weakness coexist.",
+    "confidence": 0.6,
+    "whatIsHappening": "Freight Spend is mixed — strength and weakness coexist.",
+    "whyItMatters": "Freight Spend is mixed — strength and weakness coexist.",
+    "whatToDo": "Investigate what powered recent Freight Spend performance and reinforce the repeatable drivers before the trajectory cools further.",
+    "lead": "whyItMatters"
+  }
+}

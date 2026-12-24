@@ -1,0 +1,742 @@
+{
+  "domain": "hpcl_lpg",
+  "kpis": [
+    {
+      "id": "cylinder_fill_rate",
+      "name": "Cylinder Fill Rate",
+      "concept": "cylinders_filled",
+      "direction": "higher_is_better",
+      "format": "number",
+      "business_meaning": "How many cylinders the plant filled.",
+      "executive_meaning": "The core production rate of the bottling plant.",
+      "operational_meaning": "Cylinders filled at the carousels per period.",
+      "formula": "SUM(cylinders_filled)",
+      "thresholds": {
+        "watch": "fill rate below plan = carousel or bulk-supply constraint"
+      },
+      "related_kpis": [
+        "plant_utilization",
+        "dispatch_volume"
+      ],
+      "business_questions": [
+        "Which plant has the lowest utilization?",
+        "Is filling capacity constrained?"
+      ],
+      "executive_decisions": [
+        "Increase filling capacity",
+        "Schedule maintenance"
+      ],
+      "narrative_template": "Cylinder fill rate {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "lpg_plant",
+        "filling_machine",
+        "cylinder"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "plant_throughput",
+      "name": "Plant Throughput",
+      "concept": "cylinders_filled",
+      "direction": "higher_is_better",
+      "format": "number",
+      "business_meaning": "Total cylinders / tonnage bottled.",
+      "executive_meaning": "The scale of the plant's output.",
+      "operational_meaning": "Filled cylinders (or equivalent tonnes) per period.",
+      "formula": "SUM(cylinders_filled)",
+      "thresholds": {
+        "watch": "throughput plateau while demand rises = capacity limit"
+      },
+      "related_kpis": [
+        "plant_utilization",
+        "cylinder_fill_rate"
+      ],
+      "business_questions": [
+        "Which plant limits network throughput?"
+      ],
+      "executive_decisions": [
+        "Increase filling capacity",
+        "Optimize dispatch"
+      ],
+      "narrative_template": "Plant throughput {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "lpg_plant",
+        "region"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "dispatch_volume",
+      "name": "Dispatch Volume",
+      "concept": "dispatch_volume",
+      "direction": "higher_is_better",
+      "format": "number",
+      "business_meaning": "Cylinders / LPG dispatched to market.",
+      "executive_meaning": "The sales throughput feeding revenue.",
+      "operational_meaning": "Outbound cylinders / tonnes dispatched.",
+      "formula": "SUM(dispatch_volume)",
+      "thresholds": {
+        "watch": "dispatch below fill = inventory build or demand fall"
+      },
+      "related_kpis": [
+        "cylinder_fill_rate",
+        "on_time_delivery"
+      ],
+      "business_questions": [
+        "Why has dispatch volume declined?"
+      ],
+      "executive_decisions": [
+        "Optimize dispatch",
+        "Expand distributor network"
+      ],
+      "narrative_template": "Dispatch volume {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "lpg_plant",
+        "distributor",
+        "customer_segment"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "cylinder_turnaround_time",
+      "name": "Cylinder Turnaround Time",
+      "concept": "cylinder_turnaround_time",
+      "direction": "lower_is_better",
+      "format": "number",
+      "business_meaning": "How long a cylinder's fill-dispatch-return cycle takes.",
+      "executive_meaning": "Shorter turnaround needs a smaller (cheaper) cylinder float.",
+      "operational_meaning": "Average cylinder cycle time in days.",
+      "formula": "AVG(cylinder_turnaround_time)",
+      "thresholds": {
+        "watch": "turnaround rising = float tied up in the market"
+      },
+      "related_kpis": [
+        "cylinder_utilization",
+        "cylinder_recovery"
+      ],
+      "business_questions": [
+        "Where is cylinder float tied up?"
+      ],
+      "executive_decisions": [
+        "Improve customer service",
+        "Improve recovery logistics"
+      ],
+      "narrative_template": "Cylinder turnaround {direction} to {value} days, {driver_clause}.",
+      "related_dimensions": [
+        "distributor",
+        "delivery_route"
+      ],
+      "expected_units": "hours",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "cylinder_utilization",
+      "name": "Cylinder Utilization",
+      "concept": "cylinder_utilization",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "business_meaning": "How productively the cylinder fleet is used.",
+      "executive_meaning": "Idle cylinders are dead capital; utilisation protects capex.",
+      "operational_meaning": "Fleet turns / share in circulation.",
+      "formula": "AVG(cylinder_utilization)",
+      "thresholds": {
+        "review_below": "target fleet turns"
+      },
+      "related_kpis": [
+        "cylinder_turnaround_time",
+        "cylinder_loss"
+      ],
+      "business_questions": [
+        "Is the cylinder fleet sized right?"
+      ],
+      "executive_decisions": [
+        "Reduce inventory losses",
+        "Improve recovery"
+      ],
+      "narrative_template": "Cylinder utilization {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "lpg_plant",
+        "distributor"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "delivery_time",
+      "name": "Delivery Time",
+      "concept": "delivery_time",
+      "direction": "lower_is_better",
+      "format": "number",
+      "business_meaning": "How long refill delivery takes.",
+      "executive_meaning": "The speed the consumer actually experiences.",
+      "operational_meaning": "Order/dispatch to delivery elapsed time.",
+      "formula": "AVG(delivery_time)",
+      "thresholds": {
+        "review_above": "delivery SLA"
+      },
+      "related_kpis": [
+        "on_time_delivery",
+        "customer_complaints"
+      ],
+      "business_questions": [
+        "Where are delivery delays occurring?"
+      ],
+      "executive_decisions": [
+        "Optimize dispatch",
+        "Improve customer service"
+      ],
+      "narrative_template": "Delivery time {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "delivery_route",
+        "distributor"
+      ],
+      "expected_units": "hours",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "leak_rate",
+      "name": "Leak Rate",
+      "concept": "leak_rate",
+      "direction": "lower_is_better",
+      "format": "number",
+      "business_meaning": "How often LPG leaks were detected.",
+      "executive_meaning": "The core safety and containment risk of a hazardous product.",
+      "operational_meaning": "Leaks found in testing / field per period.",
+      "formula": "SUM(leak_rate)",
+      "thresholds": {
+        "review_above": "zero-tolerance safety target"
+      },
+      "related_kpis": [
+        "safety_incidents",
+        "quality_pass_rate"
+      ],
+      "business_questions": [
+        "Where are leak incidents increasing?"
+      ],
+      "executive_decisions": [
+        "Improve leak detection",
+        "Increase inspections",
+        "Increase safety compliance"
+      ],
+      "narrative_template": "Leak rate {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "lpg_plant",
+        "test_type"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "safety_incidents",
+      "name": "Safety Incidents",
+      "concept": "safety_incidents",
+      "direction": "lower_is_better",
+      "format": "number",
+      "business_meaning": "Safety incidents and near-misses.",
+      "executive_meaning": "The licence-to-operate metric for a hazardous operation.",
+      "operational_meaning": "Reportable incidents / LTIs / near-misses.",
+      "formula": "SUM(safety_incidents)",
+      "thresholds": {
+        "review_above": "safety target (ideally zero)"
+      },
+      "related_kpis": [
+        "leak_rate",
+        "maintenance_compliance"
+      ],
+      "business_questions": [
+        "Where is safety risk concentrated?"
+      ],
+      "executive_decisions": [
+        "Increase safety compliance",
+        "Increase inspections"
+      ],
+      "narrative_template": "Safety incidents {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "lpg_plant",
+        "region"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "quality_pass_rate",
+      "name": "Quality Pass Rate",
+      "concept": "quality_pass_rate",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "business_meaning": "Share of cylinders passing QC first time.",
+      "executive_meaning": "Quality that reaches the consumer and avoids rework.",
+      "operational_meaning": "First-pass QC acceptance rate.",
+      "formula": "SUM(passed) / SUM(inspected)",
+      "thresholds": {
+        "review_below": "quality target"
+      },
+      "related_kpis": [
+        "leak_rate",
+        "customer_complaints"
+      ],
+      "business_questions": [
+        "Where is rework highest?"
+      ],
+      "executive_decisions": [
+        "Increase inspections",
+        "Schedule maintenance"
+      ],
+      "narrative_template": "Quality pass rate {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "lpg_plant",
+        "test_type"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "inventory_accuracy",
+      "name": "Inventory Accuracy",
+      "concept": "inventory_accuracy",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "business_meaning": "How well physical and system stock agree.",
+      "executive_meaning": "Poor accuracy hides cylinder loss and pilferage.",
+      "operational_meaning": "Reconciled stock match percentage.",
+      "formula": "1 - ABS(physical - system) / system",
+      "thresholds": {
+        "review_below": "reconciliation target"
+      },
+      "related_kpis": [
+        "cylinder_loss",
+        "cylinder_inventory"
+      ],
+      "business_questions": [
+        "Where are cylinder losses increasing?"
+      ],
+      "executive_decisions": [
+        "Reduce inventory losses",
+        "Increase inspections"
+      ],
+      "narrative_template": "Inventory accuracy {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "lpg_plant",
+        "distributor"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "plant_utilization",
+      "name": "Plant Utilization",
+      "concept": "plant_utilization",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "business_meaning": "How hard the plant is worked vs capacity.",
+      "executive_meaning": "Signals where to add filling capacity.",
+      "operational_meaning": "Throughput / rated filling capacity.",
+      "formula": "SUM(cylinders_filled) / rated_capacity",
+      "thresholds": {
+        "watch": "sustained near 100% = capacity risk",
+        "review_below": "underused-plant threshold"
+      },
+      "related_kpis": [
+        "cylinder_fill_rate",
+        "plant_downtime"
+      ],
+      "business_questions": [
+        "Which plant has the lowest utilization?"
+      ],
+      "executive_decisions": [
+        "Increase filling capacity",
+        "Optimize dispatch"
+      ],
+      "narrative_template": "Plant utilization {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "lpg_plant"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "truck_utilization",
+      "name": "Truck Utilization",
+      "concept": "truck_utilization",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "business_meaning": "How fully trucks are loaded on runs.",
+      "executive_meaning": "A no-capex lever on delivery cost per cylinder.",
+      "operational_meaning": "Loaded capacity / available capacity.",
+      "formula": "AVG(truck_utilization)",
+      "thresholds": {
+        "review_below": "load-factor target"
+      },
+      "related_kpis": [
+        "dispatch_volume",
+        "delivery_time"
+      ],
+      "business_questions": [
+        "Where are trucks running under-loaded?"
+      ],
+      "executive_decisions": [
+        "Optimize dispatch"
+      ],
+      "narrative_template": "Truck utilization {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "truck",
+        "delivery_route"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "distributor_service_level",
+      "name": "Distributor Service Level",
+      "concept": "distributor_service_level",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "business_meaning": "How well distributor demand is met.",
+      "executive_meaning": "Protects downstream consumer availability and brand.",
+      "operational_meaning": "Demand met on time and in full.",
+      "formula": "SUM(met_on_time) / SUM(demand)",
+      "thresholds": {
+        "review_below": "service-level agreement"
+      },
+      "related_kpis": [
+        "on_time_delivery",
+        "customer_complaints"
+      ],
+      "business_questions": [
+        "Which distributor has the highest complaints?"
+      ],
+      "executive_decisions": [
+        "Expand distributor network",
+        "Improve customer service"
+      ],
+      "narrative_template": "Distributor service level {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "distributor",
+        "region"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "on_time_delivery",
+      "name": "On-Time Delivery",
+      "concept": "on_time_delivery",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "business_meaning": "Share of deliveries on time.",
+      "executive_meaning": "The headline consumer-experience reliability metric.",
+      "operational_meaning": "On-time deliveries / total deliveries.",
+      "formula": "SUM(on_time) / SUM(deliveries)",
+      "thresholds": {
+        "review_below": "OTD target"
+      },
+      "related_kpis": [
+        "delivery_time",
+        "distributor_service_level"
+      ],
+      "business_questions": [
+        "Where are delivery delays occurring?"
+      ],
+      "executive_decisions": [
+        "Optimize dispatch",
+        "Improve customer service"
+      ],
+      "narrative_template": "On-time delivery {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "delivery_route",
+        "distributor"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "customer_complaints",
+      "name": "Customer Complaints",
+      "concept": "customer_complaints",
+      "direction": "lower_is_better",
+      "format": "number",
+      "business_meaning": "Volume of consumer complaints.",
+      "executive_meaning": "A service-quality and brand-risk signal.",
+      "operational_meaning": "Complaints logged per period.",
+      "formula": "SUM(customer_complaints)",
+      "thresholds": {
+        "watch": "complaint rate rising at a distributor"
+      },
+      "related_kpis": [
+        "on_time_delivery",
+        "quality_pass_rate"
+      ],
+      "business_questions": [
+        "Which distributor has the highest complaints?"
+      ],
+      "executive_decisions": [
+        "Improve customer service",
+        "Increase inspections"
+      ],
+      "narrative_template": "Customer complaints {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "distributor",
+        "customer_segment"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "cylinder_loss",
+      "name": "Cylinder Loss",
+      "concept": "cylinder_loss",
+      "direction": "lower_is_better",
+      "format": "number",
+      "business_meaning": "Cylinders lost from circulation.",
+      "executive_meaning": "A direct asset and working-capital loss.",
+      "operational_meaning": "Cylinders not recovered / written off.",
+      "formula": "SUM(cylinder_loss)",
+      "thresholds": {
+        "watch": "loss rising on a distributor / route"
+      },
+      "related_kpis": [
+        "cylinder_recovery",
+        "inventory_accuracy"
+      ],
+      "business_questions": [
+        "Where are cylinder losses increasing?"
+      ],
+      "executive_decisions": [
+        "Reduce inventory losses",
+        "Increase inspections"
+      ],
+      "narrative_template": "Cylinder loss {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "distributor",
+        "delivery_route"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "cylinder_recovery",
+      "name": "Cylinder Recovery",
+      "concept": "cylinder_recovery",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "business_meaning": "Share of empties recovered.",
+      "executive_meaning": "Protects fleet availability and cuts replacement capex.",
+      "operational_meaning": "Empties recovered / dispatched.",
+      "formula": "SUM(recovered) / SUM(dispatched)",
+      "thresholds": {
+        "review_below": "recovery target"
+      },
+      "related_kpis": [
+        "cylinder_loss",
+        "cylinder_utilization"
+      ],
+      "business_questions": [
+        "Where is recovery weakest?"
+      ],
+      "executive_decisions": [
+        "Improve recovery logistics",
+        "Reduce inventory losses"
+      ],
+      "narrative_template": "Cylinder recovery {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "distributor",
+        "delivery_route"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "emergency_shutdowns",
+      "name": "Emergency Shutdowns",
+      "concept": "emergency_shutdowns",
+      "direction": "lower_is_better",
+      "format": "number",
+      "business_meaning": "Unplanned plant shutdowns on safety events.",
+      "executive_meaning": "A safety-reliability outcome that also stops filling.",
+      "operational_meaning": "Count of emergency shutdowns.",
+      "formula": "SUM(emergency_shutdowns)",
+      "thresholds": {
+        "review_above": "safety target"
+      },
+      "related_kpis": [
+        "plant_downtime",
+        "safety_incidents"
+      ],
+      "business_questions": [
+        "What is tripping the plant?"
+      ],
+      "executive_decisions": [
+        "Improve leak detection",
+        "Increase safety compliance"
+      ],
+      "narrative_template": "Emergency shutdowns {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "lpg_plant"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "downtime",
+      "name": "Downtime",
+      "concept": "plant_downtime",
+      "direction": "lower_is_better",
+      "format": "number",
+      "business_meaning": "Hours the plant was not filling.",
+      "executive_meaning": "The deferred-throughput exposure behind availability.",
+      "operational_meaning": "Sum of planned and forced outage hours.",
+      "formula": "SUM(plant_downtime)",
+      "thresholds": {
+        "watch": "carousel downtime clustering"
+      },
+      "related_kpis": [
+        "equipment_availability",
+        "plant_utilization"
+      ],
+      "business_questions": [
+        "Which plant has excessive downtime?"
+      ],
+      "executive_decisions": [
+        "Schedule maintenance",
+        "Increase filling capacity"
+      ],
+      "narrative_template": "Downtime {direction} to {value} hours, {driver_clause}.",
+      "related_dimensions": [
+        "lpg_plant",
+        "filling_machine"
+      ],
+      "expected_units": "hours",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "maintenance_compliance",
+      "name": "Maintenance Compliance",
+      "concept": "maintenance_compliance",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "business_meaning": "Share of planned maintenance done on time.",
+      "executive_meaning": "A reliability and statutory-compliance discipline metric.",
+      "operational_meaning": "PM / statutory tests completed on schedule.",
+      "formula": "SUM(pm_done) / SUM(pm_due)",
+      "thresholds": {
+        "review_below": "compliance target"
+      },
+      "related_kpis": [
+        "plant_downtime",
+        "safety_incidents"
+      ],
+      "business_questions": [
+        "Where is maintenance slipping?"
+      ],
+      "executive_decisions": [
+        "Schedule maintenance",
+        "Increase safety compliance"
+      ],
+      "narrative_template": "Maintenance compliance {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "lpg_plant",
+        "filling_machine"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "equipment_availability",
+      "name": "Equipment Availability",
+      "concept": "asset_uptime",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "business_meaning": "Share of time plant / equipment was available.",
+      "executive_meaning": "A controllable driver of throughput and dispatch.",
+      "operational_meaning": "1 minus downtime share over operating hours.",
+      "formula": "1 - (SUM(plant_downtime) / operating_hours)",
+      "thresholds": {
+        "review_below": "availability target"
+      },
+      "related_kpis": [
+        "downtime",
+        "maintenance_compliance"
+      ],
+      "business_questions": [
+        "Where is availability declining?"
+      ],
+      "executive_decisions": [
+        "Schedule maintenance",
+        "Increase filling capacity"
+      ],
+      "narrative_template": "Equipment availability {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "lpg_plant",
+        "filling_machine"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    }
+  ]
+}

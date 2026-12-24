@@ -1,0 +1,16 @@
+
+==========================================================================================
+### superstore_dashboard.json
+==========================================================================================
+TITLE: 'Superstore Analytics'
+HEADLINE: 'The Business Is Standing Still'
+ARCHETYPE: steady_state | canonicalDecision: {"recommendedAction": "Insufficient evidence for a high-confidence recommendation.", "chosen": null, "reason": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.", "sufficient": false, "confidence": 32.2, "confidenceLabel": "Low"}
+  governanceVerdict: ok=None score=None reason=''
+  narrativeConsistency: score=None archetype=None
+EXEC SUMMARY: {"summary": "Sales moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Sales stands at $2.3M. Average Value per Unit ranges from $401 in Wyoming to $30.66 in North Dakota \u2014 a 92% spread worth investigating.", "summaryReason": "summary from performance, driver, posture; polarity=negative", "selectedFindings": [{"category": "geography", "title": "Average Value per Unit varies across State", "detail": "Average Value per Unit ranges from $401 in Wyoming to $30.66 in North Dakota \u2014 a 92% spread worth investigating.", "severity": "warning", "score": 89.0766, "column": "Average Value per Unit", "dimension": "State"}, {"category": "geography", "title": "Margin % varies across State", "detail": "Margin % ranges from 37.
+KPIs:
+   - 'Sales' = None  ()
+   - 'Profit' = None  ()
+   - 'Average Value per Unit' = None  ()
+   - 'Margin %' = None  ()
+DECISION: {"recommendedAction": "Insufficient evidence for a high-confidence recommendation.", "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.", "expectedImpact": "Gather more data before committing capital.", "expectedDownside": "Acting without evidence risks misallocating resources.", "costOfInaction": "If no action is taken, decisions anchored to the Sales forecast carry elevated risk \u2014 the projection is not well-supported by the available history.", "confidence": 32.2, "confidenceLabel": "Low", "impact": "Low", "urgency":

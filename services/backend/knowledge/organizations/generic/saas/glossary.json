@@ -1,0 +1,115 @@
+{
+  "domain": "saas",
+  "terms": [
+    {
+      "term": "MRR (Monthly Recurring Revenue)",
+      "concept": "mrr",
+      "definition": "The normalised, monthly-period view of subscription revenue from all active contracts. For annual contracts, MRR = annual contract value / 12. MRR is the real-time revenue tracker; ARR is the snapshot scale metric. Changes in MRR — the MRR waterfall — tell the full story of subscription health."
+    },
+    {
+      "term": "ARR (Annual Recurring Revenue)",
+      "concept": "arr",
+      "definition": "MRR × 12 — the point-in-time annual scale of the recurring revenue base. ARR is not the sum of revenue collected in the year; it is the run-rate revenue as of a given date. ARR growth rate is the primary SaaS growth metric tracked by investors."
+    },
+    {
+      "term": "Bookings",
+      "concept": "bookings",
+      "definition": "The value of new contracts signed in a period — committed future ARR. Bookings lead ARR by the length of the implementation or onboarding lag. New bookings minus churned ARR determines net new ARR in the period."
+    },
+    {
+      "term": "Billings",
+      "concept": "billings",
+      "definition": "The cash invoiced to customers in a period. For annual upfront contracts, billings spike at renewal; for monthly contracts, billings equal MRR. Billings > ARR growth signals strong cash collection; billings < ARR growth signals deferred cash or monthly-pay migration."
+    },
+    {
+      "term": "ACV (Annual Contract Value)",
+      "concept": "acv",
+      "definition": "The annualised value of a single contract — the normalised deal-size metric. For a $36K, 3-year deal: ACV = $12K. ACV determines the required sales motion (self-serve, inside sales, enterprise field sales) and is the basis for LTV calculations."
+    },
+    {
+      "term": "TCV (Total Contract Value)",
+      "concept": "tcv",
+      "definition": "The total committed value of a contract over its full term. TCV = ACV × contract years. A rising TCV/ACV ratio indicates longer average contract terms — a signal of stronger customer commitment and lower churn risk."
+    },
+    {
+      "term": "CAC (Customer Acquisition Cost)",
+      "concept": "saas_cac",
+      "definition": "Fully-loaded sales and marketing spend per new customer acquired. The denominator of the LTV/CAC ratio. Best-in-class SaaS achieves LTV/CAC above 5× with a payback period under 12 months. Blended CAC averages across all acquisition channels; by-channel CAC reveals which channels are efficient."
+    },
+    {
+      "term": "LTV (Customer Lifetime Value)",
+      "concept": "saas_ltv",
+      "definition": "Expected subscription revenue from a single customer over their entire relationship, adjusted for gross margin. LTV = (ARPU × Gross Margin %) / Monthly Churn Rate. LTV is the ceiling on profitable CAC. An LTV/CAC ratio of 3× or higher is the SaaS investment benchmark."
+    },
+    {
+      "term": "CAC Payback Period",
+      "concept": "cac_payback_period",
+      "definition": "Months to recover CAC from gross-margin-adjusted MRR. Payback = CAC / (MRR per customer × Gross Margin %). Under 12 months is best-in-class; 12–18 months is acceptable for growth-stage SaaS; over 24 months signals a capital-intensive model that cannot self-fund growth."
+    },
+    {
+      "term": "NRR (Net Revenue Retention)",
+      "concept": "nrr",
+      "definition": "The revenue retained and grown from the existing customer base, including churn, contraction, and expansion. The single most important SaaS quality metric. NRR > 100% means the installed base grows by itself. Measured annually on the same cohort: (Beginning MRR + Expansion − Contraction − Churn) / Beginning MRR × 100."
+    },
+    {
+      "term": "GRR (Gross Revenue Retention)",
+      "concept": "grr",
+      "definition": "Revenue retained after churn and contraction only — NRR without the expansion component. GRR is always ≤ 100% and is the 'worst case' retention floor. Enterprise SaaS with strong switching costs targets GRR > 90%; SMB SaaS typically achieves 75–85%."
+    },
+    {
+      "term": "Logo Churn",
+      "concept": "logo_churn_rate",
+      "definition": "The percentage of customer accounts (logos) that cancel in a period. A 'logo' is one company account regardless of seats. Monthly logo churn above 2% is high; above 5% is a crisis. Annual logo churn = 1 − (1 − monthly churn)^12."
+    },
+    {
+      "term": "Revenue Churn",
+      "concept": "revenue_churn_rate",
+      "definition": "MRR lost from fully-cancelled accounts, as a percentage of beginning MRR. Revenue churn above logo churn signals high-value customers are leaving disproportionately. Revenue churn below logo churn signals small accounts churn more but larger accounts are sticky."
+    },
+    {
+      "term": "Expansion MRR",
+      "concept": "expansion_mrr",
+      "definition": "Additional MRR from existing customers via upsells, seat additions, or plan upgrades. Expansion MRR is the highest-margin growth channel (zero CAC). A business where expansion MRR offsets all churned MRR achieves a self-sustaining installed base."
+    },
+    {
+      "term": "Contraction MRR",
+      "concept": "contraction_mrr",
+      "definition": "MRR reduction from existing accounts that do not cancel but downgrade, reduce seats, or negotiate lower prices. Contraction MRR drags GRR below 100% even when logo churn is zero. It is a subtler signal than churn but equally erosive over time."
+    },
+    {
+      "term": "Trial Conversion Rate",
+      "concept": "trial_conversion_rate",
+      "definition": "The share of trial users who convert to a paid subscription. The core PLG funnel metric. Typical SaaS benchmarks: 10–15% for self-serve products without strong activation; 20–30% for well-optimised PLG products with clear 'aha moments'. Low conversion usually indicates an activation or time-to-value problem, not a pricing problem."
+    },
+    {
+      "term": "Activation Rate",
+      "concept": "activation_rate",
+      "definition": "The share of new users who reach the defined activation milestone — the first moment of genuine product value (the 'aha moment'). Activation must be defined as a specific, measurable product action, not a passive event like account creation. Users who activate are 3–5× more likely to convert and 2× more likely to renew."
+    },
+    {
+      "term": "DAU / MAU / WAU",
+      "concept": "dau",
+      "definition": "Daily, Monthly, and Weekly Active Users — the engagement frequency metrics. DAU counts users active on a given day; MAU counts users active in a 30-day window; WAU in a 7-day window. The right metric depends on the product's intended usage frequency: daily-use tools (CRM, ITSM) should target high DAU/MAU; weekly-use tools (analytics, reporting) should target high WAU/MAU."
+    },
+    {
+      "term": "Product Stickiness (DAU/MAU)",
+      "concept": "product_stickiness",
+      "definition": "DAU divided by MAU — the proportion of monthly users who engage on any given day. Stickiness above 50% indicates daily-habit formation; 20–50% is moderate; below 10% suggests the product is reactive rather than embedded. Stickiness is the strongest single predictor of long-term NRR improvement."
+    },
+    {
+      "term": "MRR Waterfall",
+      "concept": "mrr",
+      "definition": "The reconciliation of beginning and ending MRR through its five components: New (from new logos), Expansion (from existing accounts growing), Contraction (from downgrades), Churn (from cancellations), and Reactivation (from returning churned accounts). The waterfall is the diagnostic tool for decomposing MRR changes into their root causes."
+    },
+    {
+      "term": "PLG (Product-Led Growth)",
+      "concept": "trial_conversion_rate",
+      "definition": "A go-to-market motion where the product itself drives acquisition, conversion, and expansion — users discover, adopt, and expand the product through usage rather than through sales. PLG metrics are trial conversion rate, activation rate, and product stickiness. PLG businesses typically have lower CAC and higher NRR than purely sales-led businesses."
+    },
+    {
+      "term": "Customer Health Score",
+      "concept": "support_resolution_time",
+      "definition": "A composite leading indicator of churn risk computed from product usage signals (DAU, feature adoption, stickiness), support indicators (ticket volume, resolution time), and commercial signals (contract age, renewal date proximity). Accounts below a defined health threshold trigger proactive CS intervention."
+    }
+  ]
+}

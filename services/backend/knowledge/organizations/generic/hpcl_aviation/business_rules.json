@@ -1,0 +1,31 @@
+{
+  "domain": "hpcl_aviation",
+  "rules": [
+    { "id": "quality_higher_better", "concept": "fuel_quality_pass_rate", "severity": "info",
+      "message": "Higher fuel quality pass rate is better; released ATF must meet density, water, particulate and conductivity specs." },
+    { "id": "otr_higher_better", "concept": "on_time_refuelling", "severity": "info",
+      "message": "Higher on-time refuelling is better; it is the airline-facing reliability metric." },
+    { "id": "refuel_time_lower_better", "concept": "refuelling_time", "severity": "info",
+      "message": "Lower refuelling time is better as long as safety and quality procedures are met." },
+    { "id": "flight_delay_lower_better", "concept": "flight_delay_fuel", "severity": "info",
+      "message": "Lower fuel-caused flight delay is better; delays incur airline penalties." },
+    { "id": "water_lower_better", "concept": "water_contamination_rate", "severity": "info",
+      "message": "Lower water contamination is better; free water is the most safety-critical ATF defect." },
+    { "id": "availability_higher_better", "concept": "asset_uptime", "severity": "info",
+      "message": "Higher equipment / hydrant availability is better; it protects fuelling speed and delay risk." },
+    { "id": "inventory_accuracy_higher_better", "concept": "inventory_accuracy", "severity": "info",
+      "message": "Higher inventory accuracy is better; poor accuracy hides fuel loss." },
+    { "id": "density_within_band", "concept": "density", "severity": "warning",
+      "message": "ATF density at 15 deg C must fall within the certified band (roughly 775-840 kg/m3); values outside indicate wrong grade or measurement error." },
+    { "id": "tank_utilization_bound", "concept": "tank_utilization", "severity": "warning",
+      "message": "Tank utilisation must be 0-100 percent of usable capacity; values above indicate overfill or a capacity-data error." },
+    { "id": "pass_rate_bound", "concept": "fuel_quality_pass_rate", "severity": "warning",
+      "message": "Quality pass rate must fall within 0-100 percent; values outside indicate a data error." },
+    { "id": "uplift_non_negative", "concept": "fuel_uplift", "severity": "error",
+      "message": "Fuel uplift cannot be negative." },
+    { "id": "water_non_negative", "concept": "water_contamination_rate", "severity": "error",
+      "message": "Water content / contamination readings cannot be negative." },
+    { "id": "event_time_plausible", "severity": "error",
+      "message": "Uplift / receipt / test / delay timestamps must fall within a plausible calendar range; implausible dates (e.g. year offsets in the thousands) indicate timestamp corruption and must be rejected before analysis." }
+  ]
+}

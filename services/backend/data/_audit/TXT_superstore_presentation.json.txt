@@ -1,0 +1,19 @@
+
+==========================================================================================
+### superstore_presentation.json
+==========================================================================================
+TITLE: 'Business Analytics Report'  SUBTITLE: 'The Business Is Standing Still'
+HEADLINE: 'The Business Is Standing Still'
+ARCHETYPE: steady_state  slideCount: 9
+  governanceVerdict: ok=None score=None reason=''
+  narrativeConsistency: score=None archetype=None
+SLIDES:
+   0. (hero) Business Analytics Report | The Business Is Standing Still
+   1. (insight) No Reliable Root Cause || No statistically reliable root cause identified. ; Recent Sales movement falls within normal period-to-period variation. ; No reliable causal attribution is supported.
+   2. (narrative) Holding Steady
+   3. (kpi) Executive KPI Summary
+   4. (chart) Sales Analysis
+   5. (chart) Quantity Analysis
+   6. (recommendation) Strategic Recommendations
+   7. (decisionRecommendation) The Decision | Insufficient evidence for a high-confidence recommendation.
+   8. (summary) Key Takeaways || Dataset: 9,994 records across 13 fields ; Margin % (+159%) ; Sales (+32%) ; Profit (+38%)

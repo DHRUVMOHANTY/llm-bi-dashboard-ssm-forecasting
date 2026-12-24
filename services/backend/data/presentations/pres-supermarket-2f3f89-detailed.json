@@ -1,0 +1,1660 @@
+{
+  "presentationId": "pres-supermarket-2f3f89-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "The Business Is Standing Still",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "steady_state",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 10,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "The Business Is Standing Still",
+      "description": "This Business review spanning 1 months of monthly data centres on revenue (+51%), with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "June 21, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "The Business Is Standing Still"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "insight",
+      "title": "No Reliable Root Cause",
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Revenue movement falls within normal period-to-period variation.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Revenue movement falls within normal period-to-period variation. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Revenue movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": ""
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "The Growth Story",
+      "text": "Momentum is the headline. Business performance covering 1 months of data tells a clear story. Member accounts for 51% of Revenue ($156,403 of $307,587); lowest is Normal ($151,184). Member accounts for 51% of Gross Income ($7,820 of $15,379); lowest is Normal ($7,559).",
+      "highlights": [
+        "Revenue (+51%)",
+        "Gross Income (+51%)",
+        ""
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.39,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "text_to_aside",
+        "cinematicLevel": 0.39
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "The Growth Story",
+        "evidence": "Momentum is the headline. Business performance covering 1 months of data tells a clear story. Member accounts for 51% of Revenue ($156,403 of $307,587); lowest is Normal ($151,184). Member accounts for 51% of Gross Income ($7,820 of $15,379); lowest is Normal ($7,559).",
+        "implication": "",
+        "action": ""
+      },
+      "transitionSubtitle": "What This Means"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "grid",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Revenue +12.6% · Quantity -6.1%",
+      "kpis": [
+        {
+          "label": "Revenue",
+          "value": "$307.6K",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 12.6,
+          "timeframe": "YoY",
+          "figureId": "revenue"
+        },
+        {
+          "label": "Gross Income",
+          "value": "$15.4K",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 12.6,
+          "timeframe": "YoY",
+          "figureId": "gross_income"
+        },
+        {
+          "label": "Cost Of Goods Sold",
+          "value": "$307.6K",
+          "trend": "negative",
+          "unit": "USD",
+          "changePercent": -7.6,
+          "timeframe": "YoY",
+          "sparkline": [
+            110754.16,
+            92589.88,
+            104243.34
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.52,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "kpi_grid",
+        "cinematicLevel": 0.3
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Revenue +12.6% · Quantity -6.1%",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Revenue Analysis",
+      "chartType": "line",
+      "summary": "Revenue trend over time",
+      "computedData": {
+        "categories": [
+          "2019-01",
+          "2019-02",
+          "2019-03"
+        ],
+        "series": [
+          {
+            "name": "Revenue",
+            "data": [
+              110754.16,
+              92589.88,
+              104243.34
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Member accounts for 51% of Revenue ($156,403 of $307,587); lowest is Normal ($151,184).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Growth is being purchased through margin sacrifice",
+        "evidence": "Revenue trend over time",
+        "implication": "",
+        "action": ""
+      },
+      "transitionSubtitle": "The Complication"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Quantity Analysis",
+      "chartType": "bar",
+      "summary": "Quantity comparison by City",
+      "computedData": {
+        "categories": [
+          "Yangon",
+          "Naypyitaw",
+          "Mandalay"
+        ],
+        "series": [
+          {
+            "name": "Quantity",
+            "data": [
+              1859.0,
+              1831.0,
+              1820.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Quantity slipped 6.1% over the period.",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.5,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Growth is being purchased through margin sacrifice",
+        "evidence": "Quantity comparison by City",
+        "implication": "Growth is being purchased through margin sacrifice — each incremental unit of Revenue is converting to less Profit.",
+        "action": ""
+      },
+      "transitionSubtitle": "Key Business Insights"
+    },
+    {
+      "id": "slide_recommendations",
+      "type": "recommendation",
+      "title": "Strategic Recommendations",
+      "recommendations": [],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.43,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "list_flow",
+        "cinematicLevel": 0.34
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "What Strategic Recommendations tells us",
+        "evidence": "",
+        "implication": "",
+        "action": ""
+      },
+      "transitionSubtitle": "The Resolution"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Build a new growth engine",
+      "leadershipDecision": {
+        "recommendedAction": "Build a new growth engine",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+        "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "If no action is taken, a slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth.",
+        "confidence": 34.9,
+        "confidenceLabel": "Low",
+        "impact": "High",
+        "urgency": "high",
+        "supportingEvidence": [
+          "A slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth."
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": true,
+        "score": 6.45,
+        "opportunities": [],
+        "evidenceCount": 2,
+        "evidenceChain": [
+          "Cost of inaction",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Cost of inaction",
+          "Revenue growth concentrated in Male"
+        ],
+        "traceabilityScore": 90,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 34.9,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 0.0
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 95.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (0/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Build a new growth engine. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatWouldChange": [
+            "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+            "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+          ],
+          "evidence": [
+            "A slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth."
+          ]
+        },
+        "expectedOutcome": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+        "timeHorizon": "12–24 months",
+        "outcomeScenarios": {
+          "best": "Revenue growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "base": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+          "worst": "No measurable improvement — Revenue remains flat.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "The business remains flat — Revenue does not grow.",
+          "No durable growth engine forms."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Build a new growth engine. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+          "whatIfWeWait": "If we wait: The business remains flat — Revenue does not grow. No durable growth engine forms.",
+          "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatToExpect": "Realistically: Revenue growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Launch a growth-engine validation experiment",
+          "owner": "Marketing",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Launch a growth-engine validation experiment",
+              "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+              "priority": "high",
+              "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+              "owner": "Marketing",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "Cost of inaction",
+                "Revenue growth concentrated in Male"
+              ]
+            },
+            {
+              "title": "Run a pilot and instrument leading indicators",
+              "description": "Stand up the pilot and put leading-indicator tracking in place.",
+              "priority": "high",
+              "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+              "owner": "Strategy",
+              "phase": "30–60",
+              "linkedEvidence": [
+                "Cost of inaction",
+                "Revenue growth concentrated in Male"
+              ]
+            },
+            {
+              "title": "Define leading and lagging success metrics",
+              "description": "Agree the KPIs the pilot will be judged on.",
+              "priority": "medium",
+              "rationale": "A plan without measurable success criteria cannot be reviewed.",
+              "owner": "Operations",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Review pilot results before committing further investment",
+              "description": "Make an evidence-based go / no-go call after the pilot.",
+              "priority": "medium",
+              "rationale": "Investing ahead of evidence risks misallocating capital.",
+              "owner": "Leadership",
+              "phase": "60–90",
+              "linkedEvidence": [
+                "Cost of inaction",
+                "Revenue growth concentrated in Male"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "New customer acquisition"
+            ],
+            "lagging": [
+              "Revenue growth"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "If no action is taken, a slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth."
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Build a new growth engine · Low confidence · 12–24 months",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Revenue growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Revenue growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "base",
+          "narrative": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Revenue growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "worst",
+          "narrative": "No measurable improvement — Revenue remains flat.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Revenue growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        }
+      ],
+      "expectedOutcome": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+      "inactionExpansion": [
+        "The business remains flat — Revenue does not grow.",
+        "No durable growth engine forms."
+      ],
+      "uncertain": true,
+      "insufficient": false,
+      "speakerNotes": "Realistically: Revenue growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months)."
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap — The First 90 Days",
+      "subtitle": "Build a new growth engine · Owner: Marketing · 12–24 months",
+      "objective": "Build a new growth engine — Revenue growth resumes slowly; the flat trajectory begins to lift.",
+      "owner": "Marketing",
+      "validationFirst": true,
+      "milestones": [
+        {
+          "window": "Days 0–30",
+          "focus": "Validate the opportunity",
+          "actions": [
+            "Launch a growth-engine validation experiment",
+            "Define leading and lagging success metrics"
+          ],
+          "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+        },
+        {
+          "window": "Days 30–60",
+          "focus": "Launch a pilot",
+          "actions": [
+            "Run a pilot and instrument leading indicators"
+          ],
+          "exitCriteria": "Pilot is live with leading indicators instrumented."
+        },
+        {
+          "window": "Days 60–90",
+          "focus": "Measure results",
+          "actions": [
+            "Review pilot results before committing further investment"
+          ],
+          "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "New customer acquisition"
+        ],
+        "lagging": [
+          "Revenue growth"
+        ],
+        "note": ""
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Build a new growth engine — Revenue growth resumes slowly; the flat trajectory begins to lift."
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "growth_story",
+    "title": "Growth Story",
+    "total_insights": 4,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Situation",
+        "headline": "Performance is up — here is what is driving it.",
+        "insights": [],
+        "narrative_hook": "But every growth story has a complication."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Complication",
+        "headline": "What could erode this momentum — and what to watch.",
+        "insights": [],
+        "narrative_hook": "The data points to a clear path forward."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Resolution",
+        "headline": "Where this trajectory leads and what to do to sustain it.",
+        "insights": [
+          {
+            "metric": "Margin %",
+            "observation": "Margin % held broadly flat year-over-year (+1.5%), essentially level with the prior period.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Margin % as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "medium",
+            "confidence": 0.323,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": 1.5,
+            "source_kind": "kpi_move"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Margin %",
+      "observation": "Margin % held broadly flat year-over-year (+1.5%), essentially level with the prior period.",
+      "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Margin % as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "medium",
+      "confidence": 0.323,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": 1.5,
+      "source_kind": "kpi_move"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Revenue; the movement is broad-based churn (no dominant members). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Revenue is growing, with clear contributing drivers. Revenue growth is concentrated — Male alone drove 132% of the change MoM. A slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth.",
+      "keyTakeaways": [
+        "Revenue is growing, with clear contributing drivers.",
+        "Revenue growth is concentrated — Male alone drove 132% of the change MoM.",
+        "A slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth.",
+        ""
+      ],
+      "confidence": 0.95
+    },
+    "drivers": [
+      {
+        "title": "Male — Revenue growth driver",
+        "type": "concentration",
+        "contributionPct": 132.1,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Revenue growth is concentrated — Male alone drove 132% of the change MoM.",
+        "metric": "Revenue",
+        "dimensionValue": "Male"
+      },
+      {
+        "title": "Male — Revenue growth driver",
+        "type": "growth",
+        "contributionPct": 132.1,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Revenue growth was primarily driven by Male, which contributed 132% of total Revenue growth MoM.",
+        "metric": "Revenue",
+        "dimensionValue": "Male"
+      },
+      {
+        "title": "",
+        "type": "volume",
+        "contributionPct": 113.8,
+        "direction": "positive",
+        "confidence": 0.9,
+        "evidence": "Revenue growth was driven primarily by volume (Quantity), which accounts for 114% of the change MoM.",
+        "metric": "Revenue",
+        "dimensionValue": null
+      },
+      {
+        "title": "Female — Revenue decline driver",
+        "type": "decline",
+        "contributionPct": -32.1,
+        "direction": "negative",
+        "confidence": 0.66,
+        "evidence": "Female moved against the trend, offsetting 32% of Revenue growth MoM.",
+        "metric": "Revenue",
+        "dimensionValue": "Female"
+      }
+    ],
+    "risks": [
+      {
+        "title": "Revenue growth concentrated in Male",
+        "type": "concentration",
+        "severity": 0.95,
+        "severityLabel": "high",
+        "confidence": 0.95,
+        "impact": "A slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Revenue growth is concentrated — Male alone drove 132% of the change MoM.",
+          "Male contributed 132% of Revenue growth MoM."
+        ],
+        "metric": "Revenue"
+      },
+      {
+        "title": "",
+        "type": "dependency",
+        "severity": 0.869,
+        "severityLabel": "high",
+        "confidence": 0.9,
+        "impact": "",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Revenue growth was driven primarily by volume (Quantity), which accounts for 114% of the change MoM.",
+          ""
+        ],
+        "metric": "Revenue"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Diversify Revenue beyond Male",
+        "type": "diversification",
+        "action": "",
+        "rationale": "A slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth.",
+        "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.95,
+        "metric": "Revenue",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Revenue growth concentrated in Male"
+        ],
+        "supportingForecasts": []
+      }
+    ],
+    "forecastOutlook": null,
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Build a new growth engine",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "If no action is taken, a slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth.",
+      "confidence": 34.9,
+      "confidenceLabel": "Low",
+      "impact": "High",
+      "urgency": "high",
+      "supportingEvidence": [
+        "A slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth."
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 6.45,
+      "opportunities": [],
+      "evidenceCount": 2,
+      "evidenceChain": [
+        "Cost of inaction",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction",
+        "Revenue growth concentrated in Male"
+      ],
+      "traceabilityScore": 90,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 34.9,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 0.0
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 95.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (0/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Build a new growth engine. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "A slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth."
+        ]
+      },
+      "expectedOutcome": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "12–24 months",
+      "outcomeScenarios": {
+        "best": "Revenue growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement — Revenue remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat — Revenue does not grow.",
+        "No durable growth engine forms."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Build a new growth engine. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+        "whatIfWeWait": "If we wait: The business remains flat — Revenue does not grow. No durable growth engine forms.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Revenue growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a growth-engine validation experiment",
+        "owner": "Marketing",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a growth-engine validation experiment",
+            "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+            "priority": "high",
+            "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+            "owner": "Marketing",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "Cost of inaction",
+              "Revenue growth concentrated in Male"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "Cost of inaction",
+              "Revenue growth concentrated in Male"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "Cost of inaction",
+              "Revenue growth concentrated in Male"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New customer acquisition"
+          ],
+          "lagging": [
+            "Revenue growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 3,
+    "diagnostic": 3,
+    "predictive": 0,
+    "prescriptive": 3,
+    "quality_score": 0.667,
+    "valid_slides": 6,
+    "total_slides": 9,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "gross_income",
+      "metric": "Gross Income",
+      "value": 15379.368999999999,
+      "delta_pct": 12.6,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 307587.38,
+      "delta_pct": 12.6,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 307587.38,
+      "delta_pct": 12.6,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "1901036dbe2f",
+  "datasetId": "csv:/app/data/audit/supermarket.csv",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "growth_story",
+    "insightMetrics": [
+      "Revenue",
+      "Gross Income",
+      "Profit"
+    ],
+    "recommendationMetrics": [
+      "Revenue",
+      "Gross Income",
+      "Profit"
+    ],
+    "forecast": {
+      "metric": "Revenue",
+      "growthPct": null,
+      "horizon": 12
+    },
+    "narrative": "Growth Story"
+  },
+  "entityRootCause": {
+    "metric": "Revenue",
+    "headline": "Revenue: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Revenue change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Revenue; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "The Business Is Standing Still",
+    "executivePosition": "Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Revenue: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Build a new growth engine",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Build a new growth engine",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": []
+  },
+  "headline": "The Business Is Standing Still",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.662,
+    "signalDensity": 0.857,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "The Situation",
+      "The Complication",
+      "Key Business Insights",
+      "The Resolution",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Revenue",
+      "Profit",
+      "Gross Income",
+      "Cost",
+      "Margin %",
+      "Cost Of Goods Sold"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Revenue",
+    "sufficient": true,
+    "recommendedAction": "Build a new growth engine",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Revenue",
+      "expectedErosion": "A slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth.",
+      "forecastSupport": "",
+      "riskSupport": "A slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth.",
+      "severity": "high",
+      "summary": "If no action is taken, a slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth."
+    },
+    "decisionConfidence": {
+      "score": 34.9,
+      "label": "Low",
+      "forecastConfidence": 0.0,
+      "entityConfidence": 35.0,
+      "riskCertainty": 95.0,
+      "opportunityQuality": 30.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (0/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 7.75,
+      "confidence": 3.49,
+      "urgency": 7.5,
+      "reversibility": 4.0,
+      "executionDifficulty": 4.0,
+      "strategicAlignment": 10.0,
+      "overall": 6.45
+    },
+    "expectedOutcome": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+    "supportingEvidence": [
+      "A slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth."
+    ],
+    "recommendedOption": {
+      "title": "Build a new growth engine",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.35,
+      "urgency": "high",
+      "supportingEvidence": [
+        "A slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth."
+      ],
+      "score": 6.45,
+      "rationale": "Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: build a new growth engine.",
+      "confidence": 0.15,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [],
+    "archetype": "strategic_stagnation",
+    "headline": "The Business Is Standing Still",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "The Business Is Standing Still",
+          "confidence": 0.35,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Build a new growth engine",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.35,
+          "source": "decision_package"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "If no action is taken, a slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth.",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "risk_0",
+          "type": "risk",
+          "title": "Revenue growth concentrated in Male",
+          "description": "A slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth.",
+          "confidence": 0.95,
+          "source": "risk_engine"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 35/100 (Low)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is available (0/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 0/100",
+          "description": "",
+          "confidence": 0.0,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 95/100",
+          "description": "",
+          "confidence": 0.95,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_0",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": null,
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "risk_inaction",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 2,
+      "traceabilityScore": 90
+    },
+    "traceability": {
+      "overall": 90,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": null,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 0.67,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 0.67,
+        "decision": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Build a new growth engine. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": [
+        "A slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth."
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 34.9,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 0.0
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 95.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (0/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Cost of inaction",
+      "Revenue growth concentrated in Male"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": null,
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "risk_inaction",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Revenue",
+    "scenario": {
+      "name": "Build a new growth engine",
+      "description": "The Business Is Standing Still",
+      "expectedOutcome": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Revenue growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+      "baseCase": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement — Revenue remains flat.",
+      "confidence": "Low",
+      "timeHorizon": "12–24 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Revenue growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Revenue growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "base",
+        "narrative": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Revenue growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement — Revenue remains flat.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Revenue growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Build a new growth engine",
+      "expectedBenefit": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+      "costOfInaction": "If no action is taken, a slowdown in Male would materially reduce Revenue over the next 12 months, since it accounts for 132% of the growth.",
+      "expectedTimeToEffect": "12–24 months",
+      "confidence": "Low",
+      "evidenceLinks": [
+        "Cost of inaction",
+        "Revenue growth concentrated in Male"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat — Revenue does not grow.",
+      "No durable growth engine forms."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Build a new growth engine. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+      "whatIfWeWait": "If we wait: The business remains flat — Revenue does not grow. No durable growth engine forms.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Revenue growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months)."
+    },
+    "uncertain": true,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Build a new growth engine",
+      "expectedOutcome": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Low",
+      "timeHorizon": "12–24 months",
+      "uncertain": true,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Build a new growth engine",
+    "objective": "Build a new growth engine — Revenue growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Marketing",
+    "timeHorizon": "12–24 months",
+    "actions": [
+      {
+        "title": "Launch a growth-engine validation experiment",
+        "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+        "priority": "high",
+        "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+        "owner": "Marketing",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "Cost of inaction",
+          "Revenue growth concentrated in Male"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "Cost of inaction",
+          "Revenue growth concentrated in Male"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "Cost of inaction",
+          "Revenue growth concentrated in Male"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch a growth-engine validation experiment",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "New customer acquisition"
+      ],
+      "lagging": [
+        "Revenue growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Build a new growth engine",
+      "nextStep": "Launch a growth-engine validation experiment",
+      "owner": "Marketing",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "canonicalConfidence": {
+    "score": 34.9,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 2,
+    "supported": 2,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 99,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "presentation": [
+        "recommendations reconciled to decision",
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "pruned 2 vanity KPI tile(s)",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline"
+      ],
+      "dashboard": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -2 unsupported rec(s)",
+        "factGate: 1 rewrite(s)"
+      ],
+      "memo": [
+        "neutralised contradictory/banned legacy prose"
+      ]
+    }
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "invariant": true,
+  "novel_off": {
+    "hpcl_retail": {
+      "fuel_offtake": [
+        "low_confidence",
+        null,
+        0.707,
+        false
+      ],
+      "motorist_footcount": [
+        "unresolved",
+        null,
+        0.0,
+        false
+      ],
+      "pump_reliability": [
+        "low_confidence",
+        null,
+        0.685,
+        false
+      ],
+      "gross_billing": [
+        "low_confidence",
+        null,
+        0.71,
+        false
+      ],
+      "cashless_ratio": [
+        "low_confidence",
+        null,
+        0.678,
+        false
+      ]
+    },
+    "hpcl_terminal": {
+      "lorry_throughput": [
+        "low_confidence",
+        null,
+        0.631,
+        false
+      ],
+      "berth_occupancy": [
+        "unresolved",
+        null,
+        0.0,
+        false
+      ],
+      "haulier_delay": [
+        "unresolved",
+        null,
+        0.0,
+        false
+      ],
+      "cargo_wait_penalty": [
+        "unresolved",
+        null,
+        0.0,
+        false
+      ]
+    }
+  },
+  "novel_on": {
+    "hpcl_retail": {
+      "fuel_offtake": [
+        "embedding",
+        "quantity",
+        0.781,
+        true
+      ],
+      "motorist_footcount": [
+        "unresolved",
+        null,
+        0.0,
+        false
+      ],
+      "pump_reliability": [
+        "embedding",
+        "utilization",
+        0.888,
+        true
+      ],
+      "gross_billing": [
+        "embedding",
+        "profit",
+        0.849,
+        true
+      ],
+      "cashless_ratio": [
+        "embedding",
+        "utilization",
+        0.904,
+        true
+      ]
+    },
+    "hpcl_terminal": {
+      "lorry_throughput": [
+        "low_confidence",
+        null,
+        0.73,
+        false
+      ],
+      "berth_occupancy": [
+        "unresolved",
+        null,
+        0.0,
+        false
+      ],
+      "haulier_delay": [
+        "unresolved",
+        null,
+        0.0,
+        false
+      ],
+      "cargo_wait_penalty": [
+        "low_confidence",
+        null,
+        0.608,
+        false
+      ]
+    }
+  },
+  "explain": {
+    "resolved": true,
+    "org": "generic",
+    "businessUnit": "hpcl_retail",
+    "domain": "hpcl_retail",
+    "domainConfidence": 0.62,
+    "modelId": "sentence-transformers/all-MiniLM-L6-v2",
+    "embeddingsActive": true,
+    "columns": [
+      {
+        "column": "cashless_ratio",
+        "resolutionPath": "token_overlap",
+        "winningConcept": "digital_payment_share",
+        "winningName": "Digital Payments Percent",
+        "conceptRole": "utilization",
+        "similarity": 0.5,
+        "confidence": 0.6042,
+        "resolved": false,
+        "knowledgePack": "generic/hpcl_retail",
+        "topK": [
+          {
+            "concept": "digital_payment_share",
+            "name": "Digital Payments Percent",
+            "conceptRole": "utilization",
+            "similarity": 0.8173,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Share of transactions settled through digital / cashless channels \u2014 a payment-adoption rate. (Closest ConceptRole is utilization \u2014 an adoption ratio; the enum has no adoption role.)",
+            "aliasesMatched": [
+              "digital_payments_percent",
+              "cashless_percent",
+              "upi_share",
+              "digital_adoption",
+              "digital_share"
+            ]
+          },
+          {
+            "concept": "revenue",
+            "name": "Revenue",
+            "conceptRole": "revenue",
+            "similarity": 0.357,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Money earned from selling goods or services.",
+            "aliasesMatched": [
+              "sales",
+              "turnover",
+              "income",
+              "gross sales",
+              "net sales",
+              "amount",
+              "total_revenue"
+            ]
+          },
+          {
+            "concept": "budget",
+            "name": "Budget",
+            "conceptRole": "cost",
+            "similarity": 0.3466,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Planned/allocated spend or target for a period.",
+            "aliasesMatched": [
+              "planned amount",
+              "budgeted",
+              "plan",
+              "allocation"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "revenue",
+            "name": "Revenue",
+            "conceptRole": "revenue",
+            "similarity": 0.357,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Money earned from selling goods or services.",
+            "aliasesMatched": [
+              "sales",
+              "turnover",
+              "income",
+              "gross sales",
+              "net sales",
+              "amount",
+              "total_revenue"
+            ]
+          },
+          {
+            "concept": "budget",
+            "name": "Budget",
+            "conceptRole": "cost",
+            "similarity": 0.3466,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Planned/allocated spend or target for a period.",
+            "aliasesMatched": [
+              "planned amount",
+              "budgeted",
+              "plan",
+              "allocation"
+            ]
+          }
+        ]
+      },
+      {
+        "column": "gross_billing",
+        "resolutionPath": "token_overlap",
+        "winningConcept": "revenue",
+        "winningName": "Revenue",
+        "conceptRole": "revenue",
+        "similarity": 0.5,
+        "confidence": 0.6328,
+        "resolved": false,
+        "knowledgePack": "generic/hpcl_retail",
+        "topK": [
+          {
+            "concept": "gross_profit",
+            "name": "Gross Profit",
+            "conceptRole": "profit",
+            "similarity": 0.6984,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Revenue minus cost of goods sold.",
+            "aliasesMatched": [
+              "profit",
+              "gross margin amount",
+              "net profit",
+              "earnings"
+            ]
+          },
+          {
+            "concept": "revenue",
+            "name": "Revenue",
+            "conceptRole": "revenue",
+            "similarity": 0.6914,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Money earned from selling goods or services.",
+            "aliasesMatched": [
+              "sales",
+              "turnover",
+              "income",
+              "gross sales",
+              "net sales",
+              "amount",
+              "total_revenue"
+            ]
+          },
+          {
+            "concept": "gross_margin",
+            "name": "Gross Margin",
+            "conceptRole": "margin",
+            "similarity": 0.5392,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Gross profit as a percentage of revenue.",
+            "aliasesMatched": [
+              "margin",
+              "margin pct",
+              "margin_percent",
+              "profit margin",
+              "gm%"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "gross_profit",
+            "name": "Gross Profit",
+            "conceptRole": "profit",
+            "similarity": 0.6984,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Revenue minus cost of goods sold.",
+            "aliasesMatched": [
+              "profit",
+              "gross margin amount",
+              "net profit",
+              "earnings"
+            ]
+          },
+          {
+            "concept": "gross_margin",
+            "name": "Gross Margin",
+            "conceptRole": "margin",
+            "similarity": 0.5392,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Gross profit as a percentage of revenue.",
+            "aliasesMatched": [
+              "margin",
+              "margin pct",
+              "margin_percent",
+              "profit margin",
+              "gm%"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "domain": "hpcl_aviation",
+  "synonyms": {
+    "atf_uplift": "fuel_uplift",
+    "into_plane_volume": "fuel_uplift",
+    "otr": "on_time_refuelling",
+    "esd": "emergency_shutdowns",
+    "fws": "filter_separator",
+
+    "atf_sales_value": "revenue",
+    "into_plane_revenue": "revenue",
+    "aviation_fuel_revenue": "revenue",
+
+    "into_plane_cost": "cost",
+    "fuelling_cost": "cost",
+    "throughput_fee_cost": "cost"
+  }
+}

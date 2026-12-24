@@ -1,0 +1,1040 @@
+{
+  "presentationId": "pres-3a3448de-ab69-48-25aff3-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Uplift Has Plateaued",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "steady_state",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 8,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Uplift Has Plateaued.",
+      "description": "This Business review centres on sales liters (+61%), with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 09, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Uplift Has Plateaued",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Tracking 4 key performance indicators.",
+      "kpis": [
+        {
+          "label": "Sales Liters",
+          "value": "343.0K",
+          "trend": "neutral",
+          "figureId": "sales_liters"
+        },
+        {
+          "label": "Revenue Inr",
+          "value": "₹36.3M",
+          "trend": "neutral",
+          "unit": "INR",
+          "figureId": "revenue_inr"
+        },
+        {
+          "label": "Marketing Spend",
+          "value": "₹1.3M",
+          "trend": "neutral",
+          "unit": "INR",
+          "figureId": "marketing_spend"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.53,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Tracking 4 key performance indicators",
+        "implication": "",
+        "action": ""
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "rootCause",
+      "title": "No Reliable Root Cause",
+      "case": "below_noise",
+      "statements": [
+        "No statistically reliable root cause identified.",
+        "Recent Revenue Inr movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "rootCause": {
+        "metric": "Revenue Inr",
+        "headline": "Revenue Inr: insufficient dimensional data for an entity-level explanation.",
+        "stasis": null,
+        "attributions": [],
+        "chain": {
+          "observation": "Revenue Inr change is not attributable to a single entity.",
+          "causes": [],
+          "business_impact": "No dimensional attribution available.",
+          "confidence": 0.3,
+          "evidence_sufficient": false
+        },
+        "opportunities": [],
+        "recommendations": [
+          "Evidence does not support a single entity-level intervention for Revenue Inr; the movement is broad-based churn (no dominant members). Monitor before acting."
+        ]
+      },
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Revenue Inr movement falls within normal period-to-period variation.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Revenue Inr movement falls within normal period-to-period variation. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Revenue Inr movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "The Growth Story",
+      "text": "Momentum is the headline. Business performance tells a clear story. Petrol accounts for 61% of Sales Liters (208,900 of 343,000); lowest is CNG (57,600). Petrol accounts for 62% of Revenue Inr ($22,349,000 of $36,255,000); lowest is CNG ($5,469,000).",
+      "highlights": [
+        "Sales Liters (+61%)",
+        "Revenue Inr (+62%)",
+        "Marketing Spend (+64%)"
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.4,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "text_to_aside",
+        "cinematicLevel": 0.39
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "The Growth Story",
+        "evidence": "Momentum is the headline. Business performance tells a clear story. Petrol accounts for 61% of Sales Liters (208,900 of 343,000); lowest is CNG (57,600). Petrol accounts for 62% of Revenue Inr ($22,349,000 of $36,255,000); lowest is CNG ($5,469,000).",
+        "implication": "",
+        "action": ""
+      },
+      "transitionSubtitle": "What This Means",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Sales Liters Analysis",
+      "chartType": "line",
+      "summary": "Sales Liters trend over time",
+      "computedData": {
+        "categories": [
+          "2026-01"
+        ],
+        "series": [
+          {
+            "name": "Sales Liters",
+            "data": [
+              343000.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Petrol accounts for 61% of Sales Liters (208,900 of 343,000); lowest is CNG (57,600).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "What Sales Liters Analysis tells us",
+        "evidence": "Sales Liters trend over time",
+        "implication": "",
+        "action": ""
+      },
+      "transitionSubtitle": "The Complication",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Revenue Inr Analysis",
+      "chartType": "bar",
+      "summary": "Revenue Inr comparison by Region",
+      "computedData": {
+        "categories": [
+          "West",
+          "South",
+          "North"
+        ],
+        "series": [
+          {
+            "name": "Revenue Inr",
+            "data": [
+              18970000.0,
+              11816000.0,
+              5469000.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Petrol accounts for 62% of Revenue Inr ($22,349,000 of $36,255,000); lowest is CNG ($5,469,000).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.57,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.56
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "What Revenue Inr Analysis tells us",
+        "evidence": "Revenue Inr comparison by Region",
+        "implication": "",
+        "action": ""
+      },
+      "transitionSubtitle": "Key Business Insights",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Insufficient evidence for a high-confidence recommendation.",
+      "leadershipDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "expectedImpact": "Gather more data before committing capital.",
+        "expectedDownside": "Acting without evidence risks misallocating resources.",
+        "costOfInaction": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+        "confidence": 31.5,
+        "confidenceLabel": "Low",
+        "impact": "Low",
+        "urgency": "low",
+        "supportingEvidence": [],
+        "alternativeAction": "Commission additional data before deciding",
+        "sufficient": false,
+        "score": 4.03,
+        "opportunities": [],
+        "evidenceCount": 0,
+        "evidenceChain": [
+          "Leadership Decision"
+        ],
+        "evidenceItems": [],
+        "traceabilityScore": 0,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 31.5,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 0.0
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 50.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (0/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Insufficient evidence available.",
+          "whyNotAlternative": "No evidence supports preferring either path.",
+          "whatWouldChange": [
+            "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+          ],
+          "evidence": []
+        },
+        "expectedOutcome": "Outcome uncertain — insufficient evidence to estimate impact.",
+        "timeHorizon": "Unknown",
+        "outcomeScenarios": {
+          "best": "Outcome uncertain — insufficient evidence to estimate impact.",
+          "base": "Outcome uncertain — insufficient evidence to estimate impact.",
+          "worst": "Outcome uncertain — insufficient evidence to estimate impact.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "Outcome uncertain — the cost of inaction cannot be estimated on current evidence."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Insufficient evidence available to answer with confidence.",
+          "whyNow": "Insufficient evidence available to answer with confidence.",
+          "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+          "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+          "whatToExpect": "Insufficient evidence available to answer with confidence."
+        },
+        "actionPlan": {
+          "nextStep": "Gather more evidence before committing to a strategic action",
+          "owner": "Strategy",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Gather more evidence before committing to a strategic action",
+              "description": "Collect more history or a clearer signal before allocating capital.",
+              "priority": "high",
+              "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+              "owner": "Strategy",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Re-run the analysis once a clearer signal is available",
+              "description": "Repeat the decision analysis when more data exists.",
+              "priority": "medium",
+              "rationale": "Avoids acting on noise.",
+              "owner": "Leadership",
+              "phase": "30–60",
+              "linkedEvidence": []
+            }
+          ],
+          "successMetrics": {
+            "leading": [],
+            "lagging": [],
+            "note": "No reliable KPI identified — validate the signal before setting targets."
+          }
+        }
+      },
+      "speakerNotes": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_recommendations",
+      "type": "recommendation",
+      "title": "Strategic Recommendations",
+      "recommendations": [
+        {
+          "title": "Gather evidence before acting",
+          "description": "Collect more data and validate the signal before committing capital.",
+          "detail": "Collect more data and validate the signal before committing capital."
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.44,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "list_flow",
+        "cinematicLevel": 0.34
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "What Strategic Recommendations tells us",
+        "evidence": "Scale Revenue Inr Success Model",
+        "implication": "Replicate the Revenue Inr success model across lower-performing regions or segments.",
+        "action": "Scale Revenue Inr Success Model"
+      },
+      "transitionSubtitle": "The Resolution",
+      "storyRole": "action"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "growth_story",
+    "title": "Performance Review",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Situation",
+        "headline": "Performance is up — here is what is driving it.",
+        "insights": [],
+        "narrative_hook": "But every growth story has a complication."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Complication",
+        "headline": "What could erode this momentum — and what to watch.",
+        "insights": [],
+        "narrative_hook": "The data points to a clear path forward."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Resolution",
+        "headline": "Where this trajectory leads and what to do to sustain it.",
+        "insights": [
+          {
+            "metric": "Revenue Inr",
+            "observation": "A reliable year-over-year change could not be established for Revenue Inr in this dataset — the current level, not a trend, is the basis.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Revenue Inr as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 1.0,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+          },
+          {
+            "metric": "Marketing Spend",
+            "observation": "A reliable year-over-year change could not be established for Marketing Spend in this dataset — the current level, not a trend, is the basis.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Marketing Spend as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 1.0,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+          },
+          {
+            "metric": "Sales Liters",
+            "observation": "A reliable year-over-year change could not be established for Sales Liters in this dataset — the current level, not a trend, is the basis.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Sales Liters as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.719,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Revenue Inr",
+      "observation": "A reliable year-over-year change could not be established for Revenue Inr in this dataset — the current level, not a trend, is the basis.",
+      "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Revenue Inr as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "high",
+      "confidence": 1.0,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Marketing Spend",
+      "observation": "A reliable year-over-year change could not be established for Marketing Spend in this dataset — the current level, not a trend, is the basis.",
+      "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Marketing Spend as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "high",
+      "confidence": 1.0,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Sales Liters",
+      "observation": "A reliable year-over-year change could not be established for Sales Liters in this dataset — the current level, not a trend, is the basis.",
+      "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Sales Liters as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "high",
+      "confidence": 0.719,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "signal"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Revenue Inr; the movement is broad-based churn (no dominant members). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Business performance is stable with no material drivers, risks, or actions identified.",
+      "keyTakeaways": [
+        "Business performance is stable with no material drivers, risks, or actions identified."
+      ],
+      "confidence": 0.4
+    },
+    "drivers": [],
+    "risks": [],
+    "recommendations": [],
+    "forecastOutlook": null,
+    "fallback": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+      "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+      "expectedImpact": "Gather more data before committing capital.",
+      "expectedDownside": "Acting without evidence risks misallocating resources.",
+      "costOfInaction": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+      "confidence": 31.5,
+      "confidenceLabel": "Low",
+      "impact": "Low",
+      "urgency": "low",
+      "supportingEvidence": [],
+      "alternativeAction": "Commission additional data before deciding",
+      "sufficient": false,
+      "score": 4.03,
+      "opportunities": [],
+      "evidenceCount": 0,
+      "evidenceChain": [
+        "Leadership Decision"
+      ],
+      "evidenceItems": [],
+      "traceabilityScore": 0,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 31.5,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 0.0
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 50.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (0/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Insufficient evidence available.",
+        "whyNotAlternative": "No evidence supports preferring either path.",
+        "whatWouldChange": [
+          "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+        ],
+        "evidence": []
+      },
+      "expectedOutcome": "Outcome uncertain — insufficient evidence to estimate impact.",
+      "timeHorizon": "Unknown",
+      "outcomeScenarios": {
+        "best": "Outcome uncertain — insufficient evidence to estimate impact.",
+        "base": "Outcome uncertain — insufficient evidence to estimate impact.",
+        "worst": "Outcome uncertain — insufficient evidence to estimate impact.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "Outcome uncertain — the cost of inaction cannot be estimated on current evidence."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Insufficient evidence available to answer with confidence.",
+        "whyNow": "Insufficient evidence available to answer with confidence.",
+        "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+        "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+        "whatToExpect": "Insufficient evidence available to answer with confidence."
+      },
+      "actionPlan": {
+        "nextStep": "Gather more evidence before committing to a strategic action",
+        "owner": "Strategy",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Gather more evidence before committing to a strategic action",
+            "description": "Collect more history or a clearer signal before allocating capital.",
+            "priority": "high",
+            "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+            "owner": "Strategy",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Re-run the analysis once a clearer signal is available",
+            "description": "Repeat the decision analysis when more data exists.",
+            "priority": "medium",
+            "rationale": "Avoids acting on noise.",
+            "owner": "Leadership",
+            "phase": "30–60",
+            "linkedEvidence": []
+          }
+        ],
+        "successMetrics": {
+          "leading": [],
+          "lagging": [],
+          "note": "No reliable KPI identified — validate the signal before setting targets."
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 6,
+    "diagnostic": 2,
+    "predictive": 0,
+    "prescriptive": 1,
+    "quality_score": 0.333,
+    "valid_slides": 3,
+    "total_slides": 9,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 28.0,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "sales_liters",
+      "metric": "Sales Liters",
+      "value": 343000.0,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue_inr",
+      "metric": "Revenue Inr",
+      "value": 36255000.0,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "marketing_spend",
+      "metric": "Marketing Spend",
+      "value": 1346000.0,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue_inr",
+      "metric": "Revenue Inr",
+      "value": 36255000.0,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "9272b8e8e1df",
+  "datasetId": "csv:/app/uploads/3a3448de-ab69-4891-afa0-2f93f0d1a926_hpcl_retail_sales.csv",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Revenue Inr",
+      "Marketing Spend",
+      "Sales Liters"
+    ],
+    "recommendationMetrics": [
+      "Revenue Inr",
+      "Marketing Spend",
+      "Sales Liters"
+    ],
+    "forecast": {
+      "metric": "Revenue Inr",
+      "growthPct": null,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "entityRootCause": {
+    "metric": "Revenue Inr",
+    "headline": "Revenue Inr: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Revenue Inr change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Revenue Inr; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Uplift Has Plateaued",
+    "executivePosition": "Across airports, airlines and hydrants, uplift has held broadly flat over the period. Revenue Inr moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Revenue Inr: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Build a new growth engine",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+    "chosen": null,
+    "reason": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+    "sufficient": false,
+    "confidence": 31.5,
+    "confidenceLabel": "Low"
+  },
+  "headline": "Uplift Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.597,
+    "signalDensity": 0.727,
+    "removedMetrics": [
+      "Record Count"
+    ],
+    "removedSlides": [
+      "What This Means",
+      "The Situation",
+      "The Complication",
+      "Key Business Insights",
+      "The Resolution",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Revenue Inr",
+      "Marketing Spend",
+      "Sales Liters"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": null,
+  "evidenceGraph": null,
+  "outcomeModel": null,
+  "executionPlan": null,
+  "storyPlan": {
+    "subject": "Revenue Inr",
+    "thesisHeadline": "Uplift Has Plateaued",
+    "archetype": "strategic_stagnation",
+    "beatCount": 1,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Uplift Has Plateaued",
+        "support": [
+          "Business performance is stable with no material drivers, risks, or actions identified."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      }
+    ]
+  },
+  "storyArc": [
+    "opening"
+  ],
+  "canonicalConfidence": {
+    "score": 31.5,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 2,
+    "supported": 2,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "none",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 99,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "dashboard": [
+        "decision: canonicalDecision realigned to 'insufficient evidence'",
+        "removed 2 non-renderable forecast block(s)",
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -1 unsupported rec(s)"
+      ],
+      "presentation": [
+        "decision: canonicalDecision realigned to 'insufficient evidence'",
+        "recommendations reconciled to decision",
+        "collapsed 3 empty scaffold slide(s)",
+        "pruned 1 vanity KPI tile(s)",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline"
+      ],
+      "memo": [
+        "decision: canonicalDecision realigned to 'insufficient evidence'",
+        "nulled empty elaboration blocks",
+        "neutralised contradictory/banned legacy prose"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Uplift Has Plateaued",
+    "situation": {
+      "currentState": "Business performance is stable with no material drivers, risks, or actions identified.",
+      "trendState": "stable",
+      "confidence": 0.4
+    },
+    "supportingPoints": [],
+    "businessConsequence": null,
+    "confidence": 0.4,
+    "whatIsHappening": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "whyItMatters": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "whatToDo": null,
+    "lead": "whatToDo"
+  }
+}

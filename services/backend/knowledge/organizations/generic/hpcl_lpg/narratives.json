@@ -1,0 +1,26 @@
+{
+  "domain": "hpcl_lpg",
+  "subject_singular": "the LPG network",
+  "subject_plural": "plants and distributors",
+  "metric_noun": "throughput",
+  "actor_terms": ["plants", "distributors", "routes", "cylinders"],
+  "motifs": [
+    "bottling-capacity constraint at a plant",
+    "cylinder float tied up in the market",
+    "leak / safety exposure in filling",
+    "distributor service-level shortfall",
+    "cylinder loss and inventory leakage"
+  ],
+  "templates": {
+    "plant_throughput": "Cylinder throughput on {subject} {direction} to {value}; {worst_plant} is the binding constraint.",
+    "cylinder_filling": "Fill rate {direction} to {value}; {driver_clause} at {worst_plant} explains the shift.",
+    "dispatch": "Dispatch volume {direction} to {value}; {worst_channel} is the largest mover of the trend.",
+    "safety": "{incident_count} safety event(s) and {leak_count} leak(s) were recorded; {worst_plant} is the dominant exposure.",
+    "inventory": "Cylinder inventory accuracy {direction} to {value}%; {worst_distributor} shows the largest reconciliation gap.",
+    "leak_detection": "Leak rate {direction} to {value}; {worst_plant} concentrates the detections and warrants inspection.",
+    "compliance": "Maintenance / safety compliance {direction} to {value}%; a backlog is building at {worst_plant}.",
+    "distributor_performance": "Service level {direction} to {value}%; {worst_distributor} drives the complaints and OTD shortfall.",
+    "maintenance": "Downtime {direction} to {value} hours; {worst_asset} and its maintenance backlog are the driver.",
+    "forecast": "On current trend, dispatch on {subject} is projected to {direction} to {value} by {horizon}, assuming {assumption_clause}."
+  }
+}

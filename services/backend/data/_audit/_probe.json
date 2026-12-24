@@ -1,0 +1,10 @@
+{
+  "name": "chinook",
+  "all_measures": [],
+  "all_dimensions": [],
+  "entities_len": 0,
+  "entity_names": [],
+  "rel_len": 0,
+  "error": "object of type 'MetricCatalog' has no len()",
+  "tb": "Traceback (most recent call last):\n  File \"/tmp/probe.py\", line 17, in <module>\n    o[\"catalog\"]=len(b.catalog) if hasattr(b,'catalog') else None\n                 ^^^^^^^^^^^^^^\nTypeError: object of type 'MetricCatalog' has no len()\n"
+}

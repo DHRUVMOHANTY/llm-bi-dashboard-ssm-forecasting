@@ -1,0 +1,68 @@
+{
+  "memoId": "memo-db2af21d-dea5-48-39fe46-medium",
+  "datasetId": "db2af21d-dea5-48f5-83c7-f800ac991a7a",
+  "type": "memo",
+  "title": "Holding Steady",
+  "subtitle": "HR / Workforce · Prepared July 18, 2026 · Executive review",
+  "audience": "executive",
+  "archetype": "steady_state",
+  "themeId": "boardroom_light",
+  "accent": "#60a5fa",
+  "generatedAt": "2026-07-18T13:01:38.255443",
+  "summary": "Performance is stable. Payroll Cost edged up 0.6% over the period, a marginal shift. The read below is drawn from 1,200 records over the last 12 months.",
+  "metrics": [
+    {
+      "label": "Headcount",
+      "value": "758",
+      "change": 3.1,
+      "format": "compact"
+    },
+    {
+      "label": "Employee Attrition Rate",
+      "value": "11.6%",
+      "change": 0.8,
+      "format": "percent"
+    },
+    {
+      "label": "Employee Retention Rate",
+      "value": "88.7%",
+      "change": -0.4,
+      "format": "percent"
+    },
+    {
+      "label": "Absenteeism Rate",
+      "value": "4.5%",
+      "change": 0.6,
+      "format": "percent"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Payroll Cost up 0.6%",
+      "detail": "Payroll Cost edged up 0.6% over the period, a marginal shift.",
+      "severity": "info"
+    },
+    {
+      "title": "Headcount up 3.1%",
+      "detail": "Headcount rose 3.1% over the period.",
+      "severity": "positive"
+    },
+    {
+      "title": "Absenteeism Rate up 0.6%",
+      "detail": "Absenteeism Rate edged up 0.6% over the period, a marginal shift.",
+      "severity": "info"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Scale Headcount Success Model",
+      "detail": "Replicate the Headcount success model across lower-performing regions or segments."
+    },
+    {
+      "title": "Fix Employee Attrition Rate Underperformance",
+      "detail": "Conduct an operational review of Employee Attrition Rate to identify underperformance drivers and corrective actions."
+    }
+  ],
+  "outlook": "Headcount is forecast-ready — the Mamba model projects the trend forward 30 periods. Treat that projection as the baseline to manage against.",
+  "footer": "Prepared by AI Analytics · HR / Workforce · July 18, 2026"
+}

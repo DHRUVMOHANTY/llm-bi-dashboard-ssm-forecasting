@@ -1,0 +1,177 @@
+version: '3.9'
+
+# Production deployment configuration (Phase A hardening).
+#
+# Standalone on purpose, not a partial override of docker-compose.yml merged via `-f base -f
+# prod` — Compose's merge semantics for list-valued keys like `volumes` are subtle (target-path
+# matching, not wholesale replacement) and get this exact "remove the dev bind mount" case wrong
+# in easy-to-miss ways. A complete, explicit file is unambiguous to read, review, and run.
+#
+# The one deliberate difference from docker-compose.yml: no service here bind-mounts source code
+# from the host. Every application container runs the image exactly as built — what you deploy is
+# what was tested, and nothing running in the container can be altered without a new image build.
+# docker-compose.yml (the development file) is entirely unmodified and remains the way to run this
+# platform locally with hot-reload; this file does not replace it, only supplements it.
+#
+# Run with: docker compose -f docker-compose.prod.yml up -d --build
+
+services:
+
+  # ─── Data Layer ───────────────────────────────────────────────
+  postgres:
+    image: postgres:15-alpine
+    container_name: aibi_postgres
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    # No host port publish in production by default — only `backend` needs to reach postgres,
+    # and it does so over the compose network. Uncomment to expose for external DB tooling.
+    # ports:
+    #   - "5432:5432"
+
+  redis:
+    image: redis:7-alpine
+    container_name: aibi_redis
+    restart: unless-stopped
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ─── Application Layer — built images, no source bind mounts ──
+  backend:
+    build:
+      context: ./services/backend
+      dockerfile: Dockerfile
+    container_name: aibi_backend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      POSTGRES_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
+      REDIS_URL: redis://redis:6379
+      TRANSFORMER_URL: http://transformer:8001
+      FORECASTING_URL: http://forecasting:8002
+    ports:
+      - "8000:8000"
+    volumes:
+      - uploads_data:/app/uploads
+    # No --reload: uvicorn does not watch for file changes (there is nothing to watch — the code
+    # is baked into the image), and runs multiple workers for real concurrency.
+    command: ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "4"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  frontend:
+    build:
+      context: ./services/frontend
+      dockerfile: Dockerfile
+    container_name: aibi_frontend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      NEXT_PUBLIC_API_URL: http://127.0.0.1:8000
+      BACKEND_INTERNAL_URL: http://backend:8000
+    ports:
+      - "3001:3000"
+    # No source bind mount, no node_modules/.next anonymous volumes — the built image already
+    # contains the compiled .next output; the dev-only hot-reload polling env vars (WATCHPACK_
+    # POLLING etc.) are correctly absent, since there is no host filesystem being watched.
+    command: ["sh", "-c", "npm run build && npm run start"]
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:3000/"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+
+  # ─── AI Inference Layer (GPU) — built images, no source bind mounts ─
+  transformer:
+    build:
+      context: ./services/transformer
+      dockerfile: Dockerfile
+    image: aibi_transformer_xl
+    container_name: aibi_transformer
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      CUDA_VISIBLE_DEVICES: ${CUDA_VISIBLE_DEVICES:-0}
+      BITSANDBYTES_NOWELCOME: "1"
+      TRANSFORMERS_NO_ADVISORY_WARNINGS: "1"
+      SAFETENSORS_FAST_GPU: "1"
+    ports:
+      - "8001:8001"
+    volumes:
+      - model_cache:/app/model_cache
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8001/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 120s
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  forecasting:
+    build:
+      context: ./services/forecasting
+      dockerfile: Dockerfile
+    container_name: aibi_forecasting
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      CUDA_VISIBLE_DEVICES: ${CUDA_VISIBLE_DEVICES:-0}
+    ports:
+      - "8002:8002"
+    volumes:
+      - model_cache:/app/model_cache
+    shm_size: 2gb
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8002/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 120s
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+volumes:
+  postgres_data:
+  redis_data:
+  uploads_data:
+  model_cache:

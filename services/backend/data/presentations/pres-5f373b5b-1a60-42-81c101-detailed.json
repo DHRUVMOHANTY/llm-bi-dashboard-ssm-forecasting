@@ -1,0 +1,1922 @@
+{
+  "presentationId": "pres-5f373b5b-1a60-42-81c101-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Customer Value And Experience Has Plateaued",
+  "theme": {
+    "themeId": "boardroom_light",
+    "accentOverride": "#ef4444"
+  },
+  "archetype": "steady_state",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 9,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Customer Value And Experience Has Plateaued.",
+      "description": "This Business review spanning 11 months of monthly data centres on customer lifetime value (+19%), with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 18, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Customer Value And Experience Has Plateaued",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Customer Lifetime Value +11.2%.",
+      "kpis": [
+        {
+          "label": "Customer Lifetime Value",
+          "value": "51.85M",
+          "trend": "positive",
+          "changePercent": 11.2,
+          "timeframe": "YoY",
+          "figureId": "customer_lifetime_value"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.49,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Customer Lifetime Value +11.2%",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Customer Lifetime Value +11.2%"
+        ]
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "rootCause",
+      "title": "No Reliable Root Cause",
+      "case": "below_noise",
+      "statements": [
+        "No statistically reliable root cause identified.",
+        "Recent Customer Lifetime Value movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "rootCause": {
+        "metric": "Customer Lifetime Value",
+        "headline": "Customer Lifetime Value: insufficient dimensional data for an entity-level explanation.",
+        "stasis": null,
+        "attributions": [],
+        "chain": {
+          "observation": "Customer Lifetime Value change is not attributable to a single entity.",
+          "causes": [],
+          "business_impact": "No dimensional attribution available.",
+          "confidence": 0.3,
+          "evidence_sufficient": false
+        },
+        "opportunities": [],
+        "recommendations": [
+          "Evidence does not support a single entity-level intervention for Customer Lifetime Value; the movement is broad-based churn (no dominant members). Monitor before acting."
+        ]
+      },
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Customer Lifetime Value movement falls within normal period-to-period variation.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Customer Lifetime Value movement falls within normal period-to-period variation. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Customer Lifetime Value movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Customer Lifetime Value Analysis",
+      "chartType": "line",
+      "summary": "Customer Lifetime Value trend over time",
+      "computedData": {
+        "categories": [
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "series": [
+          {
+            "name": "Customer Lifetime Value",
+            "data": [
+              5432082.0,
+              4793980.0,
+              5338932.0,
+              4424533.0,
+              4048862.0,
+              4064744.0,
+              4058079.0,
+              4201551.0,
+              3766342.0,
+              3959060.0,
+              3675069.0,
+              4085521.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Digital accounts for 19% of Customer Lifetime Value (9,597,183 of 51,848,755); lowest is Partner (7,644,808).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Customer Lifetime Value is growing steadily",
+        "evidence": "Customer Lifetime Value trend over time",
+        "implication": "Customer Lifetime Value is holding steady; the story here is one of stability rather than change.",
+        "action": "",
+        "confidence": 0.5,
+        "evidenceList": [
+          "Customer Lifetime Value trend over time",
+          "Customer Lifetime Value is growing steadily."
+        ]
+      },
+      "transitionSubtitle": "The Risk",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_comparison",
+      "type": "comparison",
+      "title": "The picture cuts both ways",
+      "left": {
+        "label": "Strength",
+        "points": [
+          "Record Count growth was driven primarily by volume (Customer Lifetime Value), which accounts for 335% of the change MoM."
+        ],
+        "tone": "positive"
+      },
+      "right": {
+        "label": "Pressure",
+        "points": [],
+        "tone": "negative"
+      },
+      "verdict": null,
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Record Count Analysis",
+      "chartType": "bar",
+      "summary": "Record Count comparison by Customer Segment",
+      "computedData": {
+        "categories": [
+          "Distributor",
+          "Mid-Market",
+          "Enterprise",
+          "SMB",
+          "Dealer",
+          "Consumer"
+        ],
+        "series": [
+          {
+            "name": "Record Count",
+            "data": [
+              217.0,
+              205.0,
+              198.0,
+              196.0,
+              193.0,
+              191.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Digital accounts for 18% of Record Count (219 of 1,200); lowest is Partner (182).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.52,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Customer Value And Experience Has Plateaued",
+        "evidence": "Record Count comparison by Customer Segment",
+        "implication": "",
+        "action": "",
+        "confidence": 0.7,
+        "evidenceList": [
+          "Record Count comparison by Customer Segment",
+          "",
+          ""
+        ]
+      },
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Launch a Customer Retention Initiative.",
+      "leadershipDecision": {
+        "recommendedAction": "Launch a Customer Retention Initiative",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "expectedImpact": "Moves Record Count toward the best case (~72) and away from the worst (~47).",
+        "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "",
+        "confidence": 40.8,
+        "confidenceLabel": "Low",
+        "confidenceExplanation": {
+          "score": 40.8,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Evidence is thin; confidence capped — leadership judgement required.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 90.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample."
+          ]
+        },
+        "impact": "High",
+        "urgency": "critical",
+        "supportingEvidence": [
+          ""
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": true,
+        "score": 6.46,
+        "opportunities": [],
+        "explainabilityCard": {
+          "whatHappened": "Customer Value And Experience Has Plateaued",
+          "why": "No organic growth signal exists in the current portfolio.",
+          "evidence": [
+            ""
+          ],
+          "confidence": {
+            "score": 40.8,
+            "label": "Low",
+            "reasons": [
+              "No statistically reliable entity-level cause — directional confidence is limited.",
+              "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+              "Limited opportunity sample — no material growth signal to corroborate the action.",
+              "Evidence is thin; confidence capped — leadership judgement required.",
+              "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ],
+            "evidenceStrength": [
+              {
+                "factor": "Causal evidence",
+                "score": 35.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Forecast evidence",
+                "score": 50.0,
+                "level": "Moderate"
+              },
+              {
+                "factor": "Risk evidence",
+                "score": 90.0,
+                "level": "Strong"
+              },
+              {
+                "factor": "Opportunity evidence",
+                "score": 30.0,
+                "level": "Weak"
+              }
+            ],
+            "howToImprove": [
+              "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+              "Add more granular entity/segment data so opportunity scoring has a larger sample."
+            ]
+          },
+          "businessImpact": "Moves Record Count toward the best case (~72) and away from the worst (~47).",
+          "recommendedAction": "Launch a Customer Retention Initiative",
+          "expectedOutcome": "Moves Record Count toward the best case (~72) and away from the worst (~47).",
+          "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+          "dataLimitations": "No material data limitations identified for this decision.",
+          "missingEvidence": [
+            "Causal evidence is weak (35.0/100).",
+            "Opportunity evidence is weak (30.0/100)."
+          ]
+        },
+        "evidenceCount": 1,
+        "evidenceChain": [
+          "Cost of inaction",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Cost of inaction"
+        ],
+        "traceabilityScore": 80,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 40.8,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 50.0
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 90.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Evidence is thin; confidence capped — leadership judgement required.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Launch a Customer Retention Initiative. Across accounts, customer segments and dealers, customer value and experience has held broadly flat over the period. Customer Lifetime Value moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatWouldChange": [
+            "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+            "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+          ],
+          "evidence": [
+            ""
+          ]
+        },
+        "expectedOutcome": "Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift.",
+        "timeHorizon": "6–18 months",
+        "outcomeScenarios": {
+          "best": "Customer Lifetime Value growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "base": "Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift.",
+          "worst": "No measurable improvement — Customer Lifetime Value remains flat.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "The business remains flat — Customer Lifetime Value does not grow.",
+          "No durable growth engine forms."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Launch a Customer Retention Initiative. Across accounts, customer segments and dealers, customer value and experience has held broadly flat over the period. Customer Lifetime Value moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+          "whatIfWeWait": "If we wait: The business remains flat — Customer Lifetime Value does not grow. No durable growth engine forms.",
+          "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatToExpect": "Realistically: Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Launch a Customer Retention Initiative",
+          "owner": "Operations",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Launch a Customer Retention Initiative",
+              "description": "Run a time-boxed pilot before committing further investment in Customer Lifetime Value.",
+              "priority": "high",
+              "rationale": "No single emerging segment identified — validate customer lifetime value improvement directly.",
+              "owner": "Product",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "Cost of inaction"
+              ]
+            },
+            {
+              "title": "Run a pilot and instrument leading indicators",
+              "description": "Stand up the pilot and put leading-indicator tracking in place.",
+              "priority": "high",
+              "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+              "owner": "Strategy",
+              "phase": "30–60",
+              "linkedEvidence": [
+                "Cost of inaction"
+              ]
+            },
+            {
+              "title": "Define leading and lagging success metrics",
+              "description": "Agree the KPIs the pilot will be judged on.",
+              "priority": "medium",
+              "rationale": "A plan without measurable success criteria cannot be reviewed.",
+              "owner": "Operations",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Review pilot results before committing further investment",
+              "description": "Make an evidence-based go / no-go call after the pilot.",
+              "priority": "medium",
+              "rationale": "Investing ahead of evidence risks misallocating capital.",
+              "owner": "Leadership",
+              "phase": "60–90",
+              "linkedEvidence": [
+                "Cost of inaction"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "New customer acquisition"
+            ],
+            "lagging": [
+              "Customer Lifetime Value growth"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Launch a Customer Retention Initiative · Low confidence · 6–18 months.",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Customer Lifetime Value growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Customer Lifetime Value growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "base",
+          "narrative": "Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Customer Lifetime Value growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "worst",
+          "narrative": "No measurable improvement — Customer Lifetime Value remains flat.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Customer Lifetime Value growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        }
+      ],
+      "expectedOutcome": "Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift.",
+      "inactionExpansion": [
+        "The business remains flat — Customer Lifetime Value does not grow.",
+        "No durable growth engine forms."
+      ],
+      "uncertain": true,
+      "insufficient": false,
+      "speakerNotes": "Realistically: Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months).",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap — The First 90 Days",
+      "subtitle": "Launch a Customer Retention Initiative · Owner: Operations · 6–18 months.",
+      "objective": "Launch a Customer Retention Initiative — Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift.",
+      "owner": "Operations",
+      "validationFirst": true,
+      "milestones": [
+        {
+          "window": "Days 0–30",
+          "focus": "Validate the opportunity",
+          "actions": [
+            "Launch a Customer Retention Initiative",
+            "Define leading and lagging success metrics"
+          ],
+          "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+        },
+        {
+          "window": "Days 30–60",
+          "focus": "Launch a pilot",
+          "actions": [
+            "Run a pilot and instrument leading indicators"
+          ],
+          "exitCriteria": "Pilot is live with leading indicators instrumented."
+        },
+        {
+          "window": "Days 60–90",
+          "focus": "Measure results",
+          "actions": [
+            "Review pilot results before committing further investment"
+          ],
+          "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "New customer acquisition"
+        ],
+        "lagging": [
+          "Customer Lifetime Value growth"
+        ],
+        "note": ""
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Launch a Customer Retention Initiative — Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift.",
+      "storyRole": "action"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "risk_alert",
+    "title": "Performance Review",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Context",
+        "headline": "The baseline — where things stood before the risk emerged.",
+        "insights": [
+          {
+            "metric": "Customer Satisfaction",
+            "observation": "Customer Satisfaction held broadly flat year-over-year (-0.3%), essentially level with the prior period.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Customer Satisfaction as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "low",
+            "confidence": 0.241,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": -0.3,
+            "source_kind": "kpi_move"
+          }
+        ],
+        "narrative_hook": "Here is what changed."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Risk",
+        "headline": "This is the pattern that requires immediate leadership attention.",
+        "insights": [],
+        "narrative_hook": "The window for response is narrowing."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Path Forward",
+        "headline": "Forecast and recommended actions to contain the risk.",
+        "insights": [],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Customer Satisfaction",
+      "observation": "Customer Satisfaction held broadly flat year-over-year (-0.3%), essentially level with the prior period.",
+      "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Customer Satisfaction as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "low",
+      "confidence": 0.241,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": -0.3,
+      "source_kind": "kpi_move"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Customer Lifetime Value; the movement is broad-based churn (no dominant members). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Record Count growth was driven primarily by volume (Customer Lifetime Value), which accounts for 335% of the change MoM.",
+      "keyTakeaways": [
+        "",
+        "Record Count growth was driven primarily by volume (Customer Lifetime Value), which accounts for 335% of the change MoM.",
+        "",
+        "",
+        ""
+      ],
+      "confidence": 0.862
+    },
+    "drivers": [
+      {
+        "title": "",
+        "type": "volume",
+        "contributionPct": 335.1,
+        "direction": "positive",
+        "confidence": 0.9,
+        "evidence": "Record Count growth was driven primarily by volume (Customer Lifetime Value), which accounts for 335% of the change MoM.",
+        "metric": "Record Count",
+        "dimensionValue": null
+      },
+      {
+        "title": "Digital — Record Count decline driver",
+        "type": "decline",
+        "contributionPct": -266.7,
+        "direction": "negative",
+        "confidence": 0.95,
+        "evidence": "Digital moved against the trend, offsetting 267% of Record Count growth MoM.",
+        "metric": "Record Count",
+        "dimensionValue": "Digital"
+      },
+      {
+        "title": "Dealer — Record Count growth driver",
+        "type": "growth",
+        "contributionPct": 266.7,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Record Count growth was also driven by Dealer, which contributed 267% of total Record Count growth MoM.",
+        "metric": "Record Count",
+        "dimensionValue": "Dealer"
+      },
+      {
+        "title": "Telesales — Record Count growth driver",
+        "type": "growth",
+        "contributionPct": 166.7,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Record Count growth was also driven by Telesales, which contributed 167% of total Record Count growth MoM.",
+        "metric": "Record Count",
+        "dimensionValue": "Telesales"
+      }
+    ],
+    "risks": [
+      {
+        "title": "",
+        "type": "dependency",
+        "severity": 0.92,
+        "severityLabel": "high",
+        "confidence": 0.9,
+        "impact": "",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Record Count growth was driven primarily by volume (Customer Lifetime Value), which accounts for 335% of the change MoM.",
+          ""
+        ],
+        "metric": "Record Count"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "",
+        "type": "diversification",
+        "action": "",
+        "rationale": "",
+        "expectedImpact": "Reduces the exposure of projected Record Count performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.9,
+        "metric": "Record Count",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          ""
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Record Count",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": -36.0,
+      "horizon": 12,
+      "confidence": 0.747,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 71.96,
+        "worst": 47.02,
+        "text": "Best case 72, worst case 47."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Launch a Customer Retention Initiative",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Moves Record Count toward the best case (~72) and away from the worst (~47).",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "",
+      "confidence": 40.8,
+      "confidenceLabel": "Low",
+      "confidenceExplanation": {
+        "score": 40.8,
+        "label": "Low",
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Evidence is thin; confidence capped — leadership judgement required.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ],
+        "evidenceStrength": [
+          {
+            "factor": "Causal evidence",
+            "score": 35.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Forecast evidence",
+            "score": 50.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Risk evidence",
+            "score": 90.0,
+            "level": "Strong"
+          },
+          {
+            "factor": "Opportunity evidence",
+            "score": 30.0,
+            "level": "Weak"
+          }
+        ],
+        "howToImprove": [
+          "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+          "Add more granular entity/segment data so opportunity scoring has a larger sample."
+        ]
+      },
+      "impact": "High",
+      "urgency": "critical",
+      "supportingEvidence": [
+        ""
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 6.46,
+      "opportunities": [],
+      "explainabilityCard": {
+        "whatHappened": "Customer Value And Experience Has Plateaued",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "evidence": [
+          ""
+        ],
+        "confidence": {
+          "score": 40.8,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Evidence is thin; confidence capped — leadership judgement required.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 90.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample."
+          ]
+        },
+        "businessImpact": "Moves Record Count toward the best case (~72) and away from the worst (~47).",
+        "recommendedAction": "Launch a Customer Retention Initiative",
+        "expectedOutcome": "Moves Record Count toward the best case (~72) and away from the worst (~47).",
+        "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "dataLimitations": "No material data limitations identified for this decision.",
+        "missingEvidence": [
+          "Causal evidence is weak (35.0/100).",
+          "Opportunity evidence is weak (30.0/100)."
+        ]
+      },
+      "evidenceCount": 1,
+      "evidenceChain": [
+        "Cost of inaction",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction"
+      ],
+      "traceabilityScore": 80,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 40.8,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 50.0
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 90.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Evidence is thin; confidence capped — leadership judgement required.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Launch a Customer Retention Initiative. Across accounts, customer segments and dealers, customer value and experience has held broadly flat over the period. Customer Lifetime Value moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          ""
+        ]
+      },
+      "expectedOutcome": "Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "6–18 months",
+      "outcomeScenarios": {
+        "best": "Customer Lifetime Value growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement — Customer Lifetime Value remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat — Customer Lifetime Value does not grow.",
+        "No durable growth engine forms."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Launch a Customer Retention Initiative. Across accounts, customer segments and dealers, customer value and experience has held broadly flat over the period. Customer Lifetime Value moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+        "whatIfWeWait": "If we wait: The business remains flat — Customer Lifetime Value does not grow. No durable growth engine forms.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a Customer Retention Initiative",
+        "owner": "Operations",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a Customer Retention Initiative",
+            "description": "Run a time-boxed pilot before committing further investment in Customer Lifetime Value.",
+            "priority": "high",
+            "rationale": "No single emerging segment identified — validate customer lifetime value improvement directly.",
+            "owner": "Product",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "Cost of inaction"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New customer acquisition"
+          ],
+          "lagging": [
+            "Customer Lifetime Value growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 3,
+    "diagnostic": 3,
+    "predictive": 0,
+    "prescriptive": 4,
+    "quality_score": 0.7,
+    "valid_slides": 7,
+    "total_slides": 10,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "customer_lifetime_value",
+      "metric": "Customer Lifetime Value",
+      "value": 51848755.0,
+      "delta_pct": 11.2,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 1200.0,
+      "delta_pct": 3.3,
+      "forecast_value": 59.49,
+      "forecast_growth": -36.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 1200.0,
+      "delta_pct": 3.3,
+      "forecast_value": 59.49,
+      "forecast_growth": -36.0,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "9710f2dbfef6",
+  "datasetId": "csv:/app/uploads/5f373b5b-1a60-4220-a4af-fe86314b4baa_crm_data.csv",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Record Count",
+      "Customer Lifetime Value",
+      "Customer Satisfaction"
+    ],
+    "recommendationMetrics": [
+      "Record Count",
+      "Customer Lifetime Value",
+      "Customer Satisfaction"
+    ],
+    "forecast": {
+      "metric": "Record Count",
+      "growthPct": -36.0,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "entityRootCause": {
+    "metric": "Customer Lifetime Value",
+    "headline": "Customer Lifetime Value: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Customer Lifetime Value change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Customer Lifetime Value; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Customer Value And Experience Has Plateaued",
+    "executivePosition": "Across accounts, customer segments and dealers, customer value and experience has held broadly flat over the period. Customer Lifetime Value moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Customer Lifetime Value: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Launch a Customer Retention Initiative",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Launch a Customer Retention Initiative",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": []
+  },
+  "headline": "Customer Value And Experience Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.577,
+    "signalDensity": 0.769,
+    "removedMetrics": [
+      "Net Promoter Score"
+    ],
+    "removedSlides": [
+      "What This Means",
+      "The Context",
+      "The Risk",
+      "Key Business Insights",
+      "The Path Forward",
+      "Strategic Recommendations",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Customer Lifetime Value",
+      "Customer Retention Rate",
+      "Customer Churn Rate",
+      "Customer Satisfaction",
+      "Conversion Rate"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Customer Lifetime Value",
+    "sufficient": true,
+    "recommendedAction": "Launch a Customer Retention Initiative",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Customer Lifetime Value",
+      "expectedErosion": "",
+      "forecastSupport": "",
+      "riskSupport": "",
+      "severity": "high",
+      "summary": ""
+    },
+    "decisionConfidence": {
+      "score": 40.8,
+      "label": "Low",
+      "forecastConfidence": 50.0,
+      "entityConfidence": 35.0,
+      "riskCertainty": 90.0,
+      "opportunityQuality": 30.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Evidence is thin; confidence capped — leadership judgement required.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 7.3,
+      "confidence": 4.08,
+      "urgency": 9.5,
+      "reversibility": 5.5,
+      "executionDifficulty": 5.5,
+      "strategicAlignment": 6.2,
+      "overall": 6.46
+    },
+    "expectedOutcome": "Moves Record Count toward the best case (~72) and away from the worst (~47).",
+    "supportingEvidence": [
+      ""
+    ],
+    "recommendedOption": {
+      "title": "Launch a Customer Retention Initiative",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Moves Record Count toward the best case (~72) and away from the worst (~47).",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.41,
+      "urgency": "critical",
+      "supportingEvidence": [
+        ""
+      ],
+      "score": 6.46,
+      "rationale": "Across accounts, customer segments and dealers, customer value and experience has held broadly flat over the period. Customer Lifetime Value moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: launch a customer retention initiative.",
+      "confidence": 0.21,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [],
+    "archetype": "strategic_stagnation",
+    "headline": "Customer Value And Experience Has Plateaued",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Customer Value And Experience Has Plateaued",
+          "confidence": 0.41,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Launch a Customer Retention Initiative",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.41,
+          "source": "decision_package"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 41/100 (Low)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is moderate by default (50/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.; Evidence is thin; confidence capped — leadership judgement required.; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.41,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 50/100",
+          "description": "",
+          "confidence": 0.5,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 90/100",
+          "description": "",
+          "confidence": 0.9,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": null,
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "risk_inaction",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 1,
+      "traceabilityScore": 80
+    },
+    "traceability": {
+      "overall": 80,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": null,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 0.33,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 0.33,
+        "decision": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Launch a Customer Retention Initiative. Across accounts, customer segments and dealers, customer value and experience has held broadly flat over the period. Customer Lifetime Value moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": [
+        ""
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 40.8,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 50.0
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 90.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Evidence is thin; confidence capped — leadership judgement required.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Cost of inaction"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": null,
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "risk_inaction",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Customer Lifetime Value",
+    "scenario": {
+      "name": "Launch a Customer Retention Initiative",
+      "description": "Customer Value And Experience Has Plateaued",
+      "expectedOutcome": "Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Customer Lifetime Value growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+      "baseCase": "Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement — Customer Lifetime Value remains flat.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Customer Lifetime Value growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Customer Lifetime Value growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "base",
+        "narrative": "Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Customer Lifetime Value growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement — Customer Lifetime Value remains flat.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Customer Lifetime Value growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Launch a Customer Retention Initiative",
+      "expectedBenefit": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+      "costOfInaction": "",
+      "expectedTimeToEffect": "6–18 months",
+      "confidence": "Low",
+      "evidenceLinks": [
+        "Cost of inaction"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat — Customer Lifetime Value does not grow.",
+      "No durable growth engine forms."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Launch a Customer Retention Initiative. Across accounts, customer segments and dealers, customer value and experience has held broadly flat over the period. Customer Lifetime Value moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+      "whatIfWeWait": "If we wait: The business remains flat — Customer Lifetime Value does not grow. No durable growth engine forms.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+    },
+    "uncertain": true,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Launch a Customer Retention Initiative",
+      "expectedOutcome": "Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months",
+      "uncertain": true,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Launch a Customer Retention Initiative",
+    "objective": "Launch a Customer Retention Initiative — Customer Lifetime Value growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Operations",
+    "timeHorizon": "6–18 months",
+    "actions": [
+      {
+        "title": "Launch a Customer Retention Initiative",
+        "description": "Run a time-boxed pilot before committing further investment in Customer Lifetime Value.",
+        "priority": "high",
+        "rationale": "No single emerging segment identified — validate customer lifetime value improvement directly.",
+        "owner": "Product",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "Cost of inaction"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch a Customer Retention Initiative",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "New customer acquisition"
+      ],
+      "lagging": [
+        "Customer Lifetime Value growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Launch a Customer Retention Initiative",
+      "nextStep": "Launch a Customer Retention Initiative",
+      "owner": "Operations",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "storyPlan": {
+    "subject": "Customer Lifetime Value",
+    "thesisHeadline": "Customer Value And Experience Has Plateaued",
+    "archetype": "strategic_stagnation",
+    "beatCount": 5,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Customer Value And Experience Has Plateaued",
+        "support": [],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "situation",
+        "archetype": "big_number",
+        "renderType": "stat",
+        "headline": "Record Count growth was driven primarily by volume (Customer Lifetime Value), which accounts for 335% of the change MoM.",
+        "support": [],
+        "nodeIds": [
+          "fact_1"
+        ],
+        "priority": 0.95,
+        "focus": "335%",
+        "weight": 3
+      },
+      {
+        "role": "evidence",
+        "archetype": "comparison",
+        "renderType": "comparison",
+        "headline": "Record Count growth was driven primarily by volume (Customer Lifetime Value), which accounts for 335% of the change MoM.",
+        "support": [],
+        "nodeIds": [
+          "driver_0",
+          "ev_d0"
+        ],
+        "priority": 0.78,
+        "focus": "335%",
+        "weight": 2
+      },
+      {
+        "role": "decision",
+        "archetype": "decision",
+        "renderType": "decision",
+        "headline": "Act on the analysis",
+        "support": [
+          ""
+        ],
+        "nodeIds": [],
+        "priority": 0.92,
+        "focus": null,
+        "weight": 3
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "situation",
+    "evidence",
+    "decision",
+    "appendix"
+  ],
+  "canonicalConfidence": {
+    "score": 40.8,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 3,
+    "supported": 2,
+    "suppressed": 1,
+    "traceabilityScore": 67
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 98,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "memo": [
+        "forecast confidence capped to decision (Low)",
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -1 unsupported rec(s)"
+      ],
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "pruned 1 vanity KPI tile(s)",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline",
+        "traceability: -1 unsupported rec(s)"
+      ],
+      "dashboard": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -3 unsupported rec(s)"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Customer Value And Experience Has Plateaued",
+    "situation": {
+      "currentState": "Customer Value And Experience Has Plateaued.",
+      "trendState": "stable",
+      "confidence": 0.862
+    },
+    "supportingPoints": [],
+    "businessConsequence": null,
+    "confidence": 0.9,
+    "whatIsHappening": "Customer Value And Experience Has Plateaued.",
+    "whyItMatters": "Customer Value And Experience Has Plateaued.",
+    "whatToDo": "Act on the analysis.",
+    "lead": "whatToDo"
+  }
+}

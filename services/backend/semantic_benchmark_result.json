@@ -1,0 +1,650 @@
+{
+  "domainsEvaluated": 14,
+  "domainsErrored": 0,
+  "totalMetricsScanned": 50,
+  "impossiblePercentages": 0,
+  "incorrectUnits": 0,
+  "formattingErrors": 0,
+  "overallSemanticIntegrityScore": 88.0,
+  "domains": [
+    {
+      "domain": "retail",
+      "metricCount": 4,
+      "metrics": [
+        {
+          "metric": "Revenue",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 2497877506.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Marketing Spend",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 15146610.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Sales Volume Liters",
+          "semanticType": "unknown",
+          "unit": "",
+          "value": 25436124.0,
+          "format": "number",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 75.0
+        },
+        {
+          "metric": "Revenue",
+          "semanticType": null,
+          "unit": null,
+          "value": 101667815.38,
+          "format": "currency",
+          "validationState": "unverifiable",
+          "warning": null,
+          "integrityScore": 75.0
+        }
+      ],
+      "impossiblePercentages": 0,
+      "incorrectUnits": 0,
+      "formattingErrors": 0,
+      "domainIntegrityScore": 87.5
+    },
+    {
+      "domain": "marketing",
+      "metricCount": 6,
+      "metrics": [
+        {
+          "metric": "Ad Spend",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 121822727.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Return On Ad Spend",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 5957.76,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Customer Acquisition Cost",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 501005.87,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Ad Clicks",
+          "semanticType": "unknown",
+          "unit": "",
+          "value": 13336604.0,
+          "format": "number",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 75.0
+        },
+        {
+          "metric": "Ad Impressions",
+          "semanticType": "unknown",
+          "unit": "",
+          "value": 297757445.0,
+          "format": "number",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 75.0
+        },
+        {
+          "metric": "Ad Spend",
+          "semanticType": null,
+          "unit": null,
+          "value": 5554636.29,
+          "format": "currency",
+          "validationState": "unverifiable",
+          "warning": null,
+          "integrityScore": 75.0
+        }
+      ],
+      "impossiblePercentages": 0,
+      "incorrectUnits": 0,
+      "formattingErrors": 0,
+      "domainIntegrityScore": 87.5
+    },
+    {
+      "domain": "pipeline",
+      "metricCount": 4,
+      "metrics": [
+        {
+          "metric": "Maintenance Cost",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 333998866.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Energy Consumption",
+          "semanticType": "unknown",
+          "unit": "",
+          "value": 2809800.35,
+          "format": "number",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 75.0
+        },
+        {
+          "metric": "Pipeline Throughput",
+          "semanticType": "unknown",
+          "unit": "",
+          "value": 13796352.66,
+          "format": "number",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 75.0
+        },
+        {
+          "metric": "Maintenance Cost",
+          "semanticType": null,
+          "unit": null,
+          "value": 19079916.55,
+          "format": "currency",
+          "validationState": "unverifiable",
+          "warning": null,
+          "integrityScore": 75.0
+        }
+      ],
+      "impossiblePercentages": 0,
+      "incorrectUnits": 0,
+      "formattingErrors": 0,
+      "domainIntegrityScore": 81.2
+    },
+    {
+      "domain": "lpg",
+      "metricCount": 1,
+      "metrics": [
+        {
+          "metric": "Dispatch Volume",
+          "semanticType": "unknown",
+          "unit": "",
+          "value": 18708327.0,
+          "format": "number",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 75.0
+        }
+      ],
+      "impossiblePercentages": 0,
+      "incorrectUnits": 0,
+      "formattingErrors": 0,
+      "domainIntegrityScore": 75.0
+    },
+    {
+      "domain": "supply_chain",
+      "metricCount": 3,
+      "metrics": [
+        {
+          "metric": "Carrying Cost",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 200734457.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Transportation Cost",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 325723615.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Carrying Cost",
+          "semanticType": null,
+          "unit": null,
+          "value": 11156110.19,
+          "format": "currency",
+          "validationState": "unverifiable",
+          "warning": null,
+          "integrityScore": 75.0
+        }
+      ],
+      "impossiblePercentages": 0,
+      "incorrectUnits": 0,
+      "formattingErrors": 0,
+      "domainIntegrityScore": 91.7
+    },
+    {
+      "domain": "crm",
+      "metricCount": 1,
+      "metrics": [
+        {
+          "metric": "Customer Lifetime Value",
+          "semanticType": "unknown",
+          "unit": "",
+          "value": 51848755.0,
+          "format": "number",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 75.0
+        }
+      ],
+      "impossiblePercentages": 0,
+      "incorrectUnits": 0,
+      "formattingErrors": 0,
+      "domainIntegrityScore": 75.0
+    },
+    {
+      "domain": "finance",
+      "metricCount": 6,
+      "metrics": [
+        {
+          "metric": "Revenue",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 1518619939961.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Net Income",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 121052219739.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Revenue Growth",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 7655.36,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Operating Profit",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 198466238154.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Margin %",
+          "semanticType": "ratio",
+          "unit": "percent",
+          "value": 13.07,
+          "format": "percent",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Revenue",
+          "semanticType": null,
+          "unit": null,
+          "value": 69812241661.17,
+          "format": "currency",
+          "validationState": "unverifiable",
+          "warning": null,
+          "integrityScore": 75.0
+        }
+      ],
+      "impossiblePercentages": 0,
+      "incorrectUnits": 0,
+      "formattingErrors": 0,
+      "domainIntegrityScore": 95.8
+    },
+    {
+      "domain": "hr",
+      "metricCount": 2,
+      "metrics": [
+        {
+          "metric": "Payroll Cost",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 9077772916.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Payroll Cost",
+          "semanticType": null,
+          "unit": null,
+          "value": 388053919.36,
+          "format": "currency",
+          "validationState": "unverifiable",
+          "warning": null,
+          "integrityScore": 75.0
+        }
+      ],
+      "impossiblePercentages": 0,
+      "incorrectUnits": 0,
+      "formattingErrors": 0,
+      "domainIntegrityScore": 87.5
+    },
+    {
+      "domain": "northwind",
+      "metricCount": 6,
+      "metrics": [
+        {
+          "metric": "Revenue",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 448386633.17,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Customer Count",
+          "semanticType": "count",
+          "unit": "count",
+          "value": 93.0,
+          "format": "compact",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Order Count",
+          "semanticType": "count",
+          "unit": "count",
+          "value": 16282.0,
+          "format": "compact",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Product Count",
+          "semanticType": "count",
+          "unit": "count",
+          "value": 77.0,
+          "format": "compact",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Revenue",
+          "semanticType": null,
+          "unit": null,
+          "value": 3369149.25,
+          "format": "currency",
+          "validationState": "unverifiable",
+          "warning": null,
+          "integrityScore": 75.0
+        },
+        {
+          "metric": "Order Count",
+          "semanticType": null,
+          "unit": null,
+          "value": 107.42,
+          "format": "number",
+          "validationState": "unverifiable",
+          "warning": null,
+          "integrityScore": 75.0
+        }
+      ],
+      "impossiblePercentages": 0,
+      "incorrectUnits": 0,
+      "formattingErrors": 0,
+      "domainIntegrityScore": 91.7
+    },
+    {
+      "domain": "chinook",
+      "metricCount": 3,
+      "metrics": [
+        {
+          "metric": "Customer Count",
+          "semanticType": "count",
+          "unit": "count",
+          "value": 59.0,
+          "format": "compact",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Total",
+          "semanticType": "unknown",
+          "unit": "",
+          "value": 2328.6,
+          "format": "number",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 75.0
+        },
+        {
+          "metric": "Customer Count",
+          "semanticType": null,
+          "unit": null,
+          "value": 6.64,
+          "format": "number",
+          "validationState": "unverifiable",
+          "warning": null,
+          "integrityScore": 75.0
+        }
+      ],
+      "impossiblePercentages": 0,
+      "incorrectUnits": 0,
+      "formattingErrors": 0,
+      "domainIntegrityScore": 83.3
+    },
+    {
+      "domain": "superstore",
+      "metricCount": 4,
+      "metrics": [
+        {
+          "metric": "Sales",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 2297200.86,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Profit",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 286397.02,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Margin %",
+          "semanticType": "ratio",
+          "unit": "percent",
+          "value": 12.47,
+          "format": "percent",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Quantity",
+          "semanticType": "count",
+          "unit": "count",
+          "value": 37873.0,
+          "format": "compact",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        }
+      ],
+      "impossiblePercentages": 0,
+      "incorrectUnits": 0,
+      "formattingErrors": 0,
+      "domainIntegrityScore": 100.0
+    },
+    {
+      "domain": "manufacturing",
+      "metricCount": 0,
+      "metrics": [],
+      "impossiblePercentages": 0,
+      "incorrectUnits": 0,
+      "formattingErrors": 0,
+      "domainIntegrityScore": 100.0
+    },
+    {
+      "domain": "logistics",
+      "metricCount": 3,
+      "metrics": [
+        {
+          "metric": "Freight Spend",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 551031885.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Shipment Volume",
+          "semanticType": "unknown",
+          "unit": "",
+          "value": 9151305.0,
+          "format": "number",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 75.0
+        },
+        {
+          "metric": "Freight Spend",
+          "semanticType": null,
+          "unit": null,
+          "value": 24727904.25,
+          "format": "currency",
+          "validationState": "unverifiable",
+          "warning": null,
+          "integrityScore": 75.0
+        }
+      ],
+      "impossiblePercentages": 0,
+      "incorrectUnits": 0,
+      "formattingErrors": 0,
+      "domainIntegrityScore": 83.3
+    },
+    {
+      "domain": "saas",
+      "metricCount": 7,
+      "metrics": [
+        {
+          "metric": "Mrr",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 769368701.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Arr",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 9232424412.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Contraction Mrr",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 23455731.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Expansion Mrr",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 54658498.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Saas Ltv",
+          "semanticType": "currency",
+          "unit": "currency",
+          "value": 79917593.0,
+          "format": "currency",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 100.0
+        },
+        {
+          "metric": "Bookings",
+          "semanticType": "unknown",
+          "unit": "",
+          "value": 86797506.0,
+          "format": "number",
+          "validationState": "validated",
+          "warning": null,
+          "integrityScore": 75.0
+        },
+        {
+          "metric": "Mrr",
+          "semanticType": null,
+          "unit": null,
+          "value": 40044812.81,
+          "format": "currency",
+          "validationState": "unverifiable",
+          "warning": null,
+          "integrityScore": 75.0
+        }
+      ],
+      "impossiblePercentages": 0,
+      "incorrectUnits": 0,
+      "formattingErrors": 0,
+      "domainIntegrityScore": 92.9
+    }
+  ]
+}

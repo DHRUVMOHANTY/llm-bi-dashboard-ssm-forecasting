@@ -1,0 +1,28 @@
+{
+  "domain": "hpcl_esg_hse",
+  "_note": "Future Data Mapping (advisory documentation; not loaded by the EKL). Likely SAP EHS/EHSM and Oracle EHS source field names per concept — the strongest are already authored as ontology aliases so resolution picks them up.",
+  "mappings": [
+    { "concept": "ltifr", "sql": ["ltifr"], "sap_ehs": ["derived from incident (EHHSS) + hours"], "oracle_ehs": ["LTIFR"], "excel": ["LTIFR"], "powerbi": ["LTIFR"], "reports": ["Safety Performance", "Sustainability Report"] },
+    { "concept": "trir", "sql": ["trir"], "sap_ehs": ["recordables / hours"], "oracle_ehs": ["TRIR"], "excel": ["TRIR"], "powerbi": ["TRIR"], "reports": ["Safety Performance"] },
+    { "concept": "incident_frequency", "sql": ["incident_rate"], "sap_ehs": ["EHHSS incident count / hours"], "oracle_ehs": ["INCIDENT_RATE"], "excel": ["Incident Rate"], "powerbi": ["Incident Frequency"], "reports": ["HSE Dashboard"] },
+    { "concept": "near_miss_rate", "sql": ["near_miss_count"], "sap_ehs": ["EHHSS near-miss report"], "oracle_ehs": ["NEAR_MISS_RATE"], "excel": ["Near Misses"], "powerbi": ["Near Miss Rate"], "reports": ["Leading Indicators"] },
+    { "concept": "permit_compliance", "sql": ["ptw_compliance_pct"], "sap_ehs": ["Control of Work / permit"], "oracle_ehs": ["PTW_COMPLIANCE"], "excel": ["Permit Compliance %"], "powerbi": ["Permit Compliance"], "reports": ["Control of Work"] },
+    { "concept": "audit_compliance", "sql": ["audit_closure_pct"], "sap_ehs": ["EHS audit management"], "oracle_ehs": ["AUDIT_COMPLIANCE"], "excel": ["Audit Compliance %"], "powerbi": ["Audit Compliance"], "reports": ["Audit Report"] },
+    { "concept": "training_compliance", "sql": ["training_compliance_pct"], "sap_ehs": ["EHS training (SuccessFactors link)"], "oracle_ehs": ["TRAINING_COMPLIANCE"], "excel": ["Training Compliance %"], "powerbi": ["Training Compliance"], "reports": ["Competency Report"] },
+    { "concept": "corrective_action_closure", "sql": ["capa_closure_pct"], "sap_ehs": ["EHS action tracking (task)"], "oracle_ehs": ["CAPA_CLOSURE"], "excel": ["CAPA Closure %"], "powerbi": ["Action Closure"], "reports": ["CAPA Tracker"] },
+    { "concept": "carbon_emissions", "sql": ["co2e_tonnes", "ghg_emissions"], "sap_ehs": ["EHSM Environment / emissions"], "oracle_ehs": ["GHG_EMISSIONS"], "excel": ["CO2e (t)"], "powerbi": ["Carbon Emissions"], "reports": ["GHG Inventory", "BRSR / GRI"] },
+    { "concept": "carbon_intensity", "sql": ["carbon_intensity"], "sap_ehs": ["emissions / throughput"], "oracle_ehs": ["EMISSION_INTENSITY"], "excel": ["Carbon Intensity"], "powerbi": ["Carbon Intensity"], "reports": ["Sustainability Report"] },
+    { "concept": "scope1_emissions", "sql": ["scope1_co2e"], "sap_ehs": ["EHSM Scope 1"], "oracle_ehs": ["SCOPE1_EMISSIONS"], "excel": ["Scope 1 (t)"], "powerbi": ["Scope 1"], "reports": ["GHG Inventory"] },
+    { "concept": "scope2_emissions", "sql": ["scope2_co2e"], "sap_ehs": ["EHSM Scope 2"], "oracle_ehs": ["SCOPE2_EMISSIONS"], "excel": ["Scope 2 (t)"], "powerbi": ["Scope 2"], "reports": ["GHG Inventory"] },
+    { "concept": "water_consumption", "sql": ["water_m3"], "sap_ehs": ["EHSM water balance"], "oracle_ehs": ["WATER_CONSUMPTION"], "excel": ["Water (m3)"], "powerbi": ["Water Consumption"], "reports": ["Water Report"] },
+    { "concept": "energy_intensity", "sql": ["energy_intensity"], "sap_ehs": ["energy / throughput"], "oracle_ehs": ["ENERGY_INTENSITY"], "excel": ["Energy Intensity"], "powerbi": ["Energy Intensity"], "reports": ["Energy Report"] },
+    { "concept": "waste_generated", "sql": ["waste_tonnes"], "sap_ehs": ["EHSM Waste management"], "oracle_ehs": ["WASTE_GENERATED"], "excel": ["Waste (t)"], "powerbi": ["Waste Generated"], "reports": ["Waste Report"] },
+    { "concept": "flaring_volume", "sql": ["flare_volume_m3"], "sap_ehs": ["emission source / flare"], "oracle_ehs": ["FLARE_VOLUME"], "excel": ["Flaring (m3)"], "powerbi": ["Flaring Volume"], "reports": ["Flaring Report"] },
+    { "concept": "environmental_incidents", "sql": ["env_incident_count"], "sap_ehs": ["EHHSS environmental incident"], "oracle_ehs": ["ENV_INCIDENTS"], "excel": ["Env Incidents"], "powerbi": ["Environmental Incidents"], "reports": ["Environmental Report"] },
+    { "concept": "incident", "sql": ["incident_id", "incident_number"], "sap_ehs": ["EHHSS incident (INCIDENT)"], "oracle_ehs": ["INCIDENT_ID"], "excel": ["Incident No"], "powerbi": ["Incident"], "reports": ["Incident Register"] },
+    { "concept": "permit_to_work", "sql": ["permit_id"], "sap_ehs": ["WCM permit / SWP"], "oracle_ehs": ["PERMIT_ID"], "excel": ["Permit No"], "powerbi": ["Permit"], "reports": ["Permit Register"] },
+    { "concept": "corrective_action", "sql": ["capa_id", "action_id"], "sap_ehs": ["EHS task / action"], "oracle_ehs": ["ACTION_ID"], "excel": ["CAPA No"], "powerbi": ["Corrective Action"], "reports": ["CAPA Register"] },
+    { "concept": "emission_source", "sql": ["emission_source"], "sap_ehs": ["EHSM technical unit / source"], "oracle_ehs": ["EMISSION_SOURCE"], "excel": ["Source"], "powerbi": ["Emission Source"], "reports": ["GHG Inventory"] },
+    { "concept": "waste_type", "sql": ["waste_type", "waste_code"], "sap_ehs": ["EHSM waste code"], "oracle_ehs": ["WASTE_TYPE"], "excel": ["Waste Type"], "powerbi": ["Waste Type"], "reports": ["Waste Manifest"] }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "pack_id": "generic/saas",
+  "version": "1.0.0",
+  "compatibility_version": "ekl-1",
+  "status": "approved",
+  "owner": "saas-knowledge",
+  "reviewer": "domain-review-board",
+  "approved_by": "domain-review-board",
+  "created_at": "2026-07-09T00:00:00Z",
+  "updated_at": "2026-07-09T00:00:00Z",
+  "last_review": null,
+  "next_review_due": "2027-07-09T00:00:00Z",
+  "change_note": "Phase 58C: Production-grade generic SaaS & Subscription Enterprise Knowledge Pack. Covers MRR/ARR, bookings, billings, ACV/TCV, CAC, LTV, CAC payback, NRR/GRR, logo churn, revenue churn, expansion/contraction MRR, renewal rate, trial conversion, activation, feature adoption, DAU/WAU/MAU, stickiness, active customers, and support resolution time. ISOLATION: concept ids saas_cac and saas_ltv are SaaS-scoped to avoid routing ambiguity with marketing.customer_acquisition_cost and crm.customer_lifetime_value (peer packs, no hijack). Does NOT use core/finance aliases (revenue, cost, plan/budget). Does NOT use CRM aliases (nps, csat, complaint, lead, opportunity). Does NOT use Marketing aliases (cpc, roas, campaign, impression, click). Table-tokens (subscription, tenant, mrr, arr, billing, trial, renewal, activation, churn_event, expansion_event, feature_flag, health_score) are deliberately distinct from crm, marketing, logistics, manufacturing, and finance to prevent cross-domain hijack. subscription_plan (not plan) used as concept id to avoid shadow of core/finance.budget alias 'plan'.",
+  "embedding_model": null,
+  "checksum": null,
+  "vectors_checksum": null,
+  "deprecation_status": {
+    "deprecated": false,
+    "superseded_by": null,
+    "sunset_date": null
+  }
+}

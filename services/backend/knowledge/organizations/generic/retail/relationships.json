@@ -1,0 +1,17 @@
+{
+  "domain": "retail",
+  "relationships": [
+    { "from": "footfall", "to": "units_sold", "type": "drives",
+      "description": "More store visits create more opportunities to sell units." },
+    { "from": "units_sold", "to": "revenue", "type": "drives",
+      "description": "Selling more units increases revenue." },
+    { "from": "discount", "to": "revenue", "type": "reduces",
+      "description": "Markdowns lower the realised revenue per unit." },
+    { "from": "revenue", "to": "gross_profit", "type": "drives",
+      "description": "Revenue is the basis of gross profit." },
+    { "from": "cost", "to": "gross_profit", "type": "reduces",
+      "description": "Higher cost of goods sold reduces gross profit." },
+    { "from": "sell_through", "to": "inventory_on_hand", "type": "reduces",
+      "description": "Higher sell-through draws down on-hand inventory." }
+  ]
+}

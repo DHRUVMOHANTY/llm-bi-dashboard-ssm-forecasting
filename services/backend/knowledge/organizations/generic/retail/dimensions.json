@@ -1,0 +1,17 @@
+{
+  "domain": "retail",
+  "dimensions": [
+    { "id": "outlet", "concept": "outlet", "label": "Outlet",
+      "hierarchy": ["region", "state", "city", "outlet"],
+      "description": "Retail point of sale, nested within geography." },
+    { "id": "product", "concept": "product", "label": "Product",
+      "hierarchy": ["product"],
+      "description": "Sellable item / SKU; the merchandising grain." },
+    { "id": "region", "concept": "region", "label": "Region",
+      "hierarchy": ["region", "state", "city"],
+      "description": "Geographic grouping used to slice performance." },
+    { "id": "period", "concept": "period", "label": "Period",
+      "hierarchy": ["fiscal_year", "quarter", "month"],
+      "description": "Reporting calendar for trend and seasonality analysis." }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "hpcl": {
+    "dashboard": {
+      "schema.archetype": "steady_state",
+      "authority.archetype": "strategic_stagnation",
+      "authority.legacyArchetype": "steady_state",
+      "consistency.archetype": "steady_state",
+      "consistency.narrative": "Performance Review",
+      "narrativeArc.title": null,
+      "gov.direction": "flat",
+      "headline": "Sales Has Plateaued"
+    },
+    "presentation": {
+      "schema.archetype": "steady_state",
+      "authority.archetype": "strategic_stagnation",
+      "authority.legacyArchetype": "steady_state",
+      "consistency.archetype": "steady_state",
+      "consistency.narrative": "Performance Review",
+      "narrativeArc.title": "Performance Review",
+      "gov.direction": "flat",
+      "headline": "Sales Has Plateaued"
+    },
+    "memo": {
+      "schema.archetype": "steady_state",
+      "authority.archetype": "strategic_stagnation",
+      "authority.legacyArchetype": "steady_state",
+      "consistency.archetype": "steady_state",
+      "consistency.narrative": "Performance Review",
+      "narrativeArc.title": null,
+      "gov.direction": "flat",
+      "headline": "Sales Has Plateaued"
+    }
+  },
+  "chinook": {
+    "dashboard": {
+      "schema.archetype": "steady_state",
+      "authority.archetype": "strategic_stagnation",
+      "authority.legacyArchetype": "steady_state",
+      "consistency.archetype": "steady_state",
+      "consistency.narrative": "Performance Review",
+      "narrativeArc.title": null,
+      "gov.direction": "flat",
+      "headline": "Sales Has Plateaued"
+    },
+    "presentation": {
+      "schema.archetype": "steady_state",
+      "authority.archetype": "strategic_stagnation",
+      "authority.legacyArchetype": "steady_state",
+      "consistency.archetype": "steady_state",
+      "consistency.narrative": "Performance Review",
+      "narrativeArc.title": "Performance Review",
+      "gov.direction": "flat",
+      "headline": "Sales Has Plateaued"
+    },
+    "memo": {
+      "schema.archetype": "steady_state",
+      "authority.archetype": "strategic_stagnation",
+      "authority.legacyArchetype": "steady_state",
+      "consistency.archetype": "steady_state",
+      "consistency.narrative": "Performance Review",
+      "narrativeArc.title": null,
+      "gov.direction": "flat",
+      "headline": "Sales Has Plateaued"
+    }
+  },
+  "northwind": {
+    "dashboard": {
+      "schema.archetype": "steady_state",
+      "authority.archetype": "mixed_picture",
+      "authority.legacyArchetype": "steady_state",
+      "consistency.archetype": "steady_state",
+      "consistency.narrative": "Performance Review",
+      "narrativeArc.title": null,
+      "gov.direction": "flat",
+      "headline": "A Mixed Picture Across customers and products"
+    },
+    "presentation": {
+      "schema.archetype": "steady_state",
+      "authority.archetype": "mixed_picture",
+      "authority.legacyArchetype": "steady_state",
+      "consistency.archetype": "steady_state",
+      "consistency.narrative": "Performance Review",
+      "narrativeArc.title": "Performance Review",
+      "gov.direction": "flat",
+      "headline": "A Mixed Picture Across customers and products"
+    },
+    "memo": {
+      "schema.archetype": "steady_state",
+      "authority.archetype": "mixed_picture",
+      "authority.legacyArchetype": "steady_state",
+      "consistency.archetype": "steady_state",
+      "consistency.narrative": "Performance Review",
+      "narrativeArc.title": null,
+      "gov.direction": "flat",
+      "headline": "A Mixed Picture Across customers and products"
+    }
+  }
+}

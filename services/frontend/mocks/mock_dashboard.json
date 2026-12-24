@@ -1,0 +1,302 @@
+{
+  "dashboardId": "mock-retail-2024",
+  "title": "Retail Analytics — FY 2024",
+  "description": "Annual retail performance across regions, categories, and channels",
+  "industry": "Retail",
+  "theme": { "themeId": "bloomberg_terminal" },
+
+  "filters": [
+    {
+      "id": "date_filter",
+      "type": "date_range",
+      "field": "Date",
+      "label": "Date Range",
+      "value": { "start": "2024-01-01", "end": "2024-12-31" }
+    },
+    {
+      "id": "region_filter",
+      "type": "dropdown",
+      "field": "Region",
+      "label": "Region",
+      "value": "All",
+      "options": ["All", "North", "South", "East", "West", "Central"]
+    },
+    {
+      "id": "category_filter",
+      "type": "multiselect",
+      "field": "Category",
+      "label": "Category",
+      "value": null,
+      "options": ["Electronics", "Clothing", "Home & Garden", "Sports & Fitness", "Others"]
+    }
+  ],
+
+  "sections": [
+    { "id": "executive_summary", "title": "Executive Summary",    "description": "Top-line KPIs for the fiscal year" },
+    { "id": "sales_section",     "title": "Sales Analytics",      "description": "Revenue trends, regional and category breakdown" },
+    { "id": "forecast_section",  "title": "Revenue Forecasting",  "description": "Mamba SSM 6-month forward projection" }
+  ],
+
+  "widgets": [
+
+    {
+      "id": "kpi_revenue",
+      "type": "kpi",
+      "section": "executive_summary",
+      "title": "Total Revenue",
+      "metric": "Revenue_INR",
+      "aggregation": "SUM",
+      "format": "currency",
+      "comparison": { "type": "percentage_change", "previousPeriod": true, "changePercent": 18.4 },
+      "computedData": {
+        "value": 84325000,
+        "previousValue": 71200000,
+        "change": 13125000,
+        "changePercent": 18.4,
+        "sparkline": [5200000, 4800000, 5600000, 6100000, 5900000, 6800000, 7200000, 6900000, 7500000, 8100000, 9200000, 9400000]
+      }
+    },
+
+    {
+      "id": "kpi_orders",
+      "type": "kpi",
+      "section": "executive_summary",
+      "title": "Total Orders",
+      "metric": "Order_Count",
+      "aggregation": "COUNT",
+      "format": "compact",
+      "comparison": { "type": "percentage_change", "previousPeriod": true, "changePercent": 12.1 },
+      "computedData": {
+        "value": 12847,
+        "previousValue": 11460,
+        "change": 1387,
+        "changePercent": 12.1,
+        "sparkline": [820, 780, 910, 1050, 980, 1120, 1190, 1080, 1240, 1340, 1580, 1760]
+      }
+    },
+
+    {
+      "id": "kpi_margin",
+      "type": "kpi",
+      "section": "executive_summary",
+      "title": "Gross Margin",
+      "metric": "Gross_Margin_Pct",
+      "aggregation": "AVG",
+      "format": "percent",
+      "comparison": { "type": "percentage_change", "previousPeriod": true, "changePercent": -2.3 },
+      "computedData": {
+        "value": 34.2,
+        "previousValue": 36.5,
+        "change": -2.3,
+        "changePercent": -2.3,
+        "sparkline": [36.8, 37.1, 36.5, 35.9, 35.2, 34.8, 34.1, 33.9, 34.2, 33.8, 34.5, 34.2]
+      }
+    },
+
+    {
+      "id": "kpi_customers",
+      "type": "kpi",
+      "section": "executive_summary",
+      "title": "Active Customers",
+      "metric": "Customer_Count",
+      "aggregation": "COUNT",
+      "format": "compact",
+      "comparison": { "type": "percentage_change", "previousPeriod": true, "changePercent": 15.6 },
+      "computedData": {
+        "value": 4219,
+        "previousValue": 3649,
+        "change": 570,
+        "changePercent": 15.6,
+        "sparkline": [2800, 2750, 2920, 3100, 3050, 3280, 3450, 3380, 3620, 3880, 4120, 4219]
+      }
+    },
+
+    {
+      "id": "chart_revenue_trend",
+      "type": "chart",
+      "section": "sales_section",
+      "title": "Monthly Revenue vs Target",
+      "chartType": "line",
+      "xAxis": "Month",
+      "yAxis": "Revenue_INR",
+      "aggregation": "SUM",
+      "filters": ["date_filter", "region_filter"],
+      "style": { "showLegend": true, "smoothLines": true },
+      "computedData": {
+        "categories": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "series": [
+          { "name": "Actual Revenue", "data": [5200000, 4800000, 5600000, 6100000, 5900000, 6800000, 7200000, 6900000, 7500000, 8100000, 9200000, 9400000] },
+          { "name": "Target",         "data": [5000000, 5500000, 5800000, 6000000, 6200000, 6500000, 7000000, 7000000, 7500000, 8000000, 8500000, 9000000] }
+        ]
+      }
+    },
+
+    {
+      "id": "chart_category_mix",
+      "type": "chart",
+      "section": "sales_section",
+      "title": "Revenue by Category",
+      "chartType": "donut",
+      "filters": ["date_filter", "region_filter"],
+      "style": { "showLegend": true },
+      "computedData": {
+        "items": [
+          { "name": "Electronics",    "value": 35416500 },
+          { "name": "Clothing",       "value": 23611000 },
+          { "name": "Home & Garden",  "value": 15178500 },
+          { "name": "Sports",         "value": 6746000  },
+          { "name": "Others",         "value": 3373000  }
+        ]
+      }
+    },
+
+    {
+      "id": "chart_regional_bar",
+      "type": "chart",
+      "section": "sales_section",
+      "title": "Revenue & Profit by Region",
+      "chartType": "bar",
+      "xAxis": "Region",
+      "yAxis": "Revenue_INR",
+      "filters": ["date_filter", "category_filter"],
+      "style": { "showLegend": true },
+      "computedData": {
+        "categories": ["North", "South", "East", "West", "Central"],
+        "series": [
+          { "name": "Revenue", "data": [21400000, 19800000, 15200000, 13600000, 14325000] },
+          { "name": "Profit",  "data": [7322000,  6978000,  5120000,  4132000,  4898000]  }
+        ]
+      }
+    },
+
+    {
+      "id": "chart_customer_area",
+      "type": "chart",
+      "section": "sales_section",
+      "title": "Monthly Active Customers",
+      "chartType": "area",
+      "xAxis": "Month",
+      "yAxis": "Customer_Count",
+      "filters": ["date_filter"],
+      "style": { "showLegend": false, "smoothLines": true },
+      "computedData": {
+        "categories": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "series": [
+          { "name": "Active Customers", "data": [2800, 2750, 2920, 3100, 3050, 3280, 3450, 3380, 3620, 3880, 4120, 4219] }
+        ]
+      }
+    },
+
+    {
+      "id": "insight_festive",
+      "type": "insight",
+      "section": "sales_section",
+      "title": "Festive Season Surge",
+      "text": "Oct–Dec contributed 31% of annual revenue. Electronics peaked at ₹1.24Cr in December alone, driven by festival gifting and year-end upgrades.",
+      "severity": "positive",
+      "tags": ["Electronics", "Q4", "Festive"]
+    },
+
+    {
+      "id": "insight_margin",
+      "type": "insight",
+      "section": "sales_section",
+      "title": "Margin Pressure",
+      "text": "Gross margin contracted 2.3pp YoY. A 14% rise in last-mile logistics costs and mid-year supplier renegotiations in the Clothing segment were the primary drivers.",
+      "severity": "warning",
+      "tags": ["Margin", "Logistics", "Clothing"]
+    },
+
+    {
+      "id": "insight_west",
+      "type": "insight",
+      "section": "sales_section",
+      "title": "Western Region Gap",
+      "text": "West missed Q4 targets by 18.4%. Supply chain disruptions in October caused 340+ stockout incidents, resulting in an estimated ₹24L in lost sales.",
+      "severity": "negative",
+      "tags": ["West", "Supply Chain", "Q4"]
+    },
+
+    {
+      "id": "table_products",
+      "type": "table",
+      "section": "sales_section",
+      "title": "Top Products by Revenue",
+      "columns": ["Product", "Category", "Revenue (₹)", "Units Sold", "Margin %"],
+      "sortable": true,
+      "pagination": true,
+      "pageSize": 8,
+      "computedData": {
+        "total": 10,
+        "rows": [
+          { "Product": "Samsung Galaxy S24 Ultra",  "Category": "Electronics",   "Revenue (₹)": "₹68,40,000",  "Units Sold": 380,  "Margin %": "22.1%" },
+          { "Product": "Apple iPhone 15 Pro",        "Category": "Electronics",   "Revenue (��)": "₹62,10,000",  "Units Sold": 310,  "Margin %": "24.8%" },
+          { "Product": "Sony 65\" OLED TV",           "Category": "Electronics",   "Revenue (₹)": "₹41,25,000",  "Units Sold": 165,  "Margin %": "19.4%" },
+          { "Product": "Levi's Premium Denim Range",  "Category": "Clothing",      "Revenue (₹)": "₹38,40,000",  "Units Sold": 1280, "Margin %": "48.2%" },
+          { "Product": "Nike Air Max 2024",           "Category": "Sports",        "Revenue (₹)": "₹29,70,000",  "Units Sold": 990,  "Margin %": "41.6%" },
+          { "Product": "Dyson V15 Vacuum",            "Category": "Home & Garden", "Revenue (₹)": "₹26,80,000",  "Units Sold": 268,  "Margin %": "32.5%" },
+          { "Product": "Bosch Washing Machine 8kg",   "Category": "Home & Garden", "Revenue (₹)": "₹24,50,000",  "Units Sold": 350,  "Margin %": "28.3%" },
+          { "Product": "Zara Casual Collection",      "Category": "Clothing",      "Revenue (₹)": "₹22,90,000",  "Units Sold": 1145, "Margin %": "52.1%" },
+          { "Product": "Fitbit Sense 3",              "Category": "Sports",        "Revenue (₹)": "₹18,60,000",  "Units Sold": 620,  "Margin %": "38.7%" },
+          { "Product": "Philips Hue Smart Lighting",  "Category": "Home & Garden", "Revenue (₹)": "₹16,40,000",  "Units Sold": 820,  "Margin %": "44.3%" }
+        ]
+      }
+    },
+
+    {
+      "id": "forecast_revenue",
+      "type": "forecast",
+      "section": "forecast_section",
+      "title": "Revenue Forecast — H1 2025",
+      "model": "mamba_ssm",
+      "metric": "Revenue_INR",
+      "forecastDays": 180,
+      "confidenceInterval": true,
+      "anomalyDetection": true,
+      "computedData": {
+        "historical": [5200000, 4800000, 5600000, 6100000, 5900000, 6800000, 7200000, 6900000, 7500000, 8100000, 9200000, 9400000],
+        "forecast":   [9800000, 10200000, 10800000, 11200000, 12500000, 13200000],
+        "lower":      [9100000, 9400000,  9900000,  10200000, 11400000, 12000000],
+        "upper":      [10500000, 11000000, 11700000, 12200000, 13600000, 14400000],
+        "anomalies":  [],
+        "labels":     ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Jan'25", "Feb'25", "Mar'25", "Apr'25", "May'25", "Jun'25"]
+      }
+    },
+
+    {
+      "id": "insight_digital",
+      "type": "insight",
+      "section": "forecast_section",
+      "title": "Digital Channel Growth",
+      "text": "Digital channel share grew from 28% to 41% of total orders. Mobile app users show 2.4× higher repeat purchase rate vs web, and digital acquisition cost fell 19% in H2.",
+      "severity": "info",
+      "tags": ["Digital", "Mobile", "Retention"]
+    }
+
+  ],
+
+  "layouts": [
+    { "widgetId": "__section_executive_summary", "x": 0, "y": 0,  "w": 12, "h": 1 },
+    { "widgetId": "kpi_revenue",                 "x": 0, "y": 1,  "w": 3,  "h": 3, "minW": 2, "minH": 2 },
+    { "widgetId": "kpi_orders",                  "x": 3, "y": 1,  "w": 3,  "h": 3, "minW": 2, "minH": 2 },
+    { "widgetId": "kpi_margin",                  "x": 6, "y": 1,  "w": 3,  "h": 3, "minW": 2, "minH": 2 },
+    { "widgetId": "kpi_customers",               "x": 9, "y": 1,  "w": 3,  "h": 3, "minW": 2, "minH": 2 },
+
+    { "widgetId": "__section_sales_section",     "x": 0, "y": 4,  "w": 12, "h": 1 },
+    { "widgetId": "chart_revenue_trend",         "x": 0, "y": 5,  "w": 8,  "h": 5, "minW": 4, "minH": 3 },
+    { "widgetId": "chart_category_mix",          "x": 8, "y": 5,  "w": 4,  "h": 5, "minW": 3, "minH": 3 },
+
+    { "widgetId": "chart_regional_bar",          "x": 0, "y": 10, "w": 7,  "h": 5, "minW": 4, "minH": 3 },
+    { "widgetId": "chart_customer_area",         "x": 7, "y": 10, "w": 5,  "h": 5, "minW": 3, "minH": 3 },
+
+    { "widgetId": "insight_festive",             "x": 0, "y": 15, "w": 4,  "h": 4, "minW": 3, "minH": 2 },
+    { "widgetId": "insight_margin",              "x": 4, "y": 15, "w": 4,  "h": 4, "minW": 3, "minH": 2 },
+    { "widgetId": "insight_west",                "x": 8, "y": 15, "w": 4,  "h": 4, "minW": 3, "minH": 2 },
+
+    { "widgetId": "table_products",              "x": 0, "y": 19, "w": 12, "h": 7, "minW": 6, "minH": 4 },
+
+    { "widgetId": "__section_forecast_section",  "x": 0, "y": 26, "w": 12, "h": 1 },
+    { "widgetId": "forecast_revenue",            "x": 0, "y": 27, "w": 9,  "h": 6, "minW": 6, "minH": 4 },
+    { "widgetId": "insight_digital",             "x": 9, "y": 27, "w": 3,  "h": 6, "minW": 3, "minH": 3 }
+  ]
+}

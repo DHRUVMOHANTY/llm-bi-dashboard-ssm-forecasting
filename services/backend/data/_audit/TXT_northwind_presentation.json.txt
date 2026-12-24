@@ -1,0 +1,20 @@
+
+==========================================================================================
+### northwind_presentation.json
+==========================================================================================
+TITLE: 'Business Analytics Report'  SUBTITLE: 'A Mixed Picture With No Single Driver'
+HEADLINE: 'A Mixed Picture With No Single Driver'
+ARCHETYPE: steady_state  slideCount: 10
+  governanceVerdict: ok=None score=None reason=''
+  narrativeConsistency: score=None archetype=None
+SLIDES:
+   0. (hero) Business Analytics Report | A Mixed Picture With No Single Driver
+   1. (insight) No Reliable Root Cause || No statistically reliable root cause identified. ; No single entity explains recent movement. ; Changes were distributed across multiple Ship Country with no dominant driver.
+   2. (kpi) Executive KPI Summary
+   3. (chart) Revenue Analysis
+   4. (chart) Quantity Analysis
+   5. (forecast) Revenue Forecast
+   6. (recommendation) Strategic Recommendations
+   7. (decisionRecommendation) The Decision | Hold current allocation
+   8. (outcomeScenarios) What To Expect If We Act | Hold current allocation · Low confidence · Ongoing
+   9. (executionRoadmap) Execution Roadmap — The First 90 Days | Hold current allocation · Owner: Strategy · Ongoing

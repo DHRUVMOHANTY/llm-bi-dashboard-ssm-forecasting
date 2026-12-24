@@ -1,0 +1,1023 @@
+{
+  "dashboardId": "sem-formula_1-detailed",
+  "title": "Formula 1 Analytics",
+  "description": "Semantic dashboard generated from 13 business entities via the analytical runtime.",
+  "industry": "Business",
+  "datasetId": "sqlite:/app/data/formula1.db",
+  "source": {
+    "semantic": true,
+    "entities": [
+      "Circuit",
+      "Result",
+      "Standing",
+      "Constructor",
+      "Standing",
+      "Driver",
+      "Laptime",
+      "Pitstop",
+      "Qualifying",
+      "Race",
+      "Result",
+      "Season",
+      "Statu"
+    ]
+  },
+  "theme": {
+    "themeId": "forecast"
+  },
+  "verbosity": "detailed",
+  "density": "compact",
+  "gridRowHeight": 72,
+  "gridMargin": 10,
+  "filters": [
+    {
+      "id": "flt_time",
+      "field": "Time",
+      "label": "Time",
+      "type": "date_range",
+      "reasons": [
+        "primary time dimension"
+      ],
+      "score": 1.0,
+      "tier": "primary"
+    }
+  ],
+  "filterSet": {
+    "primary": [
+      {
+        "id": "flt_time",
+        "field": "Time",
+        "label": "Time",
+        "type": "date_range",
+        "reasons": [
+          "primary time dimension"
+        ],
+        "score": 1.0,
+        "tier": "primary"
+      }
+    ],
+    "secondary": []
+  },
+  "sections": [
+    {
+      "id": "executive_summary",
+      "title": "Executive Summary",
+      "description": "At-a-glance briefing"
+    },
+    {
+      "id": "kpi_overview",
+      "title": "KPI Overview",
+      "description": "Strategic top-line metrics"
+    }
+  ],
+  "widgets": [
+    {
+      "id": "exec_summary",
+      "type": "insight",
+      "section": "executive_summary",
+      "title": "Executive Summary",
+      "text": "Overall, the business is in a steady posture.",
+      "severity": "info",
+      "tags": []
+    },
+    {
+      "id": "exec_insight_0",
+      "type": "insight",
+      "section": "executive_summary",
+      "title": "Circuit Count is forecastable",
+      "text": "Circuit Count has a clean time spine (Time) \u2014 projectable with the SSM forecaster.",
+      "severity": "info",
+      "tags": [
+        "Circuit Count",
+        "Time"
+      ]
+    },
+    {
+      "id": "kpi_circuit_count",
+      "type": "kpi",
+      "section": "kpi_overview",
+      "title": "Circuit Count",
+      "metric": "Circuit Count",
+      "aggregation": "AVG",
+      "format": "number",
+      "comparison": {
+        "type": "percentage_change",
+        "previousPeriod": true,
+        "label": "vs previous period"
+      },
+      "computedData": {
+        "value": 72.0
+      }
+    },
+    {
+      "id": "kpi_race_count",
+      "type": "kpi",
+      "section": "kpi_overview",
+      "title": "Race Count",
+      "metric": "Race Count",
+      "aggregation": "AVG",
+      "format": "number",
+      "comparison": {
+        "type": "percentage_change",
+        "previousPeriod": true,
+        "label": "vs previous period"
+      },
+      "computedData": {
+        "value": 913.0
+      }
+    }
+  ],
+  "layouts": [
+    {
+      "widgetId": "__section_executive_summary",
+      "x": 0,
+      "y": 0,
+      "w": 12,
+      "h": 1
+    },
+    {
+      "widgetId": "exec_summary",
+      "x": 0,
+      "y": 1,
+      "w": 12,
+      "h": 4,
+      "minW": 6,
+      "minH": 4
+    },
+    {
+      "widgetId": "exec_insight_0",
+      "x": 0,
+      "y": 5,
+      "w": 12,
+      "h": 4,
+      "minW": 3,
+      "minH": 2
+    },
+    {
+      "widgetId": "__section_kpi_overview",
+      "x": 0,
+      "y": 9,
+      "w": 12,
+      "h": 1
+    },
+    {
+      "widgetId": "kpi_circuit_count",
+      "x": 0,
+      "y": 10,
+      "w": 2,
+      "h": 3,
+      "minW": 2,
+      "minH": 2
+    },
+    {
+      "widgetId": "kpi_race_count",
+      "x": 2,
+      "y": 10,
+      "w": 2,
+      "h": 3,
+      "minW": 2,
+      "minH": 2
+    },
+    {
+      "widgetId": "kpi_record_count",
+      "x": 4,
+      "y": 10,
+      "w": 2,
+      "h": 3,
+      "minW": 2,
+      "minH": 2
+    },
+    {
+      "widgetId": "kpi_alt",
+      "x": 6,
+      "y": 10,
+      "w": 2,
+      "h": 3,
+      "minW": 2,
+      "minH": 2
+    },
+    {
+      "widgetId": "kpi_laps",
+      "x": 8,
+      "y": 10,
+      "w": 2,
+      "h": 3,
+      "minW": 2,
+      "minH": 2
+    },
+    {
+      "widgetId": "kpi_laptime_lap",
+      "x": 10,
+      "y": 10,
+      "w": 2,
+      "h": 3,
+      "minW": 2,
+      "minH": 2
+    }
+  ],
+  "archetype": "steady_state",
+  "intent": {
+    "themes": [
+      "revenue",
+      "growth",
+      "customer",
+      "forecast"
+    ],
+    "focus": [],
+    "promptDriven": false,
+    "confidence": 0.0,
+    "matched": {},
+    "prompt": "build the full package on the key business story"
+  },
+  "sectionPlan": {
+    "sections": [
+      {
+        "id": "kpi_overview",
+        "title": "KPI Overview",
+        "description": "Strategic top-line metrics",
+        "theme": "revenue",
+        "intentPriority": 0.55,
+        "modelSupport": 0.6,
+        "score": 0.33,
+        "supported": true,
+        "matchedToken": null
+      },
+      {
+        "id": "growth_analysis",
+        "title": "Growth Analysis",
+        "description": "Trend and momentum over time",
+        "theme": "growth",
+        "intentPriority": 0.495,
+        "modelSupport": 0.6,
+        "score": 0.297,
+        "supported": true,
+        "matchedToken": null
+      },
+      {
+        "id": "customer_analysis",
+        "title": "Customer Analysis",
+        "description": "Contribution and segments",
+        "theme": "customer",
+        "intentPriority": 0.451,
+        "modelSupport": 0.5,
+        "score": 0.2255,
+        "supported": true,
+        "matchedToken": null
+      },
+      {
+        "id": "forecast_outlook",
+        "title": "Forecast & Outlook",
+        "description": "Demand projection and confidence",
+        "theme": "forecast",
+        "intentPriority": 0.4675,
+        "modelSupport": 1.0,
+        "score": 0.4675,
+        "supported": true,
+        "matchedToken": null
+      }
+    ],
+    "requestedThemes": [
+      "revenue",
+      "growth",
+      "customer",
+      "forecast"
+    ],
+    "coveredThemes": [
+      "customer",
+      "forecast",
+      "growth",
+      "revenue"
+    ],
+    "promptCoverage": 1.0
+  },
+  "drillPaths": [
+    {
+      "name": "Circuit \u25b8 Qualifying",
+      "kind": "entity",
+      "levels": [
+        "Circuit Name",
+        "Race Name",
+        "Q3"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "name": "Circuit \u25b8 Result",
+      "kind": "entity",
+      "levels": [
+        "Circuit Name",
+        "Race Name",
+        "Result Position Text"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "name": "Circuit \u25b8 Standing",
+      "kind": "entity",
+      "levels": [
+        "Circuit Name",
+        "Race Name",
+        "Standing Position Text"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "name": "Driver \u25b8 Qualifying",
+      "kind": "entity",
+      "levels": [
+        "Forename",
+        "Q3"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "name": "Driver \u25b8 Result",
+      "kind": "entity",
+      "levels": [
+        "Forename",
+        "Result Position Text"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "name": "Driver \u25b8 Standing",
+      "kind": "entity",
+      "levels": [
+        "Forename",
+        "Standing Position Text"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "name": "Circuit Geography",
+      "kind": "geographic",
+      "levels": [
+        "Country",
+        "Location"
+      ],
+      "confidence": 0.9
+    },
+    {
+      "name": "Time Calendar",
+      "kind": "time",
+      "levels": [
+        "Year",
+        "Quarter",
+        "Month",
+        "Day"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "name": "Time Calendar",
+      "kind": "time",
+      "levels": [
+        "Year",
+        "Quarter",
+        "Month",
+        "Day"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "name": "Date Calendar",
+      "kind": "time",
+      "levels": [
+        "Year",
+        "Quarter",
+        "Month",
+        "Day"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "name": "Time Calendar",
+      "kind": "time",
+      "levels": [
+        "Year",
+        "Quarter",
+        "Month",
+        "Day"
+      ],
+      "confidence": 1.0
+    },
+    {
+      "name": "Time Calendar",
+      "kind": "time",
+      "levels": [
+        "Year",
+        "Quarter",
+        "Month",
+        "Day"
+      ],
+      "confidence": 1.0
+    }
+  ],
+  "validation": {
+    "accepted": [],
+    "repaired": [],
+    "rejected": []
+  },
+  "sectionWidgets": [
+    {
+      "section": "growth_analysis",
+      "support_score": 0.297,
+      "selected_widgets": [],
+      "rejected_widgets": [
+        {
+          "label": "Growth",
+          "reason": "no time spine + strategic measure"
+        }
+      ],
+      "reason": "no supportable growth widgets"
+    },
+    {
+      "section": "customer_analysis",
+      "support_score": 0.226,
+      "selected_widgets": [],
+      "rejected_widgets": [
+        {
+          "label": "Customer Contribution",
+          "reason": "no customer dimension reachable"
+        },
+        {
+          "label": "Customer Growth",
+          "reason": "no customer count measure"
+        }
+      ],
+      "reason": "no supportable customer widgets"
+    },
+    {
+      "section": "forecast_outlook",
+      "support_score": 0.468,
+      "selected_widgets": [],
+      "rejected_widgets": [
+        {
+          "label": "Projected Record Count",
+          "reason": "series too short to forecast"
+        },
+        {
+          "label": "Projected Race Count",
+          "reason": "series too short to forecast"
+        },
+        {
+          "label": "Projected Circuit Count",
+          "reason": "series too short to forecast"
+        }
+      ],
+      "reason": "no forecast cleared the quality threshold"
+    }
+  ],
+  "forecast": [],
+  "executiveSummary": {
+    "summary": "Circuit Count moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Overall, the business is in a steady posture.",
+    "summaryReason": "summary from posture; polarity=neutral",
+    "selectedFindings": [
+      {
+        "category": "forecast",
+        "title": "Circuit Count is forecastable",
+        "detail": "Circuit Count has a clean time spine (Time) \u2014 projectable with the SSM forecaster.",
+        "severity": "info",
+        "score": 35.400000000000006,
+        "column": "Circuit Count",
+        "dimension": "Time"
+      }
+    ],
+    "excludedFindings": [],
+    "diversityScore": 1.0,
+    "polarity": "neutral",
+    "headline": "The Business Is Standing Still"
+  },
+  "quality": {
+    "overall_score": 0.64,
+    "component_scores": {
+      "prompt_coverage": 0.5,
+      "metric_quality": 0.56,
+      "insight_diversity": 1.0,
+      "filter_coverage": 0.625,
+      "forecast_coverage": 0.4,
+      "layout_quality": 0.75
+    },
+    "strengths": [
+      "insight_diversity",
+      "layout_quality"
+    ],
+    "weaknesses": [
+      "forecast_coverage"
+    ],
+    "recommendations": [
+      "Add a forecast section for the requested outlook."
+    ],
+    "renderable": true,
+    "repairs_applied": []
+  },
+  "executiveInsights": [
+    {
+      "metric": "Circuit Count",
+      "observation": "Circuit Count is forecast over the next 12 months with low confidence.",
+      "driver": "The Mamba SSM model identifies sustained historical trend momentum as the primary projection driver \u2014 no exogenous shock is modelled.",
+      "impact": "If this projection materializes, the business faces a planning shortfall that warrants scenario preparation and contingency alignment.",
+      "risk": "Forecast confidence is low \u2014 this projection carries significant uncertainty and should be treated as directional only. Build wide scenario bounds.",
+      "opportunity": "Proactive intervention aligned with the forecast trajectory can limit downside and preserve strategic optionality for the next period.",
+      "recommendation": "Use this projection as the baseline planning scenario. Prepare contingency plans and establish tracking checkpoints at each forecast period.",
+      "severity": "medium",
+      "confidence": 0.0,
+      "polarity": "neutral",
+      "category": "forecast",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story",
+        "risk_alert"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "forecast"
+    }
+  ],
+  "forecastNarrative": {
+    "metric": "Circuit Count",
+    "headline": "Circuit Count forecast data is insufficient for a reliable projection.",
+    "baseCase": "Insufficient historical data to generate a reliable base-case projection.",
+    "bestCase": "Best-case scenario unavailable \u2014 data quality is below the projection threshold.",
+    "worstCase": "Worst-case scenario unavailable \u2014 data quality is below the projection threshold.",
+    "confidence": "Forecast confidence is low \u2014 this projection should not drive planning decisions."
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "circuit_count",
+      "metric": "Circuit Count",
+      "value": 72.0,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 11142.0,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "recommendations": [
+    {
+      "metric": "Circuit Count",
+      "action": "Adopt the Circuit Count forecast as the base planning scenario and pre-commit capacity to capture the projected upside.",
+      "rationale": "",
+      "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Circuit Count.",
+      "urgency": "medium",
+      "confidence": 0.14,
+      "confidence_label": "low",
+      "category": "forecast",
+      "polarity": "neutral"
+    }
+  ],
+  "analysis": {
+    "objective": "Monitor the forecast outlook performance and flag what leadership must act on.",
+    "mode": "monitor",
+    "briefing": {
+      "headline": "Circuit Count is the period's defining movement \u2014 the movement leadership should focus on first.",
+      "situation": "Performance is broadly steady. No metric moved sharply enough this period to demand immediate action.",
+      "complication": "No acute risks are evident; the priority is sustaining the current trajectory.",
+      "outlook": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Circuit Count.",
+      "priorities": [
+        "Adopt the Circuit Count forecast as the base planning scenario and pre-commit capacity to capture the projected upside."
+      ],
+      "autonomous": false
+    },
+    "autonomous": false
+  },
+  "unavailable": [],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "The business is broadly stable. Decisions anchored to the Record Count forecast carry elevated risk \u2014 the projection is not well-supported by the available history.",
+      "keyTakeaways": [
+        "The business is broadly stable.",
+        "Decisions anchored to the Record Count forecast carry elevated risk \u2014 the projection is not well-supported by the available history."
+      ],
+      "confidence": 0.6
+    },
+    "drivers": [],
+    "risks": [
+      {
+        "title": "Record Count outlook rests on weak evidence",
+        "type": "confidence",
+        "severity": 0.35,
+        "severityLabel": "low",
+        "confidence": 0.6,
+        "impact": "Decisions anchored to the Record Count forecast carry elevated risk \u2014 the projection is not well-supported by the available history.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Forecast confidence for Record Count is low (1.00)."
+        ],
+        "metric": "Record Count"
+      }
+    ],
+    "recommendations": [],
+    "forecastOutlook": null,
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+      "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+      "expectedImpact": "Gather more data before committing capital.",
+      "expectedDownside": "Acting without evidence risks misallocating resources.",
+      "costOfInaction": "If no action is taken, decisions anchored to the Record Count forecast carry elevated risk \u2014 the projection is not well-supported by the available history.",
+      "confidence": 32.2,
+      "confidenceLabel": "Low",
+      "impact": "Low",
+      "urgency": "low",
+      "supportingEvidence": [],
+      "alternativeAction": "Commission additional data before deciding",
+      "sufficient": false,
+      "score": 4.05,
+      "opportunities": [],
+      "evidenceCount": 0,
+      "evidenceChain": [
+        "Leadership Decision"
+      ],
+      "evidenceItems": [],
+      "traceabilityScore": 0,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 32.2,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 0.0
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 60.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+          "Forecast confidence is available (0/100), used only to corroborate.",
+          "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Insufficient evidence available.",
+        "whyNotAlternative": "No evidence supports preferring either path.",
+        "whatWouldChange": [
+          "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+        ],
+        "evidence": []
+      },
+      "expectedOutcome": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+      "timeHorizon": "Unknown",
+      "outcomeScenarios": {
+        "best": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+        "base": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+        "worst": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "Outcome uncertain \u2014 the cost of inaction cannot be estimated on current evidence."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Insufficient evidence available to answer with confidence.",
+        "whyNow": "Insufficient evidence available to answer with confidence.",
+        "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+        "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+        "whatToExpect": "Insufficient evidence available to answer with confidence."
+      },
+      "actionPlan": {
+        "nextStep": "Gather more evidence before committing to a strategic action",
+        "owner": "Strategy",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Gather more evidence before committing to a strategic action",
+            "description": "Collect more history or a clearer signal before allocating capital.",
+            "priority": "high",
+            "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+            "owner": "Strategy",
+            "phase": "0\u201330",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Re-run the analysis once a clearer signal is available",
+            "description": "Repeat the decision analysis when more data exists.",
+            "priority": "medium",
+            "rationale": "Avoids acting on noise.",
+            "owner": "Leadership",
+            "phase": "30\u201360",
+            "linkedEvidence": []
+          }
+        ],
+        "successMetrics": {
+          "leading": [],
+          "lagging": [],
+          "note": "No reliable KPI identified \u2014 validate the signal before setting targets."
+        }
+      }
+    }
+  },
+  "bundleId": "00fd16c7e6c0",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Circuit Count"
+    ],
+    "recommendationMetrics": [
+      "Circuit Count"
+    ],
+    "forecast": {
+      "metric": "Circuit Count",
+      "growthPct": null,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "analyticsConsistency": {
+    "metrics_analyzed": [
+      "Circuit Count",
+      "Race Count",
+      "Record Count"
+    ],
+    "forecast_source": "ForecastOrchestrator (single, cached)",
+    "artifact_ids": {
+      "Record Count": "artifact-record_count",
+      "Race Count": "artifact-race_count",
+      "Circuit Count": "artifact-circuit_count"
+    },
+    "surfaces_checked": [
+      "dashboard",
+      "memo",
+      "presentation"
+    ],
+    "checks": 0,
+    "mismatches": [],
+    "passed": true,
+    "consistency_score": 1.0
+  },
+  "crossDatasetAudit": {
+    "consistent": true,
+    "datasets": [
+      "sqlite:/app/data/formula1.db"
+    ],
+    "bundles": [
+      "00fd16c7e6c0"
+    ],
+    "artifacts": [
+      {
+        "artifact_id": "sem-formula_1-detailed",
+        "kind": "dashboard",
+        "datasetId": "sqlite:/app/data/formula1.db",
+        "bundleId": "00fd16c7e6c0"
+      },
+      {
+        "artifact_id": "pres-formula-1-5969e8-detailed",
+        "kind": "presentation",
+        "datasetId": "sqlite:/app/data/formula1.db",
+        "bundleId": "00fd16c7e6c0"
+      },
+      {
+        "artifact_id": "memo-formula-1-5969e8-detailed",
+        "kind": "memo",
+        "datasetId": "sqlite:/app/data/formula1.db",
+        "bundleId": "00fd16c7e6c0"
+      }
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "The Business Is Standing Still",
+    "executivePosition": "Circuit Count moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Circuit Count: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Build a new growth engine",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise \u2192 strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+    "chosen": null,
+    "reason": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+    "sufficient": false,
+    "confidence": 32.2,
+    "confidenceLabel": "Low"
+  },
+  "headline": "The Business Is Standing Still",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.524,
+    "signalDensity": 0.625,
+    "removedMetrics": [
+      "Alt",
+      "Laps",
+      "Laptime Lap",
+      "Record Count"
+    ],
+    "removedSlides": [
+      "What This Means",
+      "The Current State",
+      "The Horizon",
+      "Key Business Insights",
+      "The Opportunity"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Circuit Count",
+      "Race Count"
+    ],
+    "finalSlideCount": 6
+  },
+  "decisionIntelligence": null,
+  "leadershipDecision": {
+    "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+    "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+    "expectedImpact": "Gather more data before committing capital.",
+    "expectedDownside": "Acting without evidence risks misallocating resources.",
+    "costOfInaction": "If no action is taken, decisions anchored to the Record Count forecast carry elevated risk \u2014 the projection is not well-supported by the available history.",
+    "confidence": 32.2,
+    "confidenceLabel": "Low",
+    "impact": "Low",
+    "urgency": "low",
+    "supportingEvidence": [],
+    "alternativeAction": "Commission additional data before deciding",
+    "sufficient": false,
+    "score": 4.05,
+    "opportunities": [],
+    "evidenceCount": 0,
+    "evidenceChain": [
+      "Leadership Decision"
+    ],
+    "evidenceItems": [],
+    "traceabilityScore": 0,
+    "confidenceTraceability": {
+      "available": true,
+      "score": 32.2,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 0.0
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 60.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+        "Forecast confidence is available (0/100), used only to corroborate.",
+        "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "challenge": {
+      "whyThis": "Insufficient evidence available.",
+      "whyNotAlternative": "No evidence supports preferring either path.",
+      "whatWouldChange": [
+        "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+      ],
+      "evidence": []
+    },
+    "expectedOutcome": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+    "timeHorizon": "Unknown",
+    "outcomeScenarios": {
+      "best": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+      "base": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+      "worst": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+      "uncertain": true
+    },
+    "inactionExpansion": [
+      "Outcome uncertain \u2014 the cost of inaction cannot be estimated on current evidence."
+    ],
+    "executiveQuestions": {
+      "whyThis": "Insufficient evidence available to answer with confidence.",
+      "whyNow": "Insufficient evidence available to answer with confidence.",
+      "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+      "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+      "whatToExpect": "Insufficient evidence available to answer with confidence."
+    },
+    "actionPlan": {
+      "nextStep": "Gather more evidence before committing to a strategic action",
+      "owner": "Strategy",
+      "review": "30-day",
+      "validationFirst": true,
+      "actions": [
+        {
+          "title": "Gather more evidence before committing to a strategic action",
+          "description": "Collect more history or a clearer signal before allocating capital.",
+          "priority": "high",
+          "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+          "owner": "Strategy",
+          "phase": "0\u201330",
+          "linkedEvidence": []
+        },
+        {
+          "title": "Re-run the analysis once a clearer signal is available",
+          "description": "Repeat the decision analysis when more data exists.",
+          "priority": "medium",
+          "rationale": "Avoids acting on noise.",
+          "owner": "Leadership",
+          "phase": "30\u201360",
+          "linkedEvidence": []
+        }
+      ],
+      "successMetrics": {
+        "leading": [],
+        "lagging": [],
+        "note": "No reliable KPI identified \u2014 validate the signal before setting targets."
+      }
+    }
+  },
+  "evidenceGraph": null,
+  "outcomeModel": null,
+  "expectedOutcome": null,
+  "executionPlan": null,
+  "actionPlan": null,
+  "canonicalConfidence": {
+    "score": 32.2,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 1,
+    "supported": 1,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "none",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 95,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "dashboard": [
+        "decision: canonicalDecision realigned to 'insufficient evidence'",
+        "removed 3 non-renderable forecast block(s)",
+        "neutralised contradictory/banned legacy prose"
+      ],
+      "presentation": [
+        "decision: canonicalDecision realigned to 'insufficient evidence'",
+        "recommendations reconciled to decision",
+        "collapsed 3 empty scaffold slide(s)",
+        "pruned 1 vanity KPI tile(s)",
+        "reconciled hero subtitle/description to the headline"
+      ],
+      "memo": [
+        "decision: canonicalDecision realigned to 'insufficient evidence'",
+        "nulled empty elaboration blocks",
+        "neutralised contradictory/banned legacy prose"
+      ]
+    }
+  }
+}

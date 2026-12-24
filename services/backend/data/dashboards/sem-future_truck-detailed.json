@@ -1,0 +1,1722 @@
+{
+    "dashboardId": "sem-future_truck-detailed",
+    "title": "future_truck Analytics",
+    "description": "Semantic dashboard generated from 1 business entities via the analytical runtime.",
+    "industry": "Business",
+    "datasetId": "csv:/app/data/future_truck.csv",
+    "source": {
+        "semantic": true,
+        "entities": [
+            "Truck"
+        ]
+    },
+    "theme": {
+        "themeId": "forecast"
+    },
+    "verbosity": "detailed",
+    "density": "compact",
+    "gridRowHeight": 72,
+    "gridMargin": 10,
+    "filters": [
+        {
+            "id": "flt_date",
+            "field": "Date",
+            "label": "Date",
+            "type": "date_range",
+            "reasons": [
+                "primary time dimension"
+            ],
+            "score": 1.0,
+            "tier": "primary"
+        }
+    ],
+    "filterSet": {
+        "primary": [
+            {
+                "id": "flt_date",
+                "field": "Date",
+                "label": "Date",
+                "type": "date_range",
+                "reasons": [
+                    "primary time dimension"
+                ],
+                "score": 1.0,
+                "tier": "primary"
+            }
+        ],
+        "secondary": [
+            {
+                "id": "flt_customer",
+                "field": "Customer",
+                "label": "Customer",
+                "type": "multiselect",
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.53,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_dry_cargo_type",
+                "field": "Dry Cargo Type",
+                "label": "Dry Cargo Type",
+                "type": "multiselect",
+                "options": [
+                    "Dry Bulk",
+                    "Break Bulk"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.47,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_storage_type",
+                "field": "Storage Type",
+                "label": "Storage Type",
+                "type": "multiselect",
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.47,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_commodity",
+                "field": "Commodity",
+                "label": "Commodity",
+                "type": "multiselect",
+                "options": [
+                    "Grain",
+                    "Iron Ore",
+                    "Cement",
+                    "Coal",
+                    "Fertilizer",
+                    "Machinery",
+                    "Steel Coils",
+                    "Steel Plates",
+                    "Timber"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_operation",
+                "field": "Operation",
+                "label": "Operation",
+                "type": "multiselect",
+                "options": [
+                    "Import",
+                    "Export"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_peak_hour_flag",
+                "field": "Peak Hour Flag",
+                "label": "Peak Hour Flag",
+                "type": "multiselect",
+                "options": [
+                    "0",
+                    "1"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_traffic_level",
+                "field": "Traffic Level",
+                "label": "Traffic Level",
+                "type": "multiselect",
+                "options": [
+                    "High",
+                    "Low",
+                    "Medium"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            }
+        ]
+    },
+    "sections": [
+        {
+            "id": "kpi_overview",
+            "title": "Key Metrics",
+            "description": "Strategic top-line metrics"
+        },
+        {
+            "id": "executive_summary",
+            "title": "Executive Summary",
+            "description": "At-a-glance briefing"
+        },
+        {
+            "id": "forecast_outlook",
+            "title": "Forecast & Outlook",
+            "description": "Demand projection and confidence"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "forecast_outlook_forecast_chart",
+            "type": "forecast",
+            "section": "forecast_outlook",
+            "title": "Forecast \u00b7 Record Count",
+            "metric": "Record Count",
+            "model": "Mamba SSM",
+            "forecastDays": 360,
+            "confidenceInterval": true,
+            "artifactId": "artifact-record_count",
+            "forecastMeta": {
+                "model": "Mamba SSM",
+                "model_id": "exponential_smoothing_fallback",
+                "horizon_steps": 12,
+                "grain": "month",
+                "horizon_days": 360,
+                "horizon_label": "360 Days",
+                "confidence": 0.781,
+                "confidence_pct": 78,
+                "confidence_label": "high",
+                "interval_pct": 95
+            },
+            "computedData": {
+                "historical": [
+                    469.0,
+                    464.0,
+                    441.0,
+                    460.0,
+                    429.0,
+                    452.0,
+                    464.0,
+                    413.0,
+                    408.0
+                ],
+                "forecast": [
+                    424.3839279499999,
+                    416.7589279499999,
+                    409.1339279499999,
+                    401.5089279499999,
+                    393.8839279499999,
+                    386.2589279499999,
+                    378.6339279499999,
+                    371.0089279499999,
+                    363.3839279499999,
+                    355.7589279499999,
+                    348.1339279499999,
+                    340.5089279499999
+                ],
+                "lower": [
+                    402.6936274494888,
+                    395.0686274494888,
+                    387.4436274494888,
+                    379.8186274494888,
+                    372.1936274494888,
+                    364.5686274494888,
+                    356.9436274494888,
+                    349.3186274494888,
+                    341.6936274494888,
+                    334.0686274494888,
+                    326.4436274494888,
+                    318.8186274494888
+                ],
+                "upper": [
+                    446.07422845051093,
+                    438.44922845051093,
+                    430.82422845051093,
+                    423.19922845051093,
+                    415.57422845051093,
+                    407.94922845051093,
+                    400.32422845051093,
+                    392.69922845051093,
+                    385.07422845051093,
+                    377.44922845051093,
+                    369.82422845051093,
+                    362.19922845051093
+                ],
+                "labels": [
+                    "2025-07-01",
+                    "2025-08-01",
+                    "2025-09-01",
+                    "2025-10-01",
+                    "2025-11-01",
+                    "2025-12-01",
+                    "2026-01-01",
+                    "2026-02-01",
+                    "2026-03-01",
+                    "2026-04-01",
+                    "2026-05-01",
+                    "2026-06-01",
+                    "2026-07-01",
+                    "2026-08-01",
+                    "2026-09-01",
+                    "2026-10-01",
+                    "2026-11-01",
+                    "2026-12-01",
+                    "2027-01-01",
+                    "2027-02-01",
+                    "2027-03-01"
+                ]
+            }
+        },
+        {
+            "id": "forecast_outlook_proj_record_count",
+            "type": "kpi",
+            "section": "forecast_outlook",
+            "title": "Projected Record Count (per month)",
+            "metric": "Record Count",
+            "format": "number",
+            "grainLabel": "per month",
+            "comparison": {
+                "type": "percentage_change",
+                "label": "projected per month \u00b7 next 12 months",
+                "changePercent": -16.54
+            },
+            "computedData": {
+                "value": 340.51,
+                "changePercent": -16.54,
+                "sparkline": [
+                    424.3839279499999,
+                    416.7589279499999,
+                    409.1339279499999,
+                    401.5089279499999,
+                    393.8839279499999,
+                    386.2589279499999,
+                    378.6339279499999,
+                    371.0089279499999,
+                    363.3839279499999,
+                    355.7589279499999,
+                    348.1339279499999,
+                    340.5089279499999
+                ]
+            }
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_kpi_overview",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_record_count",
+            "x": 0,
+            "y": 1,
+            "w": 4,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_declared_qty_tons",
+            "x": 4,
+            "y": 1,
+            "w": 4,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_predicted_truck_count",
+            "x": 8,
+            "y": 1,
+            "w": 4,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "exec_summary",
+            "x": 0,
+            "y": 5,
+            "w": 12,
+            "h": 2,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "exec_insight_0",
+            "x": 0,
+            "y": 7,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_1",
+            "x": 4,
+            "y": 7,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_2",
+            "x": 8,
+            "y": 7,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_3",
+            "x": 0,
+            "y": 10,
+            "w": 6,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_4",
+            "x": 6,
+            "y": 10,
+            "w": 6,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_forecast_outlook",
+            "x": 0,
+            "y": 13,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "forecast_outlook_forecast_chart",
+            "x": 0,
+            "y": 14,
+            "w": 12,
+            "h": 6,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "forecast_outlook_forecast_narr",
+            "x": 0,
+            "y": 20,
+            "w": 12,
+            "h": 2,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "forecast_outlook_proj_record_count",
+            "x": 0,
+            "y": 22,
+            "w": 12,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        }
+    ],
+    "archetype": "risk_alert",
+    "intent": {
+        "themes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "focus": [],
+        "promptDriven": false,
+        "confidence": 0.0,
+        "matched": {},
+        "prompt": "generate the full package with everything"
+    },
+    "sectionPlan": {
+        "sections": [
+            {
+                "id": "kpi_overview",
+                "title": "KPI Overview",
+                "description": "Strategic top-line metrics",
+                "theme": "revenue",
+                "intentPriority": 0.55,
+                "modelSupport": 0.6,
+                "score": 0.33,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "growth_analysis",
+                "title": "Growth Analysis",
+                "description": "Trend and momentum over time",
+                "theme": "growth",
+                "intentPriority": 0.495,
+                "modelSupport": 0.6,
+                "score": 0.297,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "customer_analysis",
+                "title": "Customer Analysis",
+                "description": "Contribution and segments",
+                "theme": "customer",
+                "intentPriority": 0.451,
+                "modelSupport": 1.0,
+                "score": 0.451,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "forecast_outlook",
+                "title": "Forecast & Outlook",
+                "description": "Demand projection and confidence",
+                "theme": "forecast",
+                "intentPriority": 0.4675,
+                "modelSupport": 1.0,
+                "score": 0.4675,
+                "supported": true,
+                "matchedToken": null
+            }
+        ],
+        "requestedThemes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "coveredThemes": [
+            "customer",
+            "forecast",
+            "growth",
+            "revenue"
+        ],
+        "promptCoverage": 1.0
+    },
+    "drillPaths": [
+        {
+            "name": "Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        }
+    ],
+    "validation": {
+        "accepted": [],
+        "repaired": [],
+        "rejected": []
+    },
+    "sectionWidgets": [
+        {
+            "section": "growth_analysis",
+            "support_score": 0.297,
+            "selected_widgets": [],
+            "rejected_widgets": [
+                {
+                    "label": "Growth",
+                    "reason": "no time spine + strategic measure"
+                }
+            ],
+            "reason": "no supportable growth widgets"
+        },
+        {
+            "section": "customer_analysis",
+            "support_score": 0.451,
+            "selected_widgets": [],
+            "rejected_widgets": [
+                {
+                    "label": "Customer Contribution",
+                    "reason": "no customer dimension reachable"
+                },
+                {
+                    "label": "Customer Growth",
+                    "reason": "no customer count measure"
+                }
+            ],
+            "reason": "no supportable customer widgets"
+        },
+        {
+            "section": "forecast_outlook",
+            "support_score": 0.468,
+            "selected_widgets": [
+                "Forecast Chart",
+                "Forecast Narrative",
+                "Projected Record Count"
+            ],
+            "rejected_widgets": [],
+            "reason": "forecast rendered from Mamba projection"
+        }
+    ],
+    "forecast": [
+        {
+            "selected_metric": "Record Count",
+            "forecast_quality": 0.781,
+            "confidence": 0.781,
+            "horizon": 12,
+            "quality_label": "high",
+            "renderable": true,
+            "reason": "9 periods of history, high reliability"
+        }
+    ],
+    "quality": {
+        "overall_score": 0.697,
+        "component_scores": {
+            "prompt_coverage": 0.75,
+            "metric_quality": 0.443,
+            "insight_diversity": 0.6,
+            "filter_coverage": 0.625,
+            "forecast_coverage": 1.0,
+            "layout_quality": 0.84
+        },
+        "strengths": [
+            "prompt_coverage",
+            "forecast_coverage",
+            "layout_quality"
+        ],
+        "weaknesses": [
+            "metric_quality"
+        ],
+        "recommendations": [
+            "Lead with strategic metrics (Revenue/Profit/Margin) over operational ones."
+        ],
+        "renderable": true,
+        "repairs_applied": []
+    },
+    "renderedFigures": [
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 4000.0,
+            "delta_pct": -1.2,
+            "forecast_value": 340.51,
+            "forecast_growth": -16.5,
+            "forecast_horizon": 12,
+            "role": "value"
+        },
+        {
+            "figure_id": "declared_qty_tons",
+            "metric": "Declared Qty Tons",
+            "value": 3964760.0,
+            "delta_pct": -2.8,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null,
+            "role": "value"
+        },
+        {
+            "figure_id": "predicted_truck_count",
+            "metric": "Predicted Truck Count",
+            "value": 167984.33,
+            "delta_pct": -3.2,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null,
+            "role": "value"
+        },
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 4000.0,
+            "delta_pct": -1.2,
+            "forecast_value": 340.51,
+            "forecast_growth": -16.5,
+            "forecast_horizon": 12,
+            "role": "forecast"
+        }
+    ],
+    "unavailable": [],
+    "decisionLayer": {
+        "fallback": null,
+        "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "forecast"
+        ],
+        "leadershipDecision": {
+            "recommendedAction": "Act on the identified deterioration now",
+            "why": "A concentrated negative signal is present.",
+            "expectedImpact": "Moves Record Count toward the best case (~362) and away from the worst (~319).",
+            "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+            "costOfInaction": "If no action is taken, record Count is projected to decline 16% over the next 12 months.",
+            "confidence": 82.3,
+            "confidenceLabel": "High",
+            "impact": "High",
+            "urgency": "high",
+            "supportingEvidence": [
+                "largest base Dry Bulk",
+                "Dry Bulk fell 991.00 (-53%) (69% of gross Record Count movement).",
+                "Record Count is projected to decline 16% over the next 12 months (high confidence).",
+                "Record Count is projected to decline 16% \u2014 momentum is deteriorating. Record Count is projected to decline 16% over the next 12 months (high confidence); best case 362, worst case 319."
+            ],
+            "alternativeAction": "Hold and monitor for confirmation",
+            "sufficient": true,
+            "score": 7.44,
+            "opportunities": [],
+            "evidenceCount": 3,
+            "evidenceChain": [
+                "Dry Bulk fell 991.00 (-53%)",
+                "Dry Bulk fell 991.00 (-53%)",
+                "Cost of inaction",
+                "Record Count projected to decline 16% over 12 months",
+                "Leadership Decision"
+            ],
+            "evidenceItems": [
+                "Dry Bulk fell 991.00 (-53%)",
+                "Record Count projected to decline 16% over 12 months",
+                "Cost of inaction"
+            ],
+            "traceabilityScore": 100,
+            "confidenceTraceability": {
+                "available": true,
+                "score": 82.3,
+                "label": "High",
+                "sources": [
+                    {
+                        "source": "Forecast Confidence",
+                        "value": 78.1
+                    },
+                    {
+                        "source": "Entity Confidence",
+                        "value": 89.7
+                    },
+                    {
+                        "source": "Risk Confidence",
+                        "value": 50.0
+                    },
+                    {
+                        "source": "Opportunity Confidence",
+                        "value": 30.0
+                    }
+                ],
+                "reasons": [
+                    "Strong evidence: concentrated entity cause (90/100).",
+                    "Forecast confidence is available (78/100), used only to corroborate.",
+                    "Limited opportunity sample \u2014 no material growth signal to corroborate the action."
+                ]
+            },
+            "challenge": {
+                "whyThis": "Recommended: Act on the identified deterioration now. Record Count movement is attributable primarily to Dry Bulk (Dry Cargo Type), which fell 991.00 (-53%) \u2014 69% of gross Record Count movement.",
+                "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, record Count is projected to decline 16% over the next 12 months.",
+                "whatWouldChange": [
+                    "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+                    "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+                ],
+                "evidence": [
+                    "largest base Dry Bulk",
+                    "Dry Bulk fell 991.00 (-53%) (69% of gross Record Count movement).",
+                    "Record Count is projected to decline 16% over the next 12 months (high confidence).",
+                    "Record Count is projected to decline 16% \u2014 momentum is deteriorating. Record Count is projected to decline 16% over the next 12 months (high confidence); best case 362, worst case 319."
+                ]
+            },
+            "expectedOutcome": "The deterioration slows but Record Count does not fully recover near-term.",
+            "timeHorizon": "6\u201318 months",
+            "outcomeScenarios": {
+                "best": "Decisive action arrests the slide and Record Count stabilises.",
+                "base": "The deterioration slows but Record Count does not fully recover near-term.",
+                "worst": "The decline continues despite action; pressure persists.",
+                "uncertain": false
+            },
+            "inactionExpansion": [
+                "Record Count continues to deteriorate.",
+                "The underlying pressure compounds the longer it is left."
+            ],
+            "executiveQuestions": {
+                "whyThis": "Recommended: Act on the identified deterioration now. Record Count movement is attributable primarily to Dry Bulk (Dry Cargo Type), which fell 991.00 (-53%) \u2014 69% of gross Record Count movement.",
+                "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside.",
+                "whatIfWeWait": "If we wait: Record Count continues to deteriorate. The underlying pressure compounds the longer it is left.",
+                "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, record Count is projected to decline 16% over the next 12 months.",
+                "whatToExpect": "Realistically: The deterioration slows but Record Count does not fully recover near-term. (confidence High, horizon 6\u201318 months)."
+            },
+            "actionPlan": {
+                "nextStep": "Confirm and address the driver of the Record Count decline",
+                "owner": "Operations",
+                "review": "30-day",
+                "validationFirst": false,
+                "actions": [
+                    {
+                        "title": "Confirm and address the driver of the Record Count decline",
+                        "description": "Validate the root cause and act on it.",
+                        "priority": "high",
+                        "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+                        "owner": "Leadership",
+                        "phase": "0\u201330",
+                        "linkedEvidence": [
+                            "Dry Bulk fell 991.00 (-53%)",
+                            "Record Count projected to decline 16% over 12 months",
+                            "Cost of inaction"
+                        ]
+                    },
+                    {
+                        "title": "Protect the largest revenue base while intervening",
+                        "description": "Shield the core base from further erosion during the intervention.",
+                        "priority": "high",
+                        "rationale": "The largest base is the most expensive to lose.",
+                        "owner": "Sales",
+                        "phase": "0\u201330",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Instrument churn / attrition leading indicators",
+                        "description": "Track the leading signals of further deterioration.",
+                        "priority": "medium",
+                        "rationale": "Leading indicators give early warning before revenue confirms it.",
+                        "owner": "Operations",
+                        "phase": "30\u201360",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Re-measure the trajectory and confirm or change course",
+                        "description": "Reassess at 90 days against the intervention.",
+                        "priority": "medium",
+                        "rationale": "The strategy must adapt to whether the decline is arrested.",
+                        "owner": "Leadership",
+                        "phase": "60\u201390",
+                        "linkedEvidence": [
+                            "Dry Bulk fell 991.00 (-53%)",
+                            "Record Count projected to decline 16% over 12 months",
+                            "Cost of inaction"
+                        ]
+                    }
+                ],
+                "successMetrics": {
+                    "leading": [
+                        "Churn / attrition rate",
+                        "Stabilisation of the leading indicator"
+                    ],
+                    "lagging": [
+                        "Record Count trajectory"
+                    ],
+                    "note": ""
+                }
+            }
+        }
+    },
+    "bundleId": "24ea329a738e",
+    "consistency": {
+        "alignedToBundle": true,
+        "archetype": "growth_story",
+        "insightMetrics": [
+            "Record Count",
+            "Declared Qty Tons",
+            "Predicted Truck Count"
+        ],
+        "recommendationMetrics": [
+            "Record Count",
+            "Predicted Truck Count",
+            "Declared Qty Tons"
+        ],
+        "forecast": {
+            "metric": "Record Count",
+            "growthPct": -16.5,
+            "horizon": 12
+        },
+        "narrative": "Growth Story"
+    },
+    "analyticsConsistency": {
+        "metrics_analyzed": [
+            "Record Count"
+        ],
+        "forecast_source": "ForecastOrchestrator (single, cached)",
+        "artifact_ids": {
+            "Record Count": "artifact-record_count"
+        },
+        "surfaces_checked": [
+            "dashboard",
+            "memo",
+            "presentation"
+        ],
+        "checks": 2,
+        "mismatches": [],
+        "passed": true,
+        "consistency_score": 1.0
+    },
+    "crossDatasetAudit": {
+        "consistent": true,
+        "datasets": [
+            "csv:/app/data/future_truck.csv"
+        ],
+        "bundles": [
+            "24ea329a738e"
+        ],
+        "artifacts": [
+            {
+                "artifact_id": "sem-future_truck-detailed",
+                "kind": "dashboard",
+                "datasetId": "csv:/app/data/future_truck.csv",
+                "bundleId": "24ea329a738e"
+            },
+            {
+                "artifact_id": "pres-future-truck-c86672-detailed",
+                "kind": "presentation",
+                "datasetId": "csv:/app/data/future_truck.csv",
+                "bundleId": "24ea329a738e"
+            },
+            {
+                "artifact_id": "memo-future-truck-c86672-detailed",
+                "kind": "memo",
+                "datasetId": "csv:/app/data/future_truck.csv",
+                "bundleId": "24ea329a738e"
+            }
+        ]
+    },
+    "narrativeAuthority": {
+        "archetype": "controlled_decline",
+        "legacyArchetype": "risk_alert",
+        "headline": "Current Trajectory Suggests Gradual Erosion",
+        "executivePosition": "Record Count movement is attributable primarily to Dry Bulk (Dry Cargo Type), which fell 991.00 (-53%) \u2014 69% of gross Record Count movement.",
+        "rootCauseSummary": "Record Count change is concentrated in Dry Bulk (Dry Cargo Type), 69% of gross movement.",
+        "decision": {
+            "optionA": "Act on the identified deterioration now",
+            "optionB": "Hold and monitor for confirmation",
+            "chosen": "A",
+            "reason": "A concentrated negative signal is present.",
+            "supporting": [
+                "largest base Dry Bulk"
+            ]
+        },
+        "confidence": 0.9,
+        "rationale": [
+            "Concentrated movement \u2192 controlled_decline (lead decline)."
+        ]
+    },
+    "canonicalDecision": {
+        "optionA": "Act on the identified deterioration now",
+        "optionB": "Hold and monitor for confirmation",
+        "chosen": "A",
+        "reason": "A concentrated negative signal is present.",
+        "supporting": [
+            "largest base Dry Bulk"
+        ]
+    },
+    "headline": "Current Trajectory Suggests Gradual Erosion",
+    "narrativeConsistency": {
+        "archetype_consistent": true,
+        "headline_consistent": true,
+        "decision_consistent": true,
+        "root_cause_consistent": true,
+        "narrative_consistency_score": 100,
+        "surfaces": 3,
+        "passed": true,
+        "detail": []
+    },
+    "executiveRelevance": {
+        "executiveRelevanceScore": 0.565,
+        "signalDensity": 0.875,
+        "removedMetrics": [
+            "Declared Qty Tons",
+            "Predicted Truck Count",
+            "Record Count"
+        ],
+        "removedSlides": [
+            "What This Means",
+            "The Situation",
+            "The Complication",
+            "Key Business Insights",
+            "The Resolution",
+            "Strategic Recommendations",
+            "Key Takeaways"
+        ],
+        "removedCharts": [],
+        "keptKpis": [],
+        "finalSlideCount": 8
+    },
+    "decisionIntelligence": {
+        "metric": "Record Count",
+        "sufficient": true,
+        "recommendedAction": "Act on the identified deterioration now",
+        "alternativeAction": "Hold and monitor for confirmation",
+        "costOfInaction": {
+            "metric": "Record Count",
+            "expectedErosion": "Record Count is projected to decline 16% over the next 12 months.",
+            "forecastSupport": "Record Count is projected to decline 16% over the next 12 months (high confidence).",
+            "riskSupport": "",
+            "severity": "critical",
+            "summary": "If no action is taken, record Count is projected to decline 16% over the next 12 months."
+        },
+        "decisionConfidence": {
+            "score": 82.3,
+            "label": "High",
+            "forecastConfidence": 78.1,
+            "entityConfidence": 89.7,
+            "riskCertainty": 50.0,
+            "opportunityQuality": 30.0,
+            "reasons": [
+                "Strong evidence: concentrated entity cause (90/100).",
+                "Forecast confidence is available (78/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action."
+            ]
+        },
+        "decisionScore": {
+            "impact": 8.5,
+            "confidence": 8.23,
+            "urgency": 7.5,
+            "reversibility": 5.5,
+            "executionDifficulty": 5.5,
+            "strategicAlignment": 6.8,
+            "overall": 7.44
+        },
+        "expectedOutcome": "Moves Record Count toward the best case (~362) and away from the worst (~319).",
+        "supportingEvidence": [
+            "largest base Dry Bulk",
+            "Dry Bulk fell 991.00 (-53%) (69% of gross Record Count movement).",
+            "Record Count is projected to decline 16% over the next 12 months (high confidence).",
+            "Record Count is projected to decline 16% \u2014 momentum is deteriorating. Record Count is projected to decline 16% over the next 12 months (high confidence); best case 362, worst case 319."
+        ],
+        "recommendedOption": {
+            "title": "Act on the identified deterioration now",
+            "description": "A concentrated negative signal is present.",
+            "expectedImpact": "Moves Record Count toward the best case (~362) and away from the worst (~319).",
+            "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+            "confidence": 0.82,
+            "urgency": "high",
+            "supportingEvidence": [
+                "largest base Dry Bulk",
+                "Dry Bulk fell 991.00 (-53%) (69% of gross Record Count movement).",
+                "Record Count is projected to decline 16% over the next 12 months (high confidence).",
+                "Record Count is projected to decline 16% \u2014 momentum is deteriorating. Record Count is projected to decline 16% over the next 12 months (high confidence); best case 362, worst case 319."
+            ],
+            "score": 7.44,
+            "rationale": "Record Count movement is attributable primarily to Dry Bulk (Dry Cargo Type), which fell 991.00 (-53%) \u2014 69% of gross Record Count movement."
+        },
+        "alternativeOption": {
+            "title": "Hold and monitor for confirmation",
+            "description": "The path not taken on current evidence.",
+            "expectedImpact": "",
+            "expectedDownside": "Defers acting on: act on the identified deterioration now.",
+            "confidence": 0.62,
+            "urgency": "low",
+            "supportingEvidence": [],
+            "score": 0.0,
+            "rationale": "A concentrated negative signal is present."
+        },
+        "opportunities": [],
+        "archetype": "controlled_decline",
+        "headline": "Current Trajectory Suggests Gradual Erosion",
+        "insufficientReason": ""
+    },
+    "leadershipDecision": {
+        "recommendedAction": "Act on the identified deterioration now",
+        "why": "A concentrated negative signal is present.",
+        "expectedImpact": "Moves Record Count toward the best case (~362) and away from the worst (~319).",
+        "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+        "costOfInaction": "If no action is taken, record Count is projected to decline 16% over the next 12 months.",
+        "confidence": 82.3,
+        "confidenceLabel": "High",
+        "impact": "High",
+        "urgency": "high",
+        "supportingEvidence": [
+            "largest base Dry Bulk",
+            "Dry Bulk fell 991.00 (-53%) (69% of gross Record Count movement).",
+            "Record Count is projected to decline 16% over the next 12 months (high confidence).",
+            "Record Count is projected to decline 16% \u2014 momentum is deteriorating. Record Count is projected to decline 16% over the next 12 months (high confidence); best case 362, worst case 319."
+        ],
+        "alternativeAction": "Hold and monitor for confirmation",
+        "sufficient": true,
+        "score": 7.44,
+        "opportunities": [],
+        "evidenceCount": 3,
+        "evidenceChain": [
+            "Dry Bulk fell 991.00 (-53%)",
+            "Dry Bulk fell 991.00 (-53%)",
+            "Cost of inaction",
+            "Record Count projected to decline 16% over 12 months",
+            "Leadership Decision"
+        ],
+        "evidenceItems": [
+            "Dry Bulk fell 991.00 (-53%)",
+            "Record Count projected to decline 16% over 12 months",
+            "Cost of inaction"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+            "available": true,
+            "score": 82.3,
+            "label": "High",
+            "sources": [
+                {
+                    "source": "Forecast Confidence",
+                    "value": 78.1
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 89.7
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 50.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 30.0
+                }
+            ],
+            "reasons": [
+                "Strong evidence: concentrated entity cause (90/100).",
+                "Forecast confidence is available (78/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action."
+            ]
+        },
+        "challenge": {
+            "whyThis": "Recommended: Act on the identified deterioration now. Record Count movement is attributable primarily to Dry Bulk (Dry Cargo Type), which fell 991.00 (-53%) \u2014 69% of gross Record Count movement.",
+            "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, record Count is projected to decline 16% over the next 12 months.",
+            "whatWouldChange": [
+                "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+                "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+            ],
+            "evidence": [
+                "largest base Dry Bulk",
+                "Dry Bulk fell 991.00 (-53%) (69% of gross Record Count movement).",
+                "Record Count is projected to decline 16% over the next 12 months (high confidence).",
+                "Record Count is projected to decline 16% \u2014 momentum is deteriorating. Record Count is projected to decline 16% over the next 12 months (high confidence); best case 362, worst case 319."
+            ]
+        },
+        "expectedOutcome": "The deterioration slows but Record Count does not fully recover near-term.",
+        "timeHorizon": "6\u201318 months",
+        "outcomeScenarios": {
+            "best": "Decisive action arrests the slide and Record Count stabilises.",
+            "base": "The deterioration slows but Record Count does not fully recover near-term.",
+            "worst": "The decline continues despite action; pressure persists.",
+            "uncertain": false
+        },
+        "inactionExpansion": [
+            "Record Count continues to deteriorate.",
+            "The underlying pressure compounds the longer it is left."
+        ],
+        "executiveQuestions": {
+            "whyThis": "Recommended: Act on the identified deterioration now. Record Count movement is attributable primarily to Dry Bulk (Dry Cargo Type), which fell 991.00 (-53%) \u2014 69% of gross Record Count movement.",
+            "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside.",
+            "whatIfWeWait": "If we wait: Record Count continues to deteriorate. The underlying pressure compounds the longer it is left.",
+            "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, record Count is projected to decline 16% over the next 12 months.",
+            "whatToExpect": "Realistically: The deterioration slows but Record Count does not fully recover near-term. (confidence High, horizon 6\u201318 months)."
+        },
+        "actionPlan": {
+            "nextStep": "Confirm and address the driver of the Record Count decline",
+            "owner": "Operations",
+            "review": "30-day",
+            "validationFirst": false,
+            "actions": [
+                {
+                    "title": "Confirm and address the driver of the Record Count decline",
+                    "description": "Validate the root cause and act on it.",
+                    "priority": "high",
+                    "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+                    "owner": "Leadership",
+                    "phase": "0\u201330",
+                    "linkedEvidence": [
+                        "Dry Bulk fell 991.00 (-53%)",
+                        "Record Count projected to decline 16% over 12 months",
+                        "Cost of inaction"
+                    ]
+                },
+                {
+                    "title": "Protect the largest revenue base while intervening",
+                    "description": "Shield the core base from further erosion during the intervention.",
+                    "priority": "high",
+                    "rationale": "The largest base is the most expensive to lose.",
+                    "owner": "Sales",
+                    "phase": "0\u201330",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Instrument churn / attrition leading indicators",
+                    "description": "Track the leading signals of further deterioration.",
+                    "priority": "medium",
+                    "rationale": "Leading indicators give early warning before revenue confirms it.",
+                    "owner": "Operations",
+                    "phase": "30\u201360",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Re-measure the trajectory and confirm or change course",
+                    "description": "Reassess at 90 days against the intervention.",
+                    "priority": "medium",
+                    "rationale": "The strategy must adapt to whether the decline is arrested.",
+                    "owner": "Leadership",
+                    "phase": "60\u201390",
+                    "linkedEvidence": [
+                        "Dry Bulk fell 991.00 (-53%)",
+                        "Record Count projected to decline 16% over 12 months",
+                        "Cost of inaction"
+                    ]
+                }
+            ],
+            "successMetrics": {
+                "leading": [
+                    "Churn / attrition rate",
+                    "Stabilisation of the leading indicator"
+                ],
+                "lagging": [
+                    "Record Count trajectory"
+                ],
+                "note": ""
+            }
+        }
+    },
+    "evidenceGraph": {
+        "graph": {
+            "nodes": [
+                {
+                    "id": "decision",
+                    "type": "decision",
+                    "title": "Leadership Decision",
+                    "description": "Current Trajectory Suggests Gradual Erosion",
+                    "confidence": 0.82,
+                    "source": "decision_package"
+                },
+                {
+                    "id": "recommendation",
+                    "type": "recommendation",
+                    "title": "Act on the identified deterioration now",
+                    "description": "A concentrated negative signal is present.",
+                    "confidence": 0.82,
+                    "source": "decision_package"
+                },
+                {
+                    "id": "driver_cause",
+                    "type": "driver",
+                    "title": "Dry Bulk fell 991.00 (-53%)",
+                    "description": "69% of gross Record Count movement",
+                    "confidence": 0.9,
+                    "source": "entity_cause"
+                },
+                {
+                    "id": "forecast",
+                    "type": "forecast",
+                    "title": "Record Count projected to decline 16% over 12 months",
+                    "description": "high confidence",
+                    "confidence": 0.78,
+                    "source": "forecast"
+                },
+                {
+                    "id": "risk_inaction",
+                    "type": "risk",
+                    "title": "Cost of inaction",
+                    "description": "If no action is taken, record Count is projected to decline 16% over the next 12 months.",
+                    "confidence": null,
+                    "source": "cost_of_inaction"
+                },
+                {
+                    "id": "confidence",
+                    "type": "confidence",
+                    "title": "Confidence 82/100 (High)",
+                    "description": "Strong evidence: concentrated entity cause (90/100).; Forecast confidence is available (78/100), used only to corroborate.; Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                    "confidence": 0.82,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_forecast_confidence",
+                    "type": "confidence_source",
+                    "title": "Forecast confidence: 78/100",
+                    "description": "",
+                    "confidence": 0.78,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_entity_confidence",
+                    "type": "confidence_source",
+                    "title": "Entity confidence: 90/100",
+                    "description": "",
+                    "confidence": 0.9,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_risk_certainty",
+                    "type": "confidence_source",
+                    "title": "Risk confidence: 50/100",
+                    "description": "",
+                    "confidence": 0.5,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_opportunity_quality",
+                    "type": "confidence_source",
+                    "title": "Opportunity confidence: 30/100",
+                    "description": "",
+                    "confidence": 0.3,
+                    "source": "decision_confidence"
+                }
+            ],
+            "edges": [
+                {
+                    "source": "recommendation",
+                    "target": "decision",
+                    "relationship": "derived_from"
+                },
+                {
+                    "source": "driver_cause",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "forecast",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "risk_inaction",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "confidence",
+                    "target": "decision",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "conf_forecast_confidence",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_entity_confidence",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_risk_certainty",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_opportunity_quality",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                }
+            ],
+            "chain": {
+                "finding": "driver_cause",
+                "driver": "driver_cause",
+                "risk": "risk_inaction",
+                "forecast": "forecast",
+                "opportunity": null,
+                "decision": "decision",
+                "order": [
+                    "driver_cause",
+                    "driver_cause",
+                    "risk_inaction",
+                    "forecast",
+                    "decision"
+                ]
+            },
+            "sufficient": true,
+            "note": "",
+            "evidenceCount": 3,
+            "traceabilityScore": 100
+        },
+        "traceability": {
+            "overall": 100,
+            "recommendationCoverage": 1.0,
+            "forecastCoverage": 1.0,
+            "riskCoverage": 1.0,
+            "decisionCoverage": 1.0,
+            "evidenceCompleteness": 1.0,
+            "components": {
+                "recommendation": 1.0,
+                "evidence": 1.0,
+                "decision": 1.0,
+                "forecast": 1.0,
+                "risk": 1.0
+            }
+        },
+        "challenge": {
+            "whyThis": "Recommended: Act on the identified deterioration now. Record Count movement is attributable primarily to Dry Bulk (Dry Cargo Type), which fell 991.00 (-53%) \u2014 69% of gross Record Count movement.",
+            "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, record Count is projected to decline 16% over the next 12 months.",
+            "whatWouldChange": [
+                "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+                "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+            ],
+            "evidence": [
+                "largest base Dry Bulk",
+                "Dry Bulk fell 991.00 (-53%) (69% of gross Record Count movement).",
+                "Record Count is projected to decline 16% over the next 12 months (high confidence).",
+                "Record Count is projected to decline 16% \u2014 momentum is deteriorating. Record Count is projected to decline 16% over the next 12 months (high confidence); best case 362, worst case 319."
+            ]
+        },
+        "confidenceTraceability": {
+            "available": true,
+            "score": 82.3,
+            "label": "High",
+            "sources": [
+                {
+                    "source": "Forecast Confidence",
+                    "value": 78.1
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 89.7
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 50.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 30.0
+                }
+            ],
+            "reasons": [
+                "Strong evidence: concentrated entity cause (90/100).",
+                "Forecast confidence is available (78/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action."
+            ]
+        },
+        "evidenceItems": [
+            "Dry Bulk fell 991.00 (-53%)",
+            "Record Count projected to decline 16% over 12 months",
+            "Cost of inaction"
+        ],
+        "chain": {
+            "finding": "driver_cause",
+            "driver": "driver_cause",
+            "risk": "risk_inaction",
+            "forecast": "forecast",
+            "opportunity": null,
+            "decision": "decision",
+            "order": [
+                "driver_cause",
+                "driver_cause",
+                "risk_inaction",
+                "forecast",
+                "decision"
+            ]
+        },
+        "sufficient": true,
+        "note": ""
+    },
+    "outcomeModel": {
+        "metric": "Record Count",
+        "scenario": {
+            "name": "Act on the identified deterioration now",
+            "description": "Current Trajectory Suggests Gradual Erosion",
+            "expectedOutcome": "The deterioration slows but Record Count does not fully recover near-term.",
+            "bestCase": "Decisive action arrests the slide and Record Count stabilises.",
+            "baseCase": "The deterioration slows but Record Count does not fully recover near-term.",
+            "worstCase": "The decline continues despite action; pressure persists.",
+            "confidence": "High",
+            "timeHorizon": "6\u201318 months"
+        },
+        "cases": [
+            {
+                "label": "best",
+                "narrative": "Decisive action arrests the slide and Record Count stabilises.",
+                "upside": "Early intervention preserves the base before erosion compounds.",
+                "downside": "Action is mis-targeted or too late and the decline continues.",
+                "riskDrivers": [
+                    "The driver of the Record Count decline may be structural.",
+                    "The forward trajectory points to further softening."
+                ],
+                "likelihood": "plausible"
+            },
+            {
+                "label": "base",
+                "narrative": "The deterioration slows but Record Count does not fully recover near-term.",
+                "upside": "Early intervention preserves the base before erosion compounds.",
+                "downside": "Action is mis-targeted or too late and the decline continues.",
+                "riskDrivers": [
+                    "The driver of the Record Count decline may be structural.",
+                    "The forward trajectory points to further softening."
+                ],
+                "likelihood": "likely"
+            },
+            {
+                "label": "worst",
+                "narrative": "The decline continues despite action; pressure persists.",
+                "upside": "Early intervention preserves the base before erosion compounds.",
+                "downside": "Action is mis-targeted or too late and the decline continues.",
+                "riskDrivers": [
+                    "The driver of the Record Count decline may be structural.",
+                    "The forward trajectory points to further softening."
+                ],
+                "likelihood": "unlikely"
+            }
+        ],
+        "impact": {
+            "recommendedAction": "Act on the identified deterioration now",
+            "expectedBenefit": "Early intervention preserves the base before erosion compounds.",
+            "costOfInaction": "If no action is taken, record Count is projected to decline 16% over the next 12 months.",
+            "expectedTimeToEffect": "6\u201318 months",
+            "confidence": "High",
+            "evidenceLinks": [
+                "Dry Bulk fell 991.00 (-53%)",
+                "Record Count projected to decline 16% over 12 months",
+                "Cost of inaction"
+            ]
+        },
+        "inactionExpansion": [
+            "Record Count continues to deteriorate.",
+            "The underlying pressure compounds the longer it is left."
+        ],
+        "questions": {
+            "whyThis": "Recommended: Act on the identified deterioration now. Record Count movement is attributable primarily to Dry Bulk (Dry Cargo Type), which fell 991.00 (-53%) \u2014 69% of gross Record Count movement.",
+            "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside.",
+            "whatIfWeWait": "If we wait: Record Count continues to deteriorate. The underlying pressure compounds the longer it is left.",
+            "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, record Count is projected to decline 16% over the next 12 months.",
+            "whatToExpect": "Realistically: The deterioration slows but Record Count does not fully recover near-term. (confidence High, horizon 6\u201318 months)."
+        },
+        "uncertain": false,
+        "insufficient": false,
+        "card": {
+            "recommendedAction": "Act on the identified deterioration now",
+            "expectedOutcome": "The deterioration slows but Record Count does not fully recover near-term.",
+            "confidence": "High",
+            "timeHorizon": "6\u201318 months",
+            "uncertain": false,
+            "insufficient": false
+        }
+    },
+    "expectedOutcome": {
+        "recommendedAction": "Act on the identified deterioration now",
+        "expectedOutcome": "The deterioration slows but Record Count does not fully recover near-term.",
+        "confidence": "High",
+        "timeHorizon": "6\u201318 months",
+        "uncertain": false,
+        "insufficient": false
+    },
+    "executionPlan": {
+        "decision": "Act on the identified deterioration now",
+        "objective": "Act on the identified deterioration now \u2014 The deterioration slows but Record Count does not fully recover near-term.",
+        "ownerType": "Operations",
+        "timeHorizon": "6\u201318 months",
+        "actions": [
+            {
+                "title": "Confirm and address the driver of the Record Count decline",
+                "description": "Validate the root cause and act on it.",
+                "priority": "high",
+                "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+                "owner": "Leadership",
+                "phase": "0\u201330",
+                "linkedEvidence": [
+                    "Dry Bulk fell 991.00 (-53%)",
+                    "Record Count projected to decline 16% over 12 months",
+                    "Cost of inaction"
+                ]
+            },
+            {
+                "title": "Protect the largest revenue base while intervening",
+                "description": "Shield the core base from further erosion during the intervention.",
+                "priority": "high",
+                "rationale": "The largest base is the most expensive to lose.",
+                "owner": "Sales",
+                "phase": "0\u201330",
+                "linkedEvidence": []
+            },
+            {
+                "title": "Instrument churn / attrition leading indicators",
+                "description": "Track the leading signals of further deterioration.",
+                "priority": "medium",
+                "rationale": "Leading indicators give early warning before revenue confirms it.",
+                "owner": "Operations",
+                "phase": "30\u201360",
+                "linkedEvidence": []
+            },
+            {
+                "title": "Re-measure the trajectory and confirm or change course",
+                "description": "Reassess at 90 days against the intervention.",
+                "priority": "medium",
+                "rationale": "The strategy must adapt to whether the decline is arrested.",
+                "owner": "Leadership",
+                "phase": "60\u201390",
+                "linkedEvidence": [
+                    "Dry Bulk fell 991.00 (-53%)",
+                    "Record Count projected to decline 16% over 12 months",
+                    "Cost of inaction"
+                ]
+            }
+        ],
+        "milestones": [
+            {
+                "window": "Days 0\u201330",
+                "focus": "Stabilise",
+                "actions": [
+                    "Confirm and address the driver of the Record Count decline",
+                    "Protect the largest revenue base while intervening"
+                ],
+                "exitCriteria": "The driver of the decline is confirmed and the bleeding is contained."
+            },
+            {
+                "window": "Days 30\u201360",
+                "focus": "Intervene",
+                "actions": [
+                    "Instrument churn / attrition leading indicators"
+                ],
+                "exitCriteria": "A targeted intervention on the root cause is in place."
+            },
+            {
+                "window": "Days 60\u201390",
+                "focus": "Assess recovery",
+                "actions": [
+                    "Re-measure the trajectory and confirm or change course"
+                ],
+                "exitCriteria": "The trajectory is re-measured; the strategy is confirmed or changed."
+            }
+        ],
+        "successMetrics": {
+            "leading": [
+                "Churn / attrition rate",
+                "Stabilisation of the leading indicator"
+            ],
+            "lagging": [
+                "Record Count trajectory"
+            ],
+            "note": ""
+        },
+        "reviewSchedule": [
+            {
+                "at": "30-day",
+                "focus": "Execution check",
+                "questions": [
+                    "Is execution actually happening?",
+                    "Are the milestones on schedule?"
+                ]
+            },
+            {
+                "at": "90-day",
+                "focus": "Early outcome check",
+                "questions": [
+                    "Is execution actually happening?",
+                    "Is the expected outcome starting to appear?"
+                ]
+            },
+            {
+                "at": "180-day",
+                "focus": "Strategy review",
+                "questions": [
+                    "Is the expected outcome starting to appear?",
+                    "Should the strategy change based on what we've learned?"
+                ]
+            }
+        ],
+        "health": {
+            "status": "unknown",
+            "note": "Execution has not started \u2014 status will update from the first review as milestones report progress."
+        },
+        "validationFirst": false,
+        "sufficient": true,
+        "card": {
+            "recommendedAction": "Act on the identified deterioration now",
+            "nextStep": "Confirm and address the driver of the Record Count decline",
+            "owner": "Operations",
+            "review": "30-day",
+            "validationFirst": false,
+            "sufficient": true
+        }
+    },
+    "actionPlan": {
+        "recommendedAction": "Act on the identified deterioration now",
+        "nextStep": "Confirm and address the driver of the Record Count decline",
+        "owner": "Operations",
+        "review": "30-day",
+        "validationFirst": false,
+        "sufficient": true
+    },
+    "canonicalConfidence": {
+        "score": 82.3,
+        "label": "High"
+    },
+    "traceabilityReport": {
+        "checked": 4,
+        "supported": 3,
+        "suppressed": 1,
+        "traceabilityScore": 75
+    },
+    "quarantined": true,
+    "governanceNotice": {
+        "headline": "Current Trajectory Suggests Gradual Erosion",
+        "message": "This package did not pass the cross-surface consistency gate, so its auto-generated narrative was withheld. Only verified headline figures and the traceable decision are shown.",
+        "reason": "0 critical contradiction(s); consistency 0/100 (floor 80).",
+        "consistencyScore": 0
+    },
+    "governanceVerdict": {
+        "direction": "down",
+        "passed": false,
+        "quarantined": true,
+        "consistencyScore": 0,
+        "criticalContradictions": 0,
+        "reason": "0 critical contradiction(s); consistency 0/100 (floor 80).",
+        "changes": {
+            "presentation": [
+                "collapsed 1 empty scaffold slide(s)",
+                "pruned 1 vanity KPI tile(s)",
+                "reconciled hero subtitle/description to the headline",
+                "factGate: 4 rewrite(s)",
+                "stripped executiveInsights",
+                "stripped narrativeArc",
+                "stripped recommendations",
+                "removed 4 narrative slide(s)",
+                "stamped governance quarantine notice"
+            ],
+            "dashboard": [
+                "traceability: -1 unsupported rec(s)",
+                "factGate: 7 rewrite(s)",
+                "stripped executiveInsights",
+                "stripped forecastNarrative",
+                "stripped recommendations",
+                "stripped analysis",
+                "stripped executiveSummary",
+                "stripped 7 insight widget(s)",
+                "stamped governance quarantine notice"
+            ],
+            "memo": [
+                "traceability: -2 unsupported rec(s)",
+                "factGate: 3 rewrite(s)",
+                "stripped recommendations",
+                "stripped outlook",
+                "stripped highlights",
+                "stripped 7 narrative memo section(s)",
+                "stamped governance quarantine notice"
+            ]
+        }
+    },
+    "consistencyFailure": {
+        "blocked": true,
+        "reason": "0 critical contradiction(s); consistency 0/100 (floor 80).",
+        "surface_consistency_score": 0
+    },
+    "storyThesis": {
+        "headline": "Current Trajectory Suggests Gradual Erosion",
+        "situation": {
+            "currentState": "Current Trajectory Suggests Gradual Erosion.",
+            "trendState": "stable",
+            "confidence": 0.691
+        },
+        "supportingPoints": [],
+        "businessConsequence": null,
+        "confidence": 0.6,
+        "whatIsHappening": "Current Trajectory Suggests Gradual Erosion.",
+        "whyItMatters": "Current Trajectory Suggests Gradual Erosion.",
+        "whatToDo": "Mitigate fading Record Count momentum.",
+        "lead": "whatIsHappening"
+    }
+}

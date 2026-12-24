@@ -1,0 +1,19 @@
+
+==========================================================================================
+### chinook_presentation.json
+==========================================================================================
+TITLE: 'Business Analytics Report'  SUBTITLE: 'The Business Is Standing Still'
+HEADLINE: 'The Business Is Standing Still'
+ARCHETYPE: steady_state  slideCount: 9
+  governanceVerdict: ok=None score=None reason=''
+  narrativeConsistency: score=None archetype=None
+SLIDES:
+   0. (hero) Business Analytics Report | The Business Is Standing Still
+   1. (insight) Standing Still, Not Declining || The business is not declining — it is standing still. ; Revenue has remained effectively unchanged across 5 periods (mean 466, ±3%, net +0.2%). ; The challenge is creating growth, not stopping a decline.
+   2. (kpi) Executive KPI Summary
+   3. (chart) Total Analysis
+   4. (chart) Quantity Analysis
+   5. (recommendation) Strategic Recommendations
+   6. (decisionRecommendation) The Decision | Build a new growth engine
+   7. (outcomeScenarios) What To Expect If We Act | Build a new growth engine · Moderate confidence · 12–24 months
+   8. (executionRoadmap) Execution Roadmap — The First 90 Days | Build a new growth engine · Owner: Marketing · 12–24 months

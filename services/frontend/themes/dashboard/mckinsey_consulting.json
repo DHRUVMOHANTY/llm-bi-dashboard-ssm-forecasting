@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "id": "mckinsey_consulting",
+    "label": "McKinsey Consulting",
+    "description": "Clean white with deep navy — professional management consulting",
+    "isDark": false,
+    "version": "1.0.0",
+    "category": "dashboard"
+  },
+  "color": {
+    "background": "#f8f9fc",
+    "foreground": "#111827",
+    "card": "#ffffff",
+    "cardForeground": "#111827",
+    "primary": "#003580",
+    "primaryForeground": "#ffffff",
+    "secondary": "#e8edf5",
+    "secondaryForeground": "#111827",
+    "muted": "#f1f3f7",
+    "mutedForeground": "#4b5563",
+    "accent": "#003580",
+    "accentForeground": "#ffffff",
+    "border": "#d1d9e6",
+    "input": "#e8edf5",
+    "ring": "#003580",
+    "destructive": "#dc2626",
+    "success": "#16a34a",
+    "warning": "#d97706"
+  },
+  "gradient": {
+    "hero": "radial-gradient(ellipse at 80% 20%, rgba(0, 53, 128, 0.06) 0%, transparent 60%)",
+    "card": "linear-gradient(135deg, rgba(0, 53, 128, 0.02) 0%, transparent 100%)",
+    "primary": "linear-gradient(135deg, #003580 0%, #002060 100%)",
+    "sidebar": "linear-gradient(180deg, #ffffff 0%, #f8f9fc 100%)",
+    "chartArea": "linear-gradient(180deg, rgba(0, 53, 128, 0.04) 0%, transparent 100%)"
+  },
+  "glass": {
+    "bg": "rgba(255, 255, 255, 0.7)",
+    "bgHover": "rgba(255, 255, 255, 0.85)",
+    "border": "rgba(0, 53, 128, 0.1)",
+    "blur": "12px",
+    "shadow": "0 4px 24px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(0, 53, 128, 0.06)",
+    "saturate": "140%"
+  },
+  "typography": {
+    "fontSans": "Inter",
+    "fontMono": "JetBrains Mono",
+    "fontDisplay": "Inter",
+    "fontHeading": "Inter",
+    "fontBody": "Inter",
+    "radius": "0.375rem"
+  },
+  "chart": {
+    "palette": ["#003580", "#c0392b", "#f39c12", "#27ae60", "#8e44ad", "#2980b9", "#e67e22", "#16a085"],
+    "grid": "rgba(0, 0, 0, 0.06)",
+    "axis": "#6b7280",
+    "tooltipBg": "rgba(255, 255, 255, 0.97)",
+    "tooltipBorder": "rgba(0, 53, 128, 0.15)"
+  },
+  "ppt": {
+    "background": "#ffffff",
+    "text": "#111827",
+    "accent": "#003580",
+    "accentSecondary": "#c0392b",
+    "fontHeading": "Inter",
+    "fontBody": "Inter"
+  }
+}

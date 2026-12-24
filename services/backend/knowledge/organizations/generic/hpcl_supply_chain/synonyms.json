@@ -1,0 +1,17 @@
+{
+  "domain": "hpcl_supply_chain",
+  "synonyms": {
+    "on_time_and_in_full": "otif",
+    "perfect_orders": "otif",
+    "days_sales_of_inventory": "inventory_days",
+    "dsi": "inventory_days",
+    "inventory_to_sales_ratio": "inventory_turnover",
+    "freight_per_unit": "transportation_cost",
+    "cost_to_serve": "transportation_cost",
+    "line_item_fill_rate": "order_fill_rate",
+    "on_shelf_availability": "order_fill_rate",
+    "goods_in": "material_movement",
+    "ship_to_party": "customer",
+    "consignee": "customer"
+  }
+}

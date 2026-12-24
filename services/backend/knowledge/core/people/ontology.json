@@ -1,0 +1,21 @@
+{
+  "module": "core/people",
+  "label": "People & Parties",
+  "concepts": [
+    { "id": "customer", "name": "Customer",
+      "aliases": ["client", "buyer", "customer_name", "account_holder"],
+      "meaning": "A person or organization that buys from the business.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.6, "concept_role": "category", "related": ["employee"] },
+    { "id": "employee", "name": "Employee",
+      "aliases": ["staff member", "worker", "salesperson", "employee_name", "rep_name"],
+      "meaning": "A person employed by the business.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.5, "concept_role": "category", "related": ["customer"] },
+    { "id": "headcount", "name": "Headcount",
+      "aliases": ["fte", "staff count", "employee count", "headcount_total"],
+      "meaning": "Number of employees in a unit or period.",
+      "entity_type": "measure", "aggregation": "sum", "unit": "count",
+      "polarity": "neutral", "importance": 0.5, "concept_role": "quantity", "related": ["employee"] }
+  ]
+}

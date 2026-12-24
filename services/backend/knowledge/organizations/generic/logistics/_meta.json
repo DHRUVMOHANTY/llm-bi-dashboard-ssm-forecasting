@@ -1,0 +1,22 @@
+{
+  "pack_id": "generic/logistics",
+  "version": "1.0.0",
+  "compatibility_version": "ekl-1",
+  "status": "approved",
+  "owner": "logistics-knowledge",
+  "reviewer": "domain-review-board",
+  "approved_by": "domain-review-board",
+  "created_at": "2026-07-08T00:00:00Z",
+  "updated_at": "2026-07-08T00:00:00Z",
+  "last_review": null,
+  "next_review_due": "2027-07-08T00:00:00Z",
+  "change_note": "Phase 58A: Production-grade generic Logistics Enterprise Knowledge Pack. Covers transportation, fleet operations, carrier management, shipment & consignment lifecycle, route planning, hub & dock operations, last-mile & first-mile delivery, freight costing, returns, cold chain, and parcel logistics. ISOLATION: does NOT re-author inventory/OTIF/fill-rate/warehouse concepts (ceded to hpcl_supply_chain); does NOT use petroleum pipeline-loss terms (ceded to hpcl_pipeline/hpcl_lpg); does NOT use cylinder/bottling concepts (ceded to hpcl_lpg); does NOT use dealer/distributor/channel-partner (ceded to crm). Table-tokens and aliases are deliberately distinct from supply_chain, lpg, pipeline, crm, and retail to prevent cross-domain hijack.",
+  "embedding_model": null,
+  "checksum": null,
+  "vectors_checksum": null,
+  "deprecation_status": {
+    "deprecated": false,
+    "superseded_by": null,
+    "sunset_date": null
+  }
+}

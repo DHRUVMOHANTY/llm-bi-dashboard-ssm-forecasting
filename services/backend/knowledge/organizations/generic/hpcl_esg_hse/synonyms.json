@@ -1,0 +1,17 @@
+{
+  "domain": "hpcl_esg_hse",
+  "synonyms": {
+    "lost_time_injury_frequency": "ltifr",
+    "total_recordable_incident_rate": "trir",
+    "greenhouse_gas_emissions": "carbon_emissions",
+    "co2e": "carbon_emissions",
+    "ghg_intensity": "carbon_intensity",
+    "direct_emissions": "scope1_emissions",
+    "indirect_emissions": "scope2_emissions",
+    "gas_flared": "flaring_volume",
+    "water_withdrawal": "water_consumption",
+    "recycling_rate": "waste_recycled",
+    "capa_closure": "corrective_action_closure",
+    "ptw": "permit_to_work"
+  }
+}

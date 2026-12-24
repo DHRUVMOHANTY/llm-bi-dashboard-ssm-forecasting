@@ -1,0 +1,96 @@
+{
+  "p51_fuel_retail": {
+    "rows": 450,
+    "headline": "A Mixed Picture Across outlets and products",
+    "gov_direction": "flat",
+    "quarantined": false,
+    "gov_score": 98,
+    "crit": 0,
+    "contradiction_kinds": {},
+    "51D_no_false_share_as_growth": true,
+    "51E_posture_coherent": true,
+    "51F_no_forecast_reconcile": true,
+    "51F_suppressions": [
+      "forecast_reconcile"
+    ],
+    "consistency.archetype(dash)": "steady_state"
+  },
+  "p51_lpg_terminal": {
+    "rows": 112,
+    "headline": "A Mixed Picture Across operations",
+    "gov_direction": "flat",
+    "quarantined": false,
+    "gov_score": 97,
+    "crit": 0,
+    "contradiction_kinds": {},
+    "51D_no_false_share_as_growth": true,
+    "51E_posture_coherent": true,
+    "51F_no_forecast_reconcile": true,
+    "51F_suppressions": [
+      "forecast_reconcile"
+    ],
+    "consistency.archetype(dash)": "steady_state"
+  },
+  "p51_saas": {
+    "rows": 90,
+    "headline": "Recurring Revenue Is Gradually Eroding",
+    "gov_direction": "down",
+    "quarantined": false,
+    "gov_score": 100,
+    "crit": 0,
+    "contradiction_kinds": {},
+    "51D_no_false_share_as_growth": true,
+    "51E_posture_coherent": true,
+    "51F_no_forecast_reconcile": true,
+    "51F_suppressions": [
+      "forecast_reconcile"
+    ],
+    "consistency.archetype(dash)": "risk_alert"
+  },
+  "p51_insurance": {
+    "rows": 84,
+    "headline": "Sales Is Gradually Eroding",
+    "gov_direction": "down",
+    "quarantined": false,
+    "gov_score": 98,
+    "crit": 0,
+    "contradiction_kinds": {},
+    "51D_no_false_share_as_growth": true,
+    "51E_posture_coherent": true,
+    "51F_no_forecast_reconcile": true,
+    "51F_suppressions": [],
+    "consistency.archetype(dash)": "risk_alert"
+  },
+  "p51_manufacturing": {
+    "rows": 90,
+    "headline": "Performance Is Gradually Eroding",
+    "gov_direction": "down",
+    "quarantined": false,
+    "gov_score": 100,
+    "crit": 0,
+    "contradiction_kinds": {},
+    "51D_no_false_share_as_growth": true,
+    "51E_posture_coherent": true,
+    "51F_no_forecast_reconcile": true,
+    "51F_suppressions": [
+      "forecast_reconcile"
+    ],
+    "consistency.archetype(dash)": "risk_alert"
+  },
+  "p51_ecom_retail": {
+    "rows": 150,
+    "headline": "A Mixed Picture Across outlets and products",
+    "gov_direction": "flat",
+    "quarantined": false,
+    "gov_score": 98,
+    "crit": 0,
+    "contradiction_kinds": {},
+    "51D_no_false_share_as_growth": true,
+    "51E_posture_coherent": true,
+    "51F_no_forecast_reconcile": true,
+    "51F_suppressions": [
+      "forecast_reconcile"
+    ],
+    "consistency.archetype(dash)": "steady_state"
+  }
+}

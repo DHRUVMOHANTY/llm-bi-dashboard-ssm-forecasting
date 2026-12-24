@@ -1,0 +1,227 @@
+{
+  "domain": "manufacturing",
+  "relationships": [
+    {
+      "from": "machine_availability",
+      "to": "oee",
+      "type": "part_of",
+      "description": "Machine availability is the first multiplicative component of OEE — a 5pp availability improvement raises OEE by approximately 5pp."
+    },
+    {
+      "from": "machine_performance",
+      "to": "oee",
+      "type": "part_of",
+      "description": "Machine performance rate is the second multiplicative component of OEE — speed losses compound with availability and quality losses."
+    },
+    {
+      "from": "quality_rate",
+      "to": "oee",
+      "type": "part_of",
+      "description": "Quality rate is the third multiplicative component of OEE — high defect rates in the final stage of production eliminate the output benefit of availability and performance gains."
+    },
+    {
+      "from": "unplanned_downtime",
+      "to": "machine_availability",
+      "type": "drives",
+      "description": "Unplanned downtime directly reduces available machine time, lowering the availability component of OEE by the same proportion."
+    },
+    {
+      "from": "machine_mtbf",
+      "to": "unplanned_downtime",
+      "type": "drives",
+      "description": "Higher MTBF (fewer failures per operating hour) directly reduces the frequency of unplanned downtime events."
+    },
+    {
+      "from": "machine_mttr",
+      "to": "unplanned_downtime",
+      "type": "drives",
+      "description": "Lower MTTR (faster restoration) reduces the duration of each downtime event, cutting total downtime without changing failure frequency."
+    },
+    {
+      "from": "machine_mtbf",
+      "to": "machine_availability",
+      "type": "drives",
+      "description": "MTBF is the leading reliability indicator for availability — a rising MTBF predicts improved availability before it shows up in OEE."
+    },
+    {
+      "from": "production_cycle_time",
+      "to": "machine_performance",
+      "type": "drives",
+      "description": "Cycle time longer than the ideal (nameplate) cycle time directly reduces the performance component of OEE."
+    },
+    {
+      "from": "changeover_time",
+      "to": "line_utilization",
+      "type": "drives",
+      "description": "Longer changeover times consume available line time, reducing line utilization and forcing larger minimum batch sizes."
+    },
+    {
+      "from": "changeover_time",
+      "to": "production_schedule_adherence",
+      "type": "drives",
+      "description": "Changeover overruns are a primary cause of schedule non-adherence — they push downstream work orders beyond their planned window."
+    },
+    {
+      "from": "defect_rate",
+      "to": "scrap_rate",
+      "type": "drives",
+      "description": "A rising defect rate increases the proportion that cannot be reworked and must be scrapped — the severity ratio determines the scrap uplift."
+    },
+    {
+      "from": "defect_rate",
+      "to": "rework_rate",
+      "type": "drives",
+      "description": "Higher defect rates require more rework operations, consuming capacity without adding good output."
+    },
+    {
+      "from": "rework_rate",
+      "to": "first_pass_yield",
+      "type": "drives",
+      "description": "Every unit that enters rework is excluded from first-pass yield; a falling rework rate directly improves FPY."
+    },
+    {
+      "from": "defect_rate",
+      "to": "first_pass_yield",
+      "type": "drives",
+      "description": "Defects are the direct inverse of first-pass yield — reducing the defect rate is the only path to improving FPY."
+    },
+    {
+      "from": "scrap_rate",
+      "to": "production_yield",
+      "type": "drives",
+      "description": "Scrapped units reduce the conversion ratio of input to good output — scrap rate is a primary detractor of production yield."
+    },
+    {
+      "from": "quality_rate",
+      "to": "first_pass_yield",
+      "type": "drives",
+      "description": "Quality rate bounds FPY from above — FPY cannot exceed quality rate (it is also penalised by the rework component that quality rate ignores)."
+    },
+    {
+      "from": "oee",
+      "to": "production_throughput",
+      "type": "drives",
+      "description": "OEE × rated capacity = actual throughput. Improving OEE is the primary non-capital lever to grow production volume on an existing asset."
+    },
+    {
+      "from": "machine_utilization",
+      "to": "line_utilization",
+      "type": "drives",
+      "description": "Line utilization is the aggregate of machine utilization across all assets on the line — the bottleneck machine's utilization sets the ceiling."
+    },
+    {
+      "from": "line_utilization",
+      "to": "capacity_utilization",
+      "type": "drives",
+      "description": "Plant capacity utilization is the capacity-weighted average of all line utilizations — improving the lowest-utilization constraint line raises plant utilization."
+    },
+    {
+      "from": "capacity_utilization",
+      "to": "production_throughput",
+      "type": "drives",
+      "description": "Higher capacity utilization on a given line directly translates into more units produced, assuming quality rate is maintained."
+    },
+    {
+      "from": "production_throughput",
+      "to": "production_attainment",
+      "type": "drives",
+      "description": "Production attainment is the ratio of actual throughput to planned throughput — improving throughput improves attainment if the plan is fixed."
+    },
+    {
+      "from": "production_schedule_adherence",
+      "to": "production_attainment",
+      "type": "drives",
+      "description": "Schedules completed on time directly contribute to attainment — a missed schedule window that cannot be recovered in the period becomes an attainment loss."
+    },
+    {
+      "from": "unplanned_downtime",
+      "to": "production_schedule_adherence",
+      "type": "drives",
+      "description": "Unplanned stoppages are the leading cause of schedule non-adherence — they consume the buffer time that was built into the schedule."
+    },
+    {
+      "from": "production_cycle_time",
+      "to": "wip_inventory_turns",
+      "type": "drives",
+      "description": "Shorter cycle times reduce in-process lead time, enabling WIP to cycle through more rapidly and increasing turns."
+    },
+    {
+      "from": "changeover_time",
+      "to": "wip_inventory_turns",
+      "type": "drives",
+      "description": "Long changeover times force large minimum batch sizes that accumulate WIP and reduce inventory turns."
+    },
+    {
+      "from": "machine_utilization",
+      "to": "production_throughput",
+      "type": "drives",
+      "description": "Higher machine utilization on production equipment directly converts available capacity into additional throughput."
+    },
+    {
+      "from": "first_pass_yield",
+      "to": "production_throughput",
+      "type": "drives",
+      "description": "Improving FPY eliminates hidden rework capacity consumption and releases that capacity as additional good output throughput."
+    },
+    {
+      "from": "scrap_rate",
+      "to": "capacity_utilization",
+      "type": "drives",
+      "description": "High scrap rates inflate apparent production volume (gross output) while reducing effective capacity utilization (good output) — a high scrap rate can make a plant look busy while it is actually inefficient."
+    },
+    {
+      "from": "oee",
+      "to": "capacity_utilization",
+      "type": "drives",
+      "description": "OEE improvement is the lean path to higher capacity utilization without capital — each OEE point is a direct utilization point on the existing asset base."
+    },
+    {
+      "from": "production_attainment",
+      "to": "wip_inventory_turns",
+      "type": "drives",
+      "description": "Consistent attainment at or above plan prevents WIP accumulation from buffer-building behaviour — high attainment is a precondition for lean inventory turns."
+    },
+    {
+      "from": "machine_availability",
+      "to": "machine_utilization",
+      "type": "drives",
+      "description": "Machine utilization cannot exceed machine availability — downtime reduces the ceiling within which utilization is measured."
+    },
+    {
+      "from": "rework_rate",
+      "to": "production_cycle_time",
+      "type": "drives",
+      "description": "High rework rates lengthen the effective cycle time per good unit by adding rework duration to the production flow time."
+    },
+    {
+      "from": "first_pass_yield",
+      "to": "production_yield",
+      "type": "drives",
+      "description": "FPY is a more demanding version of production yield — it sets the upper bound on material conversion efficiency before rework interventions."
+    },
+    {
+      "from": "machine_mtbf",
+      "to": "machine_mttr",
+      "type": "correlates",
+      "description": "Machines with low MTBF often also have high MTTR because frequent failures exhaust spares inventory and stretch diagnosis time — both metrics should be tracked together."
+    },
+    {
+      "from": "production_yield",
+      "to": "wip_inventory_turns",
+      "type": "drives",
+      "description": "Higher yield means more good output from the same material input, reducing WIP value relative to throughput and improving turns."
+    },
+    {
+      "from": "capacity_utilization",
+      "to": "production_attainment",
+      "type": "correlates",
+      "description": "Capacity utilization and attainment are correlated — a plant consistently attaining its production plan will exhibit high capacity utilization."
+    },
+    {
+      "from": "oee",
+      "to": "first_pass_yield",
+      "type": "correlates",
+      "description": "Quality rate (a component of OEE) and FPY both measure conformance — a strong OEE quality component is a leading indicator of a good FPY result."
+    }
+  ]
+}

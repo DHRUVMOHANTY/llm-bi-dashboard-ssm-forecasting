@@ -1,0 +1,72 @@
+{
+  "retail": {
+    "file": "gen-25ef62dd-detailed.json",
+    "headline": null,
+    "schemaVersion": null
+  },
+  "marketing": {
+    "file": "gen-f0b63894-detailed.json",
+    "headline": null,
+    "schemaVersion": null
+  },
+  "pipeline": {
+    "file": "sem-hpcl-pipeline-da-7e86fd-medium.json",
+    "headline": "Maintenance Cost Has Plateaued",
+    "schemaVersion": "2.0"
+  },
+  "lpg": {
+    "file": "sem-app_data_hpc-medium.json",
+    "headline": "Dispatch Volume Has Plateaued",
+    "schemaVersion": null
+  },
+  "supply_chain": {
+    "file": "sem-hpcl-supply-chai-5056b2-medium.json",
+    "headline": "Carrying Cost Has Plateaued",
+    "schemaVersion": "2.0"
+  },
+  "crm": {
+    "file": "sem-app_data_crm-medium.json",
+    "headline": "Customer Lifetime Value Has Plateaued",
+    "schemaVersion": null
+  },
+  "finance": {
+    "file": "gen-a2410cb5-detailed.json",
+    "headline": null,
+    "schemaVersion": null
+  },
+  "hr": {
+    "file": "gen-db2af21d-detailed.json",
+    "headline": null,
+    "schemaVersion": null
+  },
+  "northwind": {
+    "file": "sem-northwind-90228e-medium.json",
+    "headline": "A Mixed Picture Across customers and products",
+    "schemaVersion": "2.0"
+  },
+  "chinook": {
+    "file": "sem-audit_chinoo-detailed.json",
+    "headline": "Sales Has Plateaued",
+    "schemaVersion": null
+  },
+  "superstore": {
+    "file": "sem-app_data_sup-medium.json",
+    "headline": "Sales Has Plateaued",
+    "schemaVersion": null
+  },
+  "manufacturing": {
+    "file": "sem-app_data_man-medium.json",
+    "headline": "Machine Availability Has Plateaued",
+    "schemaVersion": null
+  },
+  "logistics": {
+    "file": "sem-app_data_log-medium.json",
+    "headline": "Freight Spend Has Plateaued",
+    "schemaVersion": null
+  },
+  "saas": {
+    "file": "sem-app_data_aud-medium.json",
+    "headline": "Recurring Revenue Has Plateaued",
+    "schemaVersion": null
+  }
+}

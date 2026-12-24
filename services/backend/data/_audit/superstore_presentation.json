@@ -1,0 +1,1029 @@
+{
+  "presentationId": "pres-superstore-6fc47f-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "The Business Is Standing Still",
+  "theme": {
+    "themeId": "executive_dark",
+    "accentOverride": "#ef4444"
+  },
+  "archetype": "steady_state",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 7,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "The Business Is Standing Still",
+      "description": "This Business review centres on margin % (+159%), with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "June 20, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "cautious",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "this is a cross-sectional snapshot"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "insight",
+      "title": "No Reliable Root Cause",
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Sales movement falls within a normal cross-sectional range.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Sales movement falls within a normal cross-sectional range. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Sales movement falls within a normal cross-sectional range.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": ""
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "grid",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "",
+      "kpis": [
+        {
+          "label": "Sales",
+          "value": "$2.3M",
+          "trend": "neutral",
+          "unit": "USD",
+          "figureId": "sales"
+        },
+        {
+          "label": "Profit",
+          "value": "$286.4K",
+          "trend": "neutral",
+          "unit": "USD",
+          "figureId": "profit"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.54,
+        "mood": "cautious",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "kpi_grid",
+        "cinematicLevel": 0.3
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Sales Analysis",
+      "chartType": "bar",
+      "summary": "Sales comparison by Country",
+      "computedData": {
+        "categories": [
+          "United States"
+        ],
+        "series": [
+          {
+            "name": "Sales",
+            "data": [
+              2297200.86
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "West accounts for 32% of Sales ($725,458 of $2,297,201); lowest is South ($391,722).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "The Sales outlook rests on thin evidence",
+        "evidence": "Sales comparison by Country",
+        "implication": "Decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+        "action": "Gather more history (or a leading indicator) and plan against a range before committing targets to the Sales outlook."
+      },
+      "transitionSubtitle": "The Risk"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Quantity Analysis",
+      "chartType": "bar",
+      "summary": "Quantity comparison by Country",
+      "computedData": {
+        "categories": [
+          "United States"
+        ],
+        "series": [
+          {
+            "name": "Quantity",
+            "data": [
+              37873.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Quantity is distributed -4.8% across the analysed period.",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.5,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "What Quantity Analysis tells us",
+        "evidence": "Quantity comparison by Country",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "id": "slide_recommendations",
+      "type": "recommendation",
+      "title": "Strategic Recommendations",
+      "recommendations": [
+        {
+          "title": "Gather evidence before acting",
+          "description": "Collect more data and validate the signal before committing capital.",
+          "detail": "Collect more data and validate the signal before committing capital."
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.45,
+        "mood": "cautious",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "list_flow",
+        "cinematicLevel": 0.34
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "What Strategic Recommendations tells us",
+        "evidence": "Scale Sales Success Model",
+        "implication": "Replicate the Sales success model across lower-performing regions or segments.",
+        "action": "Scale Sales Success Model"
+      },
+      "transitionSubtitle": "The Path Forward"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Build a new growth engine",
+      "leadershipDecision": {
+        "recommendedAction": "Insufficient evidence for a forward-looking recommendation \u2014 review the current business structure",
+        "why": "This dataset has no time dimension; patterns-, growth-, and outlook-based conclusions are not supported.",
+        "expectedImpact": "Narrows the gap between the best- and worst-case Sales scenarios, making plans more robust to surprise.",
+        "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "If no action is taken, decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+        "confidence": 32.2,
+        "confidenceLabel": "Low",
+        "impact": "Low",
+        "urgency": "moderate",
+        "supportingEvidence": [
+          "Decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history."
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": false,
+        "score": 4.82,
+        "opportunities": [],
+        "evidenceCount": 1,
+        "evidenceChain": [
+          "Cost of inaction",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Cost of inaction"
+        ],
+        "traceabilityScore": 80,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 32.2,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "outlook Confidence",
+              "value": 0.0
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 60.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+            "outlook confidence is available (0/100), used only to corroborate.",
+            "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Build a new growth engine. Sales is distributed across segments; no statistically reliable root cause dominates the structure \u2014 the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatWouldChange": [
+            "A sustained decline (rather than a flat structure) would shift the priority to defending the base.",
+            "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+          ],
+          "evidence": [
+            "Decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history."
+          ]
+        },
+        "expectedOutcome": "Sales growth resumes slowly; the flat structure begins to lift.",
+        "timeHorizon": "12\u201324 months",
+        "outcomeScenarios": {
+          "best": "Sales current contribution is restored as new channels take hold. (uncertain on current evidence)",
+          "base": "Sales growth resumes slowly; the flat structure begins to lift.",
+          "worst": "No measurable improvement \u2014 Sales remains flat.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "The business remains flat \u2014 Sales does not grow.",
+          "No durable growth engine forms."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Build a new growth engine. Sales is distributed across segments; no statistically reliable root cause dominates the structure \u2014 the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNow": "Now, because acting while the business is stable is cheaper than acting once the structure has already turned.",
+          "whatIfWeWait": "If we wait: The business remains flat \u2014 Sales does not grow. No durable growth engine forms.",
+          "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatToExpect": "Realistically: Sales growth resumes slowly; the flat structure begins to lift. (confidence Low, horizon 12\u201324 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Launch a growth-engine validation experiment",
+          "owner": "Marketing",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Launch a growth-engine validation experiment",
+              "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+              "priority": "high",
+              "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+              "owner": "Marketing",
+              "phase": "0\u201330",
+              "linkedEvidence": [
+                "Cost of inaction"
+              ]
+            },
+            {
+              "title": "Run a pilot and instrument leading indicators",
+              "description": "Stand up the pilot and put leading-indicator tracking in place.",
+              "priority": "high",
+              "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+              "owner": "Strategy",
+              "phase": "30\u201360",
+              "linkedEvidence": [
+                "Cost of inaction"
+              ]
+            },
+            {
+              "title": "Define leading and lagging success metrics",
+              "description": "Agree the KPIs the pilot will be judged on.",
+              "priority": "medium",
+              "rationale": "A plan without measurable success criteria cannot be reviewed.",
+              "owner": "Operations",
+              "phase": "0\u201330",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Review pilot results before committing further investment",
+              "description": "Make an evidence-based go / no-go call after the pilot.",
+              "priority": "medium",
+              "rationale": "Investing ahead of evidence risks misallocating capital.",
+              "owner": "Leadership",
+              "phase": "60\u201390",
+              "linkedEvidence": [
+                "Cost of inaction"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "New customer acquisition"
+            ],
+            "lagging": [
+              "Sales growth"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "If no action is taken, decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history."
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "risk_alert",
+    "title": "Risk Briefing",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Context",
+        "headline": "The baseline \u2014 where things stood before the risk emerged.",
+        "insights": [
+          {
+            "metric": "Margin %",
+            "observation": "A reliable across segments change could not be established for Margin % in this dataset \u2014 the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Margin % as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "critical",
+            "confidence": 0.883,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "risk_alert",
+              "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": "Here is what changed."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Risk",
+        "headline": "This is the pattern that requires immediate leadership attention.",
+        "insights": [],
+        "narrative_hook": "The window for response is narrowing."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Path Forward",
+        "headline": "outlook and recommended actions to contain the risk.",
+        "insights": [
+          {
+            "metric": "Sales",
+            "observation": "A reliable across segments change could not be established for Sales in this dataset \u2014 the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Sales as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.711,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+          },
+          {
+            "metric": "Profit",
+            "observation": "A reliable across segments change could not be established for Profit in this dataset \u2014 the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Profit as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.687,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Margin %",
+      "observation": "A reliable across segments change could not be established for Margin % in this dataset \u2014 the current level, not a patterns, is the basis.",
+      "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+      "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Margin % as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "critical",
+      "confidence": 0.883,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "risk_alert",
+        "turnaround"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Sales",
+      "observation": "A reliable across segments change could not be established for Sales in this dataset \u2014 the current level, not a patterns, is the basis.",
+      "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+      "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Sales as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "high",
+      "confidence": 0.711,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Profit",
+      "observation": "A reliable across segments change could not be established for Profit in this dataset \u2014 the current level, not a patterns, is the basis.",
+      "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+      "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Profit as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "high",
+      "confidence": 0.687,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "signal"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Sales; the distribution is broad-based churn (no dominant members). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history. Recommended: Gather more history (or a leading indicator) and plan against a range before committing targets to the Sales outlook.",
+      "keyTakeaways": [
+        "",
+        "Decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+        "Recommended: Gather more history (or a leading indicator) and plan against a range before committing targets to the Sales outlook."
+      ],
+      "confidence": 0.6
+    },
+    "drivers": [],
+    "risks": [
+      {
+        "title": "Sales outlook rests on weak evidence",
+        "type": "confidence",
+        "severity": 0.35,
+        "severityLabel": "low",
+        "confidence": 0.6,
+        "impact": "Decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "outlook confidence for Sales is low (1.00)."
+        ],
+        "metric": "Sales"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Stabilize the Sales outlook",
+        "type": "stabilization",
+        "action": "Gather more history (or a leading indicator) and plan against a range before committing targets to the Sales outlook.",
+        "rationale": "Decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+        "expectedImpact": "Narrows the gap between the best- and worst-case Sales scenarios, making plans more robust to surprise.",
+        "urgency": "moderate",
+        "confidence": 0.6,
+        "metric": "Sales",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Sales outlook rests on weak evidence"
+        ],
+        "supportingForecasts": []
+      }
+    ],
+    "forecastOutlook": null,
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "outlook"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Insufficient evidence for a forward-looking recommendation \u2014 review the current business structure",
+      "why": "This dataset has no time dimension; patterns-, growth-, and outlook-based conclusions are not supported.",
+      "expectedImpact": "Narrows the gap between the best- and worst-case Sales scenarios, making plans more robust to surprise.",
+      "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "If no action is taken, decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+      "confidence": 32.2,
+      "confidenceLabel": "Low",
+      "impact": "Low",
+      "urgency": "moderate",
+      "supportingEvidence": [
+        "Decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history."
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": false,
+      "score": 4.82,
+      "opportunities": [],
+      "evidenceCount": 1,
+      "evidenceChain": [
+        "Cost of inaction",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction"
+      ],
+      "traceabilityScore": 80,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 32.2,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "outlook Confidence",
+            "value": 0.0
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 60.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+          "outlook confidence is available (0/100), used only to corroborate.",
+          "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Build a new growth engine. Sales is distributed across segments; no statistically reliable root cause dominates the structure \u2014 the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat structure) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "Decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history."
+        ]
+      },
+      "expectedOutcome": "Sales growth resumes slowly; the flat structure begins to lift.",
+      "timeHorizon": "12\u201324 months",
+      "outcomeScenarios": {
+        "best": "Sales current contribution is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Sales growth resumes slowly; the flat structure begins to lift.",
+        "worst": "No measurable improvement \u2014 Sales remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat \u2014 Sales does not grow.",
+        "No durable growth engine forms."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Build a new growth engine. Sales is distributed across segments; no statistically reliable root cause dominates the structure \u2014 the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because acting while the business is stable is cheaper than acting once the structure has already turned.",
+        "whatIfWeWait": "If we wait: The business remains flat \u2014 Sales does not grow. No durable growth engine forms.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Sales growth resumes slowly; the flat structure begins to lift. (confidence Low, horizon 12\u201324 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a growth-engine validation experiment",
+        "owner": "Marketing",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a growth-engine validation experiment",
+            "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+            "priority": "high",
+            "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+            "owner": "Marketing",
+            "phase": "0\u201330",
+            "linkedEvidence": [
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30\u201360",
+            "linkedEvidence": [
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0\u201330",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60\u201390",
+            "linkedEvidence": [
+              "Cost of inaction"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New customer acquisition"
+          ],
+          "lagging": [
+            "Sales growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 4,
+    "diagnostic": 2,
+    "predictive": 0,
+    "prescriptive": 3,
+    "quality_score": 0.556,
+    "valid_slides": 5,
+    "total_slides": 9,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "sales",
+      "metric": "Sales",
+      "value": 2297200.8603000003,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 9994.0,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "profit",
+      "metric": "Profit",
+      "value": 286397.0217,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "sales",
+      "metric": "Sales",
+      "value": 2297200.8603000003,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "250b71772341",
+  "datasetId": "csv:/app/data/superstore.csv",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "risk_alert",
+    "insightMetrics": [
+      "Margin %",
+      "Sales",
+      "Profit"
+    ],
+    "recommendationMetrics": [
+      "Margin %",
+      "Sales",
+      "Profit"
+    ],
+    "forecast": {
+      "metric": "Sales",
+      "growthPct": null,
+      "horizon": 12
+    },
+    "narrative": "Risk Briefing"
+  },
+  "entityRootCause": {
+    "metric": "Sales",
+    "headline": "Sales: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Sales change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Sales; the distribution is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Current Business Structure",
+    "executivePosition": "Sales is distributed across segments; no statistically reliable root cause dominates the structure \u2014 the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Sales: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Build a new growth engine",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise \u2192 strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "recommendedAction": "Insufficient evidence for a forward-looking recommendation \u2014 review the current business structure",
+    "chosen": null,
+    "reason": "This dataset has no time dimension; patterns-, growth-, and outlook-based conclusions are not supported.",
+    "sufficient": false,
+    "confidence": 32.2,
+    "confidenceLabel": "Low"
+  },
+  "headline": "Current Business Structure",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.617,
+    "signalDensity": 0.818,
+    "removedMetrics": [
+      "Quantity",
+      "Record Count"
+    ],
+    "removedSlides": [
+      "What This Means",
+      "The Context",
+      "The Risk",
+      "Key Business Insights",
+      "The Path Forward",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Sales",
+      "Profit",
+      "Margin %"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": null,
+  "evidenceGraph": null,
+  "outcomeModel": null,
+  "executionPlan": null,
+  "trendAnalysisUnavailable": "Trend analysis is unavailable \u2014 this dataset has no reliable time dimension, so findings describe the current cross-sectional structure, not a trajectory.",
+  "canonicalConfidence": {
+    "score": 32.2,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 3,
+    "supported": 3,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 97,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "dashboard": [
+        "reframed to cross-sectional (no time dimension)",
+        "nulled empty elaboration blocks",
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -2 unsupported rec(s)"
+      ],
+      "presentation": [
+        "reframed to cross-sectional (no time dimension)",
+        "recommendations reconciled to decision",
+        "collapsed 3 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "pruned 2 vanity KPI tile(s)",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline"
+      ],
+      "memo": [
+        "reframed to cross-sectional (no time dimension)",
+        "nulled empty elaboration blocks",
+        "neutralised contradictory/banned legacy prose"
+      ]
+    }
+  }
+}

@@ -1,0 +1,506 @@
+{
+  "dataset": "superstore",
+  "kind": "csv",
+  "semantic": {
+    "source_name": "superstore",
+    "measures": [
+      "Sales",
+      "Quantity",
+      "Profit",
+      "Record Count"
+    ],
+    "ratios": [
+      "Discount",
+      "Margin %",
+      "Average Value per Unit"
+    ],
+    "dimensions": [
+      "Ship Mode",
+      "Segment",
+      "Country",
+      "City",
+      "State",
+      "Region",
+      "Category",
+      "Sub Category"
+    ],
+    "dimension_count": 8,
+    "time_dimension": null,
+    "forecastable": false,
+    "entities": [
+      {
+        "name": "Superstore",
+        "table": "superstore",
+        "role": "fact",
+        "n_measures": 5,
+        "n_dimensions": 8,
+        "time_dims": []
+      }
+    ],
+    "relationships": [],
+    "relationship_count": 0,
+    "grain": {
+      "primary_fact": "Superstore",
+      "grain_label": "Superstore",
+      "raw": "primary_fact='Superstore' table='superstore' grain_label='Superstore' centrality_score=0.0 selection_reason=\"'Superstore' chosen as the Superstore grain — richest strategic metrics, most measures.\" candidates=[FactScore(entity='Superstore', table='superstore', grain_label='Superstore', score=0.5805,"
+    },
+    "enrichment": {
+      "domain": "retail",
+      "confidence": 1.0,
+      "isConfident": true,
+      "label": "Retail / Wholesale",
+      "kpiConcepts": [
+        "revenue",
+        "quantity",
+        "profit"
+      ],
+      "measureConcepts": {
+        "Sales": "revenue",
+        "Quantity": "quantity",
+        "Discount": "discount",
+        "Profit": "profit",
+        "Record Count": "quantity",
+        "Margin %": "margin",
+        "Average Value per Unit": "revenue"
+      },
+      "metricNoun": "sales",
+      "n_annotations": 15,
+      "columns": [
+        {
+          "col": "Sales",
+          "role": null,
+          "evidence": "name=revenue/sales/gmv"
+        },
+        {
+          "col": "Quantity",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "Discount",
+          "role": null,
+          "evidence": "name=discount"
+        },
+        {
+          "col": "Profit",
+          "role": null,
+          "evidence": "name=profit"
+        },
+        {
+          "col": "Sales",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "Ship Mode",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "Segment",
+          "role": null,
+          "evidence": "name=category/segment/genre"
+        },
+        {
+          "col": "Country",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "City",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "State",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "Region",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "Category",
+          "role": null,
+          "evidence": "name=category/segment/genre"
+        },
+        {
+          "col": "Sub-Category",
+          "role": null,
+          "evidence": "name=category/segment/genre"
+        },
+        {
+          "col": "Margin %",
+          "role": null,
+          "evidence": "percent + 'margin'"
+        },
+        {
+          "col": "Average Value per Unit",
+          "role": null,
+          "evidence": "currency, unnamed → assume value"
+        }
+      ]
+    },
+    "ekl_evidence_hits": 0
+  },
+  "reply": "Built the full package (dashboard, presentation, memo) — one analysis, three surfaces, same story.",
+  "artifact_kinds": [
+    "dashboard",
+    "presentation",
+    "memo"
+  ],
+  "story_thesis": {
+    "headline": "Sales Has Plateaued",
+    "situation": {
+      "currentState": "The business is broadly stable.",
+      "trendState": "stable",
+      "confidence": 0.6
+    },
+    "supportingPoints": [
+      "Decisions anchored to the Sales forecast carry elevated risk — the projection is not well-supported by the available history."
+    ],
+    "businessConsequence": "Decisions anchored to the Sales forecast carry elevated risk — the projection is not well-supported by the available history.",
+    "confidence": 0.6,
+    "whatIsHappening": "The business is broadly stable.",
+    "whyItMatters": "Decisions anchored to the Sales forecast carry elevated risk — the projection is not well-supported by the available history.",
+    "whatToDo": "Confront: Sales outlook rests on weak evidence"
+  },
+  "artifacts": {
+    "dashboard": {
+      "present": true,
+      "widget_count": 7,
+      "widget_types": [
+        "chart",
+        "insight",
+        "kpi"
+      ],
+      "kpis": [
+        "Sales",
+        "Profit",
+        "Margin %"
+      ],
+      "insight_titles": [
+        "Executive Summary",
+        "Sales led by West (32%)",
+        "Profit led by West (38%)"
+      ],
+      "chart_titles": [
+        "Customer Contribution · Sales by Segment"
+      ],
+      "quality": {
+        "overall_score": 0.744,
+        "component_scores": {
+          "prompt_coverage": 0.5,
+          "metric_quality": 1.0,
+          "insight_diversity": 0.5,
+          "filter_coverage": 0.813,
+          "layout_quality": 0.94
+        },
+        "strengths": [
+          "metric_quality",
+          "filter_coverage",
+          "layout_quality"
+        ],
+        "weaknesses": [],
+        "recommendations": [],
+        "renderable": true,
+        "repairs_applied": []
+      },
+      "sections": [
+        "Key Metrics",
+        "Executive Summary",
+        "Customer Analysis"
+      ],
+      "section_supported": [
+        [
+          "kpi_overview",
+          true
+        ],
+        [
+          "growth_analysis",
+          false
+        ],
+        [
+          "customer_analysis",
+          true
+        ],
+        [
+          "forecast_outlook",
+          false
+        ]
+      ],
+      "prompt_coverage": 0.5,
+      "filters": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "executiveSummary": {
+        "summary": "Across outlets, products and customers, sales has held broadly flat over the period. Sales is distributed across segments; no statistically reliable root cause dominates the structure — the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause. Sales stands at $2.3M. West accounts for 32% of Sales ($725,458 of $2,297,201); lowest is South ($391,722). The business is in a steady posture.",
+        "summaryReason": "summary from performance, driver, posture; polarity=neutral",
+        "selectedFindings": [
+          {
+            "category": "geography",
+            "title": "Sales led by West (32%)",
+            "detail": "West accounts for 32% of Sales ($725,458 of $2,297,201); lowest is South ($391,722).",
+            "severity": "info",
+            "score": 91.422,
+            "column": "Sales",
+            "dimension": "Region"
+          },
+          {
+            "category": "geography",
+            "title": "Profit led by West (38%)",
+            "detail": "West accounts for 38% of Profit ($108,418 of $286,397); lowest is Central ($39,706).",
+            "severity": "info",
+            "score": 83.5367,
+            "column": "Profit",
+            "dimension": "Region"
+          }
+        ],
+        "excludedFindings": [
+          {
+            "category": "geography",
+            "title": "Sales led by California (20%)",
+            "detail": "California accounts for 20% of Sales ($457,688 of $2,297,201); lowest is North Dakota ($920).",
+            "severity": "info",
+            "score": 80.928,
+            "column": "Sales",
+            "dimension": "State"
+          },
+          {
+            "category": "geography",
+            "title": "Profit led by California (27%)",
+            "detail": "California accounts for 27% of Profit ($76,381 of $286,397); lowest is Texas ($-25,729).",
+            "severity": "info",
+            "score": 74.0727,
+            "column": "Profit",
+            "dimension": "State"
+          }
+        ],
+        "diversityScore": 0.5,
+        "polarity": "neutral",
+        "headline": "Sales Has Plateaued"
+      },
+      "forecast_present": false,
+      "headline": "Sales Has Plateaued",
+      "industry": "Business",
+      "governanceVerdict": {
+        "direction": "none",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 99,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+          "dashboard": [
+            "reframed to cross-sectional (no time dimension)",
+            "nulled empty elaboration blocks",
+            "neutralised contradictory/banned legacy prose",
+            "traceability: -1 unsupported rec(s)"
+          ],
+          "presentation": [
+            "reframed to cross-sectional (no time dimension)",
+            "recommendations reconciled to decision",
+            "collapsed 3 empty scaffold slide(s)",
+            "neutralised contradictory/banned legacy prose",
+            "pruned 2 vanity KPI tile(s)",
+            "reconciled hero subtitle/description to the headline"
+          ],
+          "memo": [
+            "reframed to cross-sectional (no time dimension)",
+            "nulled empty elaboration blocks",
+            "neutralised contradictory/banned legacy prose"
+          ]
+        }
+      },
+      "title": "superstore Analytics"
+    },
+    "presentation": {
+      "present": true,
+      "slide_count": 10,
+      "slide_types": [
+        "hero",
+        "kpi",
+        "risk",
+        "insight",
+        "narrative",
+        "chart",
+        "chart",
+        "decisionRecommendation",
+        "recommendation",
+        "summary"
+      ],
+      "story_roles": [
+        "opening",
+        "situation",
+        "complication",
+        "evidence",
+        "evidence",
+        "evidence",
+        "evidence",
+        "decision",
+        "action",
+        "close"
+      ],
+      "storyPlan_present": true,
+      "storyArc": [
+        "opening",
+        "complication",
+        "evidence",
+        "decision"
+      ],
+      "has_focal_stat": false,
+      "hero": "Business Analytics Report",
+      "qualityAudit": {
+        "descriptive": 3,
+        "diagnostic": 2,
+        "predictive": 2,
+        "prescriptive": 1,
+        "quality_score": 0.625,
+        "valid_slides": 5,
+        "total_slides": 8,
+        "slides": [
+          {
+            "id": "decision",
+            "type": "decision",
+            "class": "predictive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_narrative",
+            "type": "narrative",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_kpi",
+            "type": "kpi",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_chart_0",
+            "type": "chart",
+            "class": "predictive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_insights",
+            "type": "insight",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_chart_1",
+            "type": "chart",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_recommendations",
+            "type": "recommendation",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_summary",
+            "type": "summary",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          }
+        ]
+      },
+      "headline": "Sales Has Plateaued",
+      "title": "Business Analytics Report"
+    },
+    "memo": {
+      "present": true,
+      "sections": [
+        "Executive Summary",
+        "Key Drivers",
+        "Emerging Risks",
+        "Growth Opportunities",
+        "Strategic Recommendations",
+        "Decision Required",
+        "Expected Outcomes",
+        "Execution Plan",
+        "Supporting Evidence"
+      ],
+      "word_count": 297,
+      "summary": "Sales is distributed across segments; no statistically reliable root cause dominates the structure — the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause.",
+      "recommendations": [],
+      "metrics": [
+        {
+          "label": "Sales",
+          "value": "$2.3M",
+          "change": null,
+          "format": "currency",
+          "timeframe": "by segment",
+          "figureId": "sales"
+        },
+        {
+          "label": "Profit",
+          "value": "$286.4K",
+          "change": null,
+          "format": "currency",
+          "timeframe": "by segment",
+          "figureId": "profit"
+        },
+        {
+          "label": "Record Count",
+          "value": "10.0K",
+          "change": null,
+          "format": "number",
+          "timeframe": "by segment",
+          "figureId": "record_count"
+        }
+      ],
+      "decision_present": true,
+      "headline": "Sales Has Plateaued",
+      "title": "Business: Holding Steady"
+    }
+  },
+  "ekl_resolve": {
+    "n_columns": 0,
+    "domain": null,
+    "mapped": 0
+  },
+  "status": "ok"
+}

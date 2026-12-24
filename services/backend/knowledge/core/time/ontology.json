@@ -1,0 +1,26 @@
+{
+  "module": "core/time",
+  "label": "Time",
+  "concepts": [
+    { "id": "fiscal_year", "name": "Fiscal Year",
+      "aliases": ["fy", "financial year", "year", "fiscal_yr"],
+      "meaning": "The accounting year a record belongs to.",
+      "entity_type": "time", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.4, "concept_role": "timestamp", "related": ["quarter", "period"] },
+    { "id": "quarter", "name": "Quarter",
+      "aliases": ["qtr", "fiscal quarter", "q"],
+      "meaning": "Calendar/fiscal quarter of a record.",
+      "entity_type": "time", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.3, "concept_role": "timestamp", "related": ["fiscal_year", "month"] },
+    { "id": "month", "name": "Month",
+      "aliases": ["mon", "period_month", "calendar month"],
+      "meaning": "Calendar month of a record.",
+      "entity_type": "time", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.3, "concept_role": "timestamp", "related": ["quarter"] },
+    { "id": "period", "name": "Period",
+      "aliases": ["reporting period", "time period", "as_of", "date"],
+      "meaning": "Generic reporting period / event date a record is bucketed into.",
+      "entity_type": "time", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.4, "concept_role": "timestamp", "related": ["month"] }
+  ]
+}

@@ -1,0 +1,2044 @@
+{
+  "presentationId": "pres-p51-ecom-retail-1e8a78-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "A Mixed Picture Across outlets and products",
+  "theme": {
+    "themeId": "boardroom_light",
+    "accentOverride": "#ef4444"
+  },
+  "archetype": "steady_state",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 11,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "A Mixed Picture Across outlets and products",
+      "description": "This Business review spanning 29 months of monthly data centres on gmv usd (+38%), with supporting indicators across 1 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 02, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "A Mixed Picture Across outlets and products",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "",
+      "kpis": [
+        {
+          "label": "Gmv Usd",
+          "value": "$91.4M",
+          "trend": "negative",
+          "unit": "USD",
+          "changePercent": -4.1,
+          "timeframe": "YoY",
+          "figureId": "gmv_usd"
+        },
+        {
+          "label": "Units Sold",
+          "value": "1.44M",
+          "trend": "negative",
+          "changePercent": -7.2,
+          "timeframe": "YoY",
+          "sparkline": [
+            45550.0,
+            44447.0,
+            48133.0,
+            47651.0,
+            55355.0,
+            51038.0,
+            40814.0,
+            46829.0,
+            51619.0,
+            47378.0,
+            55022.0,
+            47927.0,
+            48257.0,
+            46448.0,
+            44824.0,
+            43213.0,
+            47611.0,
+            45699.0,
+            41472.0,
+            36998.0,
+            47209.0,
+            51375.0,
+            47335.0,
+            41976.0
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.51,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "",
+        "implication": "",
+        "action": ""
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "insight",
+      "title": "No Reliable Root Cause",
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "No single entity explains recent movement.",
+          "severity": "info"
+        },
+        {
+          "text": "Changes were distributed across multiple Category with no dominant driver.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. No single entity explains recent movement. Changes were distributed across multiple Category with no dominant driver.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "No single entity explains recent movement.",
+        "Changes were distributed across multiple Category with no dominant driver."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Gmv Usd Analysis",
+      "chartType": "line",
+      "summary": "Gmv Usd trend over time",
+      "computedData": {
+        "categories": [
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-11",
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06"
+        ],
+        "series": [
+          {
+            "name": "Gmv Usd",
+            "data": [
+              3203958.0,
+              3322847.0,
+              3255556.0,
+              3266930.0,
+              3219777.0,
+              3213998.0,
+              3102852.0,
+              3098949.0,
+              3026427.0,
+              3095715.0,
+              3079676.0,
+              3037394.0,
+              3060072.0,
+              3109562.0,
+              3083850.0,
+              2998494.0,
+              3048676.0,
+              2964018.0,
+              3039077.0,
+              2987618.0,
+              3020530.0,
+              2941153.0,
+              2959470.0,
+              2941697.0,
+              2860119.0,
+              2973735.0,
+              2920862.0,
+              2907247.0,
+              2841621.0,
+              2811136.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Home accounts for 38% of Gmv Usd ($34,853,748 of $91,393,016); lowest is Beauty ($2,808,344).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "A Mixed Picture Across outlets and products",
+        "evidence": "Gmv Usd trend over time",
+        "implication": "",
+        "action": ""
+      },
+      "transitionSubtitle": "The Risk",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_comparison",
+      "type": "comparison",
+      "title": "The picture cuts both ways",
+      "left": {
+        "label": "Strength",
+        "points": [],
+        "tone": "positive"
+      },
+      "right": {
+        "label": "Pressure",
+        "points": [
+          "Gmv Usd decline was driven primarily by volume (Units Sold), which accounts for 165% of the change YoY."
+        ],
+        "tone": "negative"
+      },
+      "verdict": null,
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Units Sold Analysis",
+      "chartType": "bar",
+      "summary": "Units Sold comparison by Category",
+      "computedData": {
+        "categories": [
+          "Sports",
+          "Home",
+          "Apparel",
+          "Beauty",
+          "Electronics"
+        ],
+        "series": [
+          {
+            "name": "Units Sold",
+            "data": [
+              472340.0,
+              384606.0,
+              337500.0,
+              122989.0,
+              121833.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Units Sold slipped 7.2% over the period.",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.5,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "What Units Sold Analysis tells us",
+        "evidence": "Units Sold comparison by Category",
+        "implication": "",
+        "action": ""
+      },
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_decision_evidence",
+      "type": "decisionEvidence",
+      "title": "Why We Believe This",
+      "subtitle": "2 supporting signals · traceability 92/100",
+      "evidenceChain": [
+        "Cost of inaction",
+        "",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction"
+      ],
+      "confidenceDrivers": [
+        {
+          "source": "Forecast Confidence",
+          "value": 99.0
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 90.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "confidenceNote": "",
+      "sufficient": true,
+      "note": "",
+      "speakerNotes": "",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Hold current allocation",
+      "leadershipDecision": {
+        "recommendedAction": "Hold current allocation",
+        "why": "No single driver dominates; evidence is mixed.",
+        "expectedImpact": "Reduces the exposure of projected Gmv Usd performance to a single point of failure, narrowing downside risk.",
+        "expectedDownside": "Cedes time — the window to act may narrow while monitoring. Forgoes the alternative: investigate before committing capital.",
+        "costOfInaction": "",
+        "confidence": 46.9,
+        "confidenceLabel": "Moderate",
+        "impact": "High",
+        "urgency": "high",
+        "supportingEvidence": [
+          "largest base Home",
+          ""
+        ],
+        "alternativeAction": "Investigate before committing capital",
+        "sufficient": true,
+        "score": 7.49,
+        "opportunities": [],
+        "evidenceCount": 2,
+        "evidenceChain": [
+          "Cost of inaction",
+          "",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Cost of inaction"
+        ],
+        "traceabilityScore": 92,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 46.9,
+          "label": "Moderate",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 99.0
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 90.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (99/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Hold current allocation. Across outlets, products and customers, sales shows no single direction over the period. Gmv Usd moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNotAlternative": "Why not investigate before committing capital? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed.",
+          "whatWouldChange": [
+            "A single dominant driver emerging from the currently mixed picture would sharpen the recommendation."
+          ],
+          "evidence": [
+            "largest base Home",
+            ""
+          ]
+        },
+        "expectedOutcome": "The picture stays mixed; targeted monitoring continues.",
+        "timeHorizon": "Ongoing",
+        "outcomeScenarios": {
+          "best": "Investigation surfaces a clear driver and sharpens the next move.",
+          "base": "The picture stays mixed; targeted monitoring continues.",
+          "worst": "Ambiguity persists and the window to act narrows.",
+          "uncertain": false
+        },
+        "inactionExpansion": [
+          "The current Gmv Usd trajectory persists.",
+          "The opportunity to shape the outcome is deferred."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Hold current allocation. Across outlets, products and customers, sales shows no single direction over the period. Gmv Usd moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+          "whatIfWeWait": "If we wait: The current Gmv Usd trajectory persists. The opportunity to shape the outcome is deferred.",
+          "whatIfAlternative": "Why not investigate before committing capital? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed.",
+          "whatToExpect": "Realistically: The picture stays mixed; targeted monitoring continues. (confidence Moderate, horizon Ongoing)."
+        },
+        "actionPlan": {
+          "nextStep": "Isolate the candidate drivers behind the mixed picture",
+          "owner": "Strategy",
+          "review": "30-day",
+          "validationFirst": false,
+          "actions": [
+            {
+              "title": "Isolate the candidate drivers behind the mixed picture",
+              "description": "Separate the offsetting / diffuse movements into testable drivers.",
+              "priority": "high",
+              "rationale": "No single driver currently dominates the data.",
+              "owner": "Strategy",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction"
+              ]
+            },
+            {
+              "title": "Gather the missing evidence before committing capital",
+              "description": "Close the evidence gaps that keep the picture mixed.",
+              "priority": "high",
+              "rationale": "Acting on an inconclusive picture risks misallocation.",
+              "owner": "Strategy",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Act on the clearest driver and define success",
+              "description": "Take a focused action on the strongest available signal.",
+              "priority": "medium",
+              "rationale": "Progress beats paralysis once a driver clears the noise.",
+              "owner": "Leadership",
+              "phase": "30–60",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "Signal clarity (is a dominant driver emerging?)"
+            ],
+            "lagging": [
+              "Gmv Usd movement"
+            ],
+            "note": "Leading indicator is provisional until the picture sharpens."
+          }
+        }
+      },
+      "speakerNotes": "",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Hold current allocation · Moderate confidence · Ongoing",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Investigation surfaces a clear driver and sharpens the next move.",
+          "upside": "A dominant driver emerges from the noise.",
+          "downside": "Resources are spent investigating with no clear payoff.",
+          "riskDrivers": [
+            "No single driver currently dominates.",
+            "The evidence is presently inconclusive."
+          ],
+          "likelihood": "plausible"
+        },
+        {
+          "label": "base",
+          "narrative": "The picture stays mixed; targeted monitoring continues.",
+          "upside": "A dominant driver emerges from the noise.",
+          "downside": "Resources are spent investigating with no clear payoff.",
+          "riskDrivers": [
+            "No single driver currently dominates.",
+            "The evidence is presently inconclusive."
+          ],
+          "likelihood": "plausible"
+        },
+        {
+          "label": "worst",
+          "narrative": "Ambiguity persists and the window to act narrows.",
+          "upside": "A dominant driver emerges from the noise.",
+          "downside": "Resources are spent investigating with no clear payoff.",
+          "riskDrivers": [
+            "No single driver currently dominates.",
+            "The evidence is presently inconclusive."
+          ],
+          "likelihood": "plausible"
+        }
+      ],
+      "expectedOutcome": "The picture stays mixed; targeted monitoring continues.",
+      "inactionExpansion": [
+        "The current Gmv Usd trajectory persists.",
+        "The opportunity to shape the outcome is deferred."
+      ],
+      "uncertain": false,
+      "insufficient": false,
+      "speakerNotes": "Realistically: The picture stays mixed; targeted monitoring continues. (confidence Moderate, horizon Ongoing).",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap — The First 90 Days",
+      "subtitle": "Hold current allocation · Owner: Strategy · Ongoing",
+      "objective": "Hold current allocation — The picture stays mixed; targeted monitoring continues.",
+      "owner": "Strategy",
+      "validationFirst": false,
+      "milestones": [
+        {
+          "window": "Days 0–30",
+          "focus": "Investigate",
+          "actions": [
+            "Isolate the candidate drivers behind the mixed picture",
+            "Gather the missing evidence before committing capital"
+          ],
+          "exitCriteria": "The drivers are isolated and the picture is sharpened."
+        },
+        {
+          "window": "Days 30–60",
+          "focus": "Target",
+          "actions": [
+            "Act on the clearest driver and define success"
+          ],
+          "exitCriteria": "A focused action on the clearest driver is launched."
+        },
+        {
+          "window": "Days 60–90",
+          "focus": "Review",
+          "actions": [
+            "Assess whether a dominant driver emerged",
+            "Decide the next move"
+          ],
+          "exitCriteria": "Whether a dominant driver has emerged is assessed."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "Signal clarity (is a dominant driver emerging?)"
+        ],
+        "lagging": [
+          "Gmv Usd movement"
+        ],
+        "note": "Leading indicator is provisional until the picture sharpens."
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Hold current allocation — The picture stays mixed; targeted monitoring continues.",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Gmv Usd Forecast",
+      "model": "Mamba SSM",
+      "metric": "Gmv Usd",
+      "forecastDays": 360,
+      "confidenceInterval": true,
+      "artifactId": "artifact-gmv_usd",
+      "forecastMeta": {
+        "model": "Mamba SSM",
+        "model_id": "mamba",
+        "horizon_steps": 12,
+        "grain": "month",
+        "horizon_days": 360,
+        "horizon_label": "360 Days",
+        "confidence": 0.99,
+        "confidence_pct": 99,
+        "confidence_label": "high",
+        "interval_pct": 95
+      },
+      "summary": "Mamba SSM projects Gmv Usd to grow 0.3% over the next 12 months.",
+      "computedData": {
+        "historical": [
+          3203958.0,
+          3322847.0,
+          3255556.0,
+          3266930.0,
+          3219777.0,
+          3213998.0,
+          3102852.0,
+          3098949.0,
+          3026427.0,
+          3095715.0,
+          3079676.0,
+          3037394.0,
+          3060072.0,
+          3109562.0,
+          3083850.0,
+          2998494.0,
+          3048676.0,
+          2964018.0,
+          3039077.0,
+          2987618.0,
+          3020530.0,
+          2941153.0,
+          2959470.0,
+          2941697.0,
+          2860119.0,
+          2973735.0,
+          2920862.0,
+          2907247.0,
+          2841621.0,
+          2811136.0
+        ],
+        "forecast": [
+          3065665.75,
+          2965450.25,
+          3071570.5,
+          2919333.25,
+          2972796.0,
+          2926428.75,
+          2845393.0,
+          3023384.75,
+          2956338.0,
+          2964784.25,
+          2825315.5,
+          2819521.5
+        ],
+        "lower": [
+          3065540.75,
+          2965325.25,
+          3071445.5,
+          2919208.25,
+          2972671.0,
+          2926303.75,
+          2845268.0,
+          3023259.75,
+          2956213.0,
+          2964659.25,
+          2825190.5,
+          2819396.5
+        ],
+        "upper": [
+          3065790.75,
+          2965575.25,
+          3071695.5,
+          2919458.25,
+          2972921.0,
+          2926553.75,
+          2845518.0,
+          3023509.75,
+          2956463.0,
+          2964909.25,
+          2825440.5,
+          2819646.5
+        ],
+        "labels": [
+          "2023-01-01",
+          "2023-02-01",
+          "2023-03-01",
+          "2023-04-01",
+          "2023-05-01",
+          "2023-06-01",
+          "2023-07-01",
+          "2023-08-01",
+          "2023-09-01",
+          "2023-10-01",
+          "2023-11-01",
+          "2023-12-01",
+          "2024-01-01",
+          "2024-02-01",
+          "2024-03-01",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-06-01",
+          "2024-07-01",
+          "2024-08-01",
+          "2024-09-01",
+          "2024-10-01",
+          "2024-11-01",
+          "2024-12-01",
+          "2025-01-01",
+          "2025-02-01",
+          "2025-03-01",
+          "2025-04-01",
+          "2025-05-01",
+          "2025-06-01",
+          "2025-07-01",
+          "2025-08-01",
+          "2025-09-01",
+          "2025-10-01",
+          "2025-11-01",
+          "2025-12-01",
+          "2026-01-01",
+          "2026-02-01",
+          "2026-03-01",
+          "2026-04-01",
+          "2026-05-01",
+          "2026-06-01"
+        ]
+      },
+      "speakerNotes": "",
+      "figureId": "gmv_usd",
+      "scenarioBest": 2819646.5,
+      "scenarioWorst": 2819396.5,
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "A Mixed Picture Across outlets and products",
+        "evidence": "Mamba SSM projects Gmv Usd to grow 0.3% over the next 12 months.",
+        "implication": "",
+        "action": ""
+      },
+      "storyRole": "appendix"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "risk_alert",
+    "title": "Performance Review",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Context",
+        "headline": "The baseline — where things stood before the risk emerged.",
+        "insights": [
+          {
+            "metric": "Record Count",
+            "observation": "Record Count held broadly flat year-over-year (+0.0%), essentially level with the prior period.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "medium",
+            "confidence": 0.443,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": 0.0,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": "Here is what changed."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Risk",
+        "headline": "This is the pattern that requires immediate leadership attention.",
+        "insights": [],
+        "narrative_hook": "The window for response is narrowing."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Path Forward",
+        "headline": "Forecast and recommended actions to contain the risk.",
+        "insights": [
+          {
+            "metric": "Average Value Per Unit",
+            "observation": "Average Value Per Unit held broadly flat year-over-year (+1.7%), essentially level with the prior period.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Average Value Per Unit as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "medium",
+            "confidence": 0.416,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": 1.7,
+            "source_kind": "kpi_move"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Record Count",
+      "observation": "Record Count held broadly flat year-over-year (+0.0%), essentially level with the prior period.",
+      "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "medium",
+      "confidence": 0.443,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": 0.0,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Average Value Per Unit",
+      "observation": "Average Value Per Unit held broadly flat year-over-year (+1.7%), essentially level with the prior period.",
+      "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Average Value Per Unit as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "medium",
+      "confidence": 0.416,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": 1.7,
+      "source_kind": "kpi_move"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Gmv Usd; the movement is broad-based churn (Home, Apparel, Sports). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Gmv Usd decline was driven primarily by volume (Units Sold), which accounts for 165% of the change YoY.",
+      "keyTakeaways": [
+        "",
+        "Gmv Usd decline was driven primarily by volume (Units Sold), which accounts for 165% of the change YoY.",
+        "",
+        "",
+        ""
+      ],
+      "confidence": 0.923
+    },
+    "drivers": [
+      {
+        "title": "",
+        "type": "volume",
+        "contributionPct": 165.3,
+        "direction": "negative",
+        "confidence": 0.9,
+        "evidence": "Gmv Usd decline was driven primarily by volume (Units Sold), which accounts for 165% of the change YoY.",
+        "metric": "Gmv Usd",
+        "dimensionValue": null
+      },
+      {
+        "title": "Sports — Gmv Usd decline driver",
+        "type": "decline",
+        "contributionPct": 37.8,
+        "direction": "negative",
+        "confidence": 0.69,
+        "evidence": "Gmv Usd decline was primarily driven by Sports, which contributed 38% of total Gmv Usd decline YoY.",
+        "metric": "Gmv Usd",
+        "dimensionValue": "Sports"
+      },
+      {
+        "title": "Home — Gmv Usd decline driver",
+        "type": "decline",
+        "contributionPct": 31.9,
+        "direction": "negative",
+        "confidence": 0.66,
+        "evidence": "Gmv Usd decline was also driven by Home, which contributed 32% of total Gmv Usd decline YoY.",
+        "metric": "Gmv Usd",
+        "dimensionValue": "Home"
+      },
+      {
+        "title": "Apparel — Gmv Usd decline driver",
+        "type": "decline",
+        "contributionPct": 16.9,
+        "direction": "negative",
+        "confidence": 0.58,
+        "evidence": "Gmv Usd decline was also driven by Apparel, which contributed 17% of total Gmv Usd decline YoY.",
+        "metric": "Gmv Usd",
+        "dimensionValue": "Apparel"
+      }
+    ],
+    "risks": [
+      {
+        "title": "",
+        "type": "dependency",
+        "severity": 0.92,
+        "severityLabel": "high",
+        "confidence": 0.9,
+        "impact": "",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Gmv Usd decline was driven primarily by volume (Units Sold), which accounts for 165% of the change YoY.",
+          ""
+        ],
+        "metric": "Gmv Usd"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "",
+        "type": "diversification",
+        "action": "",
+        "rationale": "",
+        "expectedImpact": "Reduces the exposure of projected Gmv Usd performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.9,
+        "metric": "Gmv Usd",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          ""
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Gmv Usd",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": 0.3,
+      "horizon": 12,
+      "confidence": 0.99,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 2819646.5,
+        "worst": 2819396.5,
+        "text": "Best case 2,819,646, worst case 2,819,396."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Hold current allocation",
+      "why": "No single driver dominates; evidence is mixed.",
+      "expectedImpact": "Reduces the exposure of projected Gmv Usd performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Cedes time — the window to act may narrow while monitoring. Forgoes the alternative: investigate before committing capital.",
+      "costOfInaction": "",
+      "confidence": 46.9,
+      "confidenceLabel": "Moderate",
+      "impact": "High",
+      "urgency": "high",
+      "supportingEvidence": [
+        "largest base Home",
+        ""
+      ],
+      "alternativeAction": "Investigate before committing capital",
+      "sufficient": true,
+      "score": 7.49,
+      "opportunities": [],
+      "evidenceCount": 2,
+      "evidenceChain": [
+        "Cost of inaction",
+        "",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction"
+      ],
+      "traceabilityScore": 92,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 46.9,
+        "label": "Moderate",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 99.0
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 90.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (99/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Hold current allocation. Across outlets, products and customers, sales shows no single direction over the period. Gmv Usd moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not investigate before committing capital? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed.",
+        "whatWouldChange": [
+          "A single dominant driver emerging from the currently mixed picture would sharpen the recommendation."
+        ],
+        "evidence": [
+          "largest base Home",
+          ""
+        ]
+      },
+      "expectedOutcome": "The picture stays mixed; targeted monitoring continues.",
+      "timeHorizon": "Ongoing",
+      "outcomeScenarios": {
+        "best": "Investigation surfaces a clear driver and sharpens the next move.",
+        "base": "The picture stays mixed; targeted monitoring continues.",
+        "worst": "Ambiguity persists and the window to act narrows.",
+        "uncertain": false
+      },
+      "inactionExpansion": [
+        "The current Gmv Usd trajectory persists.",
+        "The opportunity to shape the outcome is deferred."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Hold current allocation. Across outlets, products and customers, sales shows no single direction over the period. Gmv Usd moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+        "whatIfWeWait": "If we wait: The current Gmv Usd trajectory persists. The opportunity to shape the outcome is deferred.",
+        "whatIfAlternative": "Why not investigate before committing capital? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed.",
+        "whatToExpect": "Realistically: The picture stays mixed; targeted monitoring continues. (confidence Moderate, horizon Ongoing)."
+      },
+      "actionPlan": {
+        "nextStep": "Isolate the candidate drivers behind the mixed picture",
+        "owner": "Strategy",
+        "review": "30-day",
+        "validationFirst": false,
+        "actions": [
+          {
+            "title": "Isolate the candidate drivers behind the mixed picture",
+            "description": "Separate the offsetting / diffuse movements into testable drivers.",
+            "priority": "high",
+            "rationale": "No single driver currently dominates the data.",
+            "owner": "Strategy",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Gather the missing evidence before committing capital",
+            "description": "Close the evidence gaps that keep the picture mixed.",
+            "priority": "high",
+            "rationale": "Acting on an inconclusive picture risks misallocation.",
+            "owner": "Strategy",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Act on the clearest driver and define success",
+            "description": "Take a focused action on the strongest available signal.",
+            "priority": "medium",
+            "rationale": "Progress beats paralysis once a driver clears the noise.",
+            "owner": "Leadership",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "Signal clarity (is a dominant driver emerging?)"
+          ],
+          "lagging": [
+            "Gmv Usd movement"
+          ],
+          "note": "Leading indicator is provisional until the picture sharpens."
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 4,
+    "diagnostic": 2,
+    "predictive": 0,
+    "prescriptive": 4,
+    "quality_score": 0.6,
+    "valid_slides": 6,
+    "total_slides": 10,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "gmv_usd",
+      "metric": "Gmv Usd",
+      "value": 91393016.0,
+      "delta_pct": -4.1,
+      "forecast_value": 2819521.5,
+      "forecast_growth": 0.3,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 150.0,
+      "delta_pct": 0.0,
+      "forecast_value": 5.0,
+      "forecast_growth": 0.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "gmv_usd",
+      "metric": "Gmv Usd",
+      "value": 91393016.0,
+      "delta_pct": -4.1,
+      "forecast_value": 2819521.5,
+      "forecast_growth": 0.3,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "27bef44e0d40",
+  "datasetId": "csv:/tmp/p51_ecom_retail.csv",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Gmv Usd",
+      "Record Count",
+      "Average Value Per Unit"
+    ],
+    "recommendationMetrics": [
+      "Gmv Usd",
+      "Record Count",
+      "Average Value Per Unit"
+    ],
+    "forecast": {
+      "metric": "Gmv Usd",
+      "growthPct": 0.3,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "entityRootCause": {
+    "metric": "Gmv Usd",
+    "headline": "Gmv Usd moved -18,839,497.00, but the change is broad-based across Category — no single entity is the cause.",
+    "stasis": null,
+    "attributions": [
+      {
+        "dimension": "Category",
+        "stability": "diffuse",
+        "net_delta": -18839497.0,
+        "gross_movement": 18839497.0,
+        "confidence": 0.4,
+        "note": "Gmv Usd movement is spread across 3 Category members with no dominant driver (largest 38% of gross). The shift is broad-based, not concentrated.",
+        "top_movers": [
+          {
+            "member": "Home",
+            "delta": -7148113.0,
+            "pct_change": -51.8,
+            "share_of_gross": 0.379,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Apparel",
+            "delta": -5280561.0,
+            "pct_change": -52.4,
+            "share_of_gross": 0.28,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Sports",
+            "delta": -5196142.0,
+            "pct_change": -52.1,
+            "share_of_gross": 0.276,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Electronics",
+            "delta": -640582.0,
+            "pct_change": -53.2,
+            "share_of_gross": 0.034,
+            "direction": "stable"
+          },
+          {
+            "member": "Beauty",
+            "delta": -574099.0,
+            "pct_change": -51.9,
+            "share_of_gross": 0.03,
+            "direction": "stable"
+          }
+        ]
+      }
+    ],
+    "chain": {
+      "observation": "Gmv Usd change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "Gmv Usd movement is spread across 3 Category members with no dominant driver (largest 38% of gross). The shift is broad-based, not concentrated.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Gmv Usd; the movement is broad-based churn (Home, Apparel, Sports). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "mixed_picture",
+    "legacyArchetype": "steady_state",
+    "headline": "A Mixed Picture Across outlets and products",
+    "executivePosition": "Across outlets, products and customers, sales shows no single direction over the period. Gmv Usd moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Gmv Usd moved -18,839,497.00, but the change is broad-based across Category — no single entity is the cause.",
+    "decision": {
+      "optionA": "Investigate before committing capital",
+      "optionB": "Hold current allocation",
+      "chosen": "B",
+      "reason": "No single driver dominates; evidence is mixed.",
+      "supporting": [
+        "largest base Home"
+      ]
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "diffuse attribution → mixed_picture (no single driver)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Investigate before committing capital",
+    "optionB": "Hold current allocation",
+    "chosen": "B",
+    "reason": "No single driver dominates; evidence is mixed.",
+    "supporting": [
+      "largest base Home"
+    ]
+  },
+  "headline": "A Mixed Picture Across outlets and products",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.613,
+    "signalDensity": 0.9,
+    "removedMetrics": [
+      "Record Count"
+    ],
+    "removedSlides": [
+      "What This Means",
+      "The Context",
+      "The Risk",
+      "Key Business Insights",
+      "The Path Forward",
+      "Strategic Recommendations",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Gmv Usd",
+      "Units Sold"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Gmv Usd",
+    "sufficient": true,
+    "recommendedAction": "Hold current allocation",
+    "alternativeAction": "Investigate before committing capital",
+    "costOfInaction": {
+      "metric": "Gmv Usd",
+      "expectedErosion": "",
+      "forecastSupport": "",
+      "riskSupport": "",
+      "severity": "high",
+      "summary": ""
+    },
+    "decisionConfidence": {
+      "score": 46.9,
+      "label": "Moderate",
+      "forecastConfidence": 99.0,
+      "entityConfidence": 35.0,
+      "riskCertainty": 90.0,
+      "opportunityQuality": 30.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (99/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 7.6,
+      "confidence": 4.69,
+      "urgency": 7.5,
+      "reversibility": 8.5,
+      "executionDifficulty": 8.0,
+      "strategicAlignment": 10.0,
+      "overall": 7.49
+    },
+    "expectedOutcome": "Reduces the exposure of projected Gmv Usd performance to a single point of failure, narrowing downside risk.",
+    "supportingEvidence": [
+      "largest base Home",
+      ""
+    ],
+    "recommendedOption": {
+      "title": "Hold current allocation",
+      "description": "No single driver dominates; evidence is mixed.",
+      "expectedImpact": "Reduces the exposure of projected Gmv Usd performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Cedes time — the window to act may narrow while monitoring. Forgoes the alternative: investigate before committing capital.",
+      "confidence": 0.47,
+      "urgency": "high",
+      "supportingEvidence": [
+        "largest base Home",
+        ""
+      ],
+      "score": 7.49,
+      "rationale": "Across outlets, products and customers, sales shows no single direction over the period. Gmv Usd moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Investigate before committing capital",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: hold current allocation.",
+      "confidence": 0.27,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No single driver dominates; evidence is mixed."
+    },
+    "opportunities": [],
+    "archetype": "mixed_picture",
+    "headline": "A Mixed Picture Across outlets and products",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "A Mixed Picture Across outlets and products",
+          "confidence": 0.47,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Hold current allocation",
+          "description": "No single driver dominates; evidence is mixed.",
+          "confidence": 0.47,
+          "source": "decision_package"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 47/100 (Moderate)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is available (99/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.47,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 99/100",
+          "description": "",
+          "confidence": 0.99,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 90/100",
+          "description": "",
+          "confidence": 0.9,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "forecast",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": "forecast",
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "risk_inaction",
+          "forecast",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 2,
+      "traceabilityScore": 92
+    },
+    "traceability": {
+      "overall": 92,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": 1.0,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 0.67,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 0.67,
+        "decision": 1.0,
+        "forecast": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Hold current allocation. Across outlets, products and customers, sales shows no single direction over the period. Gmv Usd moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not investigate before committing capital? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed.",
+      "whatWouldChange": [
+        "A single dominant driver emerging from the currently mixed picture would sharpen the recommendation."
+      ],
+      "evidence": [
+        "largest base Home",
+        ""
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 46.9,
+      "label": "Moderate",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 99.0
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 90.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (99/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Cost of inaction"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": "forecast",
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "risk_inaction",
+        "forecast",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Gmv Usd",
+    "scenario": {
+      "name": "Hold current allocation",
+      "description": "A Mixed Picture Across outlets and products",
+      "expectedOutcome": "The picture stays mixed; targeted monitoring continues.",
+      "bestCase": "Investigation surfaces a clear driver and sharpens the next move.",
+      "baseCase": "The picture stays mixed; targeted monitoring continues.",
+      "worstCase": "Ambiguity persists and the window to act narrows.",
+      "confidence": "Moderate",
+      "timeHorizon": "Ongoing"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Investigation surfaces a clear driver and sharpens the next move.",
+        "upside": "A dominant driver emerges from the noise.",
+        "downside": "Resources are spent investigating with no clear payoff.",
+        "riskDrivers": [
+          "No single driver currently dominates.",
+          "The evidence is presently inconclusive."
+        ],
+        "likelihood": "plausible"
+      },
+      {
+        "label": "base",
+        "narrative": "The picture stays mixed; targeted monitoring continues.",
+        "upside": "A dominant driver emerges from the noise.",
+        "downside": "Resources are spent investigating with no clear payoff.",
+        "riskDrivers": [
+          "No single driver currently dominates.",
+          "The evidence is presently inconclusive."
+        ],
+        "likelihood": "plausible"
+      },
+      {
+        "label": "worst",
+        "narrative": "Ambiguity persists and the window to act narrows.",
+        "upside": "A dominant driver emerges from the noise.",
+        "downside": "Resources are spent investigating with no clear payoff.",
+        "riskDrivers": [
+          "No single driver currently dominates.",
+          "The evidence is presently inconclusive."
+        ],
+        "likelihood": "plausible"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Hold current allocation",
+      "expectedBenefit": "A dominant driver emerges from the noise.",
+      "costOfInaction": "",
+      "expectedTimeToEffect": "Ongoing",
+      "confidence": "Moderate",
+      "evidenceLinks": [
+        "",
+        "Cost of inaction"
+      ]
+    },
+    "inactionExpansion": [
+      "The current Gmv Usd trajectory persists.",
+      "The opportunity to shape the outcome is deferred."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Hold current allocation. Across outlets, products and customers, sales shows no single direction over the period. Gmv Usd moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+      "whatIfWeWait": "If we wait: The current Gmv Usd trajectory persists. The opportunity to shape the outcome is deferred.",
+      "whatIfAlternative": "Why not investigate before committing capital? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed.",
+      "whatToExpect": "Realistically: The picture stays mixed; targeted monitoring continues. (confidence Moderate, horizon Ongoing)."
+    },
+    "uncertain": false,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Hold current allocation",
+      "expectedOutcome": "The picture stays mixed; targeted monitoring continues.",
+      "confidence": "Moderate",
+      "timeHorizon": "Ongoing",
+      "uncertain": false,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Hold current allocation",
+    "objective": "Hold current allocation — The picture stays mixed; targeted monitoring continues.",
+    "ownerType": "Strategy",
+    "timeHorizon": "Ongoing",
+    "actions": [
+      {
+        "title": "Isolate the candidate drivers behind the mixed picture",
+        "description": "Separate the offsetting / diffuse movements into testable drivers.",
+        "priority": "high",
+        "rationale": "No single driver currently dominates the data.",
+        "owner": "Strategy",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Gather the missing evidence before committing capital",
+        "description": "Close the evidence gaps that keep the picture mixed.",
+        "priority": "high",
+        "rationale": "Acting on an inconclusive picture risks misallocation.",
+        "owner": "Strategy",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Act on the clearest driver and define success",
+        "description": "Take a focused action on the strongest available signal.",
+        "priority": "medium",
+        "rationale": "Progress beats paralysis once a driver clears the noise.",
+        "owner": "Leadership",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Investigate",
+        "actions": [
+          "Isolate the candidate drivers behind the mixed picture",
+          "Gather the missing evidence before committing capital"
+        ],
+        "exitCriteria": "The drivers are isolated and the picture is sharpened."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Target",
+        "actions": [
+          "Act on the clearest driver and define success"
+        ],
+        "exitCriteria": "A focused action on the clearest driver is launched."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Review",
+        "actions": [
+          "Assess whether a dominant driver emerged",
+          "Decide the next move"
+        ],
+        "exitCriteria": "Whether a dominant driver has emerged is assessed."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "Signal clarity (is a dominant driver emerging?)"
+      ],
+      "lagging": [
+        "Gmv Usd movement"
+      ],
+      "note": "Leading indicator is provisional until the picture sharpens."
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": false,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Hold current allocation",
+      "nextStep": "Isolate the candidate drivers behind the mixed picture",
+      "owner": "Strategy",
+      "review": "30-day",
+      "validationFirst": false,
+      "sufficient": true
+    }
+  },
+  "storyPlan": {
+    "subject": "Gmv Usd",
+    "thesisHeadline": "A Mixed Picture Across outlets and products",
+    "archetype": "mixed_picture",
+    "beatCount": 5,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "A Mixed Picture Across outlets and products",
+        "support": [
+          ""
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "situation",
+        "archetype": "big_number",
+        "renderType": "stat",
+        "headline": "Gmv Usd decline was driven primarily by volume (Units Sold), which accounts for 165% of the change YoY.",
+        "support": [],
+        "nodeIds": [
+          "fact_1"
+        ],
+        "priority": 0.95,
+        "focus": "165%",
+        "weight": 3
+      },
+      {
+        "role": "evidence",
+        "archetype": "comparison",
+        "renderType": "comparison",
+        "headline": "Gmv Usd decline was driven primarily by volume (Units Sold), which accounts for 165% of the change YoY.",
+        "support": [],
+        "nodeIds": [
+          "driver_0",
+          "ev_d0"
+        ],
+        "priority": 0.78,
+        "focus": "165%",
+        "weight": 2
+      },
+      {
+        "role": "decision",
+        "archetype": "decision",
+        "renderType": "decision",
+        "headline": "Act on the analysis",
+        "support": [
+          ""
+        ],
+        "nodeIds": [],
+        "priority": 0.92,
+        "focus": null,
+        "weight": 3
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "situation",
+    "evidence",
+    "decision",
+    "appendix"
+  ],
+  "canonicalConfidence": {
+    "score": 46.9,
+    "label": "Moderate"
+  },
+  "traceabilityReport": {
+    "checked": 2,
+    "supported": 2,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 98,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "memo": [
+        "forecast confidence capped to decision (Moderate)",
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -1 unsupported rec(s)"
+      ],
+      "dashboard": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -2 unsupported rec(s)"
+      ],
+      "presentation": [
+        "neutralised contradictory/banned legacy prose",
+        "pruned 1 vanity KPI tile(s)",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "A Mixed Picture Across outlets and products",
+    "situation": {
+      "currentState": "Gmv Usd shows adverse movement that needs attention.",
+      "trendState": "declining",
+      "confidence": 0.923
+    },
+    "supportingPoints": [
+      "Gmv Usd decline was driven primarily by volume (Units Sold), which accounts for 165% of the change YoY.",
+      "Gmv Usd is projected to grow 0% over the next 12 months."
+    ],
+    "businessConsequence": "Gmv Usd shows adverse movement that needs attention.",
+    "confidence": 0.9,
+    "whatIsHappening": "Gmv Usd shows adverse movement that needs attention.",
+    "whyItMatters": "Gmv Usd shows adverse movement that needs attention.",
+    "whatToDo": "Act on the analysis.",
+    "lead": "whatToDo"
+  }
+}

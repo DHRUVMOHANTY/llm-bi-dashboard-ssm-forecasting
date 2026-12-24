@@ -1,0 +1,209 @@
+{
+  "domain": "saas",
+  "relationships": [
+    {
+      "from": "mrr",
+      "to": "arr",
+      "type": "drives",
+      "description": "ARR = MRR × 12; every change in MRR directly and proportionally changes ARR. MRR is the source of truth from which ARR is derived."
+    },
+    {
+      "from": "bookings",
+      "to": "mrr",
+      "type": "drives",
+      "description": "New bookings convert to new MRR when the contract activates (typically 30–90 days after signing), making bookings the primary leading indicator of MRR growth."
+    },
+    {
+      "from": "expansion_mrr",
+      "to": "nrr",
+      "type": "drives",
+      "description": "Expansion MRR is the numerator component of NRR that pushes retention above 100% — every dollar of expansion revenue directly improves NRR."
+    },
+    {
+      "from": "contraction_mrr",
+      "to": "nrr",
+      "type": "reduces",
+      "description": "Contraction MRR reduces the numerator of NRR below beginning MRR, dragging NRR toward and below 100% even when logo churn is zero."
+    },
+    {
+      "from": "logo_churn_rate",
+      "to": "nrr",
+      "type": "reduces",
+      "description": "Churned logos remove their MRR from the NRR numerator; higher logo churn pushes NRR down toward and below 100%."
+    },
+    {
+      "from": "logo_churn_rate",
+      "to": "grr",
+      "type": "reduces",
+      "description": "Logo churn is the primary driver of GRR reduction — each churned account removes its full MRR from the GRR numerator."
+    },
+    {
+      "from": "contraction_mrr",
+      "to": "grr",
+      "type": "reduces",
+      "description": "Contraction MRR reduces GRR alongside logo churn — GRR captures both full cancellations and partial value reductions."
+    },
+    {
+      "from": "nrr",
+      "to": "arr",
+      "type": "drives",
+      "description": "NRR > 100% means the existing customer base compounds ARR organically — at 120% NRR, a $10M ARR base adds $2M per year without any new logo acquisition."
+    },
+    {
+      "from": "logo_churn_rate",
+      "to": "saas_ltv",
+      "type": "reduces",
+      "description": "LTV = (ARPU × GM%) / Churn Rate; a higher churn rate directly and nonlinearly reduces LTV — doubling churn halves LTV."
+    },
+    {
+      "from": "mrr",
+      "to": "saas_ltv",
+      "type": "drives",
+      "description": "Higher ARPU (MRR per customer) directly raises LTV — the per-customer revenue component multiplied by the gross margin percentage."
+    },
+    {
+      "from": "saas_cac",
+      "to": "cac_payback_period",
+      "type": "drives",
+      "description": "CAC is the numerator of the payback calculation — reducing CAC by 20% reduces payback period by 20% at the same ARPU and GM."
+    },
+    {
+      "from": "mrr",
+      "to": "cac_payback_period",
+      "type": "reduces",
+      "description": "Higher MRR per customer (ARPU) reduces payback period — a customer paying $500/month recovers CAC in half the time as one paying $250/month."
+    },
+    {
+      "from": "saas_ltv",
+      "to": "saas_cac",
+      "type": "correlates",
+      "description": "LTV sets the ceiling for sustainable CAC — the business should spend up to LTV/3 to acquire a customer. Rising LTV justifies higher CAC investment in acquisition."
+    },
+    {
+      "from": "activation_rate",
+      "to": "trial_conversion_rate",
+      "type": "drives",
+      "description": "Users who activate are 3–5× more likely to convert to paid — activation is the single strongest predictor of conversion rate within a trial cohort."
+    },
+    {
+      "from": "feature_adoption_rate",
+      "to": "logo_churn_rate",
+      "type": "reduces",
+      "description": "Customers who adopt multiple core features churn at 40–60% lower rates — feature adoption creates switching costs and workflow dependencies that reduce cancellation propensity."
+    },
+    {
+      "from": "feature_adoption_rate",
+      "to": "expansion_mrr",
+      "type": "drives",
+      "description": "Feature adoption signals readiness for expansion — customers who have maximised their current plan's features respond to upsell offers at 3× the rate of low-adoption accounts."
+    },
+    {
+      "from": "product_stickiness",
+      "to": "logo_churn_rate",
+      "type": "reduces",
+      "description": "Higher DAU/MAU stickiness predicts lower churn — products integrated into daily workflows are significantly harder to cancel than occasionally-used tools."
+    },
+    {
+      "from": "dau",
+      "to": "product_stickiness",
+      "type": "drives",
+      "description": "DAU is the numerator of stickiness; growing DAU within a stable MAU base directly raises the stickiness ratio."
+    },
+    {
+      "from": "mau",
+      "to": "product_stickiness",
+      "type": "affects",
+      "description": "MAU is the denominator of stickiness; growing MAU without proportional DAU growth lowers the stickiness ratio — engagement is widening but not deepening."
+    },
+    {
+      "from": "activation_rate",
+      "to": "dau",
+      "type": "drives",
+      "description": "Activated users return more frequently — users who reach the activation milestone have established a usage pattern that sustains daily engagement."
+    },
+    {
+      "from": "trial_conversion_rate",
+      "to": "active_customers",
+      "type": "drives",
+      "description": "Higher trial conversion rates directly grow the active customer count — the conversion funnel is the primary source of new logos in a PLG motion."
+    },
+    {
+      "from": "active_customers",
+      "to": "mrr",
+      "type": "drives",
+      "description": "Active customer count × ARPU = total MRR; growing active customers at a stable ARPU grows MRR proportionally."
+    },
+    {
+      "from": "renewal_rate",
+      "to": "grr",
+      "type": "drives",
+      "description": "Renewal rate is the account-level signal for GRR — a 90% renewal rate on a cohort implies at most 10% logo churn from that cohort, directly translating to GRR floor."
+    },
+    {
+      "from": "logo_churn_rate",
+      "to": "renewal_rate",
+      "type": "affects",
+      "description": "Logo churn rate (realised) and renewal rate (forward-looking) measure the same phenomenon at different points in time — renewal rate leads logo churn by one period."
+    },
+    {
+      "from": "support_resolution_time",
+      "to": "logo_churn_rate",
+      "type": "drives",
+      "description": "Longer support resolution times predict higher churn at renewal — customers experiencing delayed resolution report lower satisfaction and are 2–3× more likely to cancel."
+    },
+    {
+      "from": "acv",
+      "to": "saas_ltv",
+      "type": "drives",
+      "description": "Higher ACV (per-customer ARPU when annualised) directly raises LTV for the same churn rate and gross margin — ACV expansion is the fastest path to LTV improvement."
+    },
+    {
+      "from": "acv",
+      "to": "tcv",
+      "type": "drives",
+      "description": "TCV = ACV × contract term in years; ACV is the foundational per-year value from which TCV is derived by multiplying by the contract length."
+    },
+    {
+      "from": "bookings",
+      "to": "billings",
+      "type": "drives",
+      "description": "Billings are the cash manifestation of bookings — when a new booking is invoiced upfront (as with annual contracts), it generates a large billings event at or near the booking date."
+    },
+    {
+      "from": "billings",
+      "to": "mrr",
+      "type": "affects",
+      "description": "Billings and MRR are two views of the same underlying contract value — billings is the cash-collection view (timing-sensitive) and MRR is the revenue-recognition view (period-normalised)."
+    },
+    {
+      "from": "expansion_mrr",
+      "to": "mrr",
+      "type": "feeds",
+      "description": "Expansion MRR from existing customers adds to the total MRR base month-over-month — it is the organic, non-acquisition contribution to MRR growth."
+    },
+    {
+      "from": "contraction_mrr",
+      "to": "mrr",
+      "type": "reduces",
+      "description": "Contraction MRR directly reduces the total MRR balance — downgrades and seat reductions subtract from the MRR base without eliminating the account."
+    },
+    {
+      "from": "mau",
+      "to": "active_customers",
+      "type": "correlates",
+      "description": "MAU and active customer count are related but distinct — MAU counts individual users while active customers counts accounts. The ratio (MAU/accounts) is the seat-utilisation rate."
+    },
+    {
+      "from": "revenue_churn_rate",
+      "to": "grr",
+      "type": "reduces",
+      "description": "Revenue churn rate is the primary driver of GRR reduction — revenue churn captures only the full-cancellation component, while contraction captures partial reductions."
+    },
+    {
+      "from": "feature_adoption_rate",
+      "to": "nrr",
+      "type": "drives",
+      "description": "High feature adoption creates the product-depth context for expansion — accounts with broad feature adoption are the primary expansion MRR source, and expansion MRR is the primary NRR driver above 100%."
+    }
+  ]
+}

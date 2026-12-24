@@ -1,0 +1,22 @@
+{
+  "domain": "hpcl_refinery",
+  "synonyms": {
+    "crude_throughput": "refinery_throughput",
+    "crude_processed": "refinery_throughput",
+    "grm": "gross_refining_margin",
+    "sec": "specific_energy_consumption",
+    "eii": "specific_energy_consumption",
+    "f_and_l": "refinery_loss",
+    "fuel_and_loss": "refinery_loss",
+
+    "product_sales_value": "revenue",
+    "refinery_revenue": "revenue",
+    "net_sales_realisation": "revenue",
+
+    "crude_cost": "cost",
+    "feed_cost": "cost",
+    "variable_cost": "cost",
+    "opex": "cost",
+    "energy_cost": "cost"
+  }
+}

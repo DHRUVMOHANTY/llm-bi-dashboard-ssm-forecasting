@@ -1,0 +1,994 @@
+{
+  "domain": "saas",
+  "label": "SaaS & Subscription Business (Enterprise)",
+  "inherits": [
+    "core/time",
+    "core/geography",
+    "core/finance",
+    "core/people",
+    "core/products"
+  ],
+  "table_tokens": [
+    "subscription",
+    "subscriptions",
+    "subscriber",
+    "subscribers",
+    "account",
+    "accounts",
+    "tenant",
+    "tenants",
+    "workspace",
+    "workspaces",
+    "subscription_plan",
+    "plans",
+    "pricing_plan",
+    "tier",
+    "tiers",
+    "usage",
+    "usage_event",
+    "usage_log",
+    "usage_metrics",
+    "seats",
+    "licenses",
+    "seat_assignment",
+    "trial",
+    "trials",
+    "trial_user",
+    "freemium",
+    "renewal",
+    "renewals",
+    "renewal_event",
+    "mrr",
+    "arr",
+    "bookings",
+    "billings",
+    "billing",
+    "booking_event",
+    "invoice",
+    "invoices",
+    "feature_flag",
+    "feature_usage",
+    "feature_event",
+    "feature_adoption",
+    "activation",
+    "onboarding",
+    "onboarding_event",
+    "churn_event",
+    "churn_record",
+    "cancellation",
+    "expansion_event",
+    "upsell",
+    "downsell",
+    "contraction_event",
+    "customer_health",
+    "health_score",
+    "saas_metric"
+  ],
+  "concepts": [
+    {
+      "id": "mrr",
+      "name": "Monthly Recurring Revenue",
+      "aliases": [
+        "mrr",
+        "monthly_recurring_revenue",
+        "monthly_recurring_revenue_usd",
+        "mrr_usd",
+        "subscription_mrr",
+        "normalized_mrr",
+        "contracted_mrr",
+        "total_mrr",
+        "recurring_revenue_monthly",
+        "monthly_subscription_revenue"
+      ],
+      "meaning": "The predictable monthly revenue from all active subscription contracts \u00e2\u20ac\u201d the heartbeat metric of a SaaS business and the basis for ARR. MRR = sum of monthly subscription fees across all active accounts. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "sum",
+      "unit": "currency",
+      "polarity": "higher_is_better",
+      "importance": 0.98,
+      "concept_role": "revenue",
+      "related": [
+        "arr",
+        "nrr",
+        "logo_churn_rate",
+        "expansion_mrr",
+        "bookings"
+      ]
+    },
+    {
+      "id": "arr",
+      "name": "Annual Recurring Revenue",
+      "aliases": [
+        "arr",
+        "annual_recurring_revenue",
+        "annual_recurring_revenue_usd",
+        "arr_usd",
+        "annualized_revenue",
+        "total_arr",
+        "contracted_arr",
+        "subscription_arr",
+        "recurring_revenue_annual",
+        "annual_subscription_revenue"
+      ],
+      "meaning": "Annualised value of all active subscription contracts \u00e2\u20ac\u201d MRR \u00c3\u2014 12 for monthly contracts or the sum of all annual contract values. ARR is the headline scale metric for SaaS businesses and the basis for valuation multiples. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "sum",
+      "unit": "currency",
+      "polarity": "higher_is_better",
+      "importance": 0.96,
+      "concept_role": "revenue",
+      "related": [
+        "mrr",
+        "acv",
+        "bookings",
+        "nrr",
+        "grr"
+      ]
+    },
+    {
+      "id": "bookings",
+      "name": "Bookings",
+      "aliases": [
+        "bookings",
+        "new_bookings",
+        "total_bookings",
+        "net_new_arr",
+        "new_arr",
+        "signed_arr",
+        "committed_arr",
+        "contract_bookings",
+        "sales_bookings",
+        "order_value_arr",
+        "new_business_bookings"
+      ],
+      "meaning": "The value of new subscription contracts signed in the period \u00e2\u20ac\u201d new ARR/MRR committed by customers. Bookings represent the sales pipeline output and are a leading indicator of future ARR. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "sum",
+      "unit": "currency",
+      "polarity": "higher_is_better",
+      "importance": 0.9,
+      "concept_role": "revenue",
+      "related": [
+        "arr",
+        "mrr",
+        "acv",
+        "renewal_rate"
+      ]
+    },
+    {
+      "id": "billings",
+      "name": "Billings",
+      "aliases": [
+        "billings",
+        "total_billings",
+        "invoiced_amount",
+        "billed_amount",
+        "cash_billings",
+        "invoiced_revenue",
+        "billed_revenue",
+        "total_invoiced",
+        "subscription_billings",
+        "gross_billings"
+      ],
+      "meaning": "Cash actually invoiced to customers in the period \u00e2\u20ac\u201d the cash-flow signal that leads revenue recognition for multi-year contracts. Billings above ARR growth signals prepayment; below ARR signals deferred billing. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "sum",
+      "unit": "currency",
+      "polarity": "higher_is_better",
+      "importance": 0.82,
+      "concept_role": "revenue",
+      "related": [
+        "arr",
+        "mrr",
+        "bookings",
+        "acv"
+      ]
+    },
+    {
+      "id": "acv",
+      "name": "Annual Contract Value",
+      "aliases": [
+        "acv",
+        "annual_contract_value",
+        "avg_acv",
+        "average_acv",
+        "contract_acv",
+        "deal_acv",
+        "acv_usd",
+        "per_customer_acv",
+        "normalized_deal_value",
+        "annualised_contract_value"
+      ],
+      "meaning": "The annualised value of a single contract or the average annualised value across all contracts \u00e2\u20ac\u201d the per-deal size metric that shapes deal economics and sales motion. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "currency",
+      "polarity": "higher_is_better",
+      "importance": 0.85,
+      "concept_role": "revenue",
+      "related": [
+        "tcv",
+        "arr",
+        "bookings",
+        "saas_ltv"
+      ]
+    },
+    {
+      "id": "tcv",
+      "name": "Total Contract Value",
+      "aliases": [
+        "tcv",
+        "total_contract_value",
+        "contract_tcv",
+        "deal_tcv",
+        "total_deal_value",
+        "contract_total_value",
+        "contract_lifetime_value",
+        "avg_tcv",
+        "normalized_tcv"
+      ],
+      "meaning": "The total value of a subscription contract over its full term, including all years and committed usage fees. TCV differs from ACV by capturing multi-year deals at full value. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "currency",
+      "polarity": "higher_is_better",
+      "importance": 0.78,
+      "concept_role": "revenue",
+      "related": [
+        "acv",
+        "arr",
+        "bookings",
+        "renewal_rate"
+      ]
+    },
+    {
+      "id": "saas_cac",
+      "name": "Customer Acquisition Cost",
+      "aliases": [
+        "saas_cac",
+        "cac",
+        "customer_acquisition_cost_saas",
+        "cac_blended",
+        "acquisition_cost_per_customer",
+        "cac_fully_loaded",
+        "cac_payback_cost",
+        "avg_cac",
+        "blended_cac",
+        "new_customer_cac"
+      ],
+      "meaning": "Total sales and marketing spend required to acquire one new paying customer \u00e2\u20ac\u201d the unit economics denominator that LTV must exceed for the business model to be sustainable. Lower is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "currency",
+      "polarity": "lower_is_better",
+      "importance": 0.88,
+      "concept_role": "cost",
+      "related": [
+        "saas_ltv",
+        "cac_payback_period",
+        "trial_conversion_rate",
+        "bookings"
+      ]
+    },
+    {
+      "id": "saas_ltv",
+      "name": "Customer Lifetime Value",
+      "aliases": [
+        "saas_ltv",
+        "ltv",
+        "lifetime_value",
+        "clv",
+        "customer_ltv",
+        "saas_clv",
+        "subscription_ltv",
+        "arr_per_customer_lifetime",
+        "expected_lifetime_revenue",
+        "customer_lifetime_arr"
+      ],
+      "meaning": "The total subscription revenue expected from a single customer over their relationship lifetime \u00e2\u20ac\u201d the unit economics numerator and the ceiling on CAC. LTV = (MRR \u00c3\u2014 Gross Margin %) / Monthly Churn Rate. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "currency",
+      "polarity": "higher_is_better",
+      "importance": 0.88,
+      "concept_role": "revenue",
+      "related": [
+        "saas_cac",
+        "cac_payback_period",
+        "logo_churn_rate",
+        "mrr",
+        "nrr"
+      ]
+    },
+    {
+      "id": "cac_payback_period",
+      "name": "CAC Payback Period",
+      "aliases": [
+        "cac_payback_period",
+        "payback_period",
+        "cac_payback",
+        "months_to_recover_cac",
+        "payback_months",
+        "time_to_recover_cac",
+        "cac_recovery_period",
+        "payback_period_months",
+        "customer_payback_months"
+      ],
+      "meaning": "The number of months required to recover the CAC from a customer's subscription revenue after gross margin \u00e2\u20ac\u201d the capital efficiency metric for the subscription model. Faster payback signals superior unit economics. Lower is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "months",
+      "polarity": "lower_is_better",
+      "importance": 0.85,
+      "concept_role": "performance",
+      "related": [
+        "saas_cac",
+        "saas_ltv",
+        "mrr",
+        "nrr"
+      ]
+    },
+    {
+      "id": "nrr",
+      "name": "Net Revenue Retention",
+      "aliases": [
+        "nrr",
+        "net_revenue_retention",
+        "net_dollar_retention",
+        "ndr",
+        "net_retention_rate",
+        "net_mrr_retention",
+        "net_arr_retention",
+        "dollar_based_net_retention",
+        "revenue_retention_net",
+        "net_expansion_rate"
+      ],
+      "meaning": "Revenue retained from the existing customer base after accounting for churn, contraction, expansion and reactivation \u00e2\u20ac\u201d the efficiency of the installed base as a revenue engine. NRR > 100% means the cohort is growing without new customers. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "percent",
+      "polarity": "higher_is_better",
+      "importance": 0.95,
+      "concept_role": "retention",
+      "related": [
+        "grr",
+        "expansion_mrr",
+        "contraction_mrr",
+        "logo_churn_rate",
+        "revenue_churn_rate",
+        "mrr"
+      ]
+    },
+    {
+      "id": "grr",
+      "name": "Gross Revenue Retention",
+      "aliases": [
+        "grr",
+        "gross_revenue_retention",
+        "gross_dollar_retention",
+        "gdr",
+        "gross_retention_rate",
+        "gross_mrr_retention",
+        "gross_arr_retention",
+        "dollar_based_gross_retention",
+        "revenue_retention_gross",
+        "gross_renewal_rate"
+      ],
+      "meaning": "Revenue retained from the existing customer base after accounting for churn and contraction only, excluding expansion \u00e2\u20ac\u201d the floor of NRR that shows the base renewal quality. GRR is always \u00e2\u2030\u00a4 100%. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "percent",
+      "polarity": "higher_is_better",
+      "importance": 0.88,
+      "concept_role": "retention",
+      "related": [
+        "nrr",
+        "logo_churn_rate",
+        "revenue_churn_rate",
+        "renewal_rate"
+      ]
+    },
+    {
+      "id": "logo_churn_rate",
+      "name": "Logo Churn Rate",
+      "aliases": [
+        "logo_churn_rate",
+        "churn_rate",
+        "churn",
+        "attrition_rate",
+        "customer_churn",
+        "logo_attrition",
+        "account_churn_rate",
+        "subscriber_churn_rate",
+        "subscriber_attrition",
+        "cancellation_rate",
+        "monthly_churn_rate",
+        "annual_churn_rate"
+      ],
+      "meaning": "The percentage of customers (logos/accounts) that cancel or let their subscription lapse in a period \u00e2\u20ac\u201d the retention health signal for the customer base. Every churned logo reduces ARR by that account's ACV. Lower is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "percent",
+      "polarity": "lower_is_better",
+      "importance": 0.92,
+      "concept_role": "retention",
+      "related": [
+        "revenue_churn_rate",
+        "nrr",
+        "grr",
+        "saas_ltv",
+        "renewal_rate",
+        "mrr"
+      ]
+    },
+    {
+      "id": "revenue_churn_rate",
+      "name": "Revenue Churn Rate",
+      "aliases": [
+        "revenue_churn_rate",
+        "mrr_churn_rate",
+        "arr_churn_rate",
+        "mrr_churn",
+        "arr_churn",
+        "revenue_attrition_rate",
+        "dollar_churn_rate",
+        "churned_mrr_rate",
+        "churned_arr_rate",
+        "subscription_revenue_churn"
+      ],
+      "meaning": "The percentage of subscription revenue lost to churned or fully-cancelled accounts in a period \u00e2\u20ac\u201d the revenue impact of logo churn. Revenue churn differs from logo churn when churned accounts have above-average ACV. Lower is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "percent",
+      "polarity": "lower_is_better",
+      "importance": 0.88,
+      "concept_role": "retention",
+      "related": [
+        "logo_churn_rate",
+        "grr",
+        "nrr",
+        "expansion_mrr"
+      ]
+    },
+    {
+      "id": "expansion_mrr",
+      "name": "Expansion Revenue",
+      "aliases": [
+        "expansion_mrr",
+        "expansion_revenue",
+        "expansion_arr",
+        "upsell_mrr",
+        "upsell_arr",
+        "upgrade_mrr",
+        "upgrade_revenue",
+        "cross_sell_mrr",
+        "expansion_bookings",
+        "expansion_revenue_mrr",
+        "net_expansion_mrr"
+      ],
+      "meaning": "Additional recurring revenue generated from existing customers through upsells, cross-sells, seat additions or plan upgrades \u00e2\u20ac\u201d the organic growth engine that drives NRR above 100%. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "sum",
+      "unit": "currency",
+      "polarity": "higher_is_better",
+      "importance": 0.85,
+      "concept_role": "revenue",
+      "related": [
+        "contraction_mrr",
+        "nrr",
+        "mrr",
+        "acv",
+        "saas_ltv"
+      ]
+    },
+    {
+      "id": "contraction_mrr",
+      "name": "Contraction Revenue",
+      "aliases": [
+        "contraction_mrr",
+        "contraction_revenue",
+        "contraction_arr",
+        "downgrade_mrr",
+        "downgrade_arr",
+        "downgrade_revenue",
+        "seat_reduction_mrr",
+        "mrr_contraction",
+        "arr_contraction",
+        "plan_downgrade_mrr"
+      ],
+      "meaning": "Recurring revenue lost from existing customers due to plan downgrades, seat reductions or contract renegotiations \u00e2\u20ac\u201d the partial-churn signal that reduces NRR without eliminating the account. Lower is better.",
+      "entity_type": "measure",
+      "aggregation": "sum",
+      "unit": "currency",
+      "polarity": "lower_is_better",
+      "importance": 0.8,
+      "concept_role": "retention",
+      "related": [
+        "expansion_mrr",
+        "nrr",
+        "grr",
+        "logo_churn_rate"
+      ]
+    },
+    {
+      "id": "renewal_rate",
+      "name": "Renewal Rate",
+      "aliases": [
+        "renewal_rate",
+        "contract_renewal_rate",
+        "annual_renewal_rate",
+        "retention_renewal_rate",
+        "renewal_pct",
+        "renewed_arr_rate",
+        "renewal_arr_rate",
+        "subscription_renewal_rate",
+        "auto_renewal_rate",
+        "renewal_conversion_rate"
+      ],
+      "meaning": "The percentage of contracts eligible for renewal that are successfully renewed \u00e2\u20ac\u201d the forward visibility signal for ARR and GRR. Renewal rate measures deliberate re-commitment rather than passive continuation (auto-renewal). Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "percent",
+      "polarity": "higher_is_better",
+      "importance": 0.88,
+      "concept_role": "retention",
+      "related": [
+        "grr",
+        "nrr",
+        "logo_churn_rate",
+        "acv",
+        "tcv"
+      ]
+    },
+    {
+      "id": "trial_conversion_rate",
+      "name": "Trial Conversion Rate",
+      "aliases": [
+        "trial_conversion_rate",
+        "trial_to_paid_rate",
+        "free_to_paid_rate",
+        "freemium_conversion_rate",
+        "trial_win_rate",
+        "paid_conversion_rate",
+        "trial_activation_to_paid",
+        "prospect_to_paid",
+        "signup_conversion_rate",
+        "trial_conversion_pct"
+      ],
+      "meaning": "The share of trial users or freemium accounts that convert to paying subscribers \u00e2\u20ac\u201d the product-led growth efficiency metric and the top-of-funnel conversion rate. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "percent",
+      "polarity": "higher_is_better",
+      "importance": 0.82,
+      "concept_role": "outcome",
+      "related": [
+        "activation_rate",
+        "saas_cac",
+        "logo_churn_rate",
+        "mrr"
+      ]
+    },
+    {
+      "id": "activation_rate",
+      "name": "Activation Rate",
+      "aliases": [
+        "activation_rate",
+        "user_activation_rate",
+        "onboarding_completion_rate",
+        "account_activation_rate",
+        "setup_completion_rate",
+        "activated_user_rate",
+        "time_to_activation_rate",
+        "aha_moment_rate",
+        "product_activation_rate",
+        "new_user_activation_rate"
+      ],
+      "meaning": "The share of new users or accounts that reach the key activation milestone \u00e2\u20ac\u201d the first moment of genuine value delivery (the 'aha moment'). Activation is the leading predictor of trial conversion and long-term retention. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "percent",
+      "polarity": "higher_is_better",
+      "importance": 0.8,
+      "concept_role": "outcome",
+      "related": [
+        "trial_conversion_rate",
+        "feature_adoption_rate",
+        "logo_churn_rate",
+        "dau"
+      ]
+    },
+    {
+      "id": "feature_adoption_rate",
+      "name": "Feature Adoption Rate",
+      "aliases": [
+        "feature_adoption_rate",
+        "feature_usage_rate",
+        "feature_penetration_rate",
+        "feature_adoption_pct",
+        "feature_utilization_rate",
+        "sticky_feature_rate",
+        "feature_engagement_rate",
+        "product_feature_adoption",
+        "feature_uptake_rate",
+        "feature_rollout_adoption"
+      ],
+      "meaning": "The share of customers or users that actively use a specific product feature \u00e2\u20ac\u201d the product health and stickiness signal that predicts expansion and reduces churn. Higher adoption of high-value features predicts NRR improvement. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "percent",
+      "polarity": "higher_is_better",
+      "importance": 0.78,
+      "concept_role": "outcome",
+      "related": [
+        "activation_rate",
+        "product_stickiness",
+        "logo_churn_rate",
+        "expansion_mrr"
+      ]
+    },
+    {
+      "id": "dau",
+      "name": "Daily Active Users",
+      "aliases": [
+        "dau",
+        "daily_active_users",
+        "daily_actives",
+        "daily_active_count",
+        "daily_users",
+        "dau_count",
+        "daily_active_accounts",
+        "active_users_daily",
+        "daily_user_count",
+        "day_active_users"
+      ],
+      "meaning": "The count of unique users who perform at least one qualifying activity in a 24-hour window \u00e2\u20ac\u201d the highest-frequency engagement signal and the numerator of stickiness (DAU/MAU). Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "sum",
+      "unit": "count",
+      "polarity": "higher_is_better",
+      "importance": 0.8,
+      "concept_role": "outcome",
+      "related": [
+        "mau",
+        "wau",
+        "product_stickiness",
+        "activation_rate"
+      ]
+    },
+    {
+      "id": "wau",
+      "name": "Weekly Active Users",
+      "aliases": [
+        "wau",
+        "weekly_active_users",
+        "weekly_actives",
+        "weekly_active_count",
+        "weekly_users",
+        "wau_count",
+        "active_users_weekly",
+        "week_active_users"
+      ],
+      "meaning": "The count of unique users who perform at least one qualifying activity in a 7-day window \u00e2\u20ac\u201d a mid-frequency engagement measure suitable for products with weekly natural usage cycles. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "sum",
+      "unit": "count",
+      "polarity": "higher_is_better",
+      "importance": 0.72,
+      "concept_role": "outcome",
+      "related": [
+        "dau",
+        "mau",
+        "product_stickiness"
+      ]
+    },
+    {
+      "id": "mau",
+      "name": "Monthly Active Users",
+      "aliases": [
+        "mau",
+        "monthly_active_users",
+        "monthly_actives",
+        "monthly_active_count",
+        "monthly_users",
+        "mau_count",
+        "active_users_monthly",
+        "month_active_users",
+        "unique_monthly_users"
+      ],
+      "meaning": "The count of unique users who perform at least one qualifying activity in a 30-day window \u00e2\u20ac\u201d the denominator of stickiness and the standard scale measure of the active user base. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "sum",
+      "unit": "count",
+      "polarity": "higher_is_better",
+      "importance": 0.8,
+      "concept_role": "outcome",
+      "related": [
+        "dau",
+        "wau",
+        "product_stickiness",
+        "active_customers"
+      ]
+    },
+    {
+      "id": "product_stickiness",
+      "name": "Product Stickiness",
+      "aliases": [
+        "product_stickiness",
+        "stickiness",
+        "dau_mau_ratio",
+        "dau_to_mau_ratio",
+        "engagement_ratio",
+        "stickiness_ratio",
+        "daily_to_monthly_ratio",
+        "user_stickiness",
+        "product_engagement_ratio"
+      ],
+      "meaning": "Daily Active Users divided by Monthly Active Users \u00e2\u20ac\u201d the engagement intensity signal that shows what fraction of the monthly active base uses the product on any given day. Values above 20% indicate high habit formation. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "percent",
+      "polarity": "higher_is_better",
+      "importance": 0.78,
+      "concept_role": "outcome",
+      "related": [
+        "dau",
+        "mau",
+        "feature_adoption_rate",
+        "logo_churn_rate"
+      ]
+    },
+    {
+      "id": "active_customers",
+      "name": "Active Customers",
+      "aliases": [
+        "active_customers",
+        "active_accounts",
+        "paying_customers",
+        "active_subscribers",
+        "customer_count",
+        "account_count",
+        "paying_accounts",
+        "active_logos",
+        "active_subscriptions",
+        "subscriber_count",
+        "licensed_seats"
+      ],
+      "meaning": "Count of unique customers or accounts with an active, paying subscription \u00e2\u20ac\u201d the headline base metric from which ARR, NRR and churn are calculated. Higher is better.",
+      "entity_type": "measure",
+      "aggregation": "sum",
+      "unit": "count",
+      "polarity": "higher_is_better",
+      "importance": 0.85,
+      "concept_role": "quantity",
+      "related": [
+        "mrr",
+        "arr",
+        "logo_churn_rate",
+        "active_customers",
+        "mau"
+      ]
+    },
+    {
+      "id": "support_resolution_time",
+      "name": "Support Resolution Time",
+      "aliases": [
+        "support_resolution_time",
+        "avg_resolution_time",
+        "mean_resolution_time",
+        "ticket_resolution_time",
+        "case_resolution_time",
+        "support_ticket_time",
+        "time_to_resolve_ticket",
+        "first_response_to_resolution",
+        "support_sla_time",
+        "help_desk_resolution_time"
+      ],
+      "meaning": "Average time from support ticket or case creation to full resolution \u00e2\u20ac\u201d the customer success responsiveness measure. Longer resolution times directly predict churn and lower health scores. Lower is better.",
+      "entity_type": "measure",
+      "aggregation": "avg",
+      "unit": "hours",
+      "polarity": "lower_is_better",
+      "importance": 0.75,
+      "concept_role": "performance",
+      "related": [
+        "logo_churn_rate",
+        "active_customers",
+        "nrr"
+      ]
+    },
+    {
+      "id": "subscription_plan",
+      "name": "Subscription Plan",
+      "aliases": [
+        "subscription_plan",
+        "pricing_plan",
+        "plan_name",
+        "plan_tier",
+        "subscription_tier",
+        "package_name",
+        "billing_plan",
+        "pricing_tier",
+        "saas_plan",
+        "product_tier"
+      ],
+      "meaning": "The subscription plan or pricing tier an account is subscribed to \u00e2\u20ac\u201d the primary dimension for segmenting ARR, NRR, churn and expansion by product packaging.",
+      "entity_type": "dimension",
+      "aggregation": "none",
+      "unit": "none",
+      "polarity": "neutral",
+      "importance": 0.7,
+      "concept_role": "category",
+      "related": [
+        "mrr",
+        "acv",
+        "logo_churn_rate",
+        "contract_type"
+      ]
+    },
+    {
+      "id": "subscription_status",
+      "name": "Subscription Status",
+      "aliases": [
+        "subscription_status",
+        "account_status",
+        "sub_status",
+        "billing_status",
+        "subscription_state",
+        "account_state",
+        "license_status",
+        "subscriber_status",
+        "contract_status"
+      ],
+      "meaning": "The lifecycle status of a subscription \u00e2\u20ac\u201d active, trial, cancelled, paused, past-due, or churned. The primary filter for cohort segmentation and lifecycle analysis.",
+      "entity_type": "dimension",
+      "aggregation": "none",
+      "unit": "none",
+      "polarity": "neutral",
+      "importance": 0.65,
+      "concept_role": "category",
+      "related": [
+        "logo_churn_rate",
+        "active_customers",
+        "renewal_rate"
+      ]
+    },
+    {
+      "id": "customer_segment",
+      "name": "Customer Segment",
+      "aliases": [
+        "customer_segment",
+        "account_segment",
+        "market_segment",
+        "customer_tier",
+        "company_size_segment",
+        "segment_name",
+        "account_type",
+        "customer_category",
+        "enterprise_segment",
+        "smb_segment"
+      ],
+      "meaning": "The market or size segment a customer belongs to \u00e2\u20ac\u201d typically Enterprise, Mid-Market, SMB or Self-Serve. The dimension for segmenting unit economics, churn, and NRR by customer archetype.",
+      "entity_type": "dimension",
+      "aggregation": "none",
+      "unit": "none",
+      "polarity": "neutral",
+      "importance": 0.65,
+      "concept_role": "category",
+      "related": [
+        "mrr",
+        "acv",
+        "logo_churn_rate",
+        "saas_ltv"
+      ]
+    },
+    {
+      "id": "billing_period",
+      "name": "Billing Period",
+      "aliases": [
+        "billing_period",
+        "billing_cycle",
+        "subscription_billing_period",
+        "billing_frequency",
+        "payment_period",
+        "invoice_period",
+        "billing_cadence",
+        "charge_period"
+      ],
+      "meaning": "The frequency at which a customer is billed \u00e2\u20ac\u201d monthly, quarterly, or annually. Annual billing improves cash flow and correlates with lower churn. The dimension for billing-cohort analysis.",
+      "entity_type": "dimension",
+      "aggregation": "none",
+      "unit": "none",
+      "polarity": "neutral",
+      "importance": 0.55,
+      "concept_role": "category",
+      "related": [
+        "mrr",
+        "billings",
+        "logo_churn_rate"
+      ]
+    },
+    {
+      "id": "acquisition_channel",
+      "name": "Acquisition Channel",
+      "aliases": [
+        "acquisition_channel",
+        "channel_name",
+        "source_channel",
+        "signup_channel",
+        "marketing_channel",
+        "growth_channel",
+        "referral_channel",
+        "inbound_channel",
+        "outbound_channel",
+        "plg_channel"
+      ],
+      "meaning": "The go-to-market motion or channel through which a customer was acquired \u00e2\u20ac\u201d organic/PLG, paid marketing, outbound sales, partner/channel, or referral. Used to segment CAC, LTV and conversion rate by acquisition method.",
+      "entity_type": "dimension",
+      "aggregation": "none",
+      "unit": "none",
+      "polarity": "neutral",
+      "importance": 0.6,
+      "concept_role": "category",
+      "related": [
+        "saas_cac",
+        "trial_conversion_rate",
+        "bookings"
+      ]
+    },
+    {
+      "id": "product_feature",
+      "name": "Product Feature",
+      "aliases": [
+        "product_feature",
+        "feature_name",
+        "feature_id",
+        "feature_key",
+        "saas_feature",
+        "module_name",
+        "product_module",
+        "capability_name",
+        "feature_area"
+      ],
+      "meaning": "A specific product capability or module tracked for adoption and usage \u00e2\u20ac\u201d the dimension for feature-level engagement analysis and adoption benchmarking.",
+      "entity_type": "dimension",
+      "aggregation": "none",
+      "unit": "none",
+      "polarity": "neutral",
+      "importance": 0.55,
+      "concept_role": "category",
+      "related": [
+        "feature_adoption_rate",
+        "product_stickiness",
+        "activation_rate"
+      ]
+    },
+    {
+      "id": "contract_type",
+      "name": "Contract Type",
+      "aliases": [
+        "contract_type",
+        "subscription_type",
+        "deal_type",
+        "contract_term",
+        "term_type",
+        "commitment_type",
+        "subscription_length",
+        "contract_length"
+      ],
+      "meaning": "The contractual commitment length \u00e2\u20ac\u201d monthly, annual, or multi-year. Multi-year contracts have lower churn risk and often higher ACV. The dimension for segmenting renewal rate and churn by commitment duration.",
+      "entity_type": "dimension",
+      "aggregation": "none",
+      "unit": "none",
+      "polarity": "neutral",
+      "importance": 0.55,
+      "concept_role": "category",
+      "related": [
+        "renewal_rate",
+        "acv",
+        "tcv",
+        "logo_churn_rate"
+      ]
+    }
+  ]
+}

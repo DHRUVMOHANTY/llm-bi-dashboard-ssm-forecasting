@@ -1,0 +1,132 @@
+{
+  "domain": "logistics",
+  "subject_singular": "the logistics network",
+  "subject_plural": "carriers, routes, hubs and delivery zones",
+  "metric_noun": "delivery performance and freight efficiency",
+  "actor_terms": ["carriers", "routes", "depots", "delivery zones", "fleet assets"],
+  "motifs": [
+    "on-time rate falling on a key lane while carrier cost holds flat",
+    "damage and loss spiking after a carrier or packaging change",
+    "hub utilisation breaching peak capacity ahead of seasonal surge",
+    "cost per shipment rising as load fill rate quietly deteriorates",
+    "last-mile delivery success falling in a high-density zone"
+  ],
+  "templates": {
+    "on_time": "On-time delivery {direction} to {value}%; {worst_unit} is the worst-performing lane.",
+    "delivery_success": "Delivery success rate {direction} to {value}%; {worst_unit} has the highest re-attempt burden.",
+    "carrier_performance": "Carrier performance {direction} to {value}; {worst_unit} is the weakest partner.",
+    "cost": "Cost per shipment {direction} to {value}; load fill at {fill_clause} is the lever.",
+    "damage": "Damage rate {direction} to {value}%; {worst_unit} is generating the most claims.",
+    "loss": "Loss rate {direction} to {value}%; {worst_unit} warrants an immediate carrier audit.",
+    "fleet": "Fleet utilisation {direction} to {value}%; empty running on {worst_unit} is the drag.",
+    "hub": "Hub utilisation at {value}% — {hub_clause} is the throughput constraint.",
+    "forecast": "On current trend, {metric} of {subject} is projected to {direction} to {value} by {horizon}, assuming {assumption_clause}."
+  },
+  "executive_questions": [
+    "Which carrier is most at risk of breaching its SLA in the next 30 days?",
+    "What is driving the increase in cost per shipment on our highest-volume lane?",
+    "Which delivery zone has the lowest first-attempt success and what is the re-delivery cost?",
+    "Are we at risk of hub congestion during the upcoming seasonal peak?",
+    "Which carrier should we grow volume with and which should we reduce?",
+    "What is the financial impact of the current damage rate on claims liability?",
+    "Where is fleet utilisation most improvable through load consolidation?",
+    "What is the current end-to-end pickup-to-delivery time versus the contracted SLA?"
+  ],
+  "business_events": [
+    {
+      "id": "carrier_sla_breach",
+      "trigger": "carrier on-time delivery falls below the contracted SLA threshold",
+      "severity": "high",
+      "affected_kpis": ["shipment_on_time_rate", "carrier_performance_score", "perfect_delivery_rate"],
+      "expected_narrative": "Carrier {worst_unit} breached its SLA on on-time delivery, dragging the network rate and triggering penalty review.",
+      "recommended_decisions": ["Issue a formal carrier performance notice", "Divert volume to a backup carrier", "Schedule a root-cause review with the carrier"]
+    },
+    {
+      "id": "damage_spike",
+      "trigger": "damage rate rises sharply on a carrier, lane or service tier",
+      "severity": "high",
+      "affected_kpis": ["damage_rate", "carrier_performance_score", "return_rate"],
+      "expected_narrative": "A damage spike at {worst_unit} elevated claims liability and hurt perfect delivery rate.",
+      "recommended_decisions": ["Audit packaging and loading practices", "Place the carrier on damage improvement plan", "Review insurance coverage adequacy"]
+    },
+    {
+      "id": "shipment_loss_event",
+      "trigger": "loss rate exceeds 0.1% on any carrier or lane",
+      "severity": "critical",
+      "affected_kpis": ["shipment_loss_rate", "carrier_performance_score", "freight_spend"],
+      "expected_narrative": "A loss event at {worst_unit} triggered full-value claims and a carrier liability review.",
+      "recommended_decisions": ["Immediately audit the affected hub and carrier", "File claims and preserve documentation", "Consider temporary volume suspension for the lane"]
+    },
+    {
+      "id": "hub_capacity_breach",
+      "trigger": "hub utilisation exceeds 90% of rated sort capacity",
+      "severity": "medium",
+      "affected_kpis": ["hub_utilization", "transit_time", "shipment_on_time_rate"],
+      "expected_narrative": "Hub {worst_unit} reached {value}% utilisation, creating sort backlogs that extended transit time.",
+      "recommended_decisions": ["Add a peak shift at the constrained hub", "Divert volume to an alternate hub temporarily", "Expedite capacity planning for the seasonal peak"]
+    },
+    {
+      "id": "delivery_success_collapse",
+      "trigger": "first-attempt delivery success falls below 80% in a zone",
+      "severity": "high",
+      "affected_kpis": ["delivery_success_rate", "return_rate", "cost_per_shipment"],
+      "expected_narrative": "Delivery success in zone {worst_unit} collapsed, inflating re-delivery cost and return volume.",
+      "recommended_decisions": ["Investigate zone-level address quality and recipient access", "Deploy pre-delivery notifications in the zone", "Reassign courier rounds to higher-performing drivers"]
+    },
+    {
+      "id": "carrier_route_change",
+      "trigger": "a major carrier changes its network routing on a primary lane",
+      "severity": "medium",
+      "affected_kpis": ["transit_time", "shipment_on_time_rate", "cost_per_shipment"],
+      "expected_narrative": "A routing change by {worst_unit} extended transit time and put on-time delivery at risk on {route}.",
+      "recommended_decisions": ["Renegotiate SLA transit commitments if routing is permanent", "Identify an alternate direct-inject option", "Communicate the change to affected shippers"]
+    },
+    {
+      "id": "fleet_utilization_drop",
+      "trigger": "fleet utilisation drops more than 10 percentage points in a period",
+      "severity": "medium",
+      "affected_kpis": ["vehicle_utilization_rate", "cost_per_shipment", "load_fill_rate"],
+      "expected_narrative": "Fleet utilisation at {worst_unit} dropped sharply, raising unit freight cost without a corresponding volume fall.",
+      "recommended_decisions": ["Audit load planning for empty-running trips", "Consolidate outbound schedules", "Review contracted minimum load commitments"]
+    },
+    {
+      "id": "seasonal_peak_surge",
+      "trigger": "shipment volume grows more than 30% week-over-week approaching a peak",
+      "severity": "medium",
+      "affected_kpis": ["shipment_volume", "hub_utilization", "shipment_on_time_rate"],
+      "expected_narrative": "Shipment volumes surged {value}% week-on-week at {worst_unit}, signalling peak overload risk.",
+      "recommended_decisions": ["Pre-book additional carrier capacity now", "Activate contingency hub shifts", "Suspend non-priority volume if capacity is constrained"]
+    },
+    {
+      "id": "cost_per_shipment_escalation",
+      "trigger": "cost per shipment rises more than 15% versus prior period or budget",
+      "severity": "high",
+      "affected_kpis": ["cost_per_shipment", "freight_spend", "vehicle_utilization_rate"],
+      "expected_narrative": "Cost per shipment escalated at {worst_unit}, driven by {cost_driver}, putting logistics margin at risk.",
+      "recommended_decisions": ["Identify and eliminate the unit-cost driver", "Renegotiate spot rates or move volume to contract", "Improve load consolidation on the worst lanes"]
+    },
+    {
+      "id": "return_rate_surge",
+      "trigger": "return rate rises more than 5 percentage points in a period",
+      "severity": "medium",
+      "affected_kpis": ["return_rate", "delivery_success_rate", "freight_spend"],
+      "expected_narrative": "Return rate at {worst_unit} surged, adding reverse-logistics cost and re-delivery burden.",
+      "recommended_decisions": ["Identify the primary return driver (failed delivery vs. recipient refusal)", "Improve pre-delivery notification and re-scheduling options", "Review address verification at point of order"]
+    }
+  ],
+  "kpi_dependency_graph": {
+    "perfect_delivery_rate": ["shipment_on_time_rate", "damage_rate", "shipment_loss_rate", "delivery_success_rate"],
+    "shipment_on_time_rate": ["carrier_performance_score", "transit_time", "route_efficiency"],
+    "carrier_performance_score": ["shipment_on_time_rate", "damage_rate", "shipment_loss_rate"],
+    "cost_per_shipment": ["vehicle_utilization_rate", "load_fill_rate", "route_efficiency"],
+    "freight_spend": ["shipment_volume", "cost_per_shipment"],
+    "vehicle_utilization_rate": ["load_fill_rate", "route_efficiency"],
+    "hub_utilization": ["throughput_volume", "shipment_volume"],
+    "transit_time": ["route_efficiency", "hub_utilization"],
+    "average_delivery_time": ["transit_time", "delivery_success_rate"],
+    "pickup_to_delivery_time": ["transit_time", "hub_utilization"],
+    "delivery_success_rate": ["shipment_on_time_rate"],
+    "return_rate": ["delivery_success_rate"],
+    "goods_turnover_rate": ["throughput_volume", "hub_utilization"]
+  }
+}

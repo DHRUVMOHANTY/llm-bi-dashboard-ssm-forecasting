@@ -1,0 +1,1332 @@
+{
+  "presentationId": "pres-cross-dbfe73-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Profit Has Plateaued",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "steady_state",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 7,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Profit Has Plateaued.",
+      "description": "",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 21, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Profit Has Plateaued",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Revenue +10.0%.",
+      "kpis": [
+        {
+          "label": "Revenue",
+          "value": "$7.8K",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 10.0,
+          "timeframe": "YoY",
+          "figureId": "revenue"
+        },
+        {
+          "label": "Profit",
+          "value": "$4.7K",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 10.0,
+          "timeframe": "YoY",
+          "figureId": "profit"
+        },
+        {
+          "label": "Cost",
+          "value": "$3.1K",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 10.0,
+          "timeframe": "YoY",
+          "figureId": "cost"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.56,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.56
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Revenue +10.0%",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Revenue +10.0%"
+        ]
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "rootCause",
+      "title": "No Reliable Root Cause",
+      "case": "below_noise",
+      "statements": [
+        "No statistically reliable root cause identified.",
+        "Recent Profit movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "rootCause": {
+        "metric": "Profit",
+        "headline": "Profit: insufficient dimensional data for an entity-level explanation.",
+        "stasis": null,
+        "attributions": [],
+        "chain": {
+          "observation": "Profit change is not attributable to a single entity.",
+          "causes": [],
+          "business_impact": "No dimensional attribution available.",
+          "confidence": 0.3,
+          "evidence_sufficient": false
+        },
+        "opportunities": [],
+        "recommendations": [
+          "Evidence does not support a single entity-level intervention for Profit; the movement is broad-based churn (no dominant members). Monitor before acting."
+        ]
+      },
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Profit movement falls within normal period-to-period variation.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Profit movement falls within normal period-to-period variation. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Profit movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Revenue Analysis",
+      "chartType": "line",
+      "summary": "Revenue trend over time",
+      "computedData": {
+        "categories": [
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-11",
+          "2024-12"
+        ],
+        "series": [
+          {
+            "name": "Revenue",
+            "data": [
+              1200.0,
+              100.0,
+              200.0,
+              300.0,
+              400.0,
+              500.0,
+              600.0,
+              700.0,
+              800.0,
+              900.0,
+              1000.0,
+              1100.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Revenue is growing steadily",
+        "evidence": "Revenue trend over time",
+        "implication": "Revenue is holding steady; the story here is one of stability rather than change.",
+        "action": "",
+        "confidence": 0.5,
+        "evidenceList": [
+          "Revenue trend over time",
+          "Revenue is growing steadily."
+        ]
+      },
+      "transitionSubtitle": "The Complication",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Profit Analysis",
+      "chartType": "bar",
+      "summary": "Profit comparison by Region",
+      "computedData": {
+        "categories": [
+          "North",
+          "South"
+        ],
+        "series": [
+          {
+            "name": "Profit",
+            "data": [
+              2520.0,
+              2160.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.6,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.56
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Profit Has Plateaued",
+        "evidence": "Profit comparison by Region",
+        "implication": "Profit momentum is building, which strengthens the case for the forward outlook.",
+        "action": "",
+        "confidence": 0.652,
+        "evidenceList": [
+          "Profit comparison by Region",
+          ""
+        ]
+      },
+      "transitionSubtitle": "Key Business Insights",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Insufficient evidence for a high-confidence recommendation.",
+      "leadershipDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "expectedImpact": "Gather more data before committing capital.",
+        "expectedDownside": "Acting without evidence risks misallocating resources.",
+        "costOfInaction": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+        "confidence": 39.1,
+        "confidenceLabel": "Low",
+        "confidenceExplanation": {
+          "score": 39.1,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (65/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "No driver-engine confidence available for this metric — driver reliability held neutral.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 65.2,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "impact": "Low",
+        "urgency": "low",
+        "supportingEvidence": [],
+        "alternativeAction": "Commission additional data before deciding",
+        "sufficient": false,
+        "score": 4.18,
+        "opportunities": [],
+        "explainabilityCard": {
+          "whatHappened": "Profit Has Plateaued",
+          "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+          "evidence": [],
+          "confidence": {
+            "score": 39.1,
+            "label": "Low",
+            "reasons": [
+              "No statistically reliable entity-level cause — directional confidence is limited.",
+              "Forecast confidence is available (65/100), used only to corroborate.",
+              "Limited opportunity sample — no material growth signal to corroborate the action.",
+              "No driver-engine confidence available for this metric — driver reliability held neutral.",
+              "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ],
+            "evidenceStrength": [
+              {
+                "factor": "Causal evidence",
+                "score": 35.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Forecast evidence",
+                "score": 65.2,
+                "level": "Moderate"
+              },
+              {
+                "factor": "Risk evidence",
+                "score": 50.0,
+                "level": "Moderate"
+              },
+              {
+                "factor": "Opportunity evidence",
+                "score": 30.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Driver reliability",
+                "score": 50.0,
+                "level": "Moderate"
+              },
+              {
+                "factor": "Business traceability",
+                "score": 40.0,
+                "level": "Weak"
+              }
+            ],
+            "howToImprove": [
+              "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+              "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+              "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+            ]
+          },
+          "businessImpact": "Gather more data before committing capital.",
+          "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+          "expectedOutcome": "No high-confidence outcome can be projected from current evidence.",
+          "risk": "Acting without evidence risks misallocating resources.",
+          "dataLimitations": "Insufficient evidence for a high-confidence recommendation.",
+          "missingEvidence": [
+            "Causal evidence is weak (35.0/100).",
+            "Opportunity evidence is weak (30.0/100).",
+            "Business traceability is weak (40.0/100).",
+            "Insufficient evidence for a high-confidence recommendation."
+          ]
+        },
+        "evidenceCount": 0,
+        "evidenceChain": [
+          "Leadership Decision"
+        ],
+        "evidenceItems": [],
+        "traceabilityScore": 0,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 39.1,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 65.2
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 50.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (65/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "No driver-engine confidence available for this metric — driver reliability held neutral.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Insufficient evidence available.",
+          "whyNotAlternative": "No evidence supports preferring either path.",
+          "whatWouldChange": [
+            "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+          ],
+          "evidence": []
+        },
+        "expectedOutcome": "Outcome uncertain — insufficient evidence to estimate impact.",
+        "timeHorizon": "Unknown",
+        "outcomeScenarios": {
+          "best": "Outcome uncertain — insufficient evidence to estimate impact.",
+          "base": "Outcome uncertain — insufficient evidence to estimate impact.",
+          "worst": "Outcome uncertain — insufficient evidence to estimate impact.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "Outcome uncertain — the cost of inaction cannot be estimated on current evidence."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Insufficient evidence available to answer with confidence.",
+          "whyNow": "Insufficient evidence available to answer with confidence.",
+          "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+          "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+          "whatToExpect": "Insufficient evidence available to answer with confidence."
+        },
+        "actionPlan": {
+          "nextStep": "Gather more evidence before committing to a strategic action",
+          "owner": "Strategy",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Gather more evidence before committing to a strategic action",
+              "description": "Collect more history or a clearer signal before allocating capital.",
+              "priority": "high",
+              "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+              "owner": "Strategy",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Re-run the analysis once a clearer signal is available",
+              "description": "Repeat the decision analysis when more data exists.",
+              "priority": "medium",
+              "rationale": "Avoids acting on noise.",
+              "owner": "Leadership",
+              "phase": "30–60",
+              "linkedEvidence": []
+            }
+          ],
+          "successMetrics": {
+            "leading": [],
+            "lagging": [],
+            "note": "No reliable KPI identified — validate the signal before setting targets."
+          }
+        }
+      },
+      "speakerNotes": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Profit Forecast",
+      "model": "Mamba SSM",
+      "metric": "Profit",
+      "forecastDays": 360,
+      "confidenceInterval": true,
+      "artifactId": "artifact-profit",
+      "forecastMeta": {
+        "model": "Mamba SSM",
+        "model_id": "damped_trend_fallback",
+        "horizon_steps": 12,
+        "grain": "month",
+        "horizon_days": 360,
+        "horizon_label": "360 Days",
+        "confidence": 0.652,
+        "confidence_pct": 65,
+        "confidence_label": "high",
+        "interval_pct": 95
+      },
+      "summary": "Mamba SSM projects Profit to grow 59.3% over the next 12 months.",
+      "computedData": {
+        "historical": [
+          720.0,
+          60.0,
+          120.0,
+          180.0,
+          240.0,
+          300.0,
+          360.0,
+          420.0,
+          480.0,
+          540.0,
+          600.0,
+          660.0
+        ],
+        "forecast": [
+          705.1805358272702,
+          755.6064986821156,
+          800.9898652514763,
+          841.8348951639011,
+          878.5954220850833,
+          911.6798963141474,
+          941.4559231203051,
+          968.2543472458469,
+          992.3729289588346,
+          1014.0796525005236,
+          1033.6157036880436,
+          1051.1981497568117
+        ],
+        "lower": [
+          498.0573840551904,
+          548.4833469100358,
+          593.8667134793966,
+          634.7117433918213,
+          671.4722703130035,
+          704.5567445420677,
+          734.3327713482254,
+          761.1311954737671,
+          785.2497771867547,
+          806.9565007284439,
+          826.4925519159638,
+          844.0749979847319
+        ],
+        "upper": [
+          912.30368759935,
+          962.7296504541953,
+          1008.113017023556,
+          1048.958046935981,
+          1085.7185738571632,
+          1118.8030480862271,
+          1148.5790748923848,
+          1175.3774990179268,
+          1199.4960807309144,
+          1221.2028042726033,
+          1240.7388554601234,
+          1258.3213015288916
+        ],
+        "labels": [
+          "2024-01-01",
+          "2024-02-01",
+          "2024-03-01",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-06-01",
+          "2024-07-01",
+          "2024-08-01",
+          "2024-09-01",
+          "2024-10-01",
+          "2024-11-01",
+          "2024-12-01",
+          "2025-01-01",
+          "2025-02-01",
+          "2025-03-01",
+          "2025-04-01",
+          "2025-05-01",
+          "2025-06-01",
+          "2025-07-01",
+          "2025-08-01",
+          "2025-09-01",
+          "2025-10-01",
+          "2025-11-01",
+          "2025-12-01"
+        ]
+      },
+      "speakerNotes": "",
+      "figureId": "profit",
+      "scenarioBest": 1258.32,
+      "scenarioWorst": 844.07,
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "Profit Has Plateaued",
+        "evidence": "Mamba SSM projects Profit to grow 59.3% over the next 12 months.",
+        "implication": "",
+        "action": "",
+        "confidence": 0.652,
+        "evidenceList": [
+          "Mamba SSM projects Profit to grow 59.3% over the next 12 months.",
+          ""
+        ]
+      },
+      "transitionSubtitle": "The Resolution",
+      "storyRole": "appendix"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "growth_story",
+    "title": "Performance Review",
+    "total_insights": 4,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Situation",
+        "headline": "Performance is up — here is what is driving it.",
+        "insights": [],
+        "narrative_hook": "But every growth story has a complication."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Complication",
+        "headline": "What could erode this momentum — and what to watch.",
+        "insights": [],
+        "narrative_hook": "The data points to a clear path forward."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Resolution",
+        "headline": "Where this trajectory leads and what to do to sustain it.",
+        "insights": [
+          {
+            "metric": "Margin %",
+            "observation": "Margin % held broadly flat year-over-year (+0.0%), essentially level with the prior period.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Margin % as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "medium",
+            "confidence": 0.314,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": 0.0,
+            "source_kind": "kpi_move"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Margin %",
+      "observation": "Margin % held broadly flat year-over-year (+0.0%), essentially level with the prior period.",
+      "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Margin % as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "medium",
+      "confidence": 0.314,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": 0.0,
+      "source_kind": "kpi_move"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Profit; the movement is broad-based churn (no dominant members). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Business performance is stable with no material drivers, risks, or actions identified.",
+      "keyTakeaways": [
+        "Business performance is stable with no material drivers, risks, or actions identified.",
+        ""
+      ],
+      "confidence": 0.652
+    },
+    "drivers": [],
+    "risks": [],
+    "recommendations": [],
+    "forecastOutlook": {
+      "metric": "Profit",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": 59.3,
+      "horizon": 12,
+      "confidence": 0.652,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 1258.32,
+        "worst": 844.07,
+        "text": "Best case 1,258, worst case 844."
+      }
+    },
+    "fallback": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+      "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+      "expectedImpact": "Gather more data before committing capital.",
+      "expectedDownside": "Acting without evidence risks misallocating resources.",
+      "costOfInaction": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+      "confidence": 39.1,
+      "confidenceLabel": "Low",
+      "confidenceExplanation": {
+        "score": 39.1,
+        "label": "Low",
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (65/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "No driver-engine confidence available for this metric — driver reliability held neutral.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ],
+        "evidenceStrength": [
+          {
+            "factor": "Causal evidence",
+            "score": 35.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Forecast evidence",
+            "score": 65.2,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Risk evidence",
+            "score": 50.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Opportunity evidence",
+            "score": 30.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Driver reliability",
+            "score": 50.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Business traceability",
+            "score": 40.0,
+            "level": "Weak"
+          }
+        ],
+        "howToImprove": [
+          "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+          "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+          "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+        ]
+      },
+      "impact": "Low",
+      "urgency": "low",
+      "supportingEvidence": [],
+      "alternativeAction": "Commission additional data before deciding",
+      "sufficient": false,
+      "score": 4.18,
+      "opportunities": [],
+      "explainabilityCard": {
+        "whatHappened": "Profit Has Plateaued",
+        "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "evidence": [],
+        "confidence": {
+          "score": 39.1,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (65/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "No driver-engine confidence available for this metric — driver reliability held neutral.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 65.2,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "businessImpact": "Gather more data before committing capital.",
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "expectedOutcome": "No high-confidence outcome can be projected from current evidence.",
+        "risk": "Acting without evidence risks misallocating resources.",
+        "dataLimitations": "Insufficient evidence for a high-confidence recommendation.",
+        "missingEvidence": [
+          "Causal evidence is weak (35.0/100).",
+          "Opportunity evidence is weak (30.0/100).",
+          "Business traceability is weak (40.0/100).",
+          "Insufficient evidence for a high-confidence recommendation."
+        ]
+      },
+      "evidenceCount": 0,
+      "evidenceChain": [
+        "Leadership Decision"
+      ],
+      "evidenceItems": [],
+      "traceabilityScore": 0,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 39.1,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 65.2
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 50.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (65/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "No driver-engine confidence available for this metric — driver reliability held neutral.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Insufficient evidence available.",
+        "whyNotAlternative": "No evidence supports preferring either path.",
+        "whatWouldChange": [
+          "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+        ],
+        "evidence": []
+      },
+      "expectedOutcome": "Outcome uncertain — insufficient evidence to estimate impact.",
+      "timeHorizon": "Unknown",
+      "outcomeScenarios": {
+        "best": "Outcome uncertain — insufficient evidence to estimate impact.",
+        "base": "Outcome uncertain — insufficient evidence to estimate impact.",
+        "worst": "Outcome uncertain — insufficient evidence to estimate impact.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "Outcome uncertain — the cost of inaction cannot be estimated on current evidence."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Insufficient evidence available to answer with confidence.",
+        "whyNow": "Insufficient evidence available to answer with confidence.",
+        "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+        "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+        "whatToExpect": "Insufficient evidence available to answer with confidence."
+      },
+      "actionPlan": {
+        "nextStep": "Gather more evidence before committing to a strategic action",
+        "owner": "Strategy",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Gather more evidence before committing to a strategic action",
+            "description": "Collect more history or a clearer signal before allocating capital.",
+            "priority": "high",
+            "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+            "owner": "Strategy",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Re-run the analysis once a clearer signal is available",
+            "description": "Repeat the decision analysis when more data exists.",
+            "priority": "medium",
+            "rationale": "Avoids acting on noise.",
+            "owner": "Leadership",
+            "phase": "30–60",
+            "linkedEvidence": []
+          }
+        ],
+        "successMetrics": {
+          "leading": [],
+          "lagging": [],
+          "note": "No reliable KPI identified — validate the signal before setting targets."
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 3,
+    "diagnostic": 4,
+    "predictive": 2,
+    "prescriptive": 1,
+    "quality_score": 0.7,
+    "valid_slides": 7,
+    "total_slides": 10,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "predictive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "predictive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "cost",
+      "metric": "Cost",
+      "value": 3120.0,
+      "delta_pct": 10.0,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "profit",
+      "metric": "Profit",
+      "value": 4680.0,
+      "delta_pct": 10.0,
+      "forecast_value": 1051.2,
+      "forecast_growth": 59.3,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 12.0,
+      "delta_pct": null,
+      "forecast_value": 1.0,
+      "forecast_growth": 0.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 7800.0,
+      "delta_pct": 10.0,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "profit",
+      "metric": "Profit",
+      "value": 4680.0,
+      "delta_pct": 10.0,
+      "forecast_value": 1051.2,
+      "forecast_growth": 59.3,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "31a0744cfd79",
+  "datasetId": "sqlite:/tmp/pytest-of-root/pytest-491/test_package_builds_all_three0/cross.db",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Revenue",
+      "Profit",
+      "Cost"
+    ],
+    "recommendationMetrics": [
+      "Profit",
+      "Revenue",
+      "Cost"
+    ],
+    "forecast": {
+      "metric": "Profit",
+      "growthPct": 59.3,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "entityRootCause": {
+    "metric": "Profit",
+    "headline": "Profit: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Profit change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Profit; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Profit Has Plateaued",
+    "executivePosition": "Across customers, orders and products, sales has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Profit: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Launch a Targeted Improvement Initiative for Profit",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+    "chosen": null,
+    "reason": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+    "sufficient": false,
+    "confidence": 39.1,
+    "confidenceLabel": "Low"
+  },
+  "headline": "Profit Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.687,
+    "signalDensity": 0.846,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "The Situation",
+      "The Complication",
+      "Key Business Insights",
+      "The Resolution",
+      "Strategic Recommendations",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Revenue",
+      "Profit",
+      "Margin %",
+      "Cost",
+      "Margin %"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": null,
+  "evidenceGraph": null,
+  "outcomeModel": null,
+  "executionPlan": null,
+  "storyPlan": {
+    "subject": "Profit",
+    "thesisHeadline": "Profit Has Plateaued",
+    "archetype": "strategic_stagnation",
+    "beatCount": 4,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Profit Has Plateaued",
+        "support": [
+          "Business performance is stable with no material drivers, risks, or actions identified."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "situation",
+    "evidence",
+    "appendix"
+  ],
+  "canonicalConfidence": {
+    "score": 39.1,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 1,
+    "supported": 1,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "none",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 98,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "dashboard": [
+        "decision: canonicalDecision realigned to 'insufficient evidence'",
+        "nulled empty elaboration blocks",
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -2 unsupported rec(s)"
+      ],
+      "presentation": [
+        "decision: canonicalDecision realigned to 'insufficient evidence'",
+        "collapsed 3 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "pruned 1 vanity KPI tile(s)",
+        "reconciled hero subtitle/description to the headline"
+      ],
+      "memo": [
+        "decision: canonicalDecision realigned to 'insufficient evidence'",
+        "recommendations reconciled to decision",
+        "forecast confidence capped to decision (Low)",
+        "nulled empty elaboration blocks",
+        "neutralised contradictory/banned legacy prose"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Profit Has Plateaued",
+    "situation": {
+      "currentState": "Business performance is stable with no material drivers, risks, or actions identified.",
+      "trendState": "stable",
+      "confidence": 0.652
+    },
+    "supportingPoints": [
+      "Profit is projected to grow 59% over the next 12 months."
+    ],
+    "businessConsequence": "Profit is projected to grow 59% over the next 12 months.",
+    "confidence": 0.652,
+    "whatIsHappening": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "whyItMatters": "Profit is projected to grow 59% over the next 12 months.",
+    "whatToDo": null,
+    "lead": "whatToDo"
+  }
+}

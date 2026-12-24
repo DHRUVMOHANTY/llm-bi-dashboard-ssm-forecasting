@@ -1,0 +1,1420 @@
+{
+  "memoId": "memo-chinook-2f3dbf-detailed",
+  "datasetId": "sqlite:/app/data/chinook.db",
+  "type": "memo",
+  "title": "Customer Count Has Plateaued",
+  "subtitle": "Business · Prepared August 02, 2026",
+  "audience": null,
+  "archetype": "steady_state",
+  "themeId": "boardroom_light",
+  "accent": "#a78bfa",
+  "generatedAt": "2026-08-02T13:44:55.309325",
+  "summary": "Customer Count has remained effectively flat for 5 periods. The business is not experiencing a downturn — it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.",
+  "metrics": [
+    {
+      "label": "Customer Count",
+      "value": "59.00",
+      "change": -2.1,
+      "format": "number",
+      "timeframe": "YoY",
+      "figureId": "customer_count"
+    },
+    {
+      "label": "Record Count",
+      "value": "412.00",
+      "change": 2.4,
+      "format": "number",
+      "timeframe": "YoY",
+      "figureId": "record_count"
+    },
+    {
+      "label": "Total",
+      "value": "2.3K",
+      "change": -3.7,
+      "format": "number",
+      "timeframe": "YoY",
+      "figureId": "total"
+    }
+  ],
+  "highlights": [],
+  "recommendations": [],
+  "outlook": "This assumes no structural change to current trend drivers. Forecast confidence is high — 60 periods of history support this projection. Use it as a reliable planning anchor.",
+  "footer": "Prepared by AI Analytics · Business · August 02, 2026",
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Customer Count is growing, with clear contributing drivers.",
+      "keyTakeaways": [
+        "Customer Count is growing, with clear contributing drivers.",
+        "",
+        ""
+      ],
+      "confidence": 0.783
+    },
+    "drivers": [],
+    "risks": [],
+    "recommendations": [
+      {
+        "title": "Mitigate fading Customer Count momentum",
+        "type": "mitigation",
+        "action": "Investigate what powered recent Customer Count performance and reinforce the repeatable drivers before the trajectory cools further.",
+        "rationale": "",
+        "expectedImpact": "Moves Customer Count toward the best case (~7) and away from the worst (~6).",
+        "urgency": "high",
+        "confidence": 0.6,
+        "metric": "Customer Count",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          ""
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Customer Count",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": -5.2,
+      "horizon": 12,
+      "confidence": 0.966,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 6.88,
+        "worst": 6.39,
+        "text": "Best case 7, worst case 6."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Customer Count",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Establishing a durable growth engine is the only path out of the flat trajectory; without it the business stays where it is.",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "If no action is taken, the business remains flat: stagnation continues and the absent growth engine stays absent.",
+      "confidence": 71.2,
+      "confidenceLabel": "Moderate",
+      "confidenceExplanation": {
+        "score": 71.2,
+        "label": "Moderate",
+        "reasons": [
+          "Strong evidence: stasis verdict (74/100).",
+          "Forecast confidence is available (97/100), used only to corroborate.",
+          "No driver-engine confidence available for this metric — driver reliability held neutral.",
+          "Confidence label held at the diagnosis: the recommended new initiative is an unproven move, so confidence is capped at Moderate."
+        ],
+        "evidenceStrength": [
+          {
+            "factor": "Causal evidence",
+            "score": 73.9,
+            "level": "Strong"
+          },
+          {
+            "factor": "Forecast evidence",
+            "score": 96.6,
+            "level": "Strong"
+          },
+          {
+            "factor": "Risk evidence",
+            "score": 50.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Opportunity evidence",
+            "score": 35.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Driver reliability",
+            "score": 50.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Business traceability",
+            "score": 40.0,
+            "level": "Weak"
+          }
+        ],
+        "howToImprove": [
+          "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+          "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+        ]
+      },
+      "impact": "Moderate",
+      "urgency": "high",
+      "supportingEvidence": [
+        "largest base USA",
+        "emerging United Kingdom",
+        "Customer Count has been effectively flat for 5 periods (mean 46, ±1%, net +0.0% start-to-finish). The business is stable but has not established a durable growth engine.",
+        "Lead opportunity: United Kingdom (Billing Country) — Fastest sustained growth; small base."
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 6.4,
+      "opportunities": [
+        {
+          "entity": "United Kingdom",
+          "dimension": "Billing Country",
+          "opportunityScore": 4.69,
+          "growthScore": 10.0,
+          "sizeScore": 2.73,
+          "durabilityScore": 5.0,
+          "riskScore": 6.0,
+          "confidence": 0.35,
+          "ranking": 1,
+          "reason": "Fastest sustained growth; small base"
+        }
+      ],
+      "explainabilityCard": {
+        "whatHappened": "Customer Count Has Plateaued",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "evidence": [
+          "largest base USA",
+          "emerging United Kingdom",
+          "Customer Count has been effectively flat for 5 periods (mean 46, ±1%, net +0.0% start-to-finish). The business is stable but has not established a durable growth engine.",
+          "Lead opportunity: United Kingdom (Billing Country) — Fastest sustained growth; small base."
+        ],
+        "confidence": {
+          "score": 71.2,
+          "label": "Moderate",
+          "reasons": [
+            "Strong evidence: stasis verdict (74/100).",
+            "Forecast confidence is available (97/100), used only to corroborate.",
+            "No driver-engine confidence available for this metric — driver reliability held neutral.",
+            "Confidence label held at the diagnosis: the recommended new initiative is an unproven move, so confidence is capped at Moderate."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 73.9,
+              "level": "Strong"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 96.6,
+              "level": "Strong"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "businessImpact": "Establishing a durable growth engine is the only path out of the flat trajectory; without it the business stays where it is.",
+        "recommendedAction": "Launch a Targeted Improvement Initiative for Customer Count",
+        "expectedOutcome": "Establishing a durable growth engine is the only path out of the flat trajectory; without it the business stays where it is.",
+        "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "dataLimitations": "No material data limitations identified for this decision.",
+        "missingEvidence": [
+          "Opportunity evidence is weak (35.0/100).",
+          "Business traceability is weak (40.0/100)."
+        ]
+      },
+      "evidenceCount": 3,
+      "evidenceChain": [
+        "Customer Count has been effectively flat",
+        "No durable growth engine",
+        "United Kingdom opportunity",
+        "Cost of inaction",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "No durable growth engine",
+        "United Kingdom opportunity",
+        "Cost of inaction"
+      ],
+      "traceabilityScore": 100,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 71.2,
+        "label": "Moderate",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 96.6
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 73.9
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 50.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 35.0
+          }
+        ],
+        "reasons": [
+          "Strong evidence: stasis verdict (74/100).",
+          "Forecast confidence is available (97/100), used only to corroborate.",
+          "No driver-engine confidence available for this metric — driver reliability held neutral.",
+          "Confidence label held at the diagnosis: the recommended new initiative is an unproven move, so confidence is capped at Moderate."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Customer Count. Across customers, tracks and artists, sales has held broadly flat over the period. Customer Count has remained effectively flat for 5 periods. The business is not experiencing a downturn — it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "largest base USA",
+          "emerging United Kingdom",
+          "Customer Count has been effectively flat for 5 periods (mean 46, ±1%, net +0.0% start-to-finish). The business is stable but has not established a durable growth engine.",
+          "Lead opportunity: United Kingdom (Billing Country) — Fastest sustained growth; small base."
+        ]
+      },
+      "expectedOutcome": "Customer Count growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "6–18 months",
+      "outcomeScenarios": {
+        "best": "Customer Count growth momentum is restored as new channels take hold.",
+        "base": "Customer Count growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement — Customer Count remains flat.",
+        "uncertain": false
+      },
+      "inactionExpansion": [
+        "The business remains flat — Customer Count does not grow.",
+        "No durable growth engine forms.",
+        "The emerging United Kingdom opportunity may weaken if it is not resourced."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Customer Count. Across customers, tracks and artists, sales has held broadly flat over the period. Customer Count has remained effectively flat for 5 periods. The business is not experiencing a downturn — it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.",
+        "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned. The emerging United Kingdom opportunity is time-sensitive.",
+        "whatIfWeWait": "If we wait: The business remains flat — Customer Count does not grow. No durable growth engine forms. The emerging United Kingdom opportunity may weaken if it is not resourced.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Customer Count growth resumes slowly; the flat trajectory begins to lift. (confidence Moderate, horizon 6–18 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a validation experiment focused on United Kingdom",
+        "owner": "Strategy",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a validation experiment focused on United Kingdom",
+            "description": "Run a time-boxed, low-cost experiment to test the United Kingdom growth hypothesis.",
+            "priority": "high",
+            "rationale": "United Kingdom identified as the strongest emerging opportunity.",
+            "owner": "Strategy",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "No durable growth engine",
+              "United Kingdom opportunity",
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "No durable growth engine",
+              "United Kingdom opportunity",
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "No durable growth engine",
+              "United Kingdom opportunity",
+              "Cost of inaction"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New initiative activity",
+            "Qualified pipeline in United Kingdom"
+          ],
+          "lagging": [
+            "Customer Count growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "paragraphs": [
+        "Customer Count has remained effectively flat for 5 periods. The business is not experiencing a downturn — it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline."
+      ]
+    },
+    {
+      "title": "Key Drivers",
+      "paragraphs": [
+        "The business is not declining — it is standing still.",
+        "Notably, customer Count has remained effectively unchanged across 5 periods (mean 46, ±1%, net +0.0%).",
+        "The challenge is creating growth, not stopping a decline."
+      ]
+    },
+    {
+      "title": "Emerging Risks",
+      "paragraphs": [
+        "The data surfaces no concentration, deceleration, or volatility signals of sufficient magnitude to threaten the near-term outlook. The absence of a flagged risk is itself a data point: it reflects operational breadth and a lack of dangerous dependency on any single segment. This position of resilience should be actively maintained — not treated as a permanent condition — through disciplined monitoring of the leading indicators identified in the Drivers section."
+      ]
+    },
+    {
+      "title": "Growth Opportunities",
+      "paragraphs": [
+        "Confidence 35%."
+      ]
+    },
+    {
+      "title": "Forecast Outlook",
+      "paragraphs": [
+        "The projection extends a steady recent trajectory rather than assuming a step-change. Confidence in this outlook is moderate."
+      ]
+    },
+    {
+      "title": "Strategic Recommendations",
+      "paragraphs": [
+        "The priority is not defending a Customer Count wiggle but building a durable growth engine — five periods of flat performance show no segment is compounding. The largest current base is Canada (Billing Country); build a repeatable acquisition motion around it rather than defending a noise-level dip."
+      ]
+    },
+    {
+      "title": "Decision Required",
+      "paragraphs": [
+        "Recommended Action: Launch a Targeted Improvement Initiative for Customer Count.",
+        "Why: No organic growth signal exists in the current portfolio.",
+        "Expected Impact: Establishing a durable growth engine is the only path out of the flat trajectory; without it the business stays where it is.",
+        "Expected Downside: Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "Cost Of Inaction: If no action is taken, the business remains flat: stagnation continues and the absent growth engine stays absent.",
+        "Confidence: Moderate (71/100).",
+        "Supporting Evidence: largest base USA emerging United Kingdom Customer Count has been effectively flat for 5 periods (mean 46, ±1%, net +0.0% start-to-finish). The business is stable but has not established a durable growth engine. Lead opportunity: United Kingdom (Billing Country) — Fastest sustained growth; small base."
+      ]
+    },
+    {
+      "title": "Expected Outcomes",
+      "paragraphs": [
+        "If we act:.",
+        "Best — Customer Count growth momentum is restored as new channels take hold.",
+        "Base — Customer Count growth resumes slowly; the flat trajectory begins to lift.",
+        "Worst — No measurable improvement — Customer Count remains flat.",
+        "Expected — Customer Count growth resumes slowly; the flat trajectory begins to lift. (confidence Moderate, horizon 6–18 months).",
+        "If we do nothing: The business remains flat — Customer Count does not grow. No durable growth engine forms. The emerging United Kingdom opportunity may weaken if it is not resourced."
+      ]
+    },
+    {
+      "title": "Execution Plan",
+      "paragraphs": [
+        "Objective: Launch a Targeted Improvement Initiative for Customer Count — Customer Count growth resumes slowly; the flat trajectory begins to lift.",
+        "This is a validate-first plan — prove the opportunity with a pilot before committing major investment.",
+        "What happens next: Launch a validation experiment focused on United Kingdom; Run a pilot and instrument leading indicators; Define leading and lagging success metrics; Review pilot results before committing further investment.",
+        "Who owns it: Strategy (Leadership sponsors).",
+        "How success is measured: leading — New initiative activity, Qualified pipeline in United Kingdom; lagging — Customer Count growth.",
+        "When leadership reviews progress: 30-day (Execution check); 90-day (Early outcome check); 180-day (Strategy review)."
+      ]
+    },
+    {
+      "title": "Supporting Evidence",
+      "paragraphs": [
+        "1. No durable growth engine.",
+        "At the same time, 2. United Kingdom opportunity.",
+        "Worth a closer look, 3. Cost of inaction."
+      ]
+    }
+  ],
+  "wordCount": 416,
+  "renderedFigures": [
+    {
+      "figure_id": "customer_count",
+      "metric": "Customer Count",
+      "value": 59.0,
+      "delta_pct": -2.1,
+      "forecast_value": 6.64,
+      "forecast_growth": -5.2,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "total",
+      "metric": "Total",
+      "value": 2328.6,
+      "delta_pct": -3.7,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 412.0,
+      "delta_pct": 2.4,
+      "forecast_value": 6.63,
+      "forecast_growth": -5.3,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "customer_count",
+      "metric": "Customer Count",
+      "value": 59.0,
+      "delta_pct": -2.1,
+      "forecast_value": 6.64,
+      "forecast_growth": -5.2,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "bundleId": "508ddd0fec3b",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Customer Count",
+      "Record Count",
+      "Total"
+    ],
+    "recommendationMetrics": [
+      "Customer Count",
+      "Record Count",
+      "Total"
+    ],
+    "forecast": {
+      "metric": "Customer Count",
+      "growthPct": -5.2,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "entityRootCause": {
+    "metric": "Customer Count",
+    "headline": "Customer Count has been effectively flat for 5 periods (mean 46, ±1%, net +0.0% start-to-finish). The business is stable but has not established a durable growth engine.",
+    "stasis": {
+      "periods": 5,
+      "mean": 46.4,
+      "cv": 0.011,
+      "net_growth_pct": 0.0,
+      "is_stasis": true,
+      "headline": "Customer Count has been effectively flat for 5 periods (mean 46, ±1%, net +0.0% start-to-finish). The business is stable but has not established a durable growth engine.",
+      "confidence": 0.74
+    },
+    "attributions": [
+      {
+        "dimension": "Billing Country",
+        "stability": "below_noise",
+        "net_delta": -1.0,
+        "gross_movement": 19.0,
+        "confidence": 0.2,
+        "note": "Net Customer Count change (-1.00) is 2% of the base — within normal period-to-period variation. No entity is reported as a cause; the movement is churn, not a concentrated, addressable shift.",
+        "top_movers": [
+          {
+            "member": "Canada",
+            "delta": 3.0,
+            "pct_change": 75.0,
+            "share_of_gross": 0.158,
+            "direction": "improving"
+          },
+          {
+            "member": "Germany",
+            "delta": -3.0,
+            "pct_change": -75.0,
+            "share_of_gross": 0.158,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "United Kingdom",
+            "delta": 2.0,
+            "pct_change": 200.0,
+            "share_of_gross": 0.105,
+            "direction": "improving"
+          },
+          {
+            "member": "USA",
+            "delta": -2.0,
+            "pct_change": -15.4,
+            "share_of_gross": 0.105,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "France",
+            "delta": -1.0,
+            "pct_change": -20.0,
+            "share_of_gross": 0.053,
+            "direction": "deteriorating"
+          }
+        ]
+      },
+      {
+        "dimension": "Billing State",
+        "stability": "below_noise",
+        "net_delta": 1.0,
+        "gross_movement": 11.0,
+        "confidence": 0.2,
+        "note": "Net Customer Count change (+1.00) is 4% of the base — within normal period-to-period variation. No entity is reported as a cause; the movement is churn, not a concentrated, addressable shift.",
+        "top_movers": [
+          {
+            "member": "WA",
+            "delta": -1.0,
+            "pct_change": -100.0,
+            "share_of_gross": 0.091,
+            "direction": "lost"
+          },
+          {
+            "member": "DF",
+            "delta": -1.0,
+            "pct_change": -100.0,
+            "share_of_gross": 0.091,
+            "direction": "lost"
+          },
+          {
+            "member": "AB",
+            "delta": 1.0,
+            "pct_change": null,
+            "share_of_gross": 0.091,
+            "direction": "new"
+          },
+          {
+            "member": "ON",
+            "delta": 1.0,
+            "pct_change": 100.0,
+            "share_of_gross": 0.091,
+            "direction": "improving"
+          },
+          {
+            "member": "Dublin",
+            "delta": 1.0,
+            "pct_change": null,
+            "share_of_gross": 0.091,
+            "direction": "new"
+          }
+        ]
+      },
+      {
+        "dimension": "Customer Country",
+        "stability": "below_noise",
+        "net_delta": -1.0,
+        "gross_movement": 19.0,
+        "confidence": 0.2,
+        "note": "Net Customer Count change (-1.00) is 2% of the base — within normal period-to-period variation. No entity is reported as a cause; the movement is churn, not a concentrated, addressable shift.",
+        "top_movers": [
+          {
+            "member": "Canada",
+            "delta": 3.0,
+            "pct_change": 75.0,
+            "share_of_gross": 0.158,
+            "direction": "improving"
+          },
+          {
+            "member": "Germany",
+            "delta": -3.0,
+            "pct_change": -75.0,
+            "share_of_gross": 0.158,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "United Kingdom",
+            "delta": 2.0,
+            "pct_change": 200.0,
+            "share_of_gross": 0.105,
+            "direction": "improving"
+          },
+          {
+            "member": "USA",
+            "delta": -2.0,
+            "pct_change": -15.4,
+            "share_of_gross": 0.105,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "France",
+            "delta": -1.0,
+            "pct_change": -20.0,
+            "share_of_gross": 0.053,
+            "direction": "deteriorating"
+          }
+        ]
+      },
+      {
+        "dimension": "Customer State",
+        "stability": "below_noise",
+        "net_delta": 1.0,
+        "gross_movement": 11.0,
+        "confidence": 0.2,
+        "note": "Net Customer Count change (+1.00) is 4% of the base — within normal period-to-period variation. No entity is reported as a cause; the movement is churn, not a concentrated, addressable shift.",
+        "top_movers": [
+          {
+            "member": "WA",
+            "delta": -1.0,
+            "pct_change": -100.0,
+            "share_of_gross": 0.091,
+            "direction": "lost"
+          },
+          {
+            "member": "DF",
+            "delta": -1.0,
+            "pct_change": -100.0,
+            "share_of_gross": 0.091,
+            "direction": "lost"
+          },
+          {
+            "member": "AB",
+            "delta": 1.0,
+            "pct_change": null,
+            "share_of_gross": 0.091,
+            "direction": "new"
+          },
+          {
+            "member": "ON",
+            "delta": 1.0,
+            "pct_change": 100.0,
+            "share_of_gross": 0.091,
+            "direction": "improving"
+          },
+          {
+            "member": "Dublin",
+            "delta": 1.0,
+            "pct_change": null,
+            "share_of_gross": 0.091,
+            "direction": "new"
+          }
+        ]
+      }
+    ],
+    "chain": {
+      "observation": "Customer Count has been effectively flat for 5 periods (mean 46, ±1%, net +0.0% start-to-finish). The business is stable but has not established a durable growth engine.",
+      "causes": [],
+      "business_impact": "The forecast extends a plateau, not a decline — the strategic gap is the absence of a compounding growth driver, not a single failing segment.",
+      "confidence": 0.74,
+      "evidence_sufficient": true
+    },
+    "opportunities": [
+      {
+        "kind": "fastest_growing",
+        "entity": "United Kingdom",
+        "dimension": "Billing Country",
+        "evidence": "",
+        "confidence": 0.35
+      }
+    ],
+    "recommendations": [
+      "The priority is not defending a Customer Count wiggle but building a durable growth engine — five periods of flat performance show no segment is compounding. The largest current base is Canada (Billing Country); build a repeatable acquisition motion around it rather than defending a noise-level dip."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Customer Count Has Plateaued",
+    "executivePosition": "Across customers, tracks and artists, sales has held broadly flat over the period. Customer Count has remained effectively flat for 5 periods. The business is not experiencing a downturn — it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.",
+    "rootCauseSummary": "Customer Count has been effectively flat for 5 periods (mean 46, ±1%, net +0.0% start-to-finish). The business is stable but has not established a durable growth engine.",
+    "decision": {
+      "optionA": "Launch a Targeted Improvement Initiative for Customer Count",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": [
+        "largest base USA",
+        "emerging United Kingdom"
+      ]
+    },
+    "confidence": 0.74,
+    "rationale": [
+      "Stasis confidence 0.74 ≥ 0.55: a flat business cannot be a turnaround/risk story. Archetype forced to strategic_stagnation."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Launch a Targeted Improvement Initiative for Customer Count",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": [
+      "largest base USA",
+      "emerging United Kingdom"
+    ]
+  },
+  "headline": "Customer Count Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.585,
+    "signalDensity": 0.667,
+    "removedMetrics": [
+      "Total",
+      "Record Count"
+    ],
+    "removedSlides": [
+      "What This Means",
+      "The Situation",
+      "The Complication",
+      "Key Business Insights",
+      "The Resolution",
+      "Strategic Recommendations",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Customer Count"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Customer Count",
+    "sufficient": true,
+    "recommendedAction": "Launch a Targeted Improvement Initiative for Customer Count",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Customer Count",
+      "expectedErosion": "Continued stagnation — no growth engine emerges and the flat trajectory persists, compounding the opportunity cost each period.",
+      "forecastSupport": "Customer Count has been effectively flat for 5 periods (mean 46, ±1%, net +0.0% start-to-finish). The business is stable but has not established a durable growth engine.",
+      "riskSupport": "",
+      "severity": "moderate",
+      "summary": "If no action is taken, the business remains flat: stagnation continues and the absent growth engine stays absent."
+    },
+    "decisionConfidence": {
+      "score": 71.2,
+      "label": "Moderate",
+      "forecastConfidence": 96.6,
+      "entityConfidence": 73.9,
+      "riskCertainty": 50.0,
+      "opportunityQuality": 35.0,
+      "driverReliability": 50.0,
+      "traceability": 40.0,
+      "reasons": [
+        "Strong evidence: stasis verdict (74/100).",
+        "Forecast confidence is available (97/100), used only to corroborate.",
+        "No driver-engine confidence available for this metric — driver reliability held neutral.",
+        "Confidence label held at the diagnosis: the recommended new initiative is an unproven move, so confidence is capped at Moderate."
+      ]
+    },
+    "decisionScore": {
+      "impact": 5.76,
+      "confidence": 7.12,
+      "urgency": 7.5,
+      "reversibility": 5.5,
+      "executionDifficulty": 5.5,
+      "strategicAlignment": 6.8,
+      "overall": 6.4
+    },
+    "expectedOutcome": "Establishing a durable growth engine is the only path out of the flat trajectory; without it the business stays where it is.",
+    "supportingEvidence": [
+      "largest base USA",
+      "emerging United Kingdom",
+      "Customer Count has been effectively flat for 5 periods (mean 46, ±1%, net +0.0% start-to-finish). The business is stable but has not established a durable growth engine.",
+      "Lead opportunity: United Kingdom (Billing Country) — Fastest sustained growth; small base."
+    ],
+    "recommendedOption": {
+      "title": "Launch a Targeted Improvement Initiative for Customer Count",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Establishing a durable growth engine is the only path out of the flat trajectory; without it the business stays where it is.",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.71,
+      "urgency": "high",
+      "supportingEvidence": [
+        "largest base USA",
+        "emerging United Kingdom",
+        "Customer Count has been effectively flat for 5 periods (mean 46, ±1%, net +0.0% start-to-finish). The business is stable but has not established a durable growth engine.",
+        "Lead opportunity: United Kingdom (Billing Country) — Fastest sustained growth; small base."
+      ],
+      "score": 6.4,
+      "rationale": "Across customers, tracks and artists, sales has held broadly flat over the period. Customer Count has remained effectively flat for 5 periods. The business is not experiencing a downturn — it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: launch a targeted improvement initiative for customer count.",
+      "confidence": 0.51,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [
+      {
+        "entity": "United Kingdom",
+        "dimension": "Billing Country",
+        "opportunityScore": 4.69,
+        "growthScore": 10.0,
+        "sizeScore": 2.73,
+        "durabilityScore": 5.0,
+        "riskScore": 6.0,
+        "confidence": 0.35,
+        "ranking": 1,
+        "reason": "Fastest sustained growth; small base"
+      }
+    ],
+    "archetype": "strategic_stagnation",
+    "headline": "Customer Count Has Plateaued",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Customer Count Has Plateaued",
+          "confidence": 0.71,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Launch a Targeted Improvement Initiative for Customer Count",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.71,
+          "source": "decision_package"
+        },
+        {
+          "id": "finding_flat",
+          "type": "finding",
+          "title": "Customer Count has been effectively flat",
+          "description": "Customer Count has been effectively flat for 5 periods (mean 46, ±1%, net +0.0% start-to-finish). The business is stable but has not established a durable growth engine.",
+          "confidence": 0.74,
+          "source": "stasis"
+        },
+        {
+          "id": "finding_no_engine",
+          "type": "finding",
+          "title": "No durable growth engine",
+          "description": "A flat multi-year trajectory means no organic growth engine has formed.",
+          "confidence": 0.74,
+          "source": "stasis"
+        },
+        {
+          "id": "opportunity_0",
+          "type": "opportunity",
+          "title": "United Kingdom opportunity",
+          "description": "Fastest sustained growth; small base",
+          "confidence": 0.35,
+          "source": "entity_opportunity"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "If no action is taken, the business remains flat: stagnation continues and the absent growth engine stays absent.",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 71/100 (Moderate)",
+          "description": "Strong evidence: stasis verdict (74/100).; Forecast confidence is available (97/100), used only to corroborate.; No driver-engine confidence available for this metric — driver reliability held neutral.; Confidence label held at the diagnosis: the recommended new initiative is an unproven move, so confidence is capped at Moderate.",
+          "confidence": 0.71,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 97/100",
+          "description": "",
+          "confidence": 0.97,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 74/100",
+          "description": "",
+          "confidence": 0.74,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 50/100",
+          "description": "",
+          "confidence": 0.5,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "finding_flat",
+          "target": "finding_no_engine",
+          "relationship": "supports"
+        },
+        {
+          "source": "finding_no_engine",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "opportunity_0",
+          "target": "recommendation",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": "finding_flat",
+        "driver": "finding_no_engine",
+        "risk": "risk_inaction",
+        "forecast": null,
+        "opportunity": "opportunity_0",
+        "decision": "decision",
+        "order": [
+          "finding_flat",
+          "finding_no_engine",
+          "opportunity_0",
+          "risk_inaction",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 3,
+      "traceabilityScore": 100
+    },
+    "traceability": {
+      "overall": 100,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": null,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 1.0,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 1.0,
+        "decision": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Customer Count. Across customers, tracks and artists, sales has held broadly flat over the period. Customer Count has remained effectively flat for 5 periods. The business is not experiencing a downturn — it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": [
+        "largest base USA",
+        "emerging United Kingdom",
+        "Customer Count has been effectively flat for 5 periods (mean 46, ±1%, net +0.0% start-to-finish). The business is stable but has not established a durable growth engine.",
+        "Lead opportunity: United Kingdom (Billing Country) — Fastest sustained growth; small base."
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 71.2,
+      "label": "Moderate",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 96.6
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 73.9
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 50.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 35.0
+        }
+      ],
+      "reasons": [
+        "Strong evidence: stasis verdict (74/100).",
+        "Forecast confidence is available (97/100), used only to corroborate.",
+        "No driver-engine confidence available for this metric — driver reliability held neutral.",
+        "Confidence label held at the diagnosis: the recommended new initiative is an unproven move, so confidence is capped at Moderate."
+      ]
+    },
+    "evidenceItems": [
+      "No durable growth engine",
+      "United Kingdom opportunity",
+      "Cost of inaction"
+    ],
+    "chain": {
+      "finding": "finding_flat",
+      "driver": "finding_no_engine",
+      "risk": "risk_inaction",
+      "forecast": null,
+      "opportunity": "opportunity_0",
+      "decision": "decision",
+      "order": [
+        "finding_flat",
+        "finding_no_engine",
+        "opportunity_0",
+        "risk_inaction",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Customer Count",
+    "scenario": {
+      "name": "Launch a Targeted Improvement Initiative for Customer Count",
+      "description": "Customer Count Has Plateaued",
+      "expectedOutcome": "Customer Count growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Customer Count growth momentum is restored as new channels take hold.",
+      "baseCase": "Customer Count growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement — Customer Count remains flat.",
+      "confidence": "Moderate",
+      "timeHorizon": "6–18 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Customer Count growth momentum is restored as new channels take hold.",
+        "upside": "New growth channels (e.g. United Kingdom) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "The Customer Count growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears.",
+          "The opportunity signal is weak and may not materialise."
+        ],
+        "likelihood": "plausible"
+      },
+      {
+        "label": "base",
+        "narrative": "Customer Count growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. United Kingdom) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "The Customer Count growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears.",
+          "The opportunity signal is weak and may not materialise."
+        ],
+        "likelihood": "plausible"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement — Customer Count remains flat.",
+        "upside": "New growth channels (e.g. United Kingdom) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "The Customer Count growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears.",
+          "The opportunity signal is weak and may not materialise."
+        ],
+        "likelihood": "plausible"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Customer Count",
+      "expectedBenefit": "New growth channels (e.g. United Kingdom) emerge and start to compound.",
+      "costOfInaction": "If no action is taken, the business remains flat: stagnation continues and the absent growth engine stays absent.",
+      "expectedTimeToEffect": "6–18 months",
+      "confidence": "Moderate",
+      "evidenceLinks": [
+        "No durable growth engine",
+        "United Kingdom opportunity",
+        "Cost of inaction"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat — Customer Count does not grow.",
+      "No durable growth engine forms.",
+      "The emerging United Kingdom opportunity may weaken if it is not resourced."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Customer Count. Across customers, tracks and artists, sales has held broadly flat over the period. Customer Count has remained effectively flat for 5 periods. The business is not experiencing a downturn — it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.",
+      "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned. The emerging United Kingdom opportunity is time-sensitive.",
+      "whatIfWeWait": "If we wait: The business remains flat — Customer Count does not grow. No durable growth engine forms. The emerging United Kingdom opportunity may weaken if it is not resourced.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Customer Count growth resumes slowly; the flat trajectory begins to lift. (confidence Moderate, horizon 6–18 months)."
+    },
+    "uncertain": false,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Customer Count",
+      "expectedOutcome": "Customer Count growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Moderate",
+      "timeHorizon": "6–18 months",
+      "uncertain": false,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Launch a Targeted Improvement Initiative for Customer Count",
+    "objective": "Launch a Targeted Improvement Initiative for Customer Count — Customer Count growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Strategy",
+    "timeHorizon": "6–18 months",
+    "actions": [
+      {
+        "title": "Launch a validation experiment focused on United Kingdom",
+        "description": "Run a time-boxed, low-cost experiment to test the United Kingdom growth hypothesis.",
+        "priority": "high",
+        "rationale": "United Kingdom identified as the strongest emerging opportunity.",
+        "owner": "Strategy",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "No durable growth engine",
+          "United Kingdom opportunity",
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "No durable growth engine",
+          "United Kingdom opportunity",
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "No durable growth engine",
+          "United Kingdom opportunity",
+          "Cost of inaction"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch a validation experiment focused on United Kingdom",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "New initiative activity",
+        "Qualified pipeline in United Kingdom"
+      ],
+      "lagging": [
+        "Customer Count growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Customer Count",
+      "nextStep": "Launch a validation experiment focused on United Kingdom",
+      "owner": "Strategy",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "canonicalConfidence": {
+    "score": 71.2,
+    "label": "Moderate"
+  },
+  "traceabilityReport": {
+    "checked": 1,
+    "supported": 1,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 98,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "memo": [
+        "forecast confidence capped to decision (Moderate)",
+        "neutralised contradictory/banned legacy prose",
+        "factGate: 4 rewrite(s)"
+      ],
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "pruned 1 vanity KPI tile(s)",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline",
+        "factGate: 5 rewrite(s)"
+      ],
+      "dashboard": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -1 unsupported rec(s)",
+        "factGate: 1 rewrite(s)"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Customer Count Has Plateaued",
+    "situation": {
+      "currentState": "Customer Count is growing, with clear contributing drivers.",
+      "trendState": "stable",
+      "confidence": 0.783
+    },
+    "supportingPoints": [
+      "Customer Count is projected to decline 5% over the next 12 months."
+    ],
+    "businessConsequence": "Customer Count is projected to decline 5% over the next 12 months.",
+    "confidence": 0.6,
+    "whatIsHappening": "Customer Count is growing, with clear contributing drivers.",
+    "whyItMatters": "Customer Count is projected to decline 5% over the next 12 months.",
+    "whatToDo": "Investigate what powered recent Customer Count performance and reinforce the repeatable drivers before the trajectory cools further.",
+    "lead": "whyItMatters"
+  }
+}

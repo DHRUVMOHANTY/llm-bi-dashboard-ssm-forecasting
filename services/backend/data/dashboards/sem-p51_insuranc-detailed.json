@@ -1,0 +1,1834 @@
+{
+    "dashboardId": "sem-p51_insuranc-detailed",
+    "title": "p51_insurance Analytics",
+    "description": "Semantic dashboard generated from 1 business entities via the analytical runtime.",
+    "industry": "Business",
+    "datasetId": "csv:/tmp/p51_insurance.csv",
+    "source": {
+        "semantic": true,
+        "entities": [
+            "Insurance"
+        ]
+    },
+    "theme": {
+        "themeId": "forecast"
+    },
+    "verbosity": "detailed",
+    "density": "compact",
+    "gridRowHeight": 72,
+    "gridMargin": 10,
+    "filters": [
+        {
+            "id": "flt_month",
+            "field": "Month",
+            "label": "Month",
+            "type": "date_range",
+            "reasons": [
+                "primary time dimension"
+            ],
+            "score": 1.0,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_product",
+            "field": "Product",
+            "label": "Product",
+            "type": "multiselect",
+            "options": [
+                "Life",
+                "Home",
+                "Auto"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "ideal cardinality"
+            ],
+            "score": 0.53,
+            "tier": "primary"
+        }
+    ],
+    "filterSet": {
+        "primary": [
+            {
+                "id": "flt_month",
+                "field": "Month",
+                "label": "Month",
+                "type": "date_range",
+                "reasons": [
+                    "primary time dimension"
+                ],
+                "score": 1.0,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_product",
+                "field": "Product",
+                "label": "Product",
+                "type": "multiselect",
+                "options": [
+                    "Life",
+                    "Home",
+                    "Auto"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.53,
+                "tier": "primary"
+            }
+        ],
+        "secondary": []
+    },
+    "sections": [
+        {
+            "id": "kpi_overview",
+            "title": "Key Metrics",
+            "description": "Strategic top-line metrics"
+        },
+        {
+            "id": "executive_summary",
+            "title": "Executive Summary",
+            "description": "At-a-glance briefing"
+        },
+        {
+            "id": "forecast_outlook",
+            "title": "Forecast & Outlook",
+            "description": "Demand projection and confidence"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "kpi_claim_count",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "Claim Count",
+            "metric": "Claim Count",
+            "aggregation": "SUM",
+            "format": "number",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "YoY",
+                "changePercent": 0.86
+            },
+            "computedData": {
+                "value": 27770.0,
+                "changePercent": 0.9,
+                "sparkline": [
+                    949.0,
+                    955.0,
+                    1003.0,
+                    1184.0,
+                    1191.0,
+                    771.0,
+                    1038.0,
+                    786.0,
+                    1016.0,
+                    831.0,
+                    958.0,
+                    1100.0,
+                    911.0,
+                    1049.0,
+                    990.0,
+                    1148.0,
+                    1184.0,
+                    889.0,
+                    1117.0,
+                    748.0,
+                    847.0,
+                    1163.0,
+                    1041.0,
+                    840.0,
+                    1051.0,
+                    828.0,
+                    1245.0,
+                    937.0
+                ]
+            }
+        },
+        {
+            "id": "exec_summary",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Executive Summary",
+            "text": "Life accounts for 39% of Claim Count (10,825 of 27,770); lowest is Auto (7,764). Overall, the business is in a steady posture.",
+            "severity": "info",
+            "tags": []
+        },
+        {
+            "id": "exec_insight_0",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Claim Count led by Life (39%)",
+            "text": "Life accounts for 39% of Claim Count (10,825 of 27,770); lowest is Auto (7,764).",
+            "severity": "info",
+            "tags": [
+                "Claim Count",
+                "Product"
+            ]
+        },
+        {
+            "id": "exec_insight_1",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Record Count flat 0.0% YoY",
+            "text": "Record Count held flat 0.0% YoY.",
+            "severity": "info",
+            "tags": [
+                "Record Count",
+                "Month"
+            ]
+        },
+        {
+            "id": "exec_insight_2",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Claim Count is forecastable",
+            "text": "Claim Count has a clean time spine (Month) \u2014 projectable with the SSM forecaster.",
+            "severity": "info",
+            "tags": [
+                "Claim Count",
+                "Month"
+            ]
+        },
+        {
+            "id": "exec_insight_3",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Record Count led by Auto (33%)",
+            "text": "Auto accounts for 33% of Record Count (28 of 84); lowest is Life (28).",
+            "severity": "info",
+            "tags": [
+                "Record Count",
+                "Product"
+            ]
+        },
+        {
+            "id": "forecast_outlook_forecast_chart",
+            "type": "forecast",
+            "section": "forecast_outlook",
+            "title": "Forecast \u00b7 Record Count",
+            "metric": "Record Count",
+            "model": "Mamba SSM",
+            "forecastDays": 360,
+            "confidenceInterval": true,
+            "artifactId": "artifact-record_count",
+            "forecastMeta": {
+                "model": "Mamba SSM",
+                "model_id": "mamba",
+                "horizon_steps": 12,
+                "grain": "month",
+                "horizon_days": 360,
+                "horizon_label": "360 Days",
+                "confidence": 1.0,
+                "confidence_pct": 100,
+                "confidence_label": "high",
+                "interval_pct": 95
+            },
+            "computedData": {
+                "historical": [
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0
+                ],
+                "forecast": [
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0
+                ],
+                "lower": [
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0
+                ],
+                "upper": [
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0
+                ],
+                "labels": [
+                    "2023-01-01",
+                    "2023-02-01",
+                    "2023-03-01",
+                    "2023-04-01",
+                    "2023-05-01",
+                    "2023-06-01",
+                    "2023-07-01",
+                    "2023-08-01",
+                    "2023-09-01",
+                    "2023-10-01",
+                    "2023-11-01",
+                    "2023-12-01",
+                    "2024-01-01",
+                    "2024-02-01",
+                    "2024-03-01",
+                    "2024-04-01",
+                    "2024-05-01",
+                    "2024-06-01",
+                    "2024-07-01",
+                    "2024-08-01",
+                    "2024-09-01",
+                    "2024-10-01",
+                    "2024-11-01",
+                    "2024-12-01",
+                    "2025-01-01",
+                    "2025-02-01",
+                    "2025-03-01",
+                    "2025-04-01",
+                    "2025-05-01",
+                    "2025-06-01",
+                    "2025-07-01",
+                    "2025-08-01",
+                    "2025-09-01",
+                    "2025-10-01",
+                    "2025-11-01",
+                    "2025-12-01",
+                    "2026-01-01",
+                    "2026-02-01",
+                    "2026-03-01",
+                    "2026-04-01"
+                ]
+            }
+        },
+        {
+            "id": "forecast_outlook_proj_record_count",
+            "type": "kpi",
+            "section": "forecast_outlook",
+            "title": "Projected Record Count (per month)",
+            "metric": "Record Count",
+            "format": "number",
+            "grainLabel": "per month",
+            "comparison": {
+                "type": "percentage_change",
+                "label": "projected per month \u00b7 next 12 months",
+                "changePercent": 0.0
+            },
+            "computedData": {
+                "value": 3.0,
+                "changePercent": 0.0,
+                "sparkline": [
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0,
+                    3.0
+                ]
+            }
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_kpi_overview",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_claim_count",
+            "x": 0,
+            "y": 1,
+            "w": 6,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_record_count",
+            "x": 6,
+            "y": 1,
+            "w": 6,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "exec_summary",
+            "x": 0,
+            "y": 5,
+            "w": 12,
+            "h": 3,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "exec_insight_0",
+            "x": 0,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_1",
+            "x": 4,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_2",
+            "x": 8,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_3",
+            "x": 0,
+            "y": 11,
+            "w": 12,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_forecast_outlook",
+            "x": 0,
+            "y": 14,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "forecast_outlook_forecast_chart",
+            "x": 0,
+            "y": 15,
+            "w": 12,
+            "h": 6,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "forecast_outlook_forecast_narr",
+            "x": 0,
+            "y": 21,
+            "w": 12,
+            "h": 2,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "forecast_outlook_proj_record_count",
+            "x": 0,
+            "y": 23,
+            "w": 12,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        }
+    ],
+    "archetype": "risk_alert",
+    "intent": {
+        "themes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "focus": [],
+        "promptDriven": false,
+        "confidence": 0.0,
+        "matched": {},
+        "prompt": "Create a full executive package with dashboard, presentation and memo. detailed"
+    },
+    "sectionPlan": {
+        "sections": [
+            {
+                "id": "kpi_overview",
+                "title": "KPI Overview",
+                "description": "Strategic top-line metrics",
+                "theme": "revenue",
+                "intentPriority": 0.55,
+                "modelSupport": 0.6,
+                "score": 0.33,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "growth_analysis",
+                "title": "Growth Analysis",
+                "description": "Trend and momentum over time",
+                "theme": "growth",
+                "intentPriority": 0.495,
+                "modelSupport": 0.6,
+                "score": 0.297,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "customer_analysis",
+                "title": "Customer Analysis",
+                "description": "Contribution and segments",
+                "theme": "customer",
+                "intentPriority": 0.451,
+                "modelSupport": 0.5,
+                "score": 0.2255,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "forecast_outlook",
+                "title": "Forecast & Outlook",
+                "description": "Demand projection and confidence",
+                "theme": "forecast",
+                "intentPriority": 0.4675,
+                "modelSupport": 1.0,
+                "score": 0.4675,
+                "supported": true,
+                "matchedToken": null
+            }
+        ],
+        "requestedThemes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "coveredThemes": [
+            "customer",
+            "forecast",
+            "growth",
+            "revenue"
+        ],
+        "promptCoverage": 1.0
+    },
+    "drillPaths": [
+        {
+            "name": "Month Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        }
+    ],
+    "validation": {
+        "accepted": [],
+        "repaired": [],
+        "rejected": []
+    },
+    "sectionWidgets": [
+        {
+            "section": "growth_analysis",
+            "support_score": 0.297,
+            "selected_widgets": [],
+            "rejected_widgets": [
+                {
+                    "label": "Growth",
+                    "reason": "no time spine + strategic measure"
+                }
+            ],
+            "reason": "no supportable growth widgets"
+        },
+        {
+            "section": "customer_analysis",
+            "support_score": 0.226,
+            "selected_widgets": [],
+            "rejected_widgets": [
+                {
+                    "label": "Customer Contribution",
+                    "reason": "no customer dimension reachable"
+                },
+                {
+                    "label": "Customer Growth",
+                    "reason": "no customer count measure"
+                }
+            ],
+            "reason": "no supportable customer widgets"
+        },
+        {
+            "section": "forecast_outlook",
+            "support_score": 0.468,
+            "selected_widgets": [
+                "Forecast Chart",
+                "Forecast Narrative",
+                "Projected Record Count"
+            ],
+            "rejected_widgets": [],
+            "reason": "forecast rendered from Mamba projection"
+        }
+    ],
+    "forecast": [
+        {
+            "selected_metric": "Record Count",
+            "forecast_quality": 1.0,
+            "confidence": 1.0,
+            "horizon": 12,
+            "quality_label": "high",
+            "renderable": true,
+            "reason": "28 periods of history, high reliability"
+        }
+    ],
+    "executiveSummary": {
+        "summary": "Across outlets, products and customers, sales is gradually eroding over the period. Claim Count movement is attributable primarily to Home (Product), which fell 3,147.00 (-74%) \u2014 40% of gross Claim Count movement. Life accounts for 39% of Claim Count (10,825 of 27,770); lowest is Auto (7,764). The business is in a steady posture.",
+        "summaryReason": "summary from driver, posture; polarity=neutral",
+        "selectedFindings": [
+            {
+                "category": "product",
+                "title": "Claim Count led by Life (39%)",
+                "detail": "Life accounts for 39% of Claim Count (10,825 of 27,770); lowest is Auto (7,764).",
+                "severity": "info",
+                "score": 69.7472,
+                "column": "Claim Count",
+                "dimension": "Product"
+            },
+            {
+                "category": "general",
+                "title": "Record Count flat 0.0% YoY",
+                "detail": "Record Count held flat 0.0% YoY.",
+                "severity": "info",
+                "score": 38.940000000000005,
+                "column": "Record Count",
+                "dimension": "Month"
+            },
+            {
+                "category": "forecast",
+                "title": "Claim Count is forecastable",
+                "detail": "Claim Count has a clean time spine (Month) \u2014 projectable with the SSM forecaster.",
+                "severity": "info",
+                "score": 38.4,
+                "column": "Claim Count",
+                "dimension": "Month"
+            },
+            {
+                "category": "product",
+                "title": "Record Count led by Auto (33%)",
+                "detail": "Auto accounts for 33% of Record Count (28 of 84); lowest is Life (28).",
+                "severity": "info",
+                "score": 55.66060000000001,
+                "column": "Record Count",
+                "dimension": "Product"
+            }
+        ],
+        "excludedFindings": [],
+        "diversityScore": 0.75,
+        "polarity": "neutral",
+        "headline": "Sales Is Gradually Eroding"
+    },
+    "quality": {
+        "overall_score": 0.751,
+        "component_scores": {
+            "prompt_coverage": 0.5,
+            "metric_quality": 0.91,
+            "insight_diversity": 0.75,
+            "filter_coverage": 0.633,
+            "forecast_coverage": 1.0,
+            "layout_quality": 0.84
+        },
+        "strengths": [
+            "metric_quality",
+            "insight_diversity",
+            "forecast_coverage",
+            "layout_quality"
+        ],
+        "weaknesses": [],
+        "recommendations": [],
+        "renderable": true,
+        "repairs_applied": []
+    },
+    "executiveInsights": [
+        {
+            "metric": "Claim Count",
+            "observation": "Claim Count held broadly flat year-over-year (+0.9%), essentially level with the prior period.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Claim Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.697,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "steady_state",
+                "growth_story"
+            ],
+            "magnitude_pct": 0.9,
+            "source_kind": "signal"
+        },
+        {
+            "metric": "Record Count",
+            "observation": "Record Count held broadly flat year-over-year (+0.0%), essentially level with the prior period.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "medium",
+            "confidence": 0.557,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "steady_state",
+                "growth_story"
+            ],
+            "magnitude_pct": 0.0,
+            "source_kind": "signal"
+        }
+    ],
+    "forecastNarrative": {
+        "metric": "Record Count",
+        "headline": "Sales Is Gradually Eroding",
+        "baseCase": "This reflects sustained historical trend momentum as modelled by Mamba SSM.",
+        "bestCase": "",
+        "worstCase": "In the worst-case scenario, Record Count falls to 3. Build contingency for this scenario in financial planning.",
+        "confidence": "Forecast confidence is high \u2014 28 periods of history support this projection. Use it as a reliable planning anchor."
+    },
+    "renderedFigures": [
+        {
+            "figure_id": "claim_count",
+            "metric": "Claim Count",
+            "value": 27770.0,
+            "delta_pct": 0.9,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null,
+            "role": "value"
+        },
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 84.0,
+            "delta_pct": 0.0,
+            "forecast_value": 3.0,
+            "forecast_growth": 0.0,
+            "forecast_horizon": 12,
+            "role": "value"
+        },
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 84.0,
+            "delta_pct": 0.0,
+            "forecast_value": 3.0,
+            "forecast_growth": 0.0,
+            "forecast_horizon": 12,
+            "role": "forecast"
+        }
+    ],
+    "recommendations": [
+        {
+            "metric": "Claim Count",
+            "action": "Monitor Claim Count for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+            "rationale": "",
+            "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Claim Count.",
+            "urgency": "high",
+            "confidence": 0.7,
+            "confidence_label": "moderate",
+            "category": "stable",
+            "polarity": "neutral"
+        }
+    ],
+    "analysis": {
+        "objective": "Monitor revenue performance and flag what leadership must act on.",
+        "mode": "monitor",
+        "briefing": {
+            "headline": "Claim Count is the period's defining movement \u2014 the movement leadership should focus on first.",
+            "situation": "Performance is broadly steady. 1 strategic metric moved materially this period.",
+            "complication": "With no acute downside, the key watch-item is Record Count \u2014 monitor it for any reversal of the current trend.",
+            "outlook": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Record Count.",
+            "priorities": [
+                "Monitor Claim Count for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+                "Monitor Record Count for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on."
+            ],
+            "autonomous": false
+        },
+        "autonomous": false
+    },
+    "unavailable": [],
+    "decisionLayer": {
+        "briefing": {
+            "summary": "Business performance is stable with no material drivers, risks, or actions identified.",
+            "keyTakeaways": [
+                "Business performance is stable with no material drivers, risks, or actions identified."
+            ],
+            "confidence": 0.4
+        },
+        "drivers": [],
+        "risks": [],
+        "recommendations": [],
+        "forecastOutlook": {
+            "metric": "Record Count",
+            "statement": "Sales Is Gradually Eroding",
+            "growthPct": 0.0,
+            "horizon": 12,
+            "confidence": 1.0,
+            "confidenceLabel": "high",
+            "scenarioRange": {
+                "best": 3.0,
+                "worst": 3.0,
+                "text": "Best case 3, worst case 3."
+            }
+        },
+        "fallback": "Business performance is stable with no material drivers, risks, or actions identified.",
+        "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "forecast"
+        ],
+        "leadershipDecision": {
+            "recommendedAction": "Act on the identified deterioration now",
+            "why": "A concentrated negative signal is present.",
+            "expectedImpact": "Improves the trajectory of Claim Count relative to the do-nothing path.",
+            "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+            "costOfInaction": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+            "confidence": 67.8,
+            "confidenceLabel": "Moderate",
+            "impact": "Low",
+            "urgency": "low",
+            "supportingEvidence": [
+                "largest base Life",
+                "Home fell 3,147.00 (-74%) (40% of gross Claim Count movement)."
+            ],
+            "alternativeAction": "Hold and monitor for confirmation",
+            "sufficient": true,
+            "score": 4.98,
+            "opportunities": [],
+            "evidenceCount": 2,
+            "evidenceChain": [
+                "Home fell 3,147.00 (-74%)",
+                "Home fell 3,147.00 (-74%)",
+                "Cost of inaction",
+                "Leadership Decision"
+            ],
+            "evidenceItems": [
+                "Home fell 3,147.00 (-74%)",
+                "Cost of inaction"
+            ],
+            "traceabilityScore": 90,
+            "confidenceTraceability": {
+                "available": true,
+                "score": 67.8,
+                "label": "Moderate",
+                "sources": [
+                    {
+                        "source": "Forecast Confidence",
+                        "value": 50.0
+                    },
+                    {
+                        "source": "Entity Confidence",
+                        "value": 75.0
+                    },
+                    {
+                        "source": "Risk Confidence",
+                        "value": 50.0
+                    },
+                    {
+                        "source": "Opportunity Confidence",
+                        "value": 30.0
+                    }
+                ],
+                "reasons": [
+                    "Strong evidence: concentrated entity cause (75/100).",
+                    "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+                    "Limited opportunity sample \u2014 no material growth signal to corroborate the action."
+                ]
+            },
+            "challenge": {
+                "whyThis": "Recommended: Act on the identified deterioration now. Across outlets, products and customers, sales is gradually eroding over the period. Claim Count movement is attributable primarily to Home (Product), which fell 3,147.00 (-74%) \u2014 40% of gross Claim Count movement.",
+                "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+                "whatWouldChange": [
+                    "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+                    "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+                ],
+                "evidence": [
+                    "largest base Life",
+                    "Home fell 3,147.00 (-74%) (40% of gross Claim Count movement)."
+                ]
+            },
+            "expectedOutcome": "The deterioration slows but Claim Count does not fully recover near-term.",
+            "timeHorizon": "6\u201318 months",
+            "outcomeScenarios": {
+                "best": "Decisive action arrests the slide and Claim Count stabilises.",
+                "base": "The deterioration slows but Claim Count does not fully recover near-term.",
+                "worst": "The decline continues despite action; pressure persists.",
+                "uncertain": false
+            },
+            "inactionExpansion": [
+                "Claim Count continues to deteriorate.",
+                "The underlying pressure compounds the longer it is left."
+            ],
+            "executiveQuestions": {
+                "whyThis": "Recommended: Act on the identified deterioration now. Across outlets, products and customers, sales is gradually eroding over the period. Claim Count movement is attributable primarily to Home (Product), which fell 3,147.00 (-74%) \u2014 40% of gross Claim Count movement.",
+                "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned.",
+                "whatIfWeWait": "If we wait: Claim Count continues to deteriorate. The underlying pressure compounds the longer it is left.",
+                "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+                "whatToExpect": "Realistically: The deterioration slows but Claim Count does not fully recover near-term. (confidence Moderate, horizon 6\u201318 months)."
+            },
+            "actionPlan": {
+                "nextStep": "Confirm and address the driver of the Claim Count decline",
+                "owner": "Operations",
+                "review": "30-day",
+                "validationFirst": false,
+                "actions": [
+                    {
+                        "title": "Confirm and address the driver of the Claim Count decline",
+                        "description": "Validate the root cause and act on it.",
+                        "priority": "high",
+                        "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+                        "owner": "Leadership",
+                        "phase": "0\u201330",
+                        "linkedEvidence": [
+                            "Home fell 3,147.00 (-74%)",
+                            "Cost of inaction"
+                        ]
+                    },
+                    {
+                        "title": "Protect the largest revenue base while intervening",
+                        "description": "Shield the core base from further erosion during the intervention.",
+                        "priority": "high",
+                        "rationale": "The largest base is the most expensive to lose.",
+                        "owner": "Sales",
+                        "phase": "0\u201330",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Instrument churn / attrition leading indicators",
+                        "description": "Track the leading signals of further deterioration.",
+                        "priority": "medium",
+                        "rationale": "Leading indicators give early warning before revenue confirms it.",
+                        "owner": "Operations",
+                        "phase": "30\u201360",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Re-measure the trajectory and confirm or change course",
+                        "description": "Reassess at 90 days against the intervention.",
+                        "priority": "medium",
+                        "rationale": "The strategy must adapt to whether the decline is arrested.",
+                        "owner": "Leadership",
+                        "phase": "60\u201390",
+                        "linkedEvidence": [
+                            "Home fell 3,147.00 (-74%)",
+                            "Cost of inaction"
+                        ]
+                    }
+                ],
+                "successMetrics": {
+                    "leading": [
+                        "Churn / attrition rate",
+                        "Stabilisation of the leading indicator"
+                    ],
+                    "lagging": [
+                        "Claim Count trajectory"
+                    ],
+                    "note": ""
+                }
+            }
+        }
+    },
+    "bundleId": "91ba95851d4d",
+    "consistency": {
+        "alignedToBundle": true,
+        "archetype": "risk_alert",
+        "insightMetrics": [
+            "Claim Count",
+            "Record Count"
+        ],
+        "recommendationMetrics": [
+            "Claim Count",
+            "Record Count"
+        ],
+        "forecast": {
+            "metric": "Record Count",
+            "growthPct": 0.0,
+            "horizon": 12
+        },
+        "narrative": "Risk Briefing"
+    },
+    "analyticsConsistency": {
+        "metrics_analyzed": [
+            "Record Count"
+        ],
+        "forecast_source": "ForecastOrchestrator (single, cached)",
+        "artifact_ids": {
+            "Record Count": "artifact-record_count"
+        },
+        "surfaces_checked": [
+            "dashboard",
+            "memo",
+            "presentation"
+        ],
+        "checks": 2,
+        "mismatches": [],
+        "passed": true,
+        "consistency_score": 1.0
+    },
+    "crossDatasetAudit": {
+        "consistent": true,
+        "datasets": [
+            "csv:/tmp/p51_insurance.csv"
+        ],
+        "bundles": [
+            "91ba95851d4d"
+        ],
+        "artifacts": [
+            {
+                "artifact_id": "sem-p51_insuranc-detailed",
+                "kind": "dashboard",
+                "datasetId": "csv:/tmp/p51_insurance.csv",
+                "bundleId": "91ba95851d4d"
+            },
+            {
+                "artifact_id": "pres-p51-insurance-eb430c-detailed",
+                "kind": "presentation",
+                "datasetId": "csv:/tmp/p51_insurance.csv",
+                "bundleId": "91ba95851d4d"
+            },
+            {
+                "artifact_id": "memo-p51-insurance-eb430c-detailed",
+                "kind": "memo",
+                "datasetId": "csv:/tmp/p51_insurance.csv",
+                "bundleId": "91ba95851d4d"
+            }
+        ]
+    },
+    "narrativeAuthority": {
+        "archetype": "controlled_decline",
+        "legacyArchetype": "risk_alert",
+        "headline": "Sales Is Gradually Eroding",
+        "executivePosition": "Across outlets, products and customers, sales is gradually eroding over the period. Claim Count movement is attributable primarily to Home (Product), which fell 3,147.00 (-74%) \u2014 40% of gross Claim Count movement.",
+        "rootCauseSummary": "Claim Count change is concentrated in Home (Product), 40% of gross movement.",
+        "decision": {
+            "optionA": "Act on the identified deterioration now",
+            "optionB": "Hold and monitor for confirmation",
+            "chosen": "A",
+            "reason": "A concentrated negative signal is present.",
+            "supporting": [
+                "largest base Life"
+            ]
+        },
+        "confidence": 0.75,
+        "rationale": [
+            "Concentrated movement \u2192 controlled_decline (lead decline)."
+        ]
+    },
+    "canonicalDecision": {
+        "optionA": "Act on the identified deterioration now",
+        "optionB": "Hold and monitor for confirmation",
+        "chosen": "A",
+        "reason": "A concentrated negative signal is present.",
+        "supporting": [
+            "largest base Life"
+        ]
+    },
+    "headline": "Sales Is Gradually Eroding",
+    "narrativeConsistency": {
+        "archetype_consistent": true,
+        "headline_consistent": true,
+        "decision_consistent": true,
+        "root_cause_consistent": true,
+        "narrative_consistency_score": 100,
+        "surfaces": 3,
+        "passed": true,
+        "detail": []
+    },
+    "executiveRelevance": {
+        "executiveRelevanceScore": 0.551,
+        "signalDensity": 0.667,
+        "removedMetrics": [
+            "Record Count"
+        ],
+        "removedSlides": [
+            "What This Means",
+            "The Current State",
+            "The Horizon",
+            "Key Business Insights",
+            "The Opportunity",
+            "Key Takeaways"
+        ],
+        "removedCharts": [],
+        "keptKpis": [
+            "Claim Count"
+        ],
+        "finalSlideCount": 8
+    },
+    "decisionIntelligence": {
+        "metric": "Claim Count",
+        "sufficient": true,
+        "recommendedAction": "Act on the identified deterioration now",
+        "alternativeAction": "Hold and monitor for confirmation",
+        "costOfInaction": {
+            "metric": "Claim Count",
+            "expectedErosion": "Limited near-term erosion expected; the main cost of inaction is the opportunity cost of not pursuing available Claim Count upside.",
+            "forecastSupport": "",
+            "riskSupport": "",
+            "severity": "low",
+            "summary": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline."
+        },
+        "decisionConfidence": {
+            "score": 67.8,
+            "label": "Moderate",
+            "forecastConfidence": 50.0,
+            "entityConfidence": 75.0,
+            "riskCertainty": 50.0,
+            "opportunityQuality": 30.0,
+            "reasons": [
+                "Strong evidence: concentrated entity cause (75/100).",
+                "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action."
+            ]
+        },
+        "decisionScore": {
+            "impact": 3.0,
+            "confidence": 6.78,
+            "urgency": 3.0,
+            "reversibility": 5.5,
+            "executionDifficulty": 5.5,
+            "strategicAlignment": 7.8,
+            "overall": 4.98
+        },
+        "expectedOutcome": "Improves the trajectory of Claim Count relative to the do-nothing path.",
+        "supportingEvidence": [
+            "largest base Life",
+            "Home fell 3,147.00 (-74%) (40% of gross Claim Count movement)."
+        ],
+        "recommendedOption": {
+            "title": "Act on the identified deterioration now",
+            "description": "A concentrated negative signal is present.",
+            "expectedImpact": "Improves the trajectory of Claim Count relative to the do-nothing path.",
+            "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+            "confidence": 0.68,
+            "urgency": "low",
+            "supportingEvidence": [
+                "largest base Life",
+                "Home fell 3,147.00 (-74%) (40% of gross Claim Count movement)."
+            ],
+            "score": 4.98,
+            "rationale": "Across outlets, products and customers, sales is gradually eroding over the period. Claim Count movement is attributable primarily to Home (Product), which fell 3,147.00 (-74%) \u2014 40% of gross Claim Count movement."
+        },
+        "alternativeOption": {
+            "title": "Hold and monitor for confirmation",
+            "description": "The path not taken on current evidence.",
+            "expectedImpact": "",
+            "expectedDownside": "Defers acting on: act on the identified deterioration now.",
+            "confidence": 0.48,
+            "urgency": "low",
+            "supportingEvidence": [],
+            "score": 0.0,
+            "rationale": "A concentrated negative signal is present."
+        },
+        "opportunities": [],
+        "archetype": "controlled_decline",
+        "headline": "Sales Is Gradually Eroding",
+        "insufficientReason": ""
+    },
+    "leadershipDecision": {
+        "recommendedAction": "Act on the identified deterioration now",
+        "why": "A concentrated negative signal is present.",
+        "expectedImpact": "Improves the trajectory of Claim Count relative to the do-nothing path.",
+        "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+        "costOfInaction": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+        "confidence": 67.8,
+        "confidenceLabel": "Moderate",
+        "impact": "Low",
+        "urgency": "low",
+        "supportingEvidence": [
+            "largest base Life",
+            "Home fell 3,147.00 (-74%) (40% of gross Claim Count movement)."
+        ],
+        "alternativeAction": "Hold and monitor for confirmation",
+        "sufficient": true,
+        "score": 4.98,
+        "opportunities": [],
+        "evidenceCount": 2,
+        "evidenceChain": [
+            "Home fell 3,147.00 (-74%)",
+            "Home fell 3,147.00 (-74%)",
+            "Cost of inaction",
+            "Leadership Decision"
+        ],
+        "evidenceItems": [
+            "Home fell 3,147.00 (-74%)",
+            "Cost of inaction"
+        ],
+        "traceabilityScore": 90,
+        "confidenceTraceability": {
+            "available": true,
+            "score": 67.8,
+            "label": "Moderate",
+            "sources": [
+                {
+                    "source": "Forecast Confidence",
+                    "value": 50.0
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 75.0
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 50.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 30.0
+                }
+            ],
+            "reasons": [
+                "Strong evidence: concentrated entity cause (75/100).",
+                "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action."
+            ]
+        },
+        "challenge": {
+            "whyThis": "Recommended: Act on the identified deterioration now. Across outlets, products and customers, sales is gradually eroding over the period. Claim Count movement is attributable primarily to Home (Product), which fell 3,147.00 (-74%) \u2014 40% of gross Claim Count movement.",
+            "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+            "whatWouldChange": [
+                "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+                "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+            ],
+            "evidence": [
+                "largest base Life",
+                "Home fell 3,147.00 (-74%) (40% of gross Claim Count movement)."
+            ]
+        },
+        "expectedOutcome": "The deterioration slows but Claim Count does not fully recover near-term.",
+        "timeHorizon": "6\u201318 months",
+        "outcomeScenarios": {
+            "best": "Decisive action arrests the slide and Claim Count stabilises.",
+            "base": "The deterioration slows but Claim Count does not fully recover near-term.",
+            "worst": "The decline continues despite action; pressure persists.",
+            "uncertain": false
+        },
+        "inactionExpansion": [
+            "Claim Count continues to deteriorate.",
+            "The underlying pressure compounds the longer it is left."
+        ],
+        "executiveQuestions": {
+            "whyThis": "Recommended: Act on the identified deterioration now. Across outlets, products and customers, sales is gradually eroding over the period. Claim Count movement is attributable primarily to Home (Product), which fell 3,147.00 (-74%) \u2014 40% of gross Claim Count movement.",
+            "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned.",
+            "whatIfWeWait": "If we wait: Claim Count continues to deteriorate. The underlying pressure compounds the longer it is left.",
+            "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+            "whatToExpect": "Realistically: The deterioration slows but Claim Count does not fully recover near-term. (confidence Moderate, horizon 6\u201318 months)."
+        },
+        "actionPlan": {
+            "nextStep": "Confirm and address the driver of the Claim Count decline",
+            "owner": "Operations",
+            "review": "30-day",
+            "validationFirst": false,
+            "actions": [
+                {
+                    "title": "Confirm and address the driver of the Claim Count decline",
+                    "description": "Validate the root cause and act on it.",
+                    "priority": "high",
+                    "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+                    "owner": "Leadership",
+                    "phase": "0\u201330",
+                    "linkedEvidence": [
+                        "Home fell 3,147.00 (-74%)",
+                        "Cost of inaction"
+                    ]
+                },
+                {
+                    "title": "Protect the largest revenue base while intervening",
+                    "description": "Shield the core base from further erosion during the intervention.",
+                    "priority": "high",
+                    "rationale": "The largest base is the most expensive to lose.",
+                    "owner": "Sales",
+                    "phase": "0\u201330",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Instrument churn / attrition leading indicators",
+                    "description": "Track the leading signals of further deterioration.",
+                    "priority": "medium",
+                    "rationale": "Leading indicators give early warning before revenue confirms it.",
+                    "owner": "Operations",
+                    "phase": "30\u201360",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Re-measure the trajectory and confirm or change course",
+                    "description": "Reassess at 90 days against the intervention.",
+                    "priority": "medium",
+                    "rationale": "The strategy must adapt to whether the decline is arrested.",
+                    "owner": "Leadership",
+                    "phase": "60\u201390",
+                    "linkedEvidence": [
+                        "Home fell 3,147.00 (-74%)",
+                        "Cost of inaction"
+                    ]
+                }
+            ],
+            "successMetrics": {
+                "leading": [
+                    "Churn / attrition rate",
+                    "Stabilisation of the leading indicator"
+                ],
+                "lagging": [
+                    "Claim Count trajectory"
+                ],
+                "note": ""
+            }
+        }
+    },
+    "evidenceGraph": {
+        "graph": {
+            "nodes": [
+                {
+                    "id": "decision",
+                    "type": "decision",
+                    "title": "Leadership Decision",
+                    "description": "Sales Is Gradually Eroding",
+                    "confidence": 0.68,
+                    "source": "decision_package"
+                },
+                {
+                    "id": "recommendation",
+                    "type": "recommendation",
+                    "title": "Act on the identified deterioration now",
+                    "description": "A concentrated negative signal is present.",
+                    "confidence": 0.68,
+                    "source": "decision_package"
+                },
+                {
+                    "id": "driver_cause",
+                    "type": "driver",
+                    "title": "Home fell 3,147.00 (-74%)",
+                    "description": "40% of gross Claim Count movement",
+                    "confidence": 0.75,
+                    "source": "entity_cause"
+                },
+                {
+                    "id": "risk_inaction",
+                    "type": "risk",
+                    "title": "Cost of inaction",
+                    "description": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+                    "confidence": null,
+                    "source": "cost_of_inaction"
+                },
+                {
+                    "id": "confidence",
+                    "type": "confidence",
+                    "title": "Confidence 68/100 (Moderate)",
+                    "description": "Strong evidence: concentrated entity cause (75/100).; Forecast confidence is moderate by default (50/100), used only to corroborate.; Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                    "confidence": 0.68,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_forecast_confidence",
+                    "type": "confidence_source",
+                    "title": "Forecast confidence: 50/100",
+                    "description": "",
+                    "confidence": 0.5,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_entity_confidence",
+                    "type": "confidence_source",
+                    "title": "Entity confidence: 75/100",
+                    "description": "",
+                    "confidence": 0.75,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_risk_certainty",
+                    "type": "confidence_source",
+                    "title": "Risk confidence: 50/100",
+                    "description": "",
+                    "confidence": 0.5,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_opportunity_quality",
+                    "type": "confidence_source",
+                    "title": "Opportunity confidence: 30/100",
+                    "description": "",
+                    "confidence": 0.3,
+                    "source": "decision_confidence"
+                }
+            ],
+            "edges": [
+                {
+                    "source": "recommendation",
+                    "target": "decision",
+                    "relationship": "derived_from"
+                },
+                {
+                    "source": "driver_cause",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "risk_inaction",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "confidence",
+                    "target": "decision",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "conf_forecast_confidence",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_entity_confidence",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_risk_certainty",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_opportunity_quality",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                }
+            ],
+            "chain": {
+                "finding": "driver_cause",
+                "driver": "driver_cause",
+                "risk": "risk_inaction",
+                "forecast": null,
+                "opportunity": null,
+                "decision": "decision",
+                "order": [
+                    "driver_cause",
+                    "driver_cause",
+                    "risk_inaction",
+                    "decision"
+                ]
+            },
+            "sufficient": true,
+            "note": "",
+            "evidenceCount": 2,
+            "traceabilityScore": 90
+        },
+        "traceability": {
+            "overall": 90,
+            "recommendationCoverage": 1.0,
+            "forecastCoverage": null,
+            "riskCoverage": 1.0,
+            "decisionCoverage": 1.0,
+            "evidenceCompleteness": 0.67,
+            "components": {
+                "recommendation": 1.0,
+                "evidence": 0.67,
+                "decision": 1.0,
+                "risk": 1.0
+            }
+        },
+        "challenge": {
+            "whyThis": "Recommended: Act on the identified deterioration now. Across outlets, products and customers, sales is gradually eroding over the period. Claim Count movement is attributable primarily to Home (Product), which fell 3,147.00 (-74%) \u2014 40% of gross Claim Count movement.",
+            "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+            "whatWouldChange": [
+                "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+                "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+            ],
+            "evidence": [
+                "largest base Life",
+                "Home fell 3,147.00 (-74%) (40% of gross Claim Count movement)."
+            ]
+        },
+        "confidenceTraceability": {
+            "available": true,
+            "score": 67.8,
+            "label": "Moderate",
+            "sources": [
+                {
+                    "source": "Forecast Confidence",
+                    "value": 50.0
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 75.0
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 50.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 30.0
+                }
+            ],
+            "reasons": [
+                "Strong evidence: concentrated entity cause (75/100).",
+                "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action."
+            ]
+        },
+        "evidenceItems": [
+            "Home fell 3,147.00 (-74%)",
+            "Cost of inaction"
+        ],
+        "chain": {
+            "finding": "driver_cause",
+            "driver": "driver_cause",
+            "risk": "risk_inaction",
+            "forecast": null,
+            "opportunity": null,
+            "decision": "decision",
+            "order": [
+                "driver_cause",
+                "driver_cause",
+                "risk_inaction",
+                "decision"
+            ]
+        },
+        "sufficient": true,
+        "note": ""
+    },
+    "outcomeModel": {
+        "metric": "Claim Count",
+        "scenario": {
+            "name": "Act on the identified deterioration now",
+            "description": "Sales Is Gradually Eroding",
+            "expectedOutcome": "The deterioration slows but Claim Count does not fully recover near-term.",
+            "bestCase": "Decisive action arrests the slide and Claim Count stabilises.",
+            "baseCase": "The deterioration slows but Claim Count does not fully recover near-term.",
+            "worstCase": "The decline continues despite action; pressure persists.",
+            "confidence": "Moderate",
+            "timeHorizon": "6\u201318 months"
+        },
+        "cases": [
+            {
+                "label": "best",
+                "narrative": "Decisive action arrests the slide and Claim Count stabilises.",
+                "upside": "Early intervention preserves the base before erosion compounds.",
+                "downside": "Action is mis-targeted or too late and the decline continues.",
+                "riskDrivers": [
+                    "The driver of the Claim Count decline may be structural.",
+                    "The forward trajectory points to further softening."
+                ],
+                "likelihood": "plausible"
+            },
+            {
+                "label": "base",
+                "narrative": "The deterioration slows but Claim Count does not fully recover near-term.",
+                "upside": "Early intervention preserves the base before erosion compounds.",
+                "downside": "Action is mis-targeted or too late and the decline continues.",
+                "riskDrivers": [
+                    "The driver of the Claim Count decline may be structural.",
+                    "The forward trajectory points to further softening."
+                ],
+                "likelihood": "plausible"
+            },
+            {
+                "label": "worst",
+                "narrative": "The decline continues despite action; pressure persists.",
+                "upside": "Early intervention preserves the base before erosion compounds.",
+                "downside": "Action is mis-targeted or too late and the decline continues.",
+                "riskDrivers": [
+                    "The driver of the Claim Count decline may be structural.",
+                    "The forward trajectory points to further softening."
+                ],
+                "likelihood": "plausible"
+            }
+        ],
+        "impact": {
+            "recommendedAction": "Act on the identified deterioration now",
+            "expectedBenefit": "Early intervention preserves the base before erosion compounds.",
+            "costOfInaction": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+            "expectedTimeToEffect": "6\u201318 months",
+            "confidence": "Moderate",
+            "evidenceLinks": [
+                "Home fell 3,147.00 (-74%)",
+                "Cost of inaction"
+            ]
+        },
+        "inactionExpansion": [
+            "Claim Count continues to deteriorate.",
+            "The underlying pressure compounds the longer it is left."
+        ],
+        "questions": {
+            "whyThis": "Recommended: Act on the identified deterioration now. Across outlets, products and customers, sales is gradually eroding over the period. Claim Count movement is attributable primarily to Home (Product), which fell 3,147.00 (-74%) \u2014 40% of gross Claim Count movement.",
+            "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned.",
+            "whatIfWeWait": "If we wait: Claim Count continues to deteriorate. The underlying pressure compounds the longer it is left.",
+            "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+            "whatToExpect": "Realistically: The deterioration slows but Claim Count does not fully recover near-term. (confidence Moderate, horizon 6\u201318 months)."
+        },
+        "uncertain": false,
+        "insufficient": false,
+        "card": {
+            "recommendedAction": "Act on the identified deterioration now",
+            "expectedOutcome": "The deterioration slows but Claim Count does not fully recover near-term.",
+            "confidence": "Moderate",
+            "timeHorizon": "6\u201318 months",
+            "uncertain": false,
+            "insufficient": false
+        }
+    },
+    "expectedOutcome": {
+        "recommendedAction": "Act on the identified deterioration now",
+        "expectedOutcome": "The deterioration slows but Claim Count does not fully recover near-term.",
+        "confidence": "Moderate",
+        "timeHorizon": "6\u201318 months",
+        "uncertain": false,
+        "insufficient": false
+    },
+    "executionPlan": {
+        "decision": "Act on the identified deterioration now",
+        "objective": "Act on the identified deterioration now \u2014 The deterioration slows but Claim Count does not fully recover near-term.",
+        "ownerType": "Operations",
+        "timeHorizon": "6\u201318 months",
+        "actions": [
+            {
+                "title": "Confirm and address the driver of the Claim Count decline",
+                "description": "Validate the root cause and act on it.",
+                "priority": "high",
+                "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+                "owner": "Leadership",
+                "phase": "0\u201330",
+                "linkedEvidence": [
+                    "Home fell 3,147.00 (-74%)",
+                    "Cost of inaction"
+                ]
+            },
+            {
+                "title": "Protect the largest revenue base while intervening",
+                "description": "Shield the core base from further erosion during the intervention.",
+                "priority": "high",
+                "rationale": "The largest base is the most expensive to lose.",
+                "owner": "Sales",
+                "phase": "0\u201330",
+                "linkedEvidence": []
+            },
+            {
+                "title": "Instrument churn / attrition leading indicators",
+                "description": "Track the leading signals of further deterioration.",
+                "priority": "medium",
+                "rationale": "Leading indicators give early warning before revenue confirms it.",
+                "owner": "Operations",
+                "phase": "30\u201360",
+                "linkedEvidence": []
+            },
+            {
+                "title": "Re-measure the trajectory and confirm or change course",
+                "description": "Reassess at 90 days against the intervention.",
+                "priority": "medium",
+                "rationale": "The strategy must adapt to whether the decline is arrested.",
+                "owner": "Leadership",
+                "phase": "60\u201390",
+                "linkedEvidence": [
+                    "Home fell 3,147.00 (-74%)",
+                    "Cost of inaction"
+                ]
+            }
+        ],
+        "milestones": [
+            {
+                "window": "Days 0\u201330",
+                "focus": "Stabilise",
+                "actions": [
+                    "Confirm and address the driver of the Claim Count decline",
+                    "Protect the largest revenue base while intervening"
+                ],
+                "exitCriteria": "The driver of the decline is confirmed and the bleeding is contained."
+            },
+            {
+                "window": "Days 30\u201360",
+                "focus": "Intervene",
+                "actions": [
+                    "Instrument churn / attrition leading indicators"
+                ],
+                "exitCriteria": "A targeted intervention on the root cause is in place."
+            },
+            {
+                "window": "Days 60\u201390",
+                "focus": "Assess recovery",
+                "actions": [
+                    "Re-measure the trajectory and confirm or change course"
+                ],
+                "exitCriteria": "The trajectory is re-measured; the strategy is confirmed or changed."
+            }
+        ],
+        "successMetrics": {
+            "leading": [
+                "Churn / attrition rate",
+                "Stabilisation of the leading indicator"
+            ],
+            "lagging": [
+                "Claim Count trajectory"
+            ],
+            "note": ""
+        },
+        "reviewSchedule": [
+            {
+                "at": "30-day",
+                "focus": "Execution check",
+                "questions": [
+                    "Is execution actually happening?",
+                    "Are the milestones on schedule?"
+                ]
+            },
+            {
+                "at": "90-day",
+                "focus": "Early outcome check",
+                "questions": [
+                    "Is execution actually happening?",
+                    "Is the expected outcome starting to appear?"
+                ]
+            },
+            {
+                "at": "180-day",
+                "focus": "Strategy review",
+                "questions": [
+                    "Is the expected outcome starting to appear?",
+                    "Should the strategy change based on what we've learned?"
+                ]
+            }
+        ],
+        "health": {
+            "status": "unknown",
+            "note": "Execution has not started \u2014 status will update from the first review as milestones report progress."
+        },
+        "validationFirst": false,
+        "sufficient": true,
+        "card": {
+            "recommendedAction": "Act on the identified deterioration now",
+            "nextStep": "Confirm and address the driver of the Claim Count decline",
+            "owner": "Operations",
+            "review": "30-day",
+            "validationFirst": false,
+            "sufficient": true
+        }
+    },
+    "actionPlan": {
+        "recommendedAction": "Act on the identified deterioration now",
+        "nextStep": "Confirm and address the driver of the Claim Count decline",
+        "owner": "Operations",
+        "review": "30-day",
+        "validationFirst": false,
+        "sufficient": true
+    },
+    "canonicalConfidence": {
+        "score": 67.8,
+        "label": "Moderate"
+    },
+    "traceabilityReport": {
+        "checked": 2,
+        "supported": 1,
+        "suppressed": 1,
+        "traceabilityScore": 50
+    },
+    "governanceVerdict": {
+        "direction": "down",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 98,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+            "memo": [
+                "forecast confidence capped to decision (Moderate)",
+                "neutralised contradictory/banned legacy prose",
+                "traceability: -1 unsupported rec(s)"
+            ],
+            "presentation": [
+                "collapsed 1 empty scaffold slide(s)",
+                "neutralised contradictory/banned legacy prose",
+                "pruned 1 vanity KPI tile(s)",
+                "reconciled hero subtitle/description to the headline",
+                "traceability: -1 unsupported rec(s)"
+            ],
+            "dashboard": [
+                "neutralised contradictory/banned legacy prose",
+                "traceability: -1 unsupported rec(s)"
+            ]
+        }
+    },
+    "storyThesis": {
+        "headline": "Sales Is Gradually Eroding",
+        "situation": {
+            "currentState": "Business performance is stable with no material drivers, risks, or actions identified.",
+            "trendState": "stable",
+            "confidence": 0.4
+        },
+        "supportingPoints": [],
+        "businessConsequence": null,
+        "confidence": 0.4,
+        "whatIsHappening": "Business performance is stable with no material drivers, risks, or actions identified.",
+        "whyItMatters": "Business performance is stable with no material drivers, risks, or actions identified.",
+        "whatToDo": null,
+        "lead": "whatIsHappening"
+    }
+}

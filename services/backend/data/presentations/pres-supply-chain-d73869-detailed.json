@@ -1,0 +1,2145 @@
+{
+  "presentationId": "pres-supply-chain-d73869-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Carrying Cost Has Plateaued",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "steady_state",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 12,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Carrying Cost Has Plateaued.",
+      "description": "This Business review spanning 11 months of monthly data centres on transportation cost (+18%), with supporting indicators across 1 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 21, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Carrying Cost Has Plateaued",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Transportation Cost +9.0% · Carrying Cost -4.8%.",
+      "kpis": [
+        {
+          "label": "Transportation Cost",
+          "value": "$325.7M",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 9.0,
+          "timeframe": "YoY",
+          "figureId": "transportation_cost"
+        },
+        {
+          "label": "Carrying Cost",
+          "value": "$200.7M",
+          "trend": "negative",
+          "unit": "USD",
+          "changePercent": -4.8,
+          "timeframe": "YoY",
+          "figureId": "carrying_cost"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.49,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Transportation Cost +9.0% · Carrying Cost -4.8%",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Transportation Cost +9.0% · Carrying Cost -4.8%"
+        ]
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "rootCause",
+      "title": "No Reliable Root Cause",
+      "case": "below_noise",
+      "statements": [
+        "No statistically reliable root cause identified.",
+        "Recent Carrying Cost movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "rootCause": {
+        "metric": "Carrying Cost",
+        "headline": "Carrying Cost: insufficient dimensional data for an entity-level explanation.",
+        "stasis": null,
+        "attributions": [],
+        "chain": {
+          "observation": "Carrying Cost change is not attributable to a single entity.",
+          "causes": [],
+          "business_impact": "No dimensional attribution available.",
+          "confidence": 0.3,
+          "evidence_sufficient": false
+        },
+        "opportunities": [],
+        "recommendations": [
+          "Evidence does not support a single entity-level intervention for Carrying Cost; the movement is broad-based churn (no dominant members). Monitor before acting."
+        ]
+      },
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Carrying Cost movement falls within normal period-to-period variation.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Carrying Cost movement falls within normal period-to-period variation. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Carrying Cost movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "The Growth Story",
+      "text": "Momentum is the headline. Business performance covering 11 months of data tells a clear story. Mumbai DC accounts for 18% of Transportation Cost ($60,254,832 of $325,723,615); lowest is Delhi DC ($48,089,081). Hyderabad DC accounts for 19% of Carrying Cost ($37,171,944 of $200,734,457); lowest is Bengaluru DC ($29,236,569).",
+      "highlights": [
+        "Transportation Cost (+18%)",
+        "Carrying Cost (+19%)",
+        "Record Count (+18%)"
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.36,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "text_to_aside",
+        "cinematicLevel": 0.39
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "The Growth Story",
+        "evidence": "Momentum is the headline. Business performance covering 11 months of data tells a clear story. Mumbai DC accounts for 18% of Transportation Cost ($60,254,832 of $325,723,615); lowest is Delhi DC ($48,089,081). Hyderabad DC accounts for 19% of Carrying Cost ($37,171,944 of $200,734,457); lowest is Bengaluru DC ($29,236,569).",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Momentum is the headline. Business performance covering 11 months of data tells a clear story. Mumbai DC accounts for 18% of Transportation Cost ($60,254,832 of $325,723,615); lowest is Delhi DC ($48,089,081). Hyderabad DC accounts for 19% of Carrying Cost ($37,171,944 of $200,734,457); lowest is Bengaluru DC ($29,236,569)."
+        ]
+      },
+      "transitionSubtitle": "What This Means",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Transportation Cost Analysis",
+      "chartType": "line",
+      "summary": "Transportation Cost trend over time",
+      "computedData": {
+        "categories": [
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "series": [
+          {
+            "name": "Transportation Cost",
+            "data": [
+              34800118.0,
+              29634379.0,
+              33349253.0,
+              29623236.0,
+              25820659.0,
+              23772493.0,
+              25112522.0,
+              24746601.0,
+              25337865.0,
+              22226282.0,
+              24543444.0,
+              26756763.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Mumbai DC accounts for 18% of Transportation Cost ($60,254,832 of $325,723,615); lowest is Delhi DC ($48,089,081).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Transportation Cost is growing steadily",
+        "evidence": "Transportation Cost trend over time",
+        "implication": "Transportation Cost is holding steady; the story here is one of stability rather than change.",
+        "action": "",
+        "confidence": 0.5,
+        "evidenceList": [
+          "Transportation Cost trend over time",
+          "Transportation Cost is growing steadily."
+        ]
+      },
+      "transitionSubtitle": "The Complication",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_comparison",
+      "type": "comparison",
+      "title": "The picture cuts both ways",
+      "left": {
+        "label": "Strength",
+        "points": [
+          "Carrying Cost is growing, with clear contributing drivers."
+        ],
+        "tone": "positive"
+      },
+      "right": {
+        "label": "Pressure",
+        "points": [],
+        "tone": "negative"
+      },
+      "verdict": null,
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Carrying Cost Analysis",
+      "chartType": "bar",
+      "summary": "Carrying Cost comparison by Warehouse",
+      "computedData": {
+        "categories": [
+          "Hyderabad DC",
+          "Mumbai DC",
+          "Kolkata DC",
+          "Chennai DC",
+          "Delhi DC",
+          "Bengaluru DC"
+        ],
+        "series": [
+          {
+            "name": "Carrying Cost",
+            "data": [
+              37171944.0,
+              36112447.0,
+              34596915.0,
+              33218863.0,
+              30397719.0,
+              29236569.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Hyderabad DC accounts for 19% of Carrying Cost ($37,171,944 of $200,734,457); lowest is Bengaluru DC ($29,236,569).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.52,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Carrying Cost Has Plateaued",
+        "evidence": "Carrying Cost comparison by Warehouse",
+        "implication": "Carrying Cost momentum is building, which strengthens the case for the forward outlook.",
+        "action": "Increase investment in Hyderabad DC to compound its contribution to Carrying Cost growth.",
+        "confidence": 0.789,
+        "evidenceList": [
+          "Carrying Cost comparison by Warehouse",
+          "",
+          ""
+        ]
+      },
+      "transitionSubtitle": "Key Business Insights",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_decision_evidence",
+      "type": "decisionEvidence",
+      "title": "Why We Believe This",
+      "subtitle": "2 supporting signals · traceability 92/100.",
+      "evidenceChain": [
+        "Cost of inaction",
+        "",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction"
+      ],
+      "confidenceDrivers": [
+        {
+          "source": "Forecast Confidence",
+          "value": 78.9
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 50.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "confidenceNote": "",
+      "sufficient": true,
+      "note": "",
+      "speakerNotes": "",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Launch a Targeted Improvement Initiative for Carrying Cost.",
+      "leadershipDecision": {
+        "recommendedAction": "Launch a Targeted Improvement Initiative for Carrying Cost",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "expectedImpact": "Moves Carrying Cost toward the best case (~18,674,319) and away from the worst (~14,484,028).",
+        "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+        "confidence": 42.5,
+        "confidenceLabel": "Low",
+        "confidenceExplanation": {
+          "score": 42.5,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (79/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (95/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 78.9,
+              "level": "Strong"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 95.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "impact": "High",
+        "urgency": "moderate",
+        "supportingEvidence": [
+          "",
+          ""
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": true,
+        "score": 6.32,
+        "opportunities": [],
+        "explainabilityCard": {
+          "whatHappened": "Carrying Cost Has Plateaued",
+          "why": "No organic growth signal exists in the current portfolio.",
+          "evidence": [
+            "",
+            ""
+          ],
+          "confidence": {
+            "score": 42.5,
+            "label": "Low",
+            "reasons": [
+              "No statistically reliable entity-level cause — directional confidence is limited.",
+              "Forecast confidence is available (79/100), used only to corroborate.",
+              "Limited opportunity sample — no material growth signal to corroborate the action.",
+              "Driver reliability from the driver engine's own confidence (95/100).",
+              "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ],
+            "evidenceStrength": [
+              {
+                "factor": "Causal evidence",
+                "score": 35.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Forecast evidence",
+                "score": 78.9,
+                "level": "Strong"
+              },
+              {
+                "factor": "Risk evidence",
+                "score": 50.0,
+                "level": "Moderate"
+              },
+              {
+                "factor": "Opportunity evidence",
+                "score": 30.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Driver reliability",
+                "score": 95.0,
+                "level": "Strong"
+              },
+              {
+                "factor": "Business traceability",
+                "score": 40.0,
+                "level": "Weak"
+              }
+            ],
+            "howToImprove": [
+              "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+              "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+              "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+            ]
+          },
+          "businessImpact": "Moves Carrying Cost toward the best case (~18,674,319) and away from the worst (~14,484,028).",
+          "recommendedAction": "Launch a Targeted Improvement Initiative for Carrying Cost",
+          "expectedOutcome": "Moves Carrying Cost toward the best case (~18,674,319) and away from the worst (~14,484,028).",
+          "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+          "dataLimitations": "No material data limitations identified for this decision.",
+          "missingEvidence": [
+            "Causal evidence is weak (35.0/100).",
+            "Opportunity evidence is weak (30.0/100).",
+            "Business traceability is weak (40.0/100)."
+          ]
+        },
+        "evidenceCount": 2,
+        "evidenceChain": [
+          "Cost of inaction",
+          "",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Cost of inaction"
+        ],
+        "traceabilityScore": 92,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 42.5,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 78.9
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 50.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (79/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (95/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Carrying Cost. Across warehouses, lanes and SKUs, service and inventory has held broadly flat over the period. Carrying Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatWouldChange": [
+            "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+            "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+          ],
+          "evidence": [
+            "",
+            ""
+          ]
+        },
+        "expectedOutcome": "Carrying Cost growth resumes slowly; the flat trajectory begins to lift.",
+        "timeHorizon": "6–18 months",
+        "outcomeScenarios": {
+          "best": "Carrying Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "base": "Carrying Cost growth resumes slowly; the flat trajectory begins to lift.",
+          "worst": "No measurable improvement — Carrying Cost remains flat.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "The business remains flat — Carrying Cost does not grow.",
+          "No durable growth engine forms."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Carrying Cost. Across warehouses, lanes and SKUs, service and inventory has held broadly flat over the period. Carrying Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned.",
+          "whatIfWeWait": "If we wait: The business remains flat — Carrying Cost does not grow. No durable growth engine forms.",
+          "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatToExpect": "Realistically: Carrying Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Launch a Targeted Improvement Initiative for Carrying Cost",
+          "owner": "Operations",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Launch a Targeted Improvement Initiative for Carrying Cost",
+              "description": "Run a time-boxed pilot before committing further investment in Carrying Cost.",
+              "priority": "high",
+              "rationale": "No single emerging segment identified — validate carrying cost improvement directly.",
+              "owner": "Operations",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction"
+              ]
+            },
+            {
+              "title": "Run a pilot and instrument leading indicators",
+              "description": "Stand up the pilot and put leading-indicator tracking in place.",
+              "priority": "high",
+              "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+              "owner": "Strategy",
+              "phase": "30–60",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction"
+              ]
+            },
+            {
+              "title": "Define leading and lagging success metrics",
+              "description": "Agree the KPIs the pilot will be judged on.",
+              "priority": "medium",
+              "rationale": "A plan without measurable success criteria cannot be reviewed.",
+              "owner": "Operations",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Review pilot results before committing further investment",
+              "description": "Make an evidence-based go / no-go call after the pilot.",
+              "priority": "medium",
+              "rationale": "Investing ahead of evidence risks misallocating capital.",
+              "owner": "Leadership",
+              "phase": "60–90",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "New initiative activity"
+            ],
+            "lagging": [
+              "Carrying Cost growth"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Launch a Targeted Improvement Initiative for Carrying Cost · Low confidence · 6–18 months.",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Carrying Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Carrying Cost growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "base",
+          "narrative": "Carrying Cost growth resumes slowly; the flat trajectory begins to lift.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Carrying Cost growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "worst",
+          "narrative": "No measurable improvement — Carrying Cost remains flat.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Carrying Cost growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        }
+      ],
+      "expectedOutcome": "Carrying Cost growth resumes slowly; the flat trajectory begins to lift.",
+      "inactionExpansion": [
+        "The business remains flat — Carrying Cost does not grow.",
+        "No durable growth engine forms."
+      ],
+      "uncertain": true,
+      "insufficient": false,
+      "speakerNotes": "Realistically: Carrying Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months).",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap — The First 90 Days",
+      "subtitle": "Launch a Targeted Improvement Initiative for Carrying Cost · Owner: Operations · 6–18 months.",
+      "objective": "Launch a Targeted Improvement Initiative for Carrying Cost — Carrying Cost growth resumes slowly; the flat trajectory begins to lift.",
+      "owner": "Operations",
+      "validationFirst": true,
+      "milestones": [
+        {
+          "window": "Days 0–30",
+          "focus": "Validate the opportunity",
+          "actions": [
+            "Launch a Targeted Improvement Initiative for Carrying Cost",
+            "Define leading and lagging success metrics"
+          ],
+          "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+        },
+        {
+          "window": "Days 30–60",
+          "focus": "Launch a pilot",
+          "actions": [
+            "Run a pilot and instrument leading indicators"
+          ],
+          "exitCriteria": "Pilot is live with leading indicators instrumented."
+        },
+        {
+          "window": "Days 60–90",
+          "focus": "Measure results",
+          "actions": [
+            "Review pilot results before committing further investment"
+          ],
+          "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "New initiative activity"
+        ],
+        "lagging": [
+          "Carrying Cost growth"
+        ],
+        "note": ""
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Launch a Targeted Improvement Initiative for Carrying Cost — Carrying Cost growth resumes slowly; the flat trajectory begins to lift.",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Carrying Cost Forecast",
+      "model": "Mamba SSM",
+      "metric": "Carrying Cost",
+      "forecastDays": 360,
+      "confidenceInterval": true,
+      "artifactId": "artifact-carrying_cost",
+      "forecastMeta": {
+        "model": "Mamba SSM",
+        "model_id": "damped_trend_fallback",
+        "horizon_steps": 12,
+        "grain": "month",
+        "horizon_days": 360,
+        "horizon_label": "360 Days",
+        "confidence": 0.789,
+        "confidence_pct": 79,
+        "confidence_label": "high",
+        "interval_pct": 95
+      },
+      "summary": "Mamba SSM projects Carrying Cost to grow 5.0% over the next 12 months.",
+      "computedData": {
+        "historical": [
+          20100344.0,
+          17746348.0,
+          21321117.0,
+          18207094.0,
+          15237495.0,
+          15445842.0,
+          14443288.0,
+          15974732.0,
+          15112742.0,
+          14777272.0,
+          16585661.0,
+          15782522.0
+        ],
+        "forecast": [
+          15828837.33494234,
+          15938185.57335694,
+          16036598.98793008,
+          16125171.061045906,
+          16204885.92685015,
+          16276629.30607397,
+          16341198.347375406,
+          16399310.484546699,
+          16451611.408000864,
+          16498682.239109611,
+          16541045.987107486,
+          16579173.36030557
+        ],
+        "lower": [
+          13733691.70730149,
+          13843039.945716089,
+          13941453.36028923,
+          14030025.433405055,
+          14109740.299209299,
+          14181483.678433118,
+          14246052.719734555,
+          14304164.856905848,
+          14356465.780360013,
+          14403536.61146876,
+          14445900.359466635,
+          14484027.73266472
+        ],
+        "upper": [
+          17923982.96258319,
+          18033331.200997792,
+          18131744.615570933,
+          18220316.68868676,
+          18300031.554491002,
+          18371774.933714822,
+          18436343.97501626,
+          18494456.11218755,
+          18546757.035641715,
+          18593827.866750464,
+          18636191.614748336,
+          18674318.98794642
+        ],
+        "labels": [
+          "2023-01-01",
+          "2023-02-01",
+          "2023-03-01",
+          "2023-04-01",
+          "2023-05-01",
+          "2023-06-01",
+          "2023-07-01",
+          "2023-08-01",
+          "2023-09-01",
+          "2023-10-01",
+          "2023-11-01",
+          "2023-12-01",
+          "2024-01-01",
+          "2024-02-01",
+          "2024-03-01",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-06-01",
+          "2024-07-01",
+          "2024-08-01",
+          "2024-09-01",
+          "2024-10-01",
+          "2024-11-01",
+          "2024-12-01"
+        ]
+      },
+      "speakerNotes": "",
+      "figureId": "carrying_cost",
+      "scenarioBest": 18674318.99,
+      "scenarioWorst": 14484027.73,
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "Carrying Cost Has Plateaued",
+        "evidence": "Mamba SSM projects Carrying Cost to grow 5.0% over the next 12 months.",
+        "implication": "",
+        "action": "Increase investment in Hyderabad DC to compound its contribution to Carrying Cost growth.",
+        "confidence": 0.789,
+        "evidenceList": [
+          "Mamba SSM projects Carrying Cost to grow 5.0% over the next 12 months.",
+          "",
+          ""
+        ]
+      },
+      "transitionSubtitle": "The Resolution",
+      "storyRole": "appendix"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "growth_story",
+    "title": "Performance Review",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Situation",
+        "headline": "Performance is up — here is what is driving it.",
+        "insights": [],
+        "narrative_hook": "But every growth story has a complication."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Complication",
+        "headline": "What could erode this momentum — and what to watch.",
+        "insights": [],
+        "narrative_hook": "The data points to a clear path forward."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Resolution",
+        "headline": "Where this trajectory leads and what to do to sustain it.",
+        "insights": [],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Carrying Cost; the movement is broad-based churn (no dominant members). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Carrying Cost is growing, with clear contributing drivers. Recommended: Increase investment in Hyderabad DC to compound its contribution to Carrying Cost growth.",
+      "keyTakeaways": [
+        "Carrying Cost is growing, with clear contributing drivers.",
+        "",
+        "Recommended: Increase investment in Hyderabad DC to compound its contribution to Carrying Cost growth.",
+        ""
+      ],
+      "confidence": 0.869
+    },
+    "drivers": [
+      {
+        "title": "Hyderabad DC — Carrying Cost growth driver",
+        "type": "growth",
+        "contributionPct": -147.2,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "",
+        "metric": "Carrying Cost",
+        "dimensionValue": "Hyderabad DC"
+      },
+      {
+        "title": "Bengaluru DC — Carrying Cost decline driver",
+        "type": "decline",
+        "contributionPct": 131.6,
+        "direction": "negative",
+        "confidence": 0.95,
+        "evidence": "Carrying Cost decline was also driven by Bengaluru DC, which contributed 132% of total Carrying Cost decline MoM.",
+        "metric": "Carrying Cost",
+        "dimensionValue": "Bengaluru DC"
+      },
+      {
+        "title": "Delhi DC — Carrying Cost decline driver",
+        "type": "decline",
+        "contributionPct": 106.7,
+        "direction": "negative",
+        "confidence": 0.95,
+        "evidence": "Restates the same evidence already covered under \"Bengaluru DC — Carrying Cost decline driver\" — see that section for detail.",
+        "metric": "Carrying Cost",
+        "dimensionValue": "Delhi DC"
+      }
+    ],
+    "risks": [],
+    "recommendations": [],
+    "forecastOutlook": {
+      "metric": "Carrying Cost",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": 5.0,
+      "horizon": 12,
+      "confidence": 0.789,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 18674318.99,
+        "worst": 14484027.73,
+        "text": "Best case 18,674,319, worst case 14,484,028."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Carrying Cost",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Moves Carrying Cost toward the best case (~18,674,319) and away from the worst (~14,484,028).",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+      "confidence": 42.5,
+      "confidenceLabel": "Low",
+      "confidenceExplanation": {
+        "score": 42.5,
+        "label": "Low",
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (79/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Driver reliability from the driver engine's own confidence (95/100).",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ],
+        "evidenceStrength": [
+          {
+            "factor": "Causal evidence",
+            "score": 35.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Forecast evidence",
+            "score": 78.9,
+            "level": "Strong"
+          },
+          {
+            "factor": "Risk evidence",
+            "score": 50.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Opportunity evidence",
+            "score": 30.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Driver reliability",
+            "score": 95.0,
+            "level": "Strong"
+          },
+          {
+            "factor": "Business traceability",
+            "score": 40.0,
+            "level": "Weak"
+          }
+        ],
+        "howToImprove": [
+          "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+          "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+          "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+        ]
+      },
+      "impact": "High",
+      "urgency": "moderate",
+      "supportingEvidence": [
+        "",
+        ""
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 6.32,
+      "opportunities": [],
+      "explainabilityCard": {
+        "whatHappened": "Carrying Cost Has Plateaued",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "evidence": [
+          "",
+          ""
+        ],
+        "confidence": {
+          "score": 42.5,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (79/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (95/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 78.9,
+              "level": "Strong"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 95.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "businessImpact": "Moves Carrying Cost toward the best case (~18,674,319) and away from the worst (~14,484,028).",
+        "recommendedAction": "Launch a Targeted Improvement Initiative for Carrying Cost",
+        "expectedOutcome": "Moves Carrying Cost toward the best case (~18,674,319) and away from the worst (~14,484,028).",
+        "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "dataLimitations": "No material data limitations identified for this decision.",
+        "missingEvidence": [
+          "Causal evidence is weak (35.0/100).",
+          "Opportunity evidence is weak (30.0/100).",
+          "Business traceability is weak (40.0/100)."
+        ]
+      },
+      "evidenceCount": 2,
+      "evidenceChain": [
+        "Cost of inaction",
+        "",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction"
+      ],
+      "traceabilityScore": 92,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 42.5,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 78.9
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 50.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (79/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Driver reliability from the driver engine's own confidence (95/100).",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Carrying Cost. Across warehouses, lanes and SKUs, service and inventory has held broadly flat over the period. Carrying Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "",
+          ""
+        ]
+      },
+      "expectedOutcome": "Carrying Cost growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "6–18 months",
+      "outcomeScenarios": {
+        "best": "Carrying Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Carrying Cost growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement — Carrying Cost remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat — Carrying Cost does not grow.",
+        "No durable growth engine forms."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Carrying Cost. Across warehouses, lanes and SKUs, service and inventory has held broadly flat over the period. Carrying Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned.",
+        "whatIfWeWait": "If we wait: The business remains flat — Carrying Cost does not grow. No durable growth engine forms.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Carrying Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a Targeted Improvement Initiative for Carrying Cost",
+        "owner": "Operations",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a Targeted Improvement Initiative for Carrying Cost",
+            "description": "Run a time-boxed pilot before committing further investment in Carrying Cost.",
+            "priority": "high",
+            "rationale": "No single emerging segment identified — validate carrying cost improvement directly.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New initiative activity"
+          ],
+          "lagging": [
+            "Carrying Cost growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 3,
+    "diagnostic": 3,
+    "predictive": 0,
+    "prescriptive": 4,
+    "quality_score": 0.7,
+    "valid_slides": 7,
+    "total_slides": 10,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "carrying_cost",
+      "metric": "Carrying Cost",
+      "value": 200734457.0,
+      "delta_pct": -4.8,
+      "forecast_value": 16579173.36,
+      "forecast_growth": 5.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 1200.0,
+      "delta_pct": 3.3,
+      "forecast_value": 91.69,
+      "forecast_growth": -1.4,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "transportation_cost",
+      "metric": "Transportation Cost",
+      "value": 325723615.0,
+      "delta_pct": 9.0,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "carrying_cost",
+      "metric": "Carrying Cost",
+      "value": 200734457.0,
+      "delta_pct": -4.8,
+      "forecast_value": 16579173.36,
+      "forecast_growth": 5.0,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "716320353204",
+  "datasetId": "csv:/app/data/hpcl_supply_chain_data.csv",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Carrying Cost",
+      "Transportation Cost",
+      "Record Count"
+    ],
+    "recommendationMetrics": [
+      "Carrying Cost",
+      "Record Count",
+      "Transportation Cost"
+    ],
+    "forecast": {
+      "metric": "Carrying Cost",
+      "growthPct": 5.0,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "entityRootCause": {
+    "metric": "Carrying Cost",
+    "headline": "Carrying Cost: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Carrying Cost change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Carrying Cost; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Carrying Cost Has Plateaued",
+    "executivePosition": "Across warehouses, lanes and SKUs, service and inventory has held broadly flat over the period. Carrying Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Carrying Cost: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Launch a Targeted Improvement Initiative for Carrying Cost",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Launch a Targeted Improvement Initiative for Carrying Cost",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": []
+  },
+  "headline": "Carrying Cost Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.624,
+    "signalDensity": 0.8,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "The Situation",
+      "The Complication",
+      "Key Business Insights",
+      "The Resolution",
+      "Strategic Recommendations",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Carrying Cost",
+      "Transportation Cost"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Carrying Cost",
+    "sufficient": true,
+    "recommendedAction": "Launch a Targeted Improvement Initiative for Carrying Cost",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Carrying Cost",
+      "expectedErosion": "Limited near-term erosion expected; the main cost of inaction is the opportunity cost of not pursuing available Carrying Cost upside.",
+      "forecastSupport": "",
+      "riskSupport": "",
+      "severity": "low",
+      "summary": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline."
+    },
+    "decisionConfidence": {
+      "score": 42.5,
+      "label": "Low",
+      "forecastConfidence": 78.9,
+      "entityConfidence": 35.0,
+      "riskCertainty": 50.0,
+      "opportunityQuality": 30.0,
+      "driverReliability": 95.0,
+      "traceability": 40.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (79/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Driver reliability from the driver engine's own confidence (95/100).",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 7.68,
+      "confidence": 4.25,
+      "urgency": 5.0,
+      "reversibility": 5.5,
+      "executionDifficulty": 5.5,
+      "strategicAlignment": 8.8,
+      "overall": 6.32
+    },
+    "expectedOutcome": "Moves Carrying Cost toward the best case (~18,674,319) and away from the worst (~14,484,028).",
+    "supportingEvidence": [
+      "",
+      ""
+    ],
+    "recommendedOption": {
+      "title": "Launch a Targeted Improvement Initiative for Carrying Cost",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Moves Carrying Cost toward the best case (~18,674,319) and away from the worst (~14,484,028).",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.43,
+      "urgency": "moderate",
+      "supportingEvidence": [
+        "",
+        ""
+      ],
+      "score": 6.32,
+      "rationale": "Across warehouses, lanes and SKUs, service and inventory has held broadly flat over the period. Carrying Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: launch a targeted improvement initiative for carrying cost.",
+      "confidence": 0.23,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [],
+    "archetype": "strategic_stagnation",
+    "headline": "Carrying Cost Has Plateaued",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Carrying Cost Has Plateaued",
+          "confidence": 0.43,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Launch a Targeted Improvement Initiative for Carrying Cost",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.43,
+          "source": "decision_package"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 43/100 (Low)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is available (79/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.; Driver reliability from the driver engine's own confidence (95/100).; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.43,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 79/100",
+          "description": "",
+          "confidence": 0.79,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 50/100",
+          "description": "",
+          "confidence": 0.5,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "forecast",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": "forecast",
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "risk_inaction",
+          "forecast",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 2,
+      "traceabilityScore": 92
+    },
+    "traceability": {
+      "overall": 92,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": 1.0,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 0.67,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 0.67,
+        "decision": 1.0,
+        "forecast": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Carrying Cost. Across warehouses, lanes and SKUs, service and inventory has held broadly flat over the period. Carrying Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": [
+        "",
+        ""
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 42.5,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 78.9
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 50.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (79/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Driver reliability from the driver engine's own confidence (95/100).",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Cost of inaction"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": "forecast",
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "risk_inaction",
+        "forecast",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Carrying Cost",
+    "scenario": {
+      "name": "Launch a Targeted Improvement Initiative for Carrying Cost",
+      "description": "Carrying Cost Has Plateaued",
+      "expectedOutcome": "Carrying Cost growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Carrying Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+      "baseCase": "Carrying Cost growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement — Carrying Cost remains flat.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Carrying Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Carrying Cost growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "base",
+        "narrative": "Carrying Cost growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Carrying Cost growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement — Carrying Cost remains flat.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Carrying Cost growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Carrying Cost",
+      "expectedBenefit": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+      "costOfInaction": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+      "expectedTimeToEffect": "6–18 months",
+      "confidence": "Low",
+      "evidenceLinks": [
+        "",
+        "Cost of inaction"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat — Carrying Cost does not grow.",
+      "No durable growth engine forms."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Carrying Cost. Across warehouses, lanes and SKUs, service and inventory has held broadly flat over the period. Carrying Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned.",
+      "whatIfWeWait": "If we wait: The business remains flat — Carrying Cost does not grow. No durable growth engine forms.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Carrying Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+    },
+    "uncertain": true,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Carrying Cost",
+      "expectedOutcome": "Carrying Cost growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months",
+      "uncertain": true,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Launch a Targeted Improvement Initiative for Carrying Cost",
+    "objective": "Launch a Targeted Improvement Initiative for Carrying Cost — Carrying Cost growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Operations",
+    "timeHorizon": "6–18 months",
+    "actions": [
+      {
+        "title": "Launch a Targeted Improvement Initiative for Carrying Cost",
+        "description": "Run a time-boxed pilot before committing further investment in Carrying Cost.",
+        "priority": "high",
+        "rationale": "No single emerging segment identified — validate carrying cost improvement directly.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch a Targeted Improvement Initiative for Carrying Cost",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "New initiative activity"
+      ],
+      "lagging": [
+        "Carrying Cost growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Carrying Cost",
+      "nextStep": "Launch a Targeted Improvement Initiative for Carrying Cost",
+      "owner": "Operations",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "storyPlan": {
+    "subject": "Carrying Cost",
+    "thesisHeadline": "Carrying Cost Has Plateaued",
+    "archetype": "strategic_stagnation",
+    "beatCount": 5,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Carrying Cost Has Plateaued",
+        "support": [
+          "Carrying Cost is growing, with clear contributing drivers."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "situation",
+        "archetype": "big_number",
+        "renderType": "stat",
+        "headline": "",
+        "support": [],
+        "nodeIds": [
+          "fact_1"
+        ],
+        "priority": 0.95,
+        "focus": "147%",
+        "weight": 3
+      },
+      {
+        "role": "evidence",
+        "archetype": "comparison",
+        "renderType": "comparison",
+        "headline": "",
+        "support": [],
+        "nodeIds": [
+          "driver_0",
+          "ev_d0"
+        ],
+        "priority": 0.78,
+        "focus": "-147% contribution",
+        "weight": 2
+      },
+      {
+        "role": "decision",
+        "archetype": "decision",
+        "renderType": "decision",
+        "headline": "Increase investment in Hyderabad DC to compound its contribution to Carrying Cost growth.",
+        "support": [
+          ""
+        ],
+        "nodeIds": [],
+        "priority": 0.92,
+        "focus": null,
+        "weight": 3
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "situation",
+    "evidence",
+    "decision",
+    "appendix"
+  ],
+  "canonicalConfidence": {
+    "score": 42.5,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 1,
+    "supported": 1,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 98,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "memo": [
+        "forecast confidence capped to decision (Low)",
+        "neutralised contradictory/banned legacy prose",
+        "factGate: 3 rewrite(s)"
+      ],
+      "dashboard": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -2 unsupported rec(s)",
+        "factGate: 3 rewrite(s)"
+      ],
+      "presentation": [
+        "neutralised contradictory/banned legacy prose",
+        "pruned 1 vanity KPI tile(s)",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline",
+        "factGate: 6 rewrite(s)"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Carrying Cost Has Plateaued",
+    "situation": {
+      "currentState": "Carrying Cost is growing, with clear contributing drivers.",
+      "trendState": "stable",
+      "confidence": 0.869
+    },
+    "supportingPoints": [
+      "Hyderabad DC moved against the trend, offsetting 147% of Carrying Cost decline MoM.",
+      "Carrying Cost is projected to grow 5% over the next 12 months."
+    ],
+    "businessConsequence": "Hyderabad DC moved against the trend, offsetting 147% of Carrying Cost decline MoM.",
+    "confidence": 0.869,
+    "whatIsHappening": "Carrying Cost is growing, with clear contributing drivers.",
+    "whyItMatters": "Hyderabad DC moved against the trend, offsetting 147% of Carrying Cost decline MoM.",
+    "whatToDo": "Increase investment in Hyderabad DC to compound its contribution to Carrying Cost growth.",
+    "lead": "whatToDo"
+  }
+}

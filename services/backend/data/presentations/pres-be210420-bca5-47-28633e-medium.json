@@ -1,0 +1,345 @@
+{
+  "presentationId": "pres-be210420-bca5-47-28633e-medium",
+  "title": "Business Analytics Report",
+  "subtitle": "Growth Story",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "growth_story",
+  "verbosity": "medium",
+  "density": "standard",
+  "slideCount": 6,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Growth Story",
+      "description": "This Business review centres on profit up 23.1%, with supporting indicators across 8 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "June 25, 2026",
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      }
+    },
+    {
+      "id": "slide_stat",
+      "type": "stat",
+      "layout": "spotlight",
+      "emphasis": "hero",
+      "title": "The Standout Number",
+      "label": "Profit",
+      "value": "$286.4K",
+      "trend": "positive",
+      "context": "Profit climbed 23.1% over the period — the clearest tailwind in the set.",
+      "supporting": [
+        "Sales up 1.5%",
+        "Discount down 0.9%"
+      ],
+      "unit": "USD",
+      "change": 23.1,
+      "timeframe": "YoY",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "climax",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "stat_reveal",
+        "cinematicLevel": 1.0
+      }
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Profit +23.1% · Discount -0.9%",
+      "kpis": [
+        {
+          "label": "Profit",
+          "value": "$286.4K",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 23.1,
+          "timeframe": "YoY",
+          "sparkline": [
+            41.91,
+            17.16,
+            -7.44,
+            18.61,
+            95.1,
+            134.99,
+            18.88,
+            1.96,
+            -6.4,
+            -105.32,
+            4.5,
+            1.45
+          ]
+        },
+        {
+          "label": "Sales",
+          "value": "$2.3M",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 1.5,
+          "timeframe": "YoY",
+          "sparkline": [
+            261.96,
+            65.99,
+            297.58,
+            64.17,
+            262.34,
+            539.97,
+            55.94,
+            26.14,
+            51.17,
+            1053.16,
+            45.04,
+            23.2
+          ]
+        },
+        {
+          "label": "Discount",
+          "value": "2K",
+          "trend": "negative",
+          "changePercent": -0.9,
+          "timeframe": "YoY",
+          "sparkline": [
+            0.0,
+            0.0,
+            0.2,
+            0.0,
+            0.2,
+            0.0,
+            0.2,
+            0.2,
+            0.2,
+            0.3,
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "label": "Quantity",
+          "value": "38K",
+          "trend": "negative",
+          "changePercent": -0.3,
+          "timeframe": "YoY",
+          "sparkline": [
+            2.0,
+            1.0,
+            3.0,
+            3.0,
+            8.0,
+            3.0,
+            8.0,
+            3.0,
+            2.0,
+            4.0,
+            2.0,
+            2.0
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.51,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      }
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Sales Analysis",
+      "chartType": "bar",
+      "summary": "Sales comparison by Postal Code by Segment",
+      "computedData": {
+        "categories": [
+          "10024",
+          "10035",
+          "10009",
+          "94122",
+          "10011",
+          "98105",
+          "98115",
+          "19134",
+          "32216",
+          "90049",
+          "90045",
+          "98103"
+        ],
+        "series": [
+          {
+            "name": "Consumer",
+            "data": [
+              32418.1,
+              48125.08,
+              34696.3,
+              34686.78,
+              21630.34,
+              17013.41,
+              25171.12,
+              23647.82,
+              8321.88,
+              20289.48,
+              25925.4,
+              16831.78
+            ]
+          },
+          {
+            "name": "Corporate",
+            "data": [
+              20341.11,
+              19248.47,
+              9493.28,
+              16354.95,
+              14300.39,
+              8693.83,
+              10766.32,
+              14341.81,
+              4704.61,
+              10857.47,
+              4908.26,
+              16731.74
+            ]
+          },
+          {
+            "name": "Home Office",
+            "data": [
+              25937.97,
+              9984.33,
+              10571.91,
+              1625.74,
+              9620.87,
+              16130.77,
+              5223.47,
+              1400.67,
+              26106.84,
+              6814.06,
+              6586.1,
+              2978.31
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Sales edged up 1.5% over the period, a marginal shift.",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      }
+    },
+    {
+      "id": "slide_insights",
+      "type": "insight",
+      "title": "Key Business Insights",
+      "insights": [
+        {
+          "text": "Sales shows 1167 anomalously high value(s); max outlier: 732.",
+          "severity": "warning",
+          "source": "Sales",
+          "tags": [
+            "outlier_high"
+          ]
+        },
+        {
+          "text": "Quantity shows 170 anomalously high value(s); max outlier: 14.",
+          "severity": "warning",
+          "source": "Quantity",
+          "tags": [
+            "outlier_high"
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.44,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "standard",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "card_grid",
+        "cinematicLevel": 0.34
+      }
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Postal Code Analysis",
+      "chartType": "bar",
+      "summary": "Postal Code comparison by Segment",
+      "computedData": {
+        "categories": [
+          "Consumer",
+          "Corporate",
+          "Home Office"
+        ],
+        "series": [
+          {
+            "name": "Postal Code",
+            "data": [
+              288878609.0,
+              164536330.0,
+              98157713.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Postal Code edged up 0.7% over the period, a marginal shift.",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.46,
+        "mood": "neutral",
+        "hierarchy": "supporting",
+        "density": "standard",
+        "pacingRole": "close",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      }
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": false
+}

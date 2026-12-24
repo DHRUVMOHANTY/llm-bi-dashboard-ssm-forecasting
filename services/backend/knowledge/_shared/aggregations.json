@@ -1,0 +1,5 @@
+{
+  "aggregations": ["sum", "avg", "count", "count_distinct", "min", "max", "ratio", "none"],
+  "non_additive": ["avg", "ratio"],
+  "note": "ratio/avg concepts must never be SUMmed; advisory hint for authoring + validation."
+}

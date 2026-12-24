@@ -1,0 +1,29 @@
+{
+  "domain": "hpcl_pipeline",
+  "dimensions": [
+    { "id": "pipeline", "concept": "pipeline", "label": "Pipeline",
+      "hierarchy": ["region", "pipeline", "pipeline_section"],
+      "description": "The pipeline / transmission line, nested within geography and drilled into sections." },
+    { "id": "pipeline_section", "concept": "pipeline_section", "label": "Section",
+      "hierarchy": ["pipeline", "pipeline_section"],
+      "description": "A section / segment between stations, valves or chainage markers." },
+    { "id": "pump_station", "concept": "pump_station", "label": "Pump Station",
+      "hierarchy": ["pipeline", "pump_station"],
+      "description": "A pumping station along the line, nested within the pipeline." },
+    { "id": "compressor_station", "concept": "compressor_station", "label": "Compressor Station",
+      "hierarchy": ["pipeline", "compressor_station"],
+      "description": "A compressor station on a gas line." },
+    { "id": "commodity", "concept": "commodity", "label": "Commodity",
+      "hierarchy": ["commodity"],
+      "description": "Product transported (crude, MS, HSD, SKO, ATF, natural gas, LPG)." },
+    { "id": "operation_state", "concept": "operation_state", "label": "Operation State",
+      "hierarchy": ["operation_state"],
+      "description": "Operating state / mode of the line or a movement." },
+    { "id": "facility", "concept": "facility", "label": "Facility",
+      "hierarchy": ["region", "facility"],
+      "description": "The station / terminal site (from core/assets), nested within geography." },
+    { "id": "period", "concept": "period", "label": "Period",
+      "hierarchy": ["fiscal_year", "quarter", "month"],
+      "description": "Reporting calendar (from core/time) for throughput trend and forecasting." }
+  ]
+}

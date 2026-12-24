@@ -1,0 +1,530 @@
+{
+  "dataset": "gate_traffic",
+  "kind": "csv",
+  "semantic": {
+    "source_name": "gate_traffic",
+    "measures": [
+      "Dwell Time Minutes",
+      "Load Weight Tons",
+      "Driver Waiting Time",
+      "Record Count"
+    ],
+    "ratios": [],
+    "dimensions": [
+      "Truck Number",
+      "Cargo Type",
+      "Commodity",
+      "Operation Type",
+      "Gate Used"
+    ],
+    "dimension_count": 5,
+    "time_dimension": "Entry Date",
+    "forecastable": true,
+    "entities": [
+      {
+        "name": "Traffic",
+        "table": "gate_traffic",
+        "role": "fact",
+        "n_measures": 4,
+        "n_dimensions": 5,
+        "time_dims": [
+          "Entry Date",
+          "Entry Time",
+          "Exit Time"
+        ]
+      }
+    ],
+    "relationships": [],
+    "relationship_count": 0,
+    "grain": {
+      "primary_fact": "Traffic",
+      "grain_label": "Gate Traffic",
+      "raw": "primary_fact='Traffic' table='gate_traffic' grain_label='Gate Traffic' centrality_score=0.0 selection_reason=\"'Traffic' chosen as the Gate Traffic grain — richest strategic metrics, own time spine.\" candidates=[FactScore(entity='Traffic', table='gate_traffic', grain_label='Gate Traffic', score=0.650"
+    },
+    "enrichment": {
+      "domain": "generic",
+      "confidence": 0.24,
+      "isConfident": false,
+      "label": "Business Performance",
+      "kpiConcepts": [
+        "revenue",
+        "profit",
+        "quantity"
+      ],
+      "measureConcepts": {
+        "Dwell Time Minutes": "other",
+        "Load Weight Tons": "other",
+        "Driver Waiting Time": "other",
+        "Record Count": "quantity"
+      },
+      "metricNoun": "performance",
+      "n_annotations": 12,
+      "columns": [
+        {
+          "col": "dwell_time_minutes",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "load_weight_tons",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "driver_waiting_time",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "dwell_time_minutes",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "truck_number",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "cargo_type",
+          "role": null,
+          "evidence": "low-cardinality status/state"
+        },
+        {
+          "col": "commodity",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "operation_type",
+          "role": null,
+          "evidence": "low-cardinality status/state"
+        },
+        {
+          "col": "gate_used",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "entry_date",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "entry_time",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "exit_time",
+          "role": null,
+          "evidence": "time dimension"
+        }
+      ]
+    },
+    "ekl_evidence_hits": 0
+  },
+  "reply": "Built the full package (dashboard, presentation, memo) — one analysis, three surfaces, same story.",
+  "artifact_kinds": [
+    "dashboard",
+    "presentation",
+    "memo"
+  ],
+  "story_thesis": {
+    "headline": "The Business Is Standing Still",
+    "situation": {
+      "currentState": "Business performance is stable with no material drivers, risks, or actions identified.",
+      "trendState": "stable",
+      "confidence": 0.4
+    },
+    "supportingPoints": [],
+    "businessConsequence": null,
+    "confidence": 0.4,
+    "whatIsHappening": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "whyItMatters": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "whatToDo": null
+  },
+  "artifacts": {
+    "dashboard": {
+      "present": true,
+      "widget_count": 6,
+      "widget_types": [
+        "insight"
+      ],
+      "kpis": [],
+      "insight_titles": [
+        "Executive Summary",
+        "Record Count led by Loading (58%)",
+        "Record Count is forecastable",
+        "Driver Waiting Time varies across Commodity",
+        "Dwell Time Minutes varies across Commodity",
+        "Dwell Time Minutes varies across Operation Type"
+      ],
+      "chart_titles": [],
+      "quality": {
+        "overall_score": 0.78,
+        "component_scores": {
+          "prompt_coverage": 0.75,
+          "metric_quality": 0.91,
+          "insight_diversity": 0.8,
+          "filter_coverage": 0.625,
+          "layout_quality": 0.75
+        },
+        "strengths": [
+          "prompt_coverage",
+          "metric_quality",
+          "insight_diversity",
+          "layout_quality"
+        ],
+        "weaknesses": [],
+        "recommendations": [],
+        "renderable": true,
+        "repairs_applied": []
+      },
+      "sections": [
+        "Key Metrics",
+        "Executive Summary"
+      ],
+      "section_supported": [
+        [
+          "kpi_overview",
+          false
+        ],
+        [
+          "growth_analysis",
+          false
+        ],
+        [
+          "customer_analysis",
+          true
+        ],
+        [
+          "forecast_outlook",
+          false
+        ]
+      ],
+      "prompt_coverage": 0.25,
+      "filters": [
+        null
+      ],
+      "executiveSummary": {
+        "summary": "Record Count moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Loading accounts for 58% of Record Count (55,294 of 94,719); lowest is Unloading (39,425). The business is in a growth posture.",
+        "summaryReason": "summary from driver, posture; polarity=positive",
+        "selectedFindings": [
+          {
+            "category": "growth",
+            "title": "Record Count led by Loading (58%)",
+            "detail": "Loading accounts for 58% of Record Count (55,294 of 94,719); lowest is Unloading (39,425).",
+            "severity": "positive",
+            "score": 75.7442,
+            "column": "Record Count",
+            "dimension": "Operation Type"
+          },
+          {
+            "category": "forecast",
+            "title": "Record Count is forecastable",
+            "detail": "Record Count has a clean time spine (Entry Date) — projectable with the SSM forecaster.",
+            "severity": "info",
+            "score": 35.400000000000006,
+            "column": "Record Count",
+            "dimension": "Entry Date"
+          },
+          {
+            "category": "opportunity",
+            "title": "Driver Waiting Time varies across Commodity",
+            "detail": "Driver Waiting Time ranges from 14.84 in Project Cargo to 14.29 in Steel Coils — a 4% spread worth investigating.",
+            "severity": "info",
+            "score": 24.880000000000003,
+            "column": "Driver Waiting Time",
+            "dimension": "Commodity"
+          },
+          {
+            "category": "risk",
+            "title": "Dwell Time Minutes varies across Commodity",
+            "detail": "Dwell Time Minutes ranges from 105.2 in Pipes to 51.87 in Grain (Wheat) — a 51% spread worth investigating.",
+            "severity": "warning",
+            "score": 41.28,
+            "column": "Dwell Time Minutes",
+            "dimension": "Commodity"
+          },
+          {
+            "category": "opportunity",
+            "title": "Dwell Time Minutes varies across Operation Type",
+            "detail": "Dwell Time Minutes ranges from 59.58 in Loading to 58.24 in Unloading — a 2% spread worth investigating.",
+            "severity": "info",
+            "score": 21.896,
+            "column": "Dwell Time Minutes",
+            "dimension": "Operation Type"
+          }
+        ],
+        "excludedFindings": [
+          {
+            "category": "growth",
+            "title": "Record Count led by Gate 1 (25%)",
+            "detail": "Gate 1 accounts for 25% of Record Count (23,970 of 94,719); lowest is Gate 4 (23,405).",
+            "severity": "info",
+            "score": 56.227000000000004,
+            "column": "Record Count",
+            "dimension": "Gate Used"
+          },
+          {
+            "category": "growth",
+            "title": "Record Count led by Bauxite (10%)",
+            "detail": "Bauxite accounts for 10% of Record Count (9,737 of 94,719); lowest is Pipes (1,299).",
+            "severity": "info",
+            "score": 47.36520000000001,
+            "column": "Record Count",
+            "dimension": "Commodity"
+          },
+          {
+            "category": "opportunity",
+            "title": "Driver Waiting Time varies across Gate Used",
+            "detail": "Driver Waiting Time ranges from 14.55 in Gate 4 to 14.44 in Gate 2 — a 1% spread worth investigating.",
+            "severity": "info",
+            "score": 23.688000000000002,
+            "column": "Driver Waiting Time",
+            "dimension": "Gate Used"
+          },
+          {
+            "category": "opportunity",
+            "title": "Driver Waiting Time varies across Operation Type",
+            "detail": "Driver Waiting Time ranges from 14.5 in Loading to 14.48 in Unloading — a 0% spread worth investigating.",
+            "severity": "info",
+            "score": 23.472,
+            "column": "Driver Waiting Time",
+            "dimension": "Operation Type"
+          },
+          {
+            "category": "opportunity",
+            "title": "Dwell Time Minutes varies across Gate Used",
+            "detail": "Dwell Time Minutes ranges from 59.29 in Gate 3 to 58.91 in Gate 4 — a 1% spread worth investigating.",
+            "severity": "info",
+            "score": 21.256,
+            "column": "Dwell Time Minutes",
+            "dimension": "Gate Used"
+          }
+        ],
+        "diversityScore": 0.8,
+        "polarity": "positive",
+        "headline": "The Business Is Standing Still"
+      },
+      "forecast_present": false,
+      "headline": "The Business Is Standing Still",
+      "industry": "Business",
+      "governanceVerdict": {
+        "direction": "none",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 100,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+          "dashboard": [
+            "decision: canonicalDecision realigned to 'insufficient evidence'",
+            "nulled empty elaboration blocks",
+            "neutralised contradictory/banned legacy prose"
+          ],
+          "presentation": [
+            "decision: canonicalDecision realigned to 'insufficient evidence'",
+            "recommendations reconciled to decision",
+            "collapsed 3 empty scaffold slide(s)",
+            "removed manufactured 'Number to Watch' stat slide",
+            "reconciled hero subtitle/description to the headline"
+          ],
+          "memo": [
+            "decision: canonicalDecision realigned to 'insufficient evidence'",
+            "nulled empty elaboration blocks",
+            "neutralised contradictory/banned legacy prose"
+          ]
+        }
+      },
+      "title": "gate_traffic Analytics"
+    },
+    "presentation": {
+      "present": true,
+      "slide_count": 8,
+      "slide_types": [
+        "hero",
+        "kpi",
+        "insight",
+        "narrative",
+        "chart",
+        "decisionRecommendation",
+        "recommendation",
+        "summary"
+      ],
+      "story_roles": [
+        "opening",
+        "situation",
+        "evidence",
+        "evidence",
+        "evidence",
+        "decision",
+        "action",
+        "close"
+      ],
+      "storyPlan_present": true,
+      "storyArc": [
+        "opening"
+      ],
+      "has_focal_stat": false,
+      "hero": "Business Analytics Report",
+      "qualityAudit": {
+        "descriptive": 6,
+        "diagnostic": 2,
+        "predictive": 0,
+        "prescriptive": 1,
+        "quality_score": 0.333,
+        "valid_slides": 3,
+        "total_slides": 9,
+        "slides": [
+          {
+            "id": "decision",
+            "type": "decision",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_narrative",
+            "type": "narrative",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_stat",
+            "type": "stat",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_kpi",
+            "type": "kpi",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_chart_0",
+            "type": "chart",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_insights",
+            "type": "insight",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_chart_1",
+            "type": "chart",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_recommendations",
+            "type": "recommendation",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_summary",
+            "type": "summary",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          }
+        ]
+      },
+      "headline": "The Business Is Standing Still",
+      "title": "Business Analytics Report"
+    },
+    "memo": {
+      "present": true,
+      "sections": [
+        "Executive Summary",
+        "Key Drivers",
+        "Emerging Risks",
+        "Growth Opportunities",
+        "Forecast Outlook",
+        "Strategic Recommendations",
+        "Decision Required",
+        "Expected Outcomes",
+        "Execution Plan",
+        "Supporting Evidence"
+      ],
+      "word_count": 268,
+      "summary": "Record Count moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "recommendations": [],
+      "metrics": [
+        {
+          "label": "Record Count",
+          "value": "94.7K",
+          "change": null,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "record_count"
+        },
+        {
+          "label": "Dwell Time Minutes",
+          "value": "59.03",
+          "change": null,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "dwell_time_minutes"
+        },
+        {
+          "label": "Driver Waiting Time",
+          "value": "14.49",
+          "change": null,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "driver_waiting_time"
+        }
+      ],
+      "decision_present": true,
+      "headline": "The Business Is Standing Still",
+      "title": "Business: The Growth Story"
+    }
+  },
+  "ekl_resolve": {
+    "n_columns": 0,
+    "domain": null,
+    "mapped": 0
+  },
+  "status": "ok"
+}

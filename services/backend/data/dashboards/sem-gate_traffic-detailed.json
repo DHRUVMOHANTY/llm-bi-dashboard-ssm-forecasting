@@ -1,0 +1,1114 @@
+{
+    "dashboardId": "sem-gate_traffic-detailed",
+    "title": "gate_traffic Analytics",
+    "description": "Semantic dashboard generated from 1 business entities via the analytical runtime.",
+    "industry": "Business",
+    "datasetId": "csv:/app/data/gate_traffic.csv",
+    "source": {
+        "semantic": true,
+        "entities": [
+            "Traffic"
+        ]
+    },
+    "theme": {
+        "themeId": "customer"
+    },
+    "verbosity": "detailed",
+    "density": "compact",
+    "gridRowHeight": 72,
+    "gridMargin": 10,
+    "filters": [
+        {
+            "id": "flt_entry_date",
+            "field": "Entry Date",
+            "label": "Entry Date",
+            "type": "date_range",
+            "reasons": [
+                "primary time dimension"
+            ],
+            "score": 1.0,
+            "tier": "primary"
+        }
+    ],
+    "filterSet": {
+        "primary": [
+            {
+                "id": "flt_entry_date",
+                "field": "Entry Date",
+                "label": "Entry Date",
+                "type": "date_range",
+                "reasons": [
+                    "primary time dimension"
+                ],
+                "score": 1.0,
+                "tier": "primary"
+            }
+        ],
+        "secondary": [
+            {
+                "id": "flt_operation_type",
+                "field": "Operation Type",
+                "label": "Operation Type",
+                "type": "multiselect",
+                "options": [
+                    "Loading",
+                    "Unloading"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.47,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_commodity",
+                "field": "Commodity",
+                "label": "Commodity",
+                "type": "multiselect",
+                "options": [
+                    "Bauxite",
+                    "Salt",
+                    "Iron Ore",
+                    "Grain (Wheat)",
+                    "Grain (Soybean)",
+                    "Cement",
+                    "Grain (Corn)",
+                    "Coal",
+                    "Fertilizer",
+                    "Phosphate",
+                    "Rails",
+                    "Project Cargo",
+                    "Heavy Equipment",
+                    "Steel Plates",
+                    "Steel Coils",
+                    "Timber",
+                    "Machinery Parts",
+                    "Pipes"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_gate_used",
+                "field": "Gate Used",
+                "label": "Gate Used",
+                "type": "multiselect",
+                "options": [
+                    "Gate 1",
+                    "Gate 3",
+                    "Gate 2",
+                    "Gate 4"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            }
+        ]
+    },
+    "sections": [
+        {
+            "id": "kpi_overview",
+            "title": "Key Metrics",
+            "description": "Strategic top-line metrics"
+        },
+        {
+            "id": "executive_summary",
+            "title": "Executive Summary",
+            "description": "At-a-glance briefing"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "exec_summary",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Executive Summary",
+            "text": "Loading accounts for 58% of Record Count (55,294 of 94,719); lowest is Unloading (39,425). Overall, the business is in a growth posture.",
+            "severity": "positive",
+            "tags": []
+        },
+        {
+            "id": "exec_insight_0",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Record Count led by Loading (58%)",
+            "text": "Loading accounts for 58% of Record Count (55,294 of 94,719); lowest is Unloading (39,425).",
+            "severity": "positive",
+            "tags": [
+                "Record Count",
+                "Operation Type"
+            ]
+        },
+        {
+            "id": "exec_insight_1",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Record Count is forecastable",
+            "text": "Record Count has a clean time spine (Entry Date) \u2014 projectable with the SSM forecaster.",
+            "severity": "info",
+            "tags": [
+                "Record Count",
+                "Entry Date"
+            ]
+        },
+        {
+            "id": "exec_insight_2",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Driver Waiting Time varies across Commodity",
+            "text": "Driver Waiting Time ranges from 14.84 in Project Cargo to 14.29 in Steel Coils \u2014 a 4% spread worth investigating.",
+            "severity": "info",
+            "tags": [
+                "Driver Waiting Time",
+                "Commodity"
+            ]
+        },
+        {
+            "id": "exec_insight_3",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Dwell Time Minutes varies across Commodity",
+            "text": "Dwell Time Minutes ranges from 105.2 in Pipes to 51.87 in Grain (Wheat) \u2014 a 51% spread worth investigating.",
+            "severity": "warning",
+            "tags": [
+                "Dwell Time Minutes",
+                "Commodity"
+            ]
+        },
+        {
+            "id": "exec_insight_4",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Dwell Time Minutes varies across Operation Type",
+            "text": "Dwell Time Minutes ranges from 59.58 in Loading to 58.24 in Unloading \u2014 a 2% spread worth investigating.",
+            "severity": "info",
+            "tags": [
+                "Dwell Time Minutes",
+                "Operation Type"
+            ]
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_kpi_overview",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_record_count",
+            "x": 0,
+            "y": 1,
+            "w": 12,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "exec_summary",
+            "x": 0,
+            "y": 5,
+            "w": 12,
+            "h": 3,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "exec_insight_0",
+            "x": 0,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_1",
+            "x": 4,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_2",
+            "x": 8,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_3",
+            "x": 0,
+            "y": 11,
+            "w": 6,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_4",
+            "x": 6,
+            "y": 11,
+            "w": 6,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        }
+    ],
+    "archetype": "steady_state",
+    "intent": {
+        "themes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "focus": [],
+        "promptDriven": false,
+        "confidence": 0.0,
+        "matched": {},
+        "prompt": "generate the full package with everything"
+    },
+    "sectionPlan": {
+        "sections": [
+            {
+                "id": "kpi_overview",
+                "title": "KPI Overview",
+                "description": "Strategic top-line metrics",
+                "theme": "revenue",
+                "intentPriority": 0.55,
+                "modelSupport": 0.0,
+                "score": 0.0,
+                "supported": false,
+                "matchedToken": null
+            },
+            {
+                "id": "growth_analysis",
+                "title": "Growth Analysis",
+                "description": "Trend and momentum over time",
+                "theme": "growth",
+                "intentPriority": 0.495,
+                "modelSupport": 0.0,
+                "score": 0.0,
+                "supported": false,
+                "matchedToken": null
+            },
+            {
+                "id": "customer_analysis",
+                "title": "Customer Analysis",
+                "description": "Contribution and segments",
+                "theme": "customer",
+                "intentPriority": 0.451,
+                "modelSupport": 0.5,
+                "score": 0.2255,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "forecast_outlook",
+                "title": "Forecast & Outlook",
+                "description": "Demand projection and confidence",
+                "theme": "forecast",
+                "intentPriority": 0.4675,
+                "modelSupport": 0.0,
+                "score": 0.0,
+                "supported": false,
+                "matchedToken": null
+            }
+        ],
+        "requestedThemes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "coveredThemes": [
+            "customer"
+        ],
+        "promptCoverage": 0.25
+    },
+    "drillPaths": [
+        {
+            "name": "Entry Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Entry Time Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Exit Time Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        }
+    ],
+    "validation": {
+        "accepted": [],
+        "repaired": [],
+        "rejected": []
+    },
+    "sectionWidgets": [
+        {
+            "section": "customer_analysis",
+            "support_score": 0.226,
+            "selected_widgets": [],
+            "rejected_widgets": [
+                {
+                    "label": "Customer Contribution",
+                    "reason": "no customer dimension reachable"
+                },
+                {
+                    "label": "Customer Growth",
+                    "reason": "no customer count measure"
+                }
+            ],
+            "reason": "no supportable customer widgets"
+        }
+    ],
+    "forecast": [],
+    "executiveSummary": {
+        "summary": "Record Count moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Loading accounts for 58% of Record Count (55,294 of 94,719); lowest is Unloading (39,425). The business is in a growth posture.",
+        "summaryReason": "summary from driver, posture; polarity=positive",
+        "selectedFindings": [
+            {
+                "category": "growth",
+                "title": "Record Count led by Loading (58%)",
+                "detail": "Loading accounts for 58% of Record Count (55,294 of 94,719); lowest is Unloading (39,425).",
+                "severity": "positive",
+                "score": 75.7442,
+                "column": "Record Count",
+                "dimension": "Operation Type"
+            },
+            {
+                "category": "forecast",
+                "title": "Record Count is forecastable",
+                "detail": "Record Count has a clean time spine (Entry Date) \u2014 projectable with the SSM forecaster.",
+                "severity": "info",
+                "score": 35.400000000000006,
+                "column": "Record Count",
+                "dimension": "Entry Date"
+            },
+            {
+                "category": "opportunity",
+                "title": "Driver Waiting Time varies across Commodity",
+                "detail": "Driver Waiting Time ranges from 14.84 in Project Cargo to 14.29 in Steel Coils \u2014 a 4% spread worth investigating.",
+                "severity": "info",
+                "score": 24.880000000000003,
+                "column": "Driver Waiting Time",
+                "dimension": "Commodity"
+            },
+            {
+                "category": "risk",
+                "title": "Dwell Time Minutes varies across Commodity",
+                "detail": "Dwell Time Minutes ranges from 105.2 in Pipes to 51.87 in Grain (Wheat) \u2014 a 51% spread worth investigating.",
+                "severity": "warning",
+                "score": 41.28,
+                "column": "Dwell Time Minutes",
+                "dimension": "Commodity"
+            },
+            {
+                "category": "opportunity",
+                "title": "Dwell Time Minutes varies across Operation Type",
+                "detail": "Dwell Time Minutes ranges from 59.58 in Loading to 58.24 in Unloading \u2014 a 2% spread worth investigating.",
+                "severity": "info",
+                "score": 21.896,
+                "column": "Dwell Time Minutes",
+                "dimension": "Operation Type"
+            }
+        ],
+        "excludedFindings": [
+            {
+                "category": "growth",
+                "title": "Record Count led by Gate 1 (25%)",
+                "detail": "Gate 1 accounts for 25% of Record Count (23,970 of 94,719); lowest is Gate 4 (23,405).",
+                "severity": "info",
+                "score": 56.227000000000004,
+                "column": "Record Count",
+                "dimension": "Gate Used"
+            },
+            {
+                "category": "growth",
+                "title": "Record Count led by Bauxite (10%)",
+                "detail": "Bauxite accounts for 10% of Record Count (9,737 of 94,719); lowest is Pipes (1,299).",
+                "severity": "info",
+                "score": 47.36520000000001,
+                "column": "Record Count",
+                "dimension": "Commodity"
+            },
+            {
+                "category": "opportunity",
+                "title": "Driver Waiting Time varies across Gate Used",
+                "detail": "Driver Waiting Time ranges from 14.55 in Gate 4 to 14.44 in Gate 2 \u2014 a 1% spread worth investigating.",
+                "severity": "info",
+                "score": 23.688000000000002,
+                "column": "Driver Waiting Time",
+                "dimension": "Gate Used"
+            },
+            {
+                "category": "opportunity",
+                "title": "Driver Waiting Time varies across Operation Type",
+                "detail": "Driver Waiting Time ranges from 14.5 in Loading to 14.48 in Unloading \u2014 a 0% spread worth investigating.",
+                "severity": "info",
+                "score": 23.472,
+                "column": "Driver Waiting Time",
+                "dimension": "Operation Type"
+            },
+            {
+                "category": "opportunity",
+                "title": "Dwell Time Minutes varies across Gate Used",
+                "detail": "Dwell Time Minutes ranges from 59.29 in Gate 3 to 58.91 in Gate 4 \u2014 a 1% spread worth investigating.",
+                "severity": "info",
+                "score": 21.256,
+                "column": "Dwell Time Minutes",
+                "dimension": "Gate Used"
+            }
+        ],
+        "diversityScore": 0.8,
+        "polarity": "positive",
+        "headline": "The Business Is Standing Still"
+    },
+    "quality": {
+        "overall_score": 0.78,
+        "component_scores": {
+            "prompt_coverage": 0.75,
+            "metric_quality": 0.91,
+            "insight_diversity": 0.8,
+            "filter_coverage": 0.625,
+            "layout_quality": 0.75
+        },
+        "strengths": [
+            "prompt_coverage",
+            "metric_quality",
+            "insight_diversity",
+            "layout_quality"
+        ],
+        "weaknesses": [],
+        "recommendations": [],
+        "renderable": true,
+        "repairs_applied": []
+    },
+    "executiveInsights": [
+        {
+            "metric": "Record Count",
+            "observation": "A reliable year-over-year change could not be established for Record Count in this dataset \u2014 the current level, not a trend, is the basis.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.757,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "growth_story",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+        },
+        {
+            "metric": "Dwell Time Minutes",
+            "observation": "A reliable year-over-year change could not be established for Dwell Time Minutes in this dataset \u2014 the current level, not a trend, is the basis.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Dwell Time Minutes as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "medium",
+            "confidence": 0.413,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "risk_alert",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+        },
+        {
+            "metric": "Driver Waiting Time",
+            "observation": "A reliable year-over-year change could not be established for Driver Waiting Time in this dataset \u2014 the current level, not a trend, is the basis.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Driver Waiting Time as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "low",
+            "confidence": 0.249,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "steady_state",
+                "growth_story"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+        }
+    ],
+    "forecastNarrative": {
+        "metric": "Record Count",
+        "headline": "Record Count forecast data is insufficient for a reliable projection.",
+        "baseCase": "Insufficient historical data to generate a reliable base-case projection.",
+        "bestCase": "Best-case scenario unavailable \u2014 data quality is below the projection threshold.",
+        "worstCase": "Worst-case scenario unavailable \u2014 data quality is below the projection threshold.",
+        "confidence": "Forecast confidence is low \u2014 this projection should not drive planning decisions."
+    },
+    "renderedFigures": [
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 94719.0,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": 12,
+            "role": "value"
+        },
+        {
+            "figure_id": "dwell_time_minutes",
+            "metric": "Dwell Time Minutes",
+            "value": 59.02582375236225,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null,
+            "role": "value"
+        },
+        {
+            "figure_id": "driver_waiting_time",
+            "metric": "Driver Waiting Time",
+            "value": 14.491886527518238,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null,
+            "role": "value"
+        },
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 94719.0,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": 12,
+            "role": "forecast"
+        }
+    ],
+    "recommendations": [
+        {
+            "metric": "Record Count",
+            "action": "Monitor Record Count for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+            "rationale": "",
+            "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Record Count.",
+            "urgency": "high",
+            "confidence": 0.59,
+            "confidence_label": "moderate",
+            "category": "stable",
+            "polarity": "neutral"
+        },
+        {
+            "metric": "Dwell Time Minutes",
+            "action": "Monitor Dwell Time Minutes for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+            "rationale": "",
+            "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Dwell Time Minutes.",
+            "urgency": "medium",
+            "confidence": 0.41,
+            "confidence_label": "low",
+            "category": "stable",
+            "polarity": "neutral"
+        },
+        {
+            "metric": "Driver Waiting Time",
+            "action": "Monitor Driver Waiting Time for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+            "rationale": "",
+            "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Driver Waiting Time.",
+            "urgency": "low",
+            "confidence": 0.25,
+            "confidence_label": "low",
+            "category": "stable",
+            "polarity": "neutral"
+        }
+    ],
+    "analysis": {
+        "objective": "Monitor growth performance and flag what leadership must act on.",
+        "mode": "monitor",
+        "briefing": {
+            "headline": "Record Count is the period's defining movement \u2014 the movement leadership should focus on first.",
+            "situation": "Performance is broadly steady. 1 strategic metric moved materially this period.",
+            "complication": "With no acute downside, the key watch-item is Dwell Time Minutes \u2014 monitor it for any reversal of the current trend.",
+            "outlook": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Record Count.",
+            "priorities": [
+                "Monitor Record Count for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+                "Monitor Dwell Time Minutes for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+                "Monitor Driver Waiting Time for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on."
+            ],
+            "autonomous": false
+        },
+        "autonomous": false
+    },
+    "unavailable": [],
+    "decisionLayer": {
+        "briefing": {
+            "summary": "Business performance is stable with no material drivers, risks, or actions identified.",
+            "keyTakeaways": [
+                "Business performance is stable with no material drivers, risks, or actions identified."
+            ],
+            "confidence": 0.4
+        },
+        "drivers": [],
+        "risks": [],
+        "recommendations": [],
+        "forecastOutlook": null,
+        "fallback": "Business performance is stable with no material drivers, risks, or actions identified.",
+        "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "forecast"
+        ],
+        "leadershipDecision": {
+            "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+            "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+            "expectedImpact": "Gather more data before committing capital.",
+            "expectedDownside": "Acting without evidence risks misallocating resources.",
+            "costOfInaction": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+            "confidence": 31.5,
+            "confidenceLabel": "Low",
+            "impact": "Low",
+            "urgency": "low",
+            "supportingEvidence": [],
+            "alternativeAction": "Commission additional data before deciding",
+            "sufficient": false,
+            "score": 4.03,
+            "opportunities": [],
+            "evidenceCount": 0,
+            "evidenceChain": [
+                "Leadership Decision"
+            ],
+            "evidenceItems": [],
+            "traceabilityScore": 0,
+            "confidenceTraceability": {
+                "available": true,
+                "score": 31.5,
+                "label": "Low",
+                "sources": [
+                    {
+                        "source": "Forecast Confidence",
+                        "value": 0.0
+                    },
+                    {
+                        "source": "Entity Confidence",
+                        "value": 35.0
+                    },
+                    {
+                        "source": "Risk Confidence",
+                        "value": 50.0
+                    },
+                    {
+                        "source": "Opportunity Confidence",
+                        "value": 30.0
+                    }
+                ],
+                "reasons": [
+                    "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                    "Forecast confidence is available (0/100), used only to corroborate.",
+                    "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                    "Confidence label held at the diagnosis: no reliable cause caps it below High."
+                ]
+            },
+            "challenge": {
+                "whyThis": "Insufficient evidence available.",
+                "whyNotAlternative": "No evidence supports preferring either path.",
+                "whatWouldChange": [
+                    "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+                ],
+                "evidence": []
+            },
+            "expectedOutcome": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "timeHorizon": "Unknown",
+            "outcomeScenarios": {
+                "best": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "base": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "worst": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "uncertain": true
+            },
+            "inactionExpansion": [
+                "Outcome uncertain \u2014 the cost of inaction cannot be estimated on current evidence."
+            ],
+            "executiveQuestions": {
+                "whyThis": "Insufficient evidence available to answer with confidence.",
+                "whyNow": "Insufficient evidence available to answer with confidence.",
+                "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+                "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+                "whatToExpect": "Insufficient evidence available to answer with confidence."
+            },
+            "actionPlan": {
+                "nextStep": "Gather more evidence before committing to a strategic action",
+                "owner": "Strategy",
+                "review": "30-day",
+                "validationFirst": true,
+                "actions": [
+                    {
+                        "title": "Gather more evidence before committing to a strategic action",
+                        "description": "Collect more history or a clearer signal before allocating capital.",
+                        "priority": "high",
+                        "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+                        "owner": "Strategy",
+                        "phase": "0\u201330",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Re-run the analysis once a clearer signal is available",
+                        "description": "Repeat the decision analysis when more data exists.",
+                        "priority": "medium",
+                        "rationale": "Avoids acting on noise.",
+                        "owner": "Leadership",
+                        "phase": "30\u201360",
+                        "linkedEvidence": []
+                    }
+                ],
+                "successMetrics": {
+                    "leading": [],
+                    "lagging": [],
+                    "note": "No reliable KPI identified \u2014 validate the signal before setting targets."
+                }
+            }
+        }
+    },
+    "bundleId": "177a2e1767fd",
+    "consistency": {
+        "alignedToBundle": true,
+        "archetype": "growth_story",
+        "insightMetrics": [
+            "Record Count",
+            "Dwell Time Minutes",
+            "Driver Waiting Time"
+        ],
+        "recommendationMetrics": [
+            "Record Count",
+            "Dwell Time Minutes",
+            "Driver Waiting Time"
+        ],
+        "forecast": {
+            "metric": "Record Count",
+            "growthPct": null,
+            "horizon": 12
+        },
+        "narrative": "Growth Story"
+    },
+    "analyticsConsistency": {
+        "metrics_analyzed": [
+            "Record Count"
+        ],
+        "forecast_source": "ForecastOrchestrator (single, cached)",
+        "artifact_ids": {
+            "Record Count": "artifact-record_count"
+        },
+        "surfaces_checked": [
+            "dashboard",
+            "memo",
+            "presentation"
+        ],
+        "checks": 0,
+        "mismatches": [],
+        "passed": true,
+        "consistency_score": 1.0
+    },
+    "crossDatasetAudit": {
+        "consistent": true,
+        "datasets": [
+            "csv:/app/data/gate_traffic.csv"
+        ],
+        "bundles": [
+            "177a2e1767fd"
+        ],
+        "artifacts": [
+            {
+                "artifact_id": "sem-gate_traffic-detailed",
+                "kind": "dashboard",
+                "datasetId": "csv:/app/data/gate_traffic.csv",
+                "bundleId": "177a2e1767fd"
+            },
+            {
+                "artifact_id": "pres-gate-traffic-82904d-detailed",
+                "kind": "presentation",
+                "datasetId": "csv:/app/data/gate_traffic.csv",
+                "bundleId": "177a2e1767fd"
+            },
+            {
+                "artifact_id": "memo-gate-traffic-82904d-detailed",
+                "kind": "memo",
+                "datasetId": "csv:/app/data/gate_traffic.csv",
+                "bundleId": "177a2e1767fd"
+            }
+        ]
+    },
+    "narrativeAuthority": {
+        "archetype": "strategic_stagnation",
+        "legacyArchetype": "steady_state",
+        "headline": "The Business Is Standing Still",
+        "executivePosition": "Record Count moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "rootCauseSummary": "Record Count: insufficient dimensional data for an entity-level explanation.",
+        "decision": {
+            "optionA": "Build a new growth engine",
+            "optionB": "Continue optimising the existing base",
+            "chosen": "A",
+            "reason": "No organic growth signal exists in the current portfolio.",
+            "supporting": []
+        },
+        "confidence": 0.6,
+        "rationale": [
+            "Movement below noise \u2192 strategic_stagnation (broadly unchanged)."
+        ]
+    },
+    "canonicalDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "chosen": null,
+        "reason": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "sufficient": false,
+        "confidence": 31.5,
+        "confidenceLabel": "Low"
+    },
+    "headline": "The Business Is Standing Still",
+    "narrativeConsistency": {
+        "archetype_consistent": true,
+        "headline_consistent": true,
+        "decision_consistent": true,
+        "root_cause_consistent": true,
+        "narrative_consistency_score": 100,
+        "surfaces": 3,
+        "passed": true,
+        "detail": []
+    },
+    "executiveRelevance": {
+        "executiveRelevanceScore": 0.516,
+        "signalDensity": 0.5,
+        "removedMetrics": [
+            "Record Count"
+        ],
+        "removedSlides": [
+            "What This Means",
+            "The Situation",
+            "The Complication",
+            "Key Business Insights",
+            "The Resolution"
+        ],
+        "removedCharts": [
+            "Record Count Analysis"
+        ],
+        "keptKpis": [],
+        "finalSlideCount": 8
+    },
+    "decisionIntelligence": null,
+    "leadershipDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "expectedImpact": "Gather more data before committing capital.",
+        "expectedDownside": "Acting without evidence risks misallocating resources.",
+        "costOfInaction": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+        "confidence": 31.5,
+        "confidenceLabel": "Low",
+        "impact": "Low",
+        "urgency": "low",
+        "supportingEvidence": [],
+        "alternativeAction": "Commission additional data before deciding",
+        "sufficient": false,
+        "score": 4.03,
+        "opportunities": [],
+        "evidenceCount": 0,
+        "evidenceChain": [
+            "Leadership Decision"
+        ],
+        "evidenceItems": [],
+        "traceabilityScore": 0,
+        "confidenceTraceability": {
+            "available": true,
+            "score": 31.5,
+            "label": "Low",
+            "sources": [
+                {
+                    "source": "Forecast Confidence",
+                    "value": 0.0
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 35.0
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 50.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 30.0
+                }
+            ],
+            "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (0/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ]
+        },
+        "challenge": {
+            "whyThis": "Insufficient evidence available.",
+            "whyNotAlternative": "No evidence supports preferring either path.",
+            "whatWouldChange": [
+                "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+            ],
+            "evidence": []
+        },
+        "expectedOutcome": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+        "timeHorizon": "Unknown",
+        "outcomeScenarios": {
+            "best": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "base": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "worst": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "uncertain": true
+        },
+        "inactionExpansion": [
+            "Outcome uncertain \u2014 the cost of inaction cannot be estimated on current evidence."
+        ],
+        "executiveQuestions": {
+            "whyThis": "Insufficient evidence available to answer with confidence.",
+            "whyNow": "Insufficient evidence available to answer with confidence.",
+            "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+            "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+            "whatToExpect": "Insufficient evidence available to answer with confidence."
+        },
+        "actionPlan": {
+            "nextStep": "Gather more evidence before committing to a strategic action",
+            "owner": "Strategy",
+            "review": "30-day",
+            "validationFirst": true,
+            "actions": [
+                {
+                    "title": "Gather more evidence before committing to a strategic action",
+                    "description": "Collect more history or a clearer signal before allocating capital.",
+                    "priority": "high",
+                    "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+                    "owner": "Strategy",
+                    "phase": "0\u201330",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Re-run the analysis once a clearer signal is available",
+                    "description": "Repeat the decision analysis when more data exists.",
+                    "priority": "medium",
+                    "rationale": "Avoids acting on noise.",
+                    "owner": "Leadership",
+                    "phase": "30\u201360",
+                    "linkedEvidence": []
+                }
+            ],
+            "successMetrics": {
+                "leading": [],
+                "lagging": [],
+                "note": "No reliable KPI identified \u2014 validate the signal before setting targets."
+            }
+        }
+    },
+    "evidenceGraph": null,
+    "outcomeModel": null,
+    "expectedOutcome": null,
+    "executionPlan": null,
+    "actionPlan": null,
+    "canonicalConfidence": {
+        "score": 31.5,
+        "label": "Low"
+    },
+    "traceabilityReport": {
+        "checked": 3,
+        "supported": 3,
+        "suppressed": 0,
+        "traceabilityScore": 100
+    },
+    "governanceVerdict": {
+        "direction": "none",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 100,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+            "dashboard": [
+                "decision: canonicalDecision realigned to 'insufficient evidence'",
+                "nulled empty elaboration blocks",
+                "neutralised contradictory/banned legacy prose"
+            ],
+            "presentation": [
+                "decision: canonicalDecision realigned to 'insufficient evidence'",
+                "recommendations reconciled to decision",
+                "collapsed 3 empty scaffold slide(s)",
+                "removed manufactured 'Number to Watch' stat slide",
+                "reconciled hero subtitle/description to the headline"
+            ],
+            "memo": [
+                "decision: canonicalDecision realigned to 'insufficient evidence'",
+                "nulled empty elaboration blocks",
+                "neutralised contradictory/banned legacy prose"
+            ]
+        }
+    },
+    "storyThesis": {
+        "headline": "The Business Is Standing Still",
+        "situation": {
+            "currentState": "Business performance is stable with no material drivers, risks, or actions identified.",
+            "trendState": "stable",
+            "confidence": 0.4
+        },
+        "supportingPoints": [],
+        "businessConsequence": null,
+        "confidence": 0.4,
+        "whatIsHappening": "Business performance is stable with no material drivers, risks, or actions identified.",
+        "whyItMatters": "Business performance is stable with no material drivers, risks, or actions identified.",
+        "whatToDo": null,
+        "lead": "whatIsHappening"
+    }
+}

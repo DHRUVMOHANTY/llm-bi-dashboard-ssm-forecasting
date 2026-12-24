@@ -1,0 +1,27 @@
+{
+  "domain": "hpcl_terminal",
+  "synonyms": {
+    "load_weight_tons": "tonnage",
+    "declared_qty_tons": "tonnage",
+    "dwell_time_minutes": "dwell_time",
+    "driver_waiting_time": "driver_wait",
+    "gate_used": "gate",
+    "predicted_truck_count": "truck_count",
+    "congestion_index": "congestion_index",
+    "gate_utilization": "gate_utilization",
+    "cargo_type": "commodity",
+    "operation_type": "operation_type",
+
+    "demurrage_charges": "demurrage_cost",
+    "detention_charges": "demurrage_cost",
+    "detention_penalty": "demurrage_cost",
+    "wharfage": "demurrage_cost",
+
+    "throughput_revenue": "revenue",
+    "handling_charges": "revenue",
+    "terminalling_income": "revenue",
+
+    "handling_cost": "cost",
+    "operating_cost": "cost"
+  }
+}

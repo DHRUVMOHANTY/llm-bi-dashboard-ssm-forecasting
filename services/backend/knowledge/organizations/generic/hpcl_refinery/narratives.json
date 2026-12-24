@@ -1,0 +1,28 @@
+{
+  "domain": "hpcl_refinery",
+  "subject_singular": "the refinery",
+  "subject_plural": "units and products",
+  "metric_noun": "throughput",
+  "actor_terms": ["units", "crudes", "products", "equipment"],
+  "motifs": [
+    "unit constraint limiting crude throughput",
+    "distillate yield versus crude slate",
+    "energy intensity eroding refining margin",
+    "catalyst deactivation cutting conversion",
+    "turnaround deferring availability"
+  ],
+  "templates": {
+    "throughput": "Crude throughput on {subject} {direction} to {value}; {worst_unit} is the binding constraint.",
+    "yield": "Yield {direction} to {value}%; {driver_clause} explains the shift in the product slate.",
+    "margin": "Gross refining margin {direction} to {value}; {margin_driver} is the dominant driver.",
+    "energy": "Specific energy consumption {direction} to {value}; {worst_unit} carries the largest energy-cost opportunity.",
+    "maintenance": "Maintenance load {direction}; MTTR on {worst_asset} lags the repair SLA and drives downtime.",
+    "reliability": "Availability {direction} to {value}%; MTBF on {worst_asset} is the reliability weak point.",
+    "safety": "{shutdown_count} unplanned shutdown(s) occurred; {worst_unit} is the dominant process-safety contributor.",
+    "quality": "{quality_metric} {direction} to {value}; {worst_product} is closest to breaching spec.",
+    "turnaround": "The {unit} turnaround ran {value} days ({overrun_clause}), deferring throughput over the window.",
+    "shutdown": "Shutdown frequency {direction} to {value}; repeat trips on {worst_unit} point to a reliability root cause.",
+    "forecast": "On current trend, throughput on {subject} is projected to {direction} to {value} by {horizon}, assuming {assumption_clause}.",
+    "capacity": "Utilisation {direction} to {value}%; {worst_unit} is near nameplate and caps plant capacity."
+  }
+}

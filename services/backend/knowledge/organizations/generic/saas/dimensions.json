@@ -1,0 +1,54 @@
+{
+  "domain": "saas",
+  "dimensions": [
+    {
+      "id": "subscription_plan",
+      "concept": "subscription_plan",
+      "label": "Subscription Plan",
+      "hierarchy": ["subscription_plan"],
+      "description": "The pricing tier or plan an account is subscribed to — Starter, Pro, Business, Enterprise, etc. The primary dimension for segmenting ARR, churn, and NRR by product packaging and price point."
+    },
+    {
+      "id": "subscription_status",
+      "concept": "subscription_status",
+      "label": "Subscription Status",
+      "hierarchy": ["subscription_status"],
+      "description": "The lifecycle state of a subscription: active, trial, cancelled, paused, past_due, or churned. Filters cohort analyses to the correct population for each metric."
+    },
+    {
+      "id": "customer_segment",
+      "concept": "customer_segment",
+      "label": "Customer Segment",
+      "hierarchy": ["customer_segment"],
+      "description": "Market or size segment: Self-Serve, SMB, Mid-Market, Enterprise. The most important segmentation dimension for unit-economics analysis since CAC, LTV, churn, and ACV all vary dramatically by segment."
+    },
+    {
+      "id": "billing_period",
+      "concept": "billing_period",
+      "label": "Billing Period",
+      "hierarchy": ["billing_period"],
+      "description": "The frequency at which a customer is invoiced: monthly, quarterly, or annually. Annual billing correlates with lower churn and better cash flow; the billing_period dimension reveals the mix."
+    },
+    {
+      "id": "acquisition_channel",
+      "concept": "acquisition_channel",
+      "label": "Acquisition Channel",
+      "hierarchy": ["acquisition_channel"],
+      "description": "How the customer was acquired: PLG/self-serve, outbound sales, inbound marketing, partner/channel, referral, or enterprise sales. Segments CAC, conversion rate, and churn by go-to-market motion."
+    },
+    {
+      "id": "product_feature",
+      "concept": "product_feature",
+      "label": "Product Feature",
+      "hierarchy": ["product_feature"],
+      "description": "A specific product capability or module tracked for adoption analysis. Used to segment feature_adoption_rate, DAU events, and health scoring at the feature level."
+    },
+    {
+      "id": "contract_type",
+      "concept": "contract_type",
+      "label": "Contract Type",
+      "hierarchy": ["contract_type"],
+      "description": "The contractual commitment duration: month-to-month, annual, or multi-year. Multi-year contracts have the lowest churn risk and highest TCV/ACV ratio. Segments renewal rate and churn by commitment level."
+    }
+  ]
+}

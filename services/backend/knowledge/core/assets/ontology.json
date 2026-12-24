@@ -1,0 +1,21 @@
+{
+  "module": "core/assets",
+  "label": "Assets & Facilities",
+  "concepts": [
+    { "id": "asset", "name": "Asset",
+      "aliases": ["equipment", "asset_id", "asset_name", "work_centre", "device"],
+      "meaning": "A physical asset or piece of equipment the business operates.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.6, "concept_role": "category", "related": ["facility"] },
+    { "id": "facility", "name": "Facility",
+      "aliases": ["plant", "site", "depot", "terminal", "facility_name"],
+      "meaning": "A physical site or plant the business operates from.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.5, "concept_role": "location", "related": ["asset"] },
+    { "id": "asset_uptime", "name": "Asset Uptime",
+      "aliases": ["uptime", "availability_pct", "uptime_pct", "asset_availability"],
+      "meaning": "Share of time an asset is available for use.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.6, "concept_role": "utilization", "related": ["asset"] }
+  ]
+}

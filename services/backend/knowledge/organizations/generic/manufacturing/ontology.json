@@ -1,0 +1,484 @@
+{
+  "domain": "manufacturing",
+  "label": "Manufacturing & Production (Enterprise)",
+  "inherits": ["core/time", "core/geography", "core/finance", "core/assets", "core/products"],
+  "table_tokens": [
+    "production", "assembly", "manufacturing", "work_order", "work_orders",
+    "production_order", "production_orders", "batch", "batches", "routing",
+    "routings", "bom", "bill_of_materials", "quality_inspection", "inspection_result",
+    "defect", "defects", "scrap", "rework", "production_line", "assembly_line",
+    "cell", "cells", "station", "stations", "machine", "machines", "shift", "shifts",
+    "oee_data", "production_run", "job_order", "shop_floor", "floor_plan",
+    "nc_report", "nonconformance", "changeover", "setup_log", "capacity_plan",
+    "downtime_log", "production_schedule", "production_report"
+  ],
+  "concepts": [
+    {
+      "id": "oee",
+      "name": "Overall Equipment Effectiveness",
+      "aliases": [
+        "oee", "overall_equipment_effectiveness", "oee_percent", "oee_score",
+        "manufacturing_oee", "production_oee", "line_oee", "machine_oee",
+        "total_equipment_effectiveness", "oee_value"
+      ],
+      "meaning": "Composite measure of Availability × Performance × Quality for a machine or line — the headline manufacturing efficiency index. A world-class OEE is ≥85%. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.95,
+      "concept_role": "utilization",
+      "related": ["machine_availability", "machine_performance", "quality_rate", "unplanned_downtime"]
+    },
+    {
+      "id": "machine_availability",
+      "name": "Machine Availability",
+      "aliases": [
+        "machine_availability", "equipment_availability_rate", "production_availability",
+        "line_availability", "availability_rate", "machine_available_time_pct",
+        "available_time_rate", "scheduled_availability", "operational_availability_pct",
+        "running_time_ratio"
+      ],
+      "meaning": "Share of scheduled production time that a machine or line was actually available for production — the Availability component of OEE. Planned stops are excluded from the denominator. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.85,
+      "concept_role": "utilization",
+      "related": ["oee", "unplanned_downtime", "machine_mtbf"]
+    },
+    {
+      "id": "machine_performance",
+      "name": "Machine Performance Rate",
+      "aliases": [
+        "machine_performance", "performance_rate", "equipment_performance_rate",
+        "production_performance", "line_performance", "run_rate_efficiency",
+        "actual_vs_ideal_run_rate", "production_rate_efficiency", "speed_efficiency",
+        "performance_efficiency"
+      ],
+      "meaning": "Ratio of actual run-rate to the ideal or nameplate speed during available time — the Performance component of OEE. Captures speed losses and micro-stoppages. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.8,
+      "concept_role": "performance",
+      "related": ["oee", "production_cycle_time", "production_throughput"]
+    },
+    {
+      "id": "quality_rate",
+      "name": "Quality Rate",
+      "aliases": [
+        "quality_rate", "production_quality_rate", "good_parts_ratio", "good_unit_rate",
+        "quality_pct", "acceptable_rate", "conformance_rate", "right_first_time_rate",
+        "production_acceptance_rate", "manufacturing_quality_rate"
+      ],
+      "meaning": "Share of total produced units that pass quality inspection without rework — the Quality component of OEE. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.85,
+      "concept_role": "performance",
+      "related": ["oee", "defect_rate", "rework_rate", "first_pass_yield"]
+    },
+    {
+      "id": "production_yield",
+      "name": "Production Yield",
+      "aliases": [
+        "production_yield", "manufacturing_yield", "process_yield", "batch_yield",
+        "yield_rate", "output_yield", "production_yield_pct", "yield_percent",
+        "product_yield_rate", "throughput_yield"
+      ],
+      "meaning": "Share of input material (or production orders) that converts to good, sellable output — the conversion-efficiency ratio across a production stage or process. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.85,
+      "concept_role": "utilization",
+      "related": ["first_pass_yield", "scrap_rate", "rework_rate"]
+    },
+    {
+      "id": "scrap_rate",
+      "name": "Scrap Rate",
+      "aliases": [
+        "scrap_rate", "scrap_pct", "scrap_percent", "material_scrap_rate",
+        "production_scrap_rate", "waste_rate", "reject_rate", "scrap_ratio",
+        "production_waste_rate", "scrap_volume_rate"
+      ],
+      "meaning": "Share of total units produced that are scrapped (irreparably rejected) and cannot be reworked — a direct cost of poor quality reflected in material write-off. Lower is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "lower_is_better", "importance": 0.8,
+      "concept_role": "outcome",
+      "related": ["production_yield", "defect_rate", "quality_rate"]
+    },
+    {
+      "id": "defect_rate",
+      "name": "Defect Rate",
+      "aliases": [
+        "defect_rate", "defect_pct", "defects_per_unit", "dpu", "defect_ratio",
+        "defects_rate", "parts_per_million_defects", "ppm_defects", "defective_rate",
+        "defect_percentage"
+      ],
+      "meaning": "Count of defects per unit produced, or the share of units with at least one defect — the fine-grained quality signal distinguishing rework (recoverable) from scrap (not recoverable). Lower is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "rate",
+      "polarity": "lower_is_better", "importance": 0.8,
+      "concept_role": "outcome",
+      "related": ["scrap_rate", "rework_rate", "quality_rate", "first_pass_yield"]
+    },
+    {
+      "id": "rework_rate",
+      "name": "Rework Rate",
+      "aliases": [
+        "rework_rate", "rework_pct", "rework_ratio", "repair_rate", "rework_percent",
+        "units_reworked_rate", "rework_incidence", "reprocessing_rate", "rework_frequency",
+        "fix_rate"
+      ],
+      "meaning": "Share of units that require additional processing (rework) to meet quality specifications before shipment — rework consumes capacity without adding new output. Lower is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "lower_is_better", "importance": 0.75,
+      "concept_role": "outcome",
+      "related": ["defect_rate", "scrap_rate", "production_cycle_time"]
+    },
+    {
+      "id": "production_cycle_time",
+      "name": "Production Cycle Time",
+      "aliases": [
+        "production_cycle_time", "cycle_time", "manufacturing_cycle_time",
+        "process_cycle_time", "part_cycle_time", "assembly_cycle_time",
+        "takt_actual", "production_time_per_unit", "unit_cycle_time", "average_cycle_time"
+      ],
+      "meaning": "Average elapsed time to complete one production unit or work order from start to finish — the speed-of-production measure and the basis for capacity and throughput planning. Lower is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "minutes",
+      "polarity": "lower_is_better", "importance": 0.8,
+      "concept_role": "tenure",
+      "related": ["production_throughput", "machine_performance", "changeover_time"]
+    },
+    {
+      "id": "production_throughput",
+      "name": "Production Throughput",
+      "aliases": [
+        "production_throughput", "units_produced", "production_output", "manufactured_units",
+        "output_volume", "production_count", "parts_produced", "assemblies_completed",
+        "production_volume", "units_manufactured"
+      ],
+      "meaning": "Total number of units or assemblies produced in a period — the headline volume output of the production operation, used to measure against plan and capacity. Higher is better.",
+      "entity_type": "measure", "aggregation": "sum", "unit": "count",
+      "polarity": "higher_is_better", "importance": 0.9,
+      "concept_role": "throughput",
+      "related": ["capacity_utilization", "production_cycle_time", "production_attainment"]
+    },
+    {
+      "id": "machine_utilization",
+      "name": "Machine Utilization",
+      "aliases": [
+        "machine_utilization", "equipment_utilization_rate", "machine_utilisation",
+        "equipment_utilisation", "machine_capacity_utilization", "machine_busy_rate",
+        "machine_occupied_rate", "cnc_utilization", "tooling_utilization",
+        "asset_utilization_rate"
+      ],
+      "meaning": "Share of total available machine time that a machine is actively running on productive work — the micro-level utilization that aggregates to line and plant capacity utilization. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.8,
+      "concept_role": "utilization",
+      "related": ["line_utilization", "capacity_utilization", "unplanned_downtime"]
+    },
+    {
+      "id": "line_utilization",
+      "name": "Production Line Utilization",
+      "aliases": [
+        "line_utilization", "line_utilisation", "production_line_utilization",
+        "assembly_line_utilization", "line_capacity_utilization", "line_efficiency_rate",
+        "production_line_efficiency", "line_occupied_rate", "manufacturing_line_utilization",
+        "line_run_rate"
+      ],
+      "meaning": "Share of available line time that the production or assembly line is running at full planned speed — aggregates machine utilization across all stations on the line. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.8,
+      "concept_role": "utilization",
+      "related": ["machine_utilization", "capacity_utilization", "production_throughput"]
+    },
+    {
+      "id": "capacity_utilization",
+      "name": "Capacity Utilization",
+      "aliases": [
+        "capacity_utilization", "capacity_utilisation_rate", "production_capacity_utilization",
+        "manufacturing_capacity_utilization", "plant_capacity_utilization",
+        "installed_capacity_utilization", "capacity_used_pct", "capacity_usage_rate",
+        "planned_capacity_utilization", "volume_capacity_ratio"
+      ],
+      "meaning": "Share of total rated (installed) plant or line capacity actually used for production in a period — the broadest capacity signal, comparing actual output to maximum potential output. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.85,
+      "concept_role": "utilization",
+      "related": ["production_throughput", "line_utilization", "machine_utilization"]
+    },
+    {
+      "id": "unplanned_downtime",
+      "name": "Unplanned Downtime",
+      "aliases": [
+        "unplanned_downtime", "production_downtime", "machine_downtime_hours",
+        "line_stoppage_time", "breakdown_time", "stoppage_hours", "unscheduled_downtime",
+        "unplanned_stoppage", "failure_downtime", "downtime_minutes"
+      ],
+      "meaning": "Time lost to unplanned machine or line stoppages (breakdowns, jams, failures) — the availability loss that directly reduces OEE. Distinct from planned maintenance stops. Lower is better.",
+      "entity_type": "measure", "aggregation": "sum", "unit": "hours",
+      "polarity": "lower_is_better", "importance": 0.85,
+      "concept_role": "tenure",
+      "related": ["machine_availability", "machine_mtbf", "oee"]
+    },
+    {
+      "id": "machine_mtbf",
+      "name": "Mean Time Between Failures",
+      "aliases": [
+        "machine_mtbf", "production_mtbf", "mean_time_between_failures", "mtbf_hours",
+        "mtbf_rate", "failure_free_interval", "mean_failure_free_time",
+        "machine_reliability_interval", "production_equipment_mtbf", "mfg_mtbf"
+      ],
+      "meaning": "Average time a machine or production asset operates between consecutive failures — the headline manufacturing reliability measure. A rising MTBF indicates improving machine health. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "hours",
+      "polarity": "higher_is_better", "importance": 0.8,
+      "concept_role": "tenure",
+      "related": ["machine_mttr", "unplanned_downtime", "machine_availability"]
+    },
+    {
+      "id": "machine_mttr",
+      "name": "Mean Time To Repair",
+      "aliases": [
+        "machine_mttr", "production_mttr", "mean_time_to_repair", "mttr_hours",
+        "repair_time_avg", "mean_repair_duration", "time_to_restore_production",
+        "fault_clearance_time", "machine_recovery_time", "mfg_mttr"
+      ],
+      "meaning": "Average time to restore a failed machine or line to operational status — the maintenance-response speed measure. A falling MTTR limits the production impact of each failure. Lower is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "hours",
+      "polarity": "lower_is_better", "importance": 0.75,
+      "concept_role": "tenure",
+      "related": ["machine_mtbf", "unplanned_downtime", "machine_availability"]
+    },
+    {
+      "id": "production_schedule_adherence",
+      "name": "Schedule Adherence",
+      "aliases": [
+        "production_schedule_adherence", "schedule_adherence", "production_plan_attainment",
+        "schedule_compliance_rate", "on_schedule_production", "schedule_achievement",
+        "plan_vs_actual_schedule", "production_schedule_compliance", "schedule_hit_rate",
+        "delivery_schedule_adherence"
+      ],
+      "meaning": "Share of production scheduled for a shift or period that is completed within the planned time window — the planning-versus-execution discipline metric. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.8,
+      "concept_role": "performance",
+      "related": ["production_attainment", "production_throughput", "changeover_time"]
+    },
+    {
+      "id": "production_attainment",
+      "name": "Production Attainment",
+      "aliases": [
+        "production_attainment", "plan_attainment", "production_achievement",
+        "attainment_rate", "plan_achievement_rate", "actual_vs_planned_production",
+        "production_hit_rate", "output_attainment", "volume_attainment",
+        "daily_production_attainment"
+      ],
+      "meaning": "Ratio of actual units produced to the planned production target for the period — the headline plan-versus-actual execution measure used in daily production reviews. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.85,
+      "concept_role": "performance",
+      "related": ["production_schedule_adherence", "production_throughput", "capacity_utilization"]
+    },
+    {
+      "id": "wip_inventory_turns",
+      "name": "WIP Inventory Turnover",
+      "aliases": [
+        "wip_inventory_turns", "wip_turnover", "work_in_progress_turnover", "wip_turns",
+        "production_inventory_turns", "in_process_inventory_turnover", "wip_velocity",
+        "raw_material_turns", "fg_inventory_turns", "manufacturing_inventory_turns"
+      ],
+      "meaning": "How many times work-in-progress, raw material or finished goods inventory cycles through production in a period — a lean manufacturing flow measure that identifies bottleneck-induced WIP accumulation. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "times",
+      "polarity": "higher_is_better", "importance": 0.7,
+      "concept_role": "performance",
+      "related": ["production_throughput", "production_cycle_time"]
+    },
+    {
+      "id": "first_pass_yield",
+      "name": "First Pass Yield",
+      "aliases": [
+        "first_pass_yield", "fpy", "first_time_right", "ftr", "right_first_time",
+        "direct_pass_rate", "first_pass_quality", "first_run_yield",
+        "zero_defect_rate", "first_pass_acceptance_rate"
+      ],
+      "meaning": "Share of units that pass all quality checks without rework or repair on the first production run — the gold-standard quality measure that drives both cost and throughput. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.9,
+      "concept_role": "performance",
+      "related": ["quality_rate", "defect_rate", "rework_rate", "production_yield"]
+    },
+    {
+      "id": "changeover_time",
+      "name": "Changeover / Setup Time",
+      "aliases": [
+        "changeover_time", "setup_time", "changeover_duration", "setup_duration",
+        "product_changeover_time", "line_changeover_time", "die_change_time",
+        "tooling_change_time", "changeover_minutes", "setup_minutes"
+      ],
+      "meaning": "Time elapsed from the last good unit of the previous run to the first good unit of the next run — the SMED target that determines scheduling flexibility and small-batch viability. Lower is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "minutes",
+      "polarity": "lower_is_better", "importance": 0.7,
+      "concept_role": "tenure",
+      "related": ["production_schedule_adherence", "line_utilization", "machine_performance"]
+    },
+    {
+      "id": "production_line",
+      "name": "Production Line",
+      "aliases": [
+        "production_line", "assembly_line", "manufacturing_line", "line_id",
+        "line_name", "line_number", "mfg_line", "production_cell_line", "line_code",
+        "line_description"
+      ],
+      "meaning": "A physically or logically defined sequence of machines, stations and cells arranged to produce a product family.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.8,
+      "concept_role": "category",
+      "related": ["work_station", "production_cell", "machine"]
+    },
+    {
+      "id": "machine",
+      "name": "Machine",
+      "aliases": [
+        "machine", "machine_id", "machine_name", "cnc_machine", "machining_center",
+        "machine_code", "mfg_machine", "production_machine", "press_machine",
+        "injection_molder"
+      ],
+      "meaning": "An individual machine or piece of production equipment that performs a manufacturing operation at a work station or cell.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.8,
+      "concept_role": "category",
+      "related": ["work_station", "production_line", "production_cell"]
+    },
+    {
+      "id": "work_order",
+      "name": "Work Order",
+      "aliases": [
+        "work_order", "work_order_id", "production_order", "job_order",
+        "manufacturing_order", "shop_order", "work_order_number", "wo_number",
+        "production_job", "job_id"
+      ],
+      "meaning": "A manufacturing instruction to produce a specified quantity of a product by a given date — the grain at which actual vs. planned production is tracked.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.75,
+      "concept_role": "category",
+      "related": ["production_line", "production_batch"]
+    },
+    {
+      "id": "product_part",
+      "name": "Product Part",
+      "aliases": [
+        "product_part", "part_number", "part_id", "component_id",
+        "sub_assembly_id", "assembly_part", "part_code", "manufactured_product",
+        "finished_good_id", "part_description"
+      ],
+      "meaning": "The specific part, component, sub-assembly or finished-good identifier being produced on the work order or batch.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.7,
+      "concept_role": "category",
+      "related": ["work_order", "production_batch"]
+    },
+    {
+      "id": "production_cell",
+      "name": "Production Cell",
+      "aliases": [
+        "production_cell", "work_cell", "manufacturing_cell", "cell_id", "cell_name",
+        "cell_code", "flexible_manufacturing_cell", "lean_cell", "machining_cell",
+        "assembly_cell_id"
+      ],
+      "meaning": "A grouped cluster of machines and operators arranged to produce a family of parts with minimal movement — the unit of lean manufacturing layout.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.7,
+      "concept_role": "category",
+      "related": ["production_line", "work_station", "machine"]
+    },
+    {
+      "id": "shift",
+      "name": "Production Shift",
+      "aliases": [
+        "shift", "shift_id", "shift_name", "production_shift", "work_shift",
+        "shift_code", "day_shift", "night_shift", "shift_number", "shift_period"
+      ],
+      "meaning": "A defined time block (e.g., 8-hour day / afternoon / night shift) within which production is scheduled and OEE is measured.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.7,
+      "concept_role": "category",
+      "related": ["production_line", "operator"]
+    },
+    {
+      "id": "operator",
+      "name": "Operator",
+      "aliases": [
+        "operator", "operator_id", "machine_operator", "production_operator",
+        "manufacturing_operator", "operator_name", "production_technician",
+        "process_operator", "assembler_id", "line_operator"
+      ],
+      "meaning": "A production worker responsible for operating machines, performing assembly tasks or manning a work station during a shift.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.65,
+      "concept_role": "category",
+      "related": ["shift", "work_station"]
+    },
+    {
+      "id": "work_station",
+      "name": "Work Station",
+      "aliases": [
+        "work_station", "workstation", "station_id", "station_name", "station_code",
+        "assembly_station", "process_station", "inspection_station",
+        "test_station", "production_station"
+      ],
+      "meaning": "A discrete point on a production line or cell where a defined set of manufacturing operations is performed by an operator and/or machine.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.7,
+      "concept_role": "category",
+      "related": ["production_line", "machine", "production_cell"]
+    },
+    {
+      "id": "production_batch",
+      "name": "Production Batch",
+      "aliases": [
+        "production_batch", "batch", "batch_id", "batch_number", "batch_code",
+        "lot_number", "lot_id", "production_lot", "run_number", "job_batch"
+      ],
+      "meaning": "A defined quantity of product manufactured in a single production run under the same conditions — the grain at which yield, scrap and quality are tracked in process and batch manufacturing.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.7,
+      "concept_role": "category",
+      "related": ["work_order", "product_part"]
+    },
+    {
+      "id": "defect_type",
+      "name": "Defect Type",
+      "aliases": [
+        "defect_type", "defect_category", "defect_code", "failure_mode",
+        "defect_class", "defect_classification", "quality_defect_type",
+        "nonconformance_type", "rejection_reason", "defect_description"
+      ],
+      "meaning": "Classification of the quality non-conformance (e.g., dimensional, surface, functional, cosmetic) used to direct root-cause analysis and corrective action.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.65,
+      "concept_role": "category",
+      "related": ["defect_rate", "scrap_rate", "rework_rate"]
+    },
+    {
+      "id": "production_period",
+      "name": "Production Period",
+      "aliases": [
+        "production_period", "production_date", "shift_date",
+        "run_date", "manufacturing_period", "production_month", "production_quarter",
+        "period_date", "production_year"
+      ],
+      "meaning": "The calendar reference for production performance reporting — bridges production operational records to the core/time fiscal hierarchy.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.6,
+      "concept_role": "category",
+      "related": ["shift", "work_order"]
+    },
+    {
+      "id": "plant_area",
+      "name": "Plant Area",
+      "aliases": [
+        "plant_area", "production_area_code", "manufacturing_area", "area_code",
+        "plant_section", "factory_area", "production_zone", "plant_zone",
+        "factory_section", "area_description"
+      ],
+      "meaning": "A defined functional section of the factory floor (e.g., machining bay, assembly hall, paint shop, quality lab) used for area-level performance roll-up.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.65,
+      "concept_role": "category",
+      "related": ["production_line", "production_cell"]
+    }
+  ]
+}

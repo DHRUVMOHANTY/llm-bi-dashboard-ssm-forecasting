@@ -1,0 +1,89 @@
+{
+  "measures": [
+    {
+      "name": "Sales Liters",
+      "format_hint": "number",
+      "metric_type": "MetricType.ADDITIVE",
+      "concept": "quantity",
+      "why": "name=sales in physical volume unit \u2192 quantity"
+    },
+    {
+      "name": "Revenue Inr",
+      "format_hint": "currency",
+      "metric_type": "MetricType.ADDITIVE",
+      "concept": "revenue",
+      "why": "name=revenue/sales/gmv"
+    },
+    {
+      "name": "Profit Margin",
+      "format_hint": "percent",
+      "metric_type": "MetricType.NON_ADDITIVE",
+      "concept": "margin",
+      "why": "percent + 'margin'"
+    },
+    {
+      "name": "Temperature",
+      "format_hint": "number",
+      "metric_type": "MetricType.SEMI_ADDITIVE",
+      "concept": "other",
+      "why": "no concept token"
+    },
+    {
+      "name": "Marketing Spend",
+      "format_hint": "currency",
+      "metric_type": "MetricType.ADDITIVE",
+      "concept": "cost",
+      "why": "name=cost/freight/expense"
+    },
+    {
+      "name": "Employee Count",
+      "format_hint": "number",
+      "metric_type": "MetricType.ADDITIVE",
+      "concept": "quantity",
+      "why": "name=quantity/units/volume"
+    },
+    {
+      "name": "Customer Satisfaction",
+      "format_hint": "number",
+      "metric_type": "MetricType.SEMI_ADDITIVE",
+      "concept": "rating",
+      "why": "name=rating/review"
+    },
+    {
+      "name": "Downtime Minutes",
+      "format_hint": "number",
+      "metric_type": "MetricType.SEMI_ADDITIVE",
+      "concept": "other",
+      "why": "no concept token"
+    },
+    {
+      "name": "Digital Payments Percent",
+      "format_hint": "percent",
+      "metric_type": "MetricType.NON_ADDITIVE",
+      "concept": "other",
+      "why": "no concept token"
+    },
+    {
+      "name": "Record Count",
+      "format_hint": "number",
+      "metric_type": "MetricType.ADDITIVE",
+      "concept": "quantity",
+      "why": "name=quantity/units/volume"
+    },
+    {
+      "name": "Average Value per Unit",
+      "format_hint": "currency",
+      "metric_type": "MetricType.NON_ADDITIVE",
+      "concept": "revenue",
+      "why": "currency, unnamed \u2192 assume value"
+    }
+  ],
+  "direct_number": [
+    "quantity",
+    "name=sales in physical volume unit \u2192 quantity"
+  ],
+  "direct_currency": [
+    "quantity",
+    "name=sales in physical volume unit \u2192 quantity"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "domain": "hpcl_lpg",
+  "rules": [
+    { "id": "fill_rate_higher_better", "concept": "cylinders_filled", "severity": "info",
+      "message": "Higher cylinder fill rate is better; a fall signals a carousel or bulk-supply constraint." },
+    { "id": "leak_lower_better", "concept": "leak_rate", "severity": "info",
+      "message": "Lower leak rate is better; leaks are a zero-tolerance safety concern for a hazardous product." },
+    { "id": "safety_compliance_higher_better", "concept": "maintenance_compliance", "severity": "info",
+      "message": "Higher safety / maintenance compliance is better and protects the licence to operate." },
+    { "id": "cylinder_loss_lower_better", "concept": "cylinder_loss", "severity": "info",
+      "message": "Lower cylinder loss is better; lost cylinders are a direct asset and working-capital loss." },
+    { "id": "plant_utilization_higher_better", "concept": "plant_utilization", "severity": "info",
+      "message": "Higher plant utilisation is better up to nameplate; sustained near-100 percent flags a capacity constraint." },
+    { "id": "otd_higher_better", "concept": "on_time_delivery", "severity": "info",
+      "message": "Higher on-time delivery is better; it is the consumer-facing reliability metric." },
+    { "id": "downtime_lower_better", "concept": "plant_downtime", "severity": "info",
+      "message": "Lower downtime is better; downtime defers filling and dispatch." },
+    { "id": "complaints_lower_better", "concept": "customer_complaints", "severity": "info",
+      "message": "Lower complaint rate is better; rising complaints signal a service or quality problem." },
+    { "id": "pass_rate_bound", "concept": "quality_pass_rate", "severity": "warning",
+      "message": "Quality pass rate must fall within 0-100 percent; values outside indicate a data error." },
+    { "id": "recovery_bound", "concept": "cylinder_recovery", "severity": "warning",
+      "message": "Cylinder recovery above 100 percent of dispatched implies returns of prior-period floats or a reconciliation error." },
+    { "id": "filled_non_negative", "concept": "cylinders_filled", "severity": "error",
+      "message": "Cylinders filled cannot be negative." },
+    { "id": "leak_non_negative", "concept": "leak_rate", "severity": "error",
+      "message": "Leak / incident counts cannot be negative." },
+    { "id": "event_date_plausible", "severity": "error",
+      "message": "Fill / dispatch / test timestamps must fall within a plausible calendar range; implausible dates (e.g. year offsets in the thousands) indicate timestamp corruption and must be rejected before analysis." }
+  ]
+}

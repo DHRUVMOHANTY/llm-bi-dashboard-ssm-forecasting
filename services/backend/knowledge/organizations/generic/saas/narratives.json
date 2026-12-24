@@ -1,0 +1,161 @@
+{
+  "domain": "saas",
+  "subject_singular": "the SaaS subscription business",
+  "subject_plural": "subscription cohorts, customer segments, and recurring revenue streams",
+  "metric_noun": "subscription health and recurring revenue performance",
+  "actor_terms": ["subscriptions", "customers", "accounts", "plans", "trials", "cohorts"],
+  "motifs": [
+    "NRR falling below 100% while new bookings appear healthy — the installed base is eroding faster than new logos can replace it",
+    "logo churn accelerating in a specific customer segment while overall MRR holds steady due to expansion in other segments",
+    "trial conversion rate dropping without a corresponding product change — an onboarding regression or activation bottleneck",
+    "DAU/MAU stickiness declining 6–8 weeks ahead of a renewal cohort — a leading churn signal the renewal team can act on",
+    "expansion MRR offsetting churned MRR but contraction MRR rising — net new ARR is flat but the health of the base is declining"
+  ],
+  "templates": {
+    "mrr": "MRR {direction} to {value} — net new MRR of {net_clause} driven by {bookings_clause} new business offset by {churn_clause} churn.",
+    "arr": "ARR reached {value}, growing {direction} at {growth_clause}% — {segment_clause} is the leading segment.",
+    "nrr": "NRR {direction} to {value}% — {expansion_clause} expansion was {contrast_clause} by {churn_clause} churn and {contraction_clause} contraction.",
+    "churn": "Logo churn {direction} to {value}% — {segment_clause} accounts are churning at {rate_clause}× the average rate.",
+    "trial_conversion": "Trial conversion rate {direction} to {value}% — {cohort_clause} cohorts are converting at {rate_clause}; {bottleneck_clause} is the primary drop-off point.",
+    "stickiness": "Product stickiness {direction} to {value}% (DAU/MAU) — {segment_clause} users engage the product {frequency_clause} per week on average.",
+    "forecast": "On current trajectory, {metric} of {subject} is projected to {direction} to {value} by {horizon}, assuming {assumption_clause}."
+  },
+  "executive_questions": [
+    "What is our current NRR and what are the three largest contributors to the gap between GRR and NRR?",
+    "Which customer segment or cohort has the highest logo churn rate and what is the earliest signal we can instrument to predict it?",
+    "At the current bookings pace and churn rate, what will ARR be in 12 months and when do we reach our ARR milestone?",
+    "Is our LTV/CAC ratio above 3× for all acquisition channels and which channels should we cut or scale?",
+    "What is the CAC payback period and how does switching from monthly to annual billing change it?",
+    "Which product features have the highest adoption among low-churn accounts and which features do churned accounts fail to adopt?",
+    "What is the trial-to-paid conversion rate for each acquisition channel and what is the activation drop-off pattern?",
+    "How does DAU/MAU stickiness compare between the accounts up for renewal in the next 90 days versus the broader active base?"
+  ],
+  "executive_decisions": [
+    {
+      "id": "nrr_leaky_bucket",
+      "trigger": "NRR falls below 100% for two or more consecutive months",
+      "decision": "Declare a 'leaky bucket' emergency and freeze new acquisition headcount hiring until NRR is restored above 100% — every new customer is partially offset by base erosion.",
+      "rationale": "Investing in acquisition when NRR is below 100% is like filling a leaking bucket — the investment does not compound. Fixing retention first means every future acquisition dollar generates a higher return.",
+      "affected_kpis": ["kpi_nrr", "kpi_logo_churn", "kpi_grr", "kpi_expansion_mrr"],
+      "risk_if_not_acted": "Compounding base erosion — even at 5% monthly churn, 46% of current ARR will be gone in 12 months. This cannot be masked by bookings growth indefinitely."
+    },
+    {
+      "id": "churn_segment_focus",
+      "trigger": "Logo churn in any segment exceeds 3% per month for two consecutive months",
+      "decision": "Launch a segment-specific retention sprint — dedicated CSM coverage, product intervention, and executive-level outreach for at-risk accounts in that segment.",
+      "rationale": "Churn is rarely uniform across segments. Segment-specific interventions are 3–5× more effective than blanket retention programmes because they address the root cause for that specific customer archetype.",
+      "affected_kpis": ["kpi_logo_churn", "kpi_nrr", "kpi_ltv", "kpi_grr"],
+      "risk_if_not_acted": "If the high-churn segment is Enterprise or Mid-Market, the revenue impact compounds faster than logo count implies — losing one $200K account requires 20 new $10K accounts to compensate."
+    },
+    {
+      "id": "cac_channel_reallocation",
+      "trigger": "Any acquisition channel has LTV/CAC below 2× for two consecutive quarters",
+      "decision": "Immediately cut spend on channels with LTV/CAC < 2× and reallocate to channels above 4× — no channel at below-2× should receive investment regardless of volume contribution.",
+      "rationale": "Acquiring customers at below-2× LTV/CAC destroys economic value — the marginal customer costs more to acquire than it will return. Volume growth in unprofitable channels accelerates cash burn without building value.",
+      "affected_kpis": ["kpi_cac", "kpi_ltv", "kpi_cac_payback", "kpi_bookings"],
+      "risk_if_not_acted": "Capital misallocation — continued investment in low-efficiency channels prolongs cash runway risk and depresses overall LTV/CAC without increasing the underlying value of the customer base."
+    },
+    {
+      "id": "annual_billing_shift",
+      "trigger": "CAC payback period exceeds 18 months while LTV/CAC remains above 3×",
+      "decision": "Prioritise a billing-structure shift — incentivise annual upfront billing through discounts and negotiate annual billing in all enterprise deals to compress payback period.",
+      "rationale": "When payback is long but LTV/CAC is healthy, the problem is cash collection timing, not unit economics. Annual billing converts a 12–24 month payback to immediate or near-immediate recovery, dramatically reducing working capital requirements.",
+      "affected_kpis": ["kpi_cac_payback", "kpi_billings", "kpi_arr"],
+      "risk_if_not_acted": "Growth continues to consume cash at a compounding rate — each new customer acquired extends the cash conversion cycle, forcing reliance on external capital to fund growth that is profitable on paper."
+    },
+    {
+      "id": "expansion_motion_investment",
+      "trigger": "NRR between 100–110% with expansion MRR less than 2× contraction MRR",
+      "decision": "Build a dedicated expansion motion — assign CS managers expansion quotas, deploy in-app upgrade nudges, and create a structured playbook for the top 3 upsell scenarios.",
+      "rationale": "A company at 105% NRR has a working installed base but is leaving significant NRR upside untapped. Incremental investment in expansion motion yields the highest-margin ARR in the business at near-zero CAC.",
+      "affected_kpis": ["kpi_nrr", "kpi_expansion_mrr", "kpi_arr", "kpi_acv"],
+      "risk_if_not_acted": "NRR stagnates in the 100–110% range without a dedicated expansion motion — the installed base compounds slowly when expansion could be the primary growth engine with the right playbook."
+    }
+  ],
+  "business_events": [
+    {
+      "id": "nrr_drops_below_100",
+      "trigger": "NRR falls below 100% for the first time in 3 or more months",
+      "severity": "critical",
+      "affected_kpis": ["kpi_nrr", "kpi_logo_churn", "kpi_expansion_mrr"],
+      "expected_narrative": "NRR fell to {value}% — the installed base is now shrinking. Churned MRR of {churn_clause} exceeded expansion MRR of {expansion_clause}, creating a net drag on ARR.",
+      "recommended_decisions": ["Decompose the NRR shortfall into churn vs. contraction vs. expansion components", "Identify the customer segment driving the churn acceleration", "Launch a board-level retention initiative with CEO ownership"]
+    },
+    {
+      "id": "churn_spike",
+      "trigger": "Monthly logo churn exceeds 3% in any calendar month",
+      "severity": "high",
+      "affected_kpis": ["kpi_logo_churn", "kpi_nrr", "kpi_arr"],
+      "expected_narrative": "Logo churn spiked to {value}% in the month — {count_clause} accounts cancelled, generating a churned MRR impact of {mrr_clause}.",
+      "recommended_decisions": ["Identify the cohort and segment profile of churned accounts", "Conduct rapid win-back outreach within 30 days of cancellation", "Instrument early churn warning signals from the previous 60-day product usage data"]
+    },
+    {
+      "id": "expansion_inflection",
+      "trigger": "Expansion MRR exceeds new logo MRR for the first time in a quarter",
+      "severity": "medium",
+      "affected_kpis": ["kpi_expansion_mrr", "kpi_nrr", "kpi_arr"],
+      "expected_narrative": "Expansion MRR of {value} exceeded new logo MRR this quarter — the installed base has become the primary ARR growth engine, a landmark in business maturity.",
+      "recommended_decisions": ["Increase CS budget to compound the expansion motion", "Identify the product features and customer segments driving expansion", "Set NRR above 120% as the next milestone target"]
+    },
+    {
+      "id": "trial_conversion_drop",
+      "trigger": "Trial conversion rate falls more than 5 percentage points below the prior 90-day average",
+      "severity": "high",
+      "affected_kpis": ["kpi_trial_conversion", "kpi_activation", "kpi_bookings"],
+      "expected_narrative": "Trial conversion rate dropped to {value}%, down {delta_clause}pp from the 90-day average — {cohort_clause} trial cohorts are not reaching the activation milestone.",
+      "recommended_decisions": ["Instrument the onboarding funnel step-by-step to identify the drop-off point", "A/B test an assisted onboarding path (guided tour vs. self-serve) for the failing cohort", "Check for product regressions in the activation flow coinciding with the drop"]
+    },
+    {
+      "id": "stickiness_decline_pre_renewal",
+      "trigger": "DAU/MAU stickiness declines more than 10pp in accounts with renewals due in 60 days",
+      "severity": "high",
+      "affected_kpis": ["kpi_stickiness", "kpi_logo_churn", "kpi_renewal_rate"],
+      "expected_narrative": "Product stickiness for the 60-day renewal cohort declined to {value}% — a leading churn signal that precedes cancellation by 4–8 weeks in historical data.",
+      "recommended_decisions": ["Trigger proactive CS outreach for all accounts in the renewal cohort with stickiness below threshold", "Schedule executive business reviews with accounts showing >20pp stickiness decline", "Deploy in-app re-engagement campaigns targeting low-stickiness users in at-risk accounts"]
+    },
+    {
+      "id": "cac_payback_lengthening",
+      "trigger": "CAC payback period increases by more than 3 months quarter-over-quarter",
+      "severity": "medium",
+      "affected_kpis": ["kpi_cac_payback", "kpi_cac", "kpi_arr"],
+      "expected_narrative": "CAC payback extended to {value} months — up {delta_clause} months quarter-over-quarter — driven by {cause_clause} in {segment_clause}.",
+      "recommended_decisions": ["Identify whether the extension is CAC-driven (sales efficiency decline) or ARPU-driven (deal size compression)", "Accelerate the shift to annual billing to compress cash payback", "Review acquisition channel mix for efficiency — cut channels with payback above 24 months"]
+    },
+    {
+      "id": "bookings_miss",
+      "trigger": "Bookings fall more than 20% below plan in any quarter",
+      "severity": "high",
+      "affected_kpis": ["kpi_bookings", "kpi_arr", "kpi_active_customers"],
+      "expected_narrative": "Bookings of {value} came in {gap_clause}% below the quarterly plan — driven by {cause_clause} in the {segment_clause} segment.",
+      "recommended_decisions": ["Decompose the miss into pipeline quantity (lead volume), pipeline quality (win rate), and deal size (ACV) components", "Identify whether the miss is a market demand problem or a sales execution problem", "Model the ARR impact of sustained bookings shortfall and revise the growth forecast"]
+    },
+    {
+      "id": "arr_milestone",
+      "trigger": "ARR crosses a significant milestone ($1M, $10M, $50M, $100M, $1B ARR)",
+      "severity": "medium",
+      "affected_kpis": ["kpi_arr", "kpi_mrr", "kpi_nrr"],
+      "expected_narrative": "ARR crossed {milestone} — driven by {growth_clause}% NRR on the installed base and {new_mrr_clause} in new logo MRR.",
+      "recommended_decisions": ["Review GTM infrastructure readiness for the next ARR milestone", "Assess whether pricing, packaging, and sales motion scale to the next order of magnitude", "Commission an NRR analysis — the path from $10M to $100M ARR requires very different NRR mechanics than the path from $1M to $10M"]
+    }
+  ],
+  "kpi_dependency_graph": {
+    "arr": ["mrr", "nrr", "bookings"],
+    "mrr": ["bookings", "expansion_mrr", "contraction_mrr", "logo_churn_rate"],
+    "nrr": ["expansion_mrr", "contraction_mrr", "logo_churn_rate", "mrr"],
+    "grr": ["logo_churn_rate", "revenue_churn_rate", "contraction_mrr"],
+    "logo_churn_rate": ["product_stickiness", "feature_adoption_rate", "activation_rate", "support_resolution_time"],
+    "revenue_churn_rate": ["logo_churn_rate"],
+    "expansion_mrr": ["feature_adoption_rate", "mau", "product_stickiness"],
+    "contraction_mrr": ["logo_churn_rate", "feature_adoption_rate"],
+    "saas_ltv": ["mrr", "logo_churn_rate"],
+    "cac_payback_period": ["saas_cac", "mrr"],
+    "product_stickiness": ["dau", "mau"],
+    "dau": ["activation_rate", "feature_adoption_rate"],
+    "mau": ["dau", "wau", "activation_rate"],
+    "trial_conversion_rate": ["activation_rate", "feature_adoption_rate"],
+    "activation_rate": ["dau"],
+    "active_customers": ["trial_conversion_rate", "logo_churn_rate"],
+    "renewal_rate": ["feature_adoption_rate", "product_stickiness", "support_resolution_time"],
+    "bookings": ["trial_conversion_rate", "active_customers"]
+  }
+}

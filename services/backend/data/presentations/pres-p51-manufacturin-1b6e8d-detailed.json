@@ -1,0 +1,2377 @@
+{
+  "presentationId": "pres-p51-manufacturin-1b6e8d-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Performance Is Gradually Eroding",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "risk_alert",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 12,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Performance Is Gradually Eroding",
+      "description": "This Business review spanning 29 months of monthly data centres on revenue usd (+51%), with supporting indicators across 1 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 02, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Performance Is Gradually Eroding",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Revenue Usd -15.1% — requires attention",
+      "kpis": [
+        {
+          "label": "Revenue Usd",
+          "value": "$180.4M",
+          "trend": "negative",
+          "unit": "USD",
+          "changePercent": -15.1,
+          "timeframe": "YoY",
+          "figureId": "revenue_usd"
+        },
+        {
+          "label": "Units Produced",
+          "value": "2.20M",
+          "trend": "negative",
+          "changePercent": -6.3,
+          "timeframe": "YoY",
+          "sparkline": [
+            76410.0,
+            78581.0,
+            74753.0,
+            74886.0,
+            75869.0,
+            75603.0,
+            74371.0,
+            74730.0,
+            72898.0,
+            74558.0,
+            72359.0,
+            73837.0,
+            72827.0,
+            72029.0,
+            71564.0,
+            69826.0,
+            71469.0,
+            70173.0,
+            69561.0,
+            70066.0,
+            68783.0,
+            70235.0,
+            69338.0,
+            69416.0
+          ]
+        },
+        {
+          "label": "Scrap Units",
+          "value": "56.3K",
+          "trend": "negative",
+          "changePercent": -3.7,
+          "timeframe": "YoY",
+          "sparkline": [
+            2308.0,
+            1397.0,
+            2098.0,
+            2001.0,
+            1614.0,
+            2253.0,
+            1816.0,
+            1823.0,
+            1507.0,
+            2587.0,
+            1383.0,
+            1613.0,
+            1645.0,
+            1685.0,
+            1650.0,
+            1362.0,
+            1977.0,
+            2025.0,
+            2405.0,
+            1812.0,
+            1814.0,
+            1827.0,
+            1592.0,
+            2260.0
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.51,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Revenue Usd -15.1% — requires attention",
+        "implication": "",
+        "action": ""
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_stat",
+      "type": "stat",
+      "layout": "spotlight",
+      "emphasis": "hero",
+      "title": "The Number to Watch",
+      "label": "Revenue Usd",
+      "value": "$180.4M",
+      "trend": "negative",
+      "context": "Plant-B accounts for 51% of Revenue Usd ($91,602,829 of $180,391,606); lowest is Plant-A ($42,796,173).",
+      "supporting": [
+        "Record Count (+33%)",
+        "Units Produced down 6.3%"
+      ],
+      "unit": "USD",
+      "change": -51.0,
+      "timeframe": "YoY",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "climax",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "stat_reveal",
+        "cinematicLevel": 1.0
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What The Standout Number tells us",
+        "evidence": "Plant-B accounts for 51% of Revenue Usd ($91,602,829 of $180,391,606); lowest is Plant-A ($42,796,173).",
+        "implication": "",
+        "action": ""
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_risk",
+      "type": "risk",
+      "title": "What could break this",
+      "subtitle": "The tension to confront",
+      "risks": [
+        {
+          "title": "Revenue Usd decline concentrated in Plant-B",
+          "detail": "A slowdown in Plant-B would materially reduce Revenue Usd over the next 12 months, since it accounts for 66% of the decline.",
+          "severity": "moderate",
+          "timeframe": "over the next 12 months"
+        }
+      ],
+      "storyRole": "complication"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "insight",
+      "title": "Where the Change Came From",
+      "insights": [
+        {
+          "text": "Revenue Usd movement was concentrated in Plant-B (Plant).",
+          "severity": "info"
+        },
+        {
+          "text": "Approximately 56% of gross Revenue Usd movement originated from Plant-B; it fell 22,236,640.00 (-60%).",
+          "severity": "info"
+        },
+        {
+          "text": "Other entities contributed materially less.",
+          "severity": "info"
+        }
+      ],
+      "text": "Revenue Usd movement was concentrated in Plant-B (Plant). Approximately 56% of gross Revenue Usd movement originated from Plant-B; it fell 22,236,640.00 (-60%). Other entities contributed materially less.",
+      "highlights": [
+        "Revenue Usd movement was concentrated in Plant-B (Plant).",
+        "Approximately 56% of gross Revenue Usd movement originated from Plant-B; it fell 22,236,640.00 (-60%).",
+        "Other entities contributed materially less."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "A Mixed Picture",
+      "text": "The story cuts both ways. Business performance covering 29 months of data tells a clear story. Plant-B accounts for 51% of Revenue Usd ($91,602,829 of $180,391,606); lowest is Plant-A ($42,796,173). Plant-A accounts for 33% of Record Count (30 of 90); lowest is Plant-C (30).",
+      "highlights": [
+        "Revenue Usd (+51%)",
+        "Record Count (+33%)",
+        "Units Produced down 6.3%"
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "text_to_aside",
+        "cinematicLevel": 0.39
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What A Mixed Picture tells us",
+        "evidence": "The story cuts both ways. Business performance covering 29 months of data tells a clear story. Plant-B accounts for 51% of Revenue Usd ($91,602,829 of $180,391,606); lowest is Plant-A ($42,796,173). Plant-A accounts for 33% of Record Count (30 of 90); lowest is Plant-C (30).",
+        "implication": "",
+        "action": ""
+      },
+      "transitionSubtitle": "What This Means",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Revenue Usd Analysis",
+      "chartType": "bar",
+      "summary": "Revenue Usd comparison by Plant",
+      "computedData": {
+        "categories": [
+          "Plant-B",
+          "Plant-C",
+          "Plant-A"
+        ],
+        "series": [
+          {
+            "name": "Revenue Usd",
+            "data": [
+              91602829.0,
+              45992604.0,
+              42796173.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Plant-B accounts for 51% of Revenue Usd ($91,602,829 of $180,391,606); lowest is Plant-A ($42,796,173).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Revenue Usd is contracting, with the forecast pointing to further decline of about 18% ahead",
+        "evidence": "Revenue Usd comparison by Plant",
+        "implication": "Growth in Revenue Usd is concentrated in Plant-B, and the forward outlook for that driver is uncertain. A slowdown in Plant-B has no compensating buffer in the current portfolio.",
+        "action": ""
+      },
+      "transitionSubtitle": "What Is Failing",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Units Produced Analysis",
+      "chartType": "line",
+      "summary": "Units Produced trend over time",
+      "computedData": {
+        "categories": [
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-11",
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06"
+        ],
+        "series": [
+          {
+            "name": "Units Produced",
+            "data": [
+              77365.0,
+              77147.0,
+              76320.0,
+              76808.0,
+              75771.0,
+              75926.0,
+              76410.0,
+              78581.0,
+              74753.0,
+              74886.0,
+              75869.0,
+              75603.0,
+              74371.0,
+              74730.0,
+              72898.0,
+              74558.0,
+              72359.0,
+              73837.0,
+              72827.0,
+              72029.0,
+              71564.0,
+              69826.0,
+              71469.0,
+              70173.0,
+              69561.0,
+              70066.0,
+              68783.0,
+              70235.0,
+              69338.0,
+              69416.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Units Produced slipped 6.3% over the period.",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.51,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "What Units Produced Analysis tells us",
+        "evidence": "Units Produced trend over time",
+        "implication": "",
+        "action": ""
+      },
+      "transitionSubtitle": "Key Business Insights",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Act on the identified deterioration now",
+      "leadershipDecision": {
+        "recommendedAction": "Act on the identified deterioration now",
+        "why": "A concentrated negative signal is present.",
+        "expectedImpact": "Moves Revenue Usd toward the best case (~3,337,521) and away from the worst (~3,335,223).",
+        "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+        "costOfInaction": "If no action is taken, revenue Usd is projected to decline 18% over the next 12 months.",
+        "confidence": 83.8,
+        "confidenceLabel": "High",
+        "impact": "High",
+        "urgency": "critical",
+        "supportingEvidence": [
+          "largest base Plant-B",
+          "emerging Plant-B",
+          "Plant-B fell 22,236,640.00 (-60%) (56% of gross Revenue Usd movement).",
+          "Revenue Usd is projected to decline 18% over the next 12 months (high confidence).",
+          "Revenue Usd is projected to decline 18% — momentum is deteriorating. Revenue Usd is projected to decline 18% over the next 12 months (high confidence); best case 3,337,521, worst case 3,335,223.",
+          "Lead opportunity: Plant-B (Plant) — Material base; concentration risk."
+        ],
+        "alternativeAction": "Hold and monitor for confirmation",
+        "sufficient": true,
+        "score": 8.25,
+        "opportunities": [
+          {
+            "entity": "Plant-B",
+            "dimension": "Plant",
+            "opportunityScore": 4.88,
+            "growthScore": 2.35,
+            "sizeScore": 10.0,
+            "durabilityScore": 7.2,
+            "riskScore": 7.0,
+            "confidence": 0.7,
+            "ranking": 1,
+            "reason": "Material base; concentration risk"
+          }
+        ],
+        "evidenceCount": 5,
+        "evidenceChain": [
+          "Plant-B fell 22,236,640.00 (-60%)",
+          "Plant-B fell 22,236,640.00 (-60%)",
+          "Plant-B opportunity",
+          "Cost of inaction",
+          "Revenue Usd projected to decline 18% over 12 months",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Plant-B fell 22,236,640.00 (-60%)",
+          "Plant-B opportunity",
+          "Revenue Usd projected to decline 18% over 12 months",
+          "Cost of inaction",
+          "Revenue Usd decline concentrated in Plant-B"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 83.8,
+          "label": "High",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 95.7
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 82.8
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 83.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 70.0
+            }
+          ],
+          "reasons": [
+            "Strong evidence: concentrated entity cause (83/100).",
+            "Forecast confidence is available (96/100), used only to corroborate."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Act on the identified deterioration now. Performance is gradually eroding over the period. Revenue Usd movement is attributable primarily to Plant-B (Plant), which fell 22,236,640.00 (-60%) — 56% of gross Revenue Usd movement.",
+          "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, revenue Usd is projected to decline 18% over the next 12 months.",
+          "whatWouldChange": [
+            "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+            "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+          ],
+          "evidence": [
+            "largest base Plant-B",
+            "emerging Plant-B",
+            "Plant-B fell 22,236,640.00 (-60%) (56% of gross Revenue Usd movement).",
+            "Revenue Usd is projected to decline 18% over the next 12 months (high confidence).",
+            "Revenue Usd is projected to decline 18% — momentum is deteriorating. Revenue Usd is projected to decline 18% over the next 12 months (high confidence); best case 3,337,521, worst case 3,335,223.",
+            "Lead opportunity: Plant-B (Plant) — Material base; concentration risk."
+          ]
+        },
+        "expectedOutcome": "The deterioration slows but Revenue Usd does not fully recover near-term.",
+        "timeHorizon": "6–18 months",
+        "outcomeScenarios": {
+          "best": "Decisive action arrests the slide and Revenue Usd stabilises.",
+          "base": "The deterioration slows but Revenue Usd does not fully recover near-term.",
+          "worst": "The decline continues despite action; pressure persists.",
+          "uncertain": false
+        },
+        "inactionExpansion": [
+          "Revenue Usd continues to deteriorate.",
+          "The underlying pressure compounds the longer it is left.",
+          "The emerging Plant-B opportunity may weaken if it is not resourced."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Act on the identified deterioration now. Performance is gradually eroding over the period. Revenue Usd movement is attributable primarily to Plant-B (Plant), which fell 22,236,640.00 (-60%) — 56% of gross Revenue Usd movement.",
+          "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside. The emerging Plant-B opportunity is time-sensitive.",
+          "whatIfWeWait": "If we wait: Revenue Usd continues to deteriorate. The underlying pressure compounds the longer it is left. The emerging Plant-B opportunity may weaken if it is not resourced.",
+          "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, revenue Usd is projected to decline 18% over the next 12 months.",
+          "whatToExpect": "Realistically: The deterioration slows but Revenue Usd does not fully recover near-term. (confidence High, horizon 6–18 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Confirm and address the driver of the Revenue Usd decline",
+          "owner": "Operations",
+          "review": "30-day",
+          "validationFirst": false,
+          "actions": [
+            {
+              "title": "Confirm and address the driver of the Revenue Usd decline",
+              "description": "Validate the root cause and act on it.",
+              "priority": "high",
+              "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+              "owner": "Leadership",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "Plant-B fell 22,236,640.00 (-60%)",
+                "Plant-B opportunity",
+                "Revenue Usd projected to decline 18% over 12 months"
+              ]
+            },
+            {
+              "title": "Protect the largest revenue base while intervening",
+              "description": "Shield the core base from further erosion during the intervention.",
+              "priority": "high",
+              "rationale": "The largest base is the most expensive to lose.",
+              "owner": "Sales",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Instrument churn / attrition leading indicators",
+              "description": "Track the leading signals of further deterioration.",
+              "priority": "medium",
+              "rationale": "Leading indicators give early warning before revenue confirms it.",
+              "owner": "Operations",
+              "phase": "30–60",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Re-measure the trajectory and confirm or change course",
+              "description": "Reassess at 90 days against the intervention.",
+              "priority": "medium",
+              "rationale": "The strategy must adapt to whether the decline is arrested.",
+              "owner": "Leadership",
+              "phase": "60–90",
+              "linkedEvidence": [
+                "Plant-B fell 22,236,640.00 (-60%)",
+                "Plant-B opportunity",
+                "Revenue Usd projected to decline 18% over 12 months"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "Churn / attrition rate",
+              "Stabilisation of the leading indicator"
+            ],
+            "lagging": [
+              "Revenue Usd trajectory"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "If no action is taken, revenue Usd is projected to decline 18% over the next 12 months.",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Act on the identified deterioration now · High confidence · 6–18 months",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Decisive action arrests the slide and Revenue Usd stabilises.",
+          "upside": "Early intervention preserves the base before erosion compounds.",
+          "downside": "Action is mis-targeted or too late and the decline continues.",
+          "riskDrivers": [
+            "The driver of the Revenue Usd decline may be structural.",
+            "The forward trajectory points to further softening."
+          ],
+          "likelihood": "plausible"
+        },
+        {
+          "label": "base",
+          "narrative": "The deterioration slows but Revenue Usd does not fully recover near-term.",
+          "upside": "Early intervention preserves the base before erosion compounds.",
+          "downside": "Action is mis-targeted or too late and the decline continues.",
+          "riskDrivers": [
+            "The driver of the Revenue Usd decline may be structural.",
+            "The forward trajectory points to further softening."
+          ],
+          "likelihood": "likely"
+        },
+        {
+          "label": "worst",
+          "narrative": "The decline continues despite action; pressure persists.",
+          "upside": "Early intervention preserves the base before erosion compounds.",
+          "downside": "Action is mis-targeted or too late and the decline continues.",
+          "riskDrivers": [
+            "The driver of the Revenue Usd decline may be structural.",
+            "The forward trajectory points to further softening."
+          ],
+          "likelihood": "unlikely"
+        }
+      ],
+      "expectedOutcome": "The deterioration slows but Revenue Usd does not fully recover near-term.",
+      "inactionExpansion": [
+        "Revenue Usd continues to deteriorate.",
+        "The underlying pressure compounds the longer it is left.",
+        "The emerging Plant-B opportunity may weaken if it is not resourced."
+      ],
+      "uncertain": false,
+      "insufficient": false,
+      "speakerNotes": "Realistically: The deterioration slows but Revenue Usd does not fully recover near-term. (confidence High, horizon 6–18 months).",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap — The First 90 Days",
+      "subtitle": "Act on the identified deterioration now · Owner: Operations · 6–18 months",
+      "objective": "Act on the identified deterioration now — The deterioration slows but Revenue Usd does not fully recover near-term.",
+      "owner": "Operations",
+      "validationFirst": false,
+      "milestones": [
+        {
+          "window": "Days 0–30",
+          "focus": "Stabilise",
+          "actions": [
+            "Confirm and address the driver of the Revenue Usd decline",
+            "Protect the largest revenue base while intervening"
+          ],
+          "exitCriteria": "The driver of the decline is confirmed and the bleeding is contained."
+        },
+        {
+          "window": "Days 30–60",
+          "focus": "Intervene",
+          "actions": [
+            "Instrument churn / attrition leading indicators"
+          ],
+          "exitCriteria": "A targeted intervention on the root cause is in place."
+        },
+        {
+          "window": "Days 60–90",
+          "focus": "Assess recovery",
+          "actions": [
+            "Re-measure the trajectory and confirm or change course"
+          ],
+          "exitCriteria": "The trajectory is re-measured; the strategy is confirmed or changed."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "Churn / attrition rate",
+          "Stabilisation of the leading indicator"
+        ],
+        "lagging": [
+          "Revenue Usd trajectory"
+        ],
+        "note": ""
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Act on the identified deterioration now — The deterioration slows but Revenue Usd does not fully recover near-term.",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Revenue Usd Forecast",
+      "model": "Mamba SSM",
+      "metric": "Revenue Usd",
+      "forecastDays": 360,
+      "confidenceInterval": true,
+      "artifactId": "artifact-revenue_usd",
+      "forecastMeta": {
+        "model": "Mamba SSM",
+        "model_id": "mamba",
+        "horizon_steps": 12,
+        "grain": "month",
+        "horizon_days": 360,
+        "horizon_label": "360 Days",
+        "confidence": 0.957,
+        "confidence_pct": 96,
+        "confidence_label": "high",
+        "interval_pct": 95
+      },
+      "summary": "Mamba SSM projects Revenue Usd to decline 18.0% over the next 12 months.",
+      "computedData": {
+        "historical": [
+          5484380.0,
+          5508251.0,
+          4923438.0,
+          7237016.0,
+          7262310.0,
+          5620065.0,
+          7656381.0,
+          7087694.0,
+          6892063.0,
+          8340257.0,
+          4959911.0,
+          6112683.0,
+          6945322.0,
+          5348228.0,
+          6553761.0,
+          6089742.0,
+          6143750.0,
+          5953903.0,
+          4865223.0,
+          5490347.0,
+          5250265.0,
+          5113761.0,
+          6407840.0,
+          7454811.0,
+          5092269.0,
+          4629525.0,
+          7124451.0,
+          5314979.0,
+          5460771.0,
+          4068209.0
+        ],
+        "forecast": [
+          4079851.5,
+          5347348.0,
+          5631932.0,
+          5799621.0,
+          6832243.0,
+          8249534.0,
+          5350422.5,
+          3646259.5,
+          6806634.0,
+          5926074.0,
+          5961757.0,
+          3336372.0
+        ],
+        "lower": [
+          4078702.75,
+          5346199.5,
+          5630783.5,
+          5798472.5,
+          6831094.5,
+          8248385.5,
+          5349274.0,
+          3645110.75,
+          6805485.5,
+          5924925.5,
+          5960608.5,
+          3335223.25
+        ],
+        "upper": [
+          4081000.25,
+          5348496.5,
+          5633080.5,
+          5800769.5,
+          6833391.5,
+          8250682.5,
+          5351571.0,
+          3647408.25,
+          6807782.5,
+          5927222.5,
+          5962905.5,
+          3337520.75
+        ],
+        "labels": [
+          "2023-01-01",
+          "2023-02-01",
+          "2023-03-01",
+          "2023-04-01",
+          "2023-05-01",
+          "2023-06-01",
+          "2023-07-01",
+          "2023-08-01",
+          "2023-09-01",
+          "2023-10-01",
+          "2023-11-01",
+          "2023-12-01",
+          "2024-01-01",
+          "2024-02-01",
+          "2024-03-01",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-06-01",
+          "2024-07-01",
+          "2024-08-01",
+          "2024-09-01",
+          "2024-10-01",
+          "2024-11-01",
+          "2024-12-01",
+          "2025-01-01",
+          "2025-02-01",
+          "2025-03-01",
+          "2025-04-01",
+          "2025-05-01",
+          "2025-06-01",
+          "2025-07-01",
+          "2025-08-01",
+          "2025-09-01",
+          "2025-10-01",
+          "2025-11-01",
+          "2025-12-01",
+          "2026-01-01",
+          "2026-02-01",
+          "2026-03-01",
+          "2026-04-01",
+          "2026-05-01",
+          "2026-06-01"
+        ]
+      },
+      "speakerNotes": "",
+      "figureId": "revenue_usd",
+      "scenarioBest": 3337520.75,
+      "scenarioWorst": 3335223.25,
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "balanced",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "Revenue Usd is contracting, with the forecast pointing to further decline of about 18% ahead",
+        "evidence": "Mamba SSM projects Revenue Usd to decline 18.0% over the next 12 months.",
+        "implication": "Growth in Revenue Usd is concentrated in Plant-B, and the forward outlook for that driver is uncertain. A slowdown in Plant-B has no compensating buffer in the current portfolio.",
+        "action": ""
+      },
+      "transitionSubtitle": "The Recovery Path",
+      "storyRole": "appendix"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "turnaround",
+    "title": "Risk Briefing",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "What Is Working",
+        "headline": "Not everything is in decline — this is the base to build on.",
+        "insights": [],
+        "narrative_hook": "But the full picture is more complicated."
+      },
+      {
+        "act_id": "complication",
+        "label": "What Is Failing",
+        "headline": "These metrics are dragging performance and need priority attention.",
+        "insights": [
+          {
+            "metric": "Revenue Usd",
+            "observation": "Revenue Usd declined 15.1% year-over-year — a notable contraction that signals structural pressure on the business.",
+            "driver": "The 0.0% change follows a pattern consistent with mix deterioration or competitive displacement. Root-cause analysis must distinguish structural from cyclical drivers.",
+            "impact": "At this rate, full-year headwinds are material — financial posture and investment capacity face direct pressure if unaddressed this quarter.",
+            "risk": "Continued deterioration compounds quarterly — financial reserves and investment capacity face direct pressure if the trend is not arrested within the current period.",
+            "opportunity": "Arresting the highest-impact areas of decline first will have outsized effect on overall recovery and restore leadership confidence.",
+            "recommendation": "Initiate a root-cause analysis for Revenue Usd immediately: segment the 0.0% change by channel and geography, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+            "severity": "critical",
+            "confidence": 1.0,
+            "polarity": "negative",
+            "category": "risk",
+            "archetype_hints": [
+              "risk_alert",
+              "turnaround"
+            ],
+            "magnitude_pct": -15.1,
+            "source_kind": "signal"
+          },
+          {
+            "metric": "Average Value Per Unit",
+            "observation": "Average Value Per Unit declined 7.7% year-over-year — a moderate contraction that signals structural pressure on the business.",
+            "driver": "The 0.0% change follows a pattern consistent with mix deterioration or competitive displacement. Root-cause analysis must distinguish structural from cyclical drivers.",
+            "impact": "Left unaddressed, this trend compounds quarterly and narrows the window for cost-effective corrective action.",
+            "risk": "Continued deterioration narrows the window for corrective action — each quarter of delay raises the cost and complexity of recovery.",
+            "opportunity": "Stabilizing the top-performing segments can arrest the decline and provide a platform for broader recovery.",
+            "recommendation": "Develop a targeted recovery plan for Average Value Per Unit within the next planning cycle: root-cause the top-impact segments and set measurable milestones before the next leadership review.",
+            "severity": "medium",
+            "confidence": 0.505,
+            "polarity": "negative",
+            "category": "risk",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": -7.7,
+            "source_kind": "kpi_move"
+          }
+        ],
+        "narrative_hook": "A clear recovery path exists."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Recovery Path",
+        "headline": "Forecast and the actions that convert this situation into a turnaround.",
+        "insights": [
+          {
+            "metric": "Record Count",
+            "observation": "Record Count held broadly flat year-over-year (+0.0%), essentially level with the prior period.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "medium",
+            "confidence": 0.521,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": 0.0,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Revenue Usd",
+      "observation": "Revenue Usd declined 15.1% year-over-year — a notable contraction that signals structural pressure on the business.",
+      "driver": "The 0.0% change follows a pattern consistent with mix deterioration or competitive displacement. Root-cause analysis must distinguish structural from cyclical drivers.",
+      "impact": "At this rate, full-year headwinds are material — financial posture and investment capacity face direct pressure if unaddressed this quarter.",
+      "risk": "Continued deterioration compounds quarterly — financial reserves and investment capacity face direct pressure if the trend is not arrested within the current period.",
+      "opportunity": "Arresting the highest-impact areas of decline first will have outsized effect on overall recovery and restore leadership confidence.",
+      "recommendation": "Initiate a root-cause analysis for Revenue Usd immediately: segment the 0.0% change by channel and geography, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+      "severity": "critical",
+      "confidence": 1.0,
+      "polarity": "negative",
+      "category": "risk",
+      "archetype_hints": [
+        "risk_alert",
+        "turnaround"
+      ],
+      "magnitude_pct": -15.1,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Record Count",
+      "observation": "Record Count held broadly flat year-over-year (+0.0%), essentially level with the prior period.",
+      "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "medium",
+      "confidence": 0.521,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": 0.0,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Average Value Per Unit",
+      "observation": "Average Value Per Unit declined 7.7% year-over-year — a moderate contraction that signals structural pressure on the business.",
+      "driver": "The 0.0% change follows a pattern consistent with mix deterioration or competitive displacement. Root-cause analysis must distinguish structural from cyclical drivers.",
+      "impact": "Left unaddressed, this trend compounds quarterly and narrows the window for cost-effective corrective action.",
+      "risk": "Continued deterioration narrows the window for corrective action — each quarter of delay raises the cost and complexity of recovery.",
+      "opportunity": "Stabilizing the top-performing segments can arrest the decline and provide a platform for broader recovery.",
+      "recommendation": "Develop a targeted recovery plan for Average Value Per Unit within the next planning cycle: root-cause the top-impact segments and set measurable milestones before the next leadership review.",
+      "severity": "medium",
+      "confidence": 0.505,
+      "polarity": "negative",
+      "category": "risk",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": -7.7,
+      "source_kind": "kpi_move"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Investigate Plant-B (Plant): it drove 56% of the gross Reven",
+      "detail": "Investigate Plant-B (Plant): it drove 56% of the gross Revenue Usd movement (-22,236,640). Confirm whether the shift is structural before reallocating."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Revenue Usd is mixed — strength and weakness coexist. Revenue Usd decline is concentrated — Plant-B alone drove 66% of the change YoY. A slowdown in Plant-B would materially reduce Revenue Usd over the next 12 months, since it accounts for 66% of the decline.",
+      "keyTakeaways": [
+        "Revenue Usd is mixed — strength and weakness coexist.",
+        "Revenue Usd decline is concentrated — Plant-B alone drove 66% of the change YoY.",
+        "A slowdown in Plant-B would materially reduce Revenue Usd over the next 12 months, since it accounts for 66% of the decline.",
+        "",
+        "Revenue Usd is projected to decline 18% over the next 12 months."
+      ],
+      "confidence": 0.862
+    },
+    "drivers": [
+      {
+        "title": "Plant-B — Revenue Usd decline driver",
+        "type": "concentration",
+        "contributionPct": 66.2,
+        "direction": "negative",
+        "confidence": 0.83,
+        "evidence": "Revenue Usd decline is concentrated — Plant-B alone drove 66% of the change YoY.",
+        "metric": "Revenue Usd",
+        "dimensionValue": "Plant-B"
+      },
+      {
+        "title": "Plant-B — Revenue Usd decline driver",
+        "type": "decline",
+        "contributionPct": 66.2,
+        "direction": "negative",
+        "confidence": 0.83,
+        "evidence": "Revenue Usd decline was primarily driven by Plant-B, which contributed 66% of total Revenue Usd decline YoY.",
+        "metric": "Revenue Usd",
+        "dimensionValue": "Plant-B"
+      },
+      {
+        "title": "Revenue Usd decline driven by rate",
+        "type": "rate",
+        "contributionPct": 60.6,
+        "direction": "negative",
+        "confidence": 0.61,
+        "evidence": "Revenue Usd decline was driven primarily by rate (price/value per unit), which accounts for 61% of the change YoY.",
+        "metric": "Revenue Usd",
+        "dimensionValue": null
+      },
+      {
+        "title": "Plant-A — Revenue Usd decline driver",
+        "type": "decline",
+        "contributionPct": 21.6,
+        "direction": "negative",
+        "confidence": 0.61,
+        "evidence": "Revenue Usd decline was also driven by Plant-A, which contributed 22% of total Revenue Usd decline YoY.",
+        "metric": "Revenue Usd",
+        "dimensionValue": "Plant-A"
+      },
+      {
+        "title": "Plant-C — Revenue Usd decline driver",
+        "type": "decline",
+        "contributionPct": 12.3,
+        "direction": "negative",
+        "confidence": 0.56,
+        "evidence": "Revenue Usd decline was also driven by Plant-C, which contributed 12% of total Revenue Usd decline YoY.",
+        "metric": "Revenue Usd",
+        "dimensionValue": "Plant-C"
+      }
+    ],
+    "risks": [
+      {
+        "title": "Revenue Usd decline concentrated in Plant-B",
+        "type": "concentration",
+        "severity": 0.512,
+        "severityLabel": "moderate",
+        "confidence": 0.83,
+        "impact": "A slowdown in Plant-B would materially reduce Revenue Usd over the next 12 months, since it accounts for 66% of the decline.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Revenue Usd decline is concentrated — Plant-B alone drove 66% of the change YoY.",
+          "Plant-B contributed 66% of Revenue Usd decline YoY."
+        ],
+        "metric": "Revenue Usd"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Diversify Revenue Usd beyond Plant-B",
+        "type": "diversification",
+        "action": "",
+        "rationale": "A slowdown in Plant-B would materially reduce Revenue Usd over the next 12 months, since it accounts for 66% of the decline. Revenue Usd is projected to decline 18% over the next 12 months (high confidence); best case 3,337,521, worst case 3,335,223.",
+        "expectedImpact": "Reduces the exposure of projected Revenue Usd performance to a single point of failure, narrowing downside risk.",
+        "urgency": "moderate",
+        "confidence": 0.83,
+        "metric": "Revenue Usd",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Revenue Usd decline concentrated in Plant-B"
+        ],
+        "supportingForecasts": [
+          "Revenue Usd is projected to decline 18% over the next 12 months (high confidence); best case 3,337,521, worst case 3,335,223."
+        ]
+      },
+      {
+        "title": "Mitigate fading Revenue Usd momentum",
+        "type": "mitigation",
+        "action": "",
+        "rationale": "Revenue Usd is projected to decline 18% — momentum is deteriorating. Revenue Usd is projected to decline 18% over the next 12 months (high confidence); best case 3,337,521, worst case 3,335,223.",
+        "expectedImpact": "Moves Revenue Usd toward the best case (~3,337,521) and away from the worst (~3,335,223).",
+        "urgency": "critical",
+        "confidence": 0.6,
+        "metric": "Revenue Usd",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Revenue Usd is projected to decline"
+        ],
+        "supportingForecasts": [
+          "Revenue Usd is projected to decline 18% over the next 12 months (high confidence); best case 3,337,521, worst case 3,335,223."
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Revenue Usd",
+      "statement": "Revenue Usd is projected to decline 18% over the next 12 months.",
+      "growthPct": -18.0,
+      "horizon": 12,
+      "confidence": 0.957,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 3337520.75,
+        "worst": 3335223.25,
+        "text": "Best case 3,337,521, worst case 3,335,223."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Act on the identified deterioration now",
+      "why": "A concentrated negative signal is present.",
+      "expectedImpact": "Moves Revenue Usd toward the best case (~3,337,521) and away from the worst (~3,335,223).",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+      "costOfInaction": "If no action is taken, revenue Usd is projected to decline 18% over the next 12 months.",
+      "confidence": 83.8,
+      "confidenceLabel": "High",
+      "impact": "High",
+      "urgency": "critical",
+      "supportingEvidence": [
+        "largest base Plant-B",
+        "emerging Plant-B",
+        "Plant-B fell 22,236,640.00 (-60%) (56% of gross Revenue Usd movement).",
+        "Revenue Usd is projected to decline 18% over the next 12 months (high confidence).",
+        "Revenue Usd is projected to decline 18% — momentum is deteriorating. Revenue Usd is projected to decline 18% over the next 12 months (high confidence); best case 3,337,521, worst case 3,335,223.",
+        "Lead opportunity: Plant-B (Plant) — Material base; concentration risk."
+      ],
+      "alternativeAction": "Hold and monitor for confirmation",
+      "sufficient": true,
+      "score": 8.25,
+      "opportunities": [
+        {
+          "entity": "Plant-B",
+          "dimension": "Plant",
+          "opportunityScore": 4.88,
+          "growthScore": 2.35,
+          "sizeScore": 10.0,
+          "durabilityScore": 7.2,
+          "riskScore": 7.0,
+          "confidence": 0.7,
+          "ranking": 1,
+          "reason": "Material base; concentration risk"
+        }
+      ],
+      "evidenceCount": 5,
+      "evidenceChain": [
+        "Plant-B fell 22,236,640.00 (-60%)",
+        "Plant-B fell 22,236,640.00 (-60%)",
+        "Plant-B opportunity",
+        "Cost of inaction",
+        "Revenue Usd projected to decline 18% over 12 months",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Plant-B fell 22,236,640.00 (-60%)",
+        "Plant-B opportunity",
+        "Revenue Usd projected to decline 18% over 12 months",
+        "Cost of inaction",
+        "Revenue Usd decline concentrated in Plant-B"
+      ],
+      "traceabilityScore": 100,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 83.8,
+        "label": "High",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 95.7
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 82.8
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 83.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 70.0
+          }
+        ],
+        "reasons": [
+          "Strong evidence: concentrated entity cause (83/100).",
+          "Forecast confidence is available (96/100), used only to corroborate."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Act on the identified deterioration now. Performance is gradually eroding over the period. Revenue Usd movement is attributable primarily to Plant-B (Plant), which fell 22,236,640.00 (-60%) — 56% of gross Revenue Usd movement.",
+        "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, revenue Usd is projected to decline 18% over the next 12 months.",
+        "whatWouldChange": [
+          "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+          "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+        ],
+        "evidence": [
+          "largest base Plant-B",
+          "emerging Plant-B",
+          "Plant-B fell 22,236,640.00 (-60%) (56% of gross Revenue Usd movement).",
+          "Revenue Usd is projected to decline 18% over the next 12 months (high confidence).",
+          "Revenue Usd is projected to decline 18% — momentum is deteriorating. Revenue Usd is projected to decline 18% over the next 12 months (high confidence); best case 3,337,521, worst case 3,335,223.",
+          "Lead opportunity: Plant-B (Plant) — Material base; concentration risk."
+        ]
+      },
+      "expectedOutcome": "The deterioration slows but Revenue Usd does not fully recover near-term.",
+      "timeHorizon": "6–18 months",
+      "outcomeScenarios": {
+        "best": "Decisive action arrests the slide and Revenue Usd stabilises.",
+        "base": "The deterioration slows but Revenue Usd does not fully recover near-term.",
+        "worst": "The decline continues despite action; pressure persists.",
+        "uncertain": false
+      },
+      "inactionExpansion": [
+        "Revenue Usd continues to deteriorate.",
+        "The underlying pressure compounds the longer it is left.",
+        "The emerging Plant-B opportunity may weaken if it is not resourced."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Act on the identified deterioration now. Performance is gradually eroding over the period. Revenue Usd movement is attributable primarily to Plant-B (Plant), which fell 22,236,640.00 (-60%) — 56% of gross Revenue Usd movement.",
+        "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside. The emerging Plant-B opportunity is time-sensitive.",
+        "whatIfWeWait": "If we wait: Revenue Usd continues to deteriorate. The underlying pressure compounds the longer it is left. The emerging Plant-B opportunity may weaken if it is not resourced.",
+        "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, revenue Usd is projected to decline 18% over the next 12 months.",
+        "whatToExpect": "Realistically: The deterioration slows but Revenue Usd does not fully recover near-term. (confidence High, horizon 6–18 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Confirm and address the driver of the Revenue Usd decline",
+        "owner": "Operations",
+        "review": "30-day",
+        "validationFirst": false,
+        "actions": [
+          {
+            "title": "Confirm and address the driver of the Revenue Usd decline",
+            "description": "Validate the root cause and act on it.",
+            "priority": "high",
+            "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+            "owner": "Leadership",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "Plant-B fell 22,236,640.00 (-60%)",
+              "Plant-B opportunity",
+              "Revenue Usd projected to decline 18% over 12 months"
+            ]
+          },
+          {
+            "title": "Protect the largest revenue base while intervening",
+            "description": "Shield the core base from further erosion during the intervention.",
+            "priority": "high",
+            "rationale": "The largest base is the most expensive to lose.",
+            "owner": "Sales",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Instrument churn / attrition leading indicators",
+            "description": "Track the leading signals of further deterioration.",
+            "priority": "medium",
+            "rationale": "Leading indicators give early warning before revenue confirms it.",
+            "owner": "Operations",
+            "phase": "30–60",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Re-measure the trajectory and confirm or change course",
+            "description": "Reassess at 90 days against the intervention.",
+            "priority": "medium",
+            "rationale": "The strategy must adapt to whether the decline is arrested.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "Plant-B fell 22,236,640.00 (-60%)",
+              "Plant-B opportunity",
+              "Revenue Usd projected to decline 18% over 12 months"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "Churn / attrition rate",
+            "Stabilisation of the leading indicator"
+          ],
+          "lagging": [
+            "Revenue Usd trajectory"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 4,
+    "diagnostic": 2,
+    "predictive": 0,
+    "prescriptive": 4,
+    "quality_score": 0.6,
+    "valid_slides": 6,
+    "total_slides": 10,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 90.0,
+      "delta_pct": 0.0,
+      "forecast_value": 3.0,
+      "forecast_growth": 0.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue_usd",
+      "metric": "Revenue Usd",
+      "value": 180391606.0,
+      "delta_pct": -15.1,
+      "forecast_value": 3336372.0,
+      "forecast_growth": -18.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue_usd",
+      "metric": "Revenue Usd",
+      "value": 180391606.0,
+      "delta_pct": -15.1,
+      "forecast_value": 3336372.0,
+      "forecast_growth": -18.0,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "af83f33577c7",
+  "datasetId": "csv:/tmp/p51_manufacturing.csv",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "risk_alert",
+    "insightMetrics": [
+      "Revenue Usd",
+      "Record Count",
+      "Average Value Per Unit"
+    ],
+    "recommendationMetrics": [
+      "Revenue Usd",
+      "Record Count",
+      "Average Value Per Unit"
+    ],
+    "forecast": {
+      "metric": "Revenue Usd",
+      "growthPct": -18.0,
+      "horizon": 12
+    },
+    "narrative": "Risk Briefing"
+  },
+  "entityRootCause": {
+    "metric": "Revenue Usd",
+    "headline": "Revenue Usd change is concentrated in Plant-B (Plant), 56% of gross movement.",
+    "stasis": null,
+    "attributions": [
+      {
+        "dimension": "Plant",
+        "stability": "concentrated",
+        "net_delta": -39926749.0,
+        "gross_movement": 39926749.0,
+        "confidence": 0.83,
+        "note": "Plant-B accounts for 56% of gross Revenue Usd movement across Plant — a genuine concentration.",
+        "top_movers": [
+          {
+            "member": "Plant-B",
+            "delta": -22236640.0,
+            "pct_change": -60.0,
+            "share_of_gross": 0.557,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Plant-C",
+            "delta": -10154798.0,
+            "pct_change": -53.8,
+            "share_of_gross": 0.254,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Plant-A",
+            "delta": -7535311.0,
+            "pct_change": -48.0,
+            "share_of_gross": 0.189,
+            "direction": "deteriorating"
+          }
+        ]
+      }
+    ],
+    "chain": {
+      "observation": "Revenue Usd moved -39,926,749.00 across Plant.",
+      "causes": [
+        {
+          "entity": "Plant-B",
+          "dimension": "Plant",
+          "behavior": "fell 22,236,640.00 (-60%)",
+          "metric": "Revenue Usd",
+          "contribution": "56% of gross Revenue Usd movement",
+          "confidence": 0.83
+        }
+      ],
+      "business_impact": "Plant-B is the single largest contributor to the change in Revenue Usd.",
+      "confidence": 0.83,
+      "evidence_sufficient": true
+    },
+    "opportunities": [
+      {
+        "kind": "most_concentrated",
+        "entity": "Plant-B",
+        "dimension": "Plant",
+        "evidence": "Plant-B is 47% of current Revenue Usd by Plant — concentration risk and a base to defend.",
+        "confidence": 0.7
+      }
+    ],
+    "recommendations": [
+      "Investigate Plant-B (Plant): it drove 56% of the gross Revenue Usd movement (-22,236,640). Confirm whether the shift is structural before reallocating."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "controlled_decline",
+    "legacyArchetype": "risk_alert",
+    "headline": "Performance Is Gradually Eroding",
+    "executivePosition": "Performance is gradually eroding over the period. Revenue Usd movement is attributable primarily to Plant-B (Plant), which fell 22,236,640.00 (-60%) — 56% of gross Revenue Usd movement.",
+    "rootCauseSummary": "Revenue Usd change is concentrated in Plant-B (Plant), 56% of gross movement.",
+    "decision": {
+      "optionA": "Act on the identified deterioration now",
+      "optionB": "Hold and monitor for confirmation",
+      "chosen": "A",
+      "reason": "A concentrated negative signal is present.",
+      "supporting": [
+        "largest base Plant-B",
+        "emerging Plant-B"
+      ]
+    },
+    "confidence": 0.83,
+    "rationale": [
+      "Concentrated movement → controlled_decline (lead decline)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Act on the identified deterioration now",
+    "optionB": "Hold and monitor for confirmation",
+    "chosen": "A",
+    "reason": "A concentrated negative signal is present.",
+    "supporting": [
+      "largest base Plant-B",
+      "emerging Plant-B"
+    ]
+  },
+  "headline": "Performance Is Gradually Eroding",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.622,
+    "signalDensity": 0.9,
+    "removedMetrics": [
+      "Units Produced",
+      "Record Count"
+    ],
+    "removedSlides": [
+      "What This Means",
+      "What Is Working",
+      "What Is Failing",
+      "Key Business Insights",
+      "The Recovery Path",
+      "Strategic Recommendations",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Revenue Usd",
+      "Scrap Units"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Revenue Usd",
+    "sufficient": true,
+    "recommendedAction": "Act on the identified deterioration now",
+    "alternativeAction": "Hold and monitor for confirmation",
+    "costOfInaction": {
+      "metric": "Revenue Usd",
+      "expectedErosion": "Revenue Usd is projected to decline 18% over the next 12 months.",
+      "forecastSupport": "Revenue Usd is projected to decline 18% over the next 12 months (high confidence).",
+      "riskSupport": "A slowdown in Plant-B would materially reduce Revenue Usd over the next 12 months, since it accounts for 66% of the decline.",
+      "severity": "critical",
+      "summary": "If no action is taken, revenue Usd is projected to decline 18% over the next 12 months."
+    },
+    "decisionConfidence": {
+      "score": 83.8,
+      "label": "High",
+      "forecastConfidence": 95.7,
+      "entityConfidence": 82.8,
+      "riskCertainty": 83.0,
+      "opportunityQuality": 70.0,
+      "reasons": [
+        "Strong evidence: concentrated entity cause (83/100).",
+        "Forecast confidence is available (96/100), used only to corroborate."
+      ]
+    },
+    "decisionScore": {
+      "impact": 8.5,
+      "confidence": 8.38,
+      "urgency": 9.5,
+      "reversibility": 5.5,
+      "executionDifficulty": 5.5,
+      "strategicAlignment": 10.0,
+      "overall": 8.25
+    },
+    "expectedOutcome": "Moves Revenue Usd toward the best case (~3,337,521) and away from the worst (~3,335,223).",
+    "supportingEvidence": [
+      "largest base Plant-B",
+      "emerging Plant-B",
+      "Plant-B fell 22,236,640.00 (-60%) (56% of gross Revenue Usd movement).",
+      "Revenue Usd is projected to decline 18% over the next 12 months (high confidence).",
+      "Revenue Usd is projected to decline 18% — momentum is deteriorating. Revenue Usd is projected to decline 18% over the next 12 months (high confidence); best case 3,337,521, worst case 3,335,223.",
+      "Lead opportunity: Plant-B (Plant) — Material base; concentration risk."
+    ],
+    "recommendedOption": {
+      "title": "Act on the identified deterioration now",
+      "description": "A concentrated negative signal is present.",
+      "expectedImpact": "Moves Revenue Usd toward the best case (~3,337,521) and away from the worst (~3,335,223).",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+      "confidence": 0.84,
+      "urgency": "critical",
+      "supportingEvidence": [
+        "largest base Plant-B",
+        "emerging Plant-B",
+        "Plant-B fell 22,236,640.00 (-60%) (56% of gross Revenue Usd movement).",
+        "Revenue Usd is projected to decline 18% over the next 12 months (high confidence).",
+        "Revenue Usd is projected to decline 18% — momentum is deteriorating. Revenue Usd is projected to decline 18% over the next 12 months (high confidence); best case 3,337,521, worst case 3,335,223.",
+        "Lead opportunity: Plant-B (Plant) — Material base; concentration risk."
+      ],
+      "score": 8.25,
+      "rationale": "Performance is gradually eroding over the period. Revenue Usd movement is attributable primarily to Plant-B (Plant), which fell 22,236,640.00 (-60%) — 56% of gross Revenue Usd movement."
+    },
+    "alternativeOption": {
+      "title": "Hold and monitor for confirmation",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: act on the identified deterioration now.",
+      "confidence": 0.64,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "A concentrated negative signal is present."
+    },
+    "opportunities": [
+      {
+        "entity": "Plant-B",
+        "dimension": "Plant",
+        "opportunityScore": 4.88,
+        "growthScore": 2.35,
+        "sizeScore": 10.0,
+        "durabilityScore": 7.2,
+        "riskScore": 7.0,
+        "confidence": 0.7,
+        "ranking": 1,
+        "reason": "Material base; concentration risk"
+      }
+    ],
+    "archetype": "controlled_decline",
+    "headline": "Performance Is Gradually Eroding",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Performance Is Gradually Eroding",
+          "confidence": 0.84,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Act on the identified deterioration now",
+          "description": "A concentrated negative signal is present.",
+          "confidence": 0.84,
+          "source": "decision_package"
+        },
+        {
+          "id": "driver_cause",
+          "type": "driver",
+          "title": "Plant-B fell 22,236,640.00 (-60%)",
+          "description": "56% of gross Revenue Usd movement",
+          "confidence": 0.83,
+          "source": "entity_cause"
+        },
+        {
+          "id": "opportunity_0",
+          "type": "opportunity",
+          "title": "Plant-B opportunity",
+          "description": "Material base; concentration risk",
+          "confidence": 0.7,
+          "source": "entity_opportunity"
+        },
+        {
+          "id": "forecast",
+          "type": "forecast",
+          "title": "Revenue Usd projected to decline 18% over 12 months",
+          "description": "high confidence",
+          "confidence": 0.96,
+          "source": "forecast"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "If no action is taken, revenue Usd is projected to decline 18% over the next 12 months.",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "risk_0",
+          "type": "risk",
+          "title": "Revenue Usd decline concentrated in Plant-B",
+          "description": "A slowdown in Plant-B would materially reduce Revenue Usd over the next 12 months, since it accounts for 66% of the decline.",
+          "confidence": 0.83,
+          "source": "risk_engine"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 84/100 (High)",
+          "description": "Strong evidence: concentrated entity cause (83/100).; Forecast confidence is available (96/100), used only to corroborate.",
+          "confidence": 0.84,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 96/100",
+          "description": "",
+          "confidence": 0.96,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 83/100",
+          "description": "",
+          "confidence": 0.83,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 83/100",
+          "description": "",
+          "confidence": 0.83,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 70/100",
+          "description": "",
+          "confidence": 0.7,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "driver_cause",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "opportunity_0",
+          "target": "recommendation",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "forecast",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_0",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": "driver_cause",
+        "driver": "driver_cause",
+        "risk": "risk_inaction",
+        "forecast": "forecast",
+        "opportunity": "opportunity_0",
+        "decision": "decision",
+        "order": [
+          "driver_cause",
+          "driver_cause",
+          "opportunity_0",
+          "risk_inaction",
+          "forecast",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 5,
+      "traceabilityScore": 100
+    },
+    "traceability": {
+      "overall": 100,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": 1.0,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 1.0,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 1.0,
+        "decision": 1.0,
+        "forecast": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Act on the identified deterioration now. Performance is gradually eroding over the period. Revenue Usd movement is attributable primarily to Plant-B (Plant), which fell 22,236,640.00 (-60%) — 56% of gross Revenue Usd movement.",
+      "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, revenue Usd is projected to decline 18% over the next 12 months.",
+      "whatWouldChange": [
+        "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+        "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+      ],
+      "evidence": [
+        "largest base Plant-B",
+        "emerging Plant-B",
+        "Plant-B fell 22,236,640.00 (-60%) (56% of gross Revenue Usd movement).",
+        "Revenue Usd is projected to decline 18% over the next 12 months (high confidence).",
+        "Revenue Usd is projected to decline 18% — momentum is deteriorating. Revenue Usd is projected to decline 18% over the next 12 months (high confidence); best case 3,337,521, worst case 3,335,223.",
+        "Lead opportunity: Plant-B (Plant) — Material base; concentration risk."
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 83.8,
+      "label": "High",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 95.7
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 82.8
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 83.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 70.0
+        }
+      ],
+      "reasons": [
+        "Strong evidence: concentrated entity cause (83/100).",
+        "Forecast confidence is available (96/100), used only to corroborate."
+      ]
+    },
+    "evidenceItems": [
+      "Plant-B fell 22,236,640.00 (-60%)",
+      "Plant-B opportunity",
+      "Revenue Usd projected to decline 18% over 12 months",
+      "Cost of inaction",
+      "Revenue Usd decline concentrated in Plant-B"
+    ],
+    "chain": {
+      "finding": "driver_cause",
+      "driver": "driver_cause",
+      "risk": "risk_inaction",
+      "forecast": "forecast",
+      "opportunity": "opportunity_0",
+      "decision": "decision",
+      "order": [
+        "driver_cause",
+        "driver_cause",
+        "opportunity_0",
+        "risk_inaction",
+        "forecast",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Revenue Usd",
+    "scenario": {
+      "name": "Act on the identified deterioration now",
+      "description": "Performance Is Gradually Eroding",
+      "expectedOutcome": "The deterioration slows but Revenue Usd does not fully recover near-term.",
+      "bestCase": "Decisive action arrests the slide and Revenue Usd stabilises.",
+      "baseCase": "The deterioration slows but Revenue Usd does not fully recover near-term.",
+      "worstCase": "The decline continues despite action; pressure persists.",
+      "confidence": "High",
+      "timeHorizon": "6–18 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Decisive action arrests the slide and Revenue Usd stabilises.",
+        "upside": "Early intervention preserves the base before erosion compounds.",
+        "downside": "Action is mis-targeted or too late and the decline continues.",
+        "riskDrivers": [
+          "The driver of the Revenue Usd decline may be structural.",
+          "The forward trajectory points to further softening."
+        ],
+        "likelihood": "plausible"
+      },
+      {
+        "label": "base",
+        "narrative": "The deterioration slows but Revenue Usd does not fully recover near-term.",
+        "upside": "Early intervention preserves the base before erosion compounds.",
+        "downside": "Action is mis-targeted or too late and the decline continues.",
+        "riskDrivers": [
+          "The driver of the Revenue Usd decline may be structural.",
+          "The forward trajectory points to further softening."
+        ],
+        "likelihood": "likely"
+      },
+      {
+        "label": "worst",
+        "narrative": "The decline continues despite action; pressure persists.",
+        "upside": "Early intervention preserves the base before erosion compounds.",
+        "downside": "Action is mis-targeted or too late and the decline continues.",
+        "riskDrivers": [
+          "The driver of the Revenue Usd decline may be structural.",
+          "The forward trajectory points to further softening."
+        ],
+        "likelihood": "unlikely"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Act on the identified deterioration now",
+      "expectedBenefit": "Early intervention preserves the base before erosion compounds.",
+      "costOfInaction": "If no action is taken, revenue Usd is projected to decline 18% over the next 12 months.",
+      "expectedTimeToEffect": "6–18 months",
+      "confidence": "High",
+      "evidenceLinks": [
+        "Plant-B fell 22,236,640.00 (-60%)",
+        "Plant-B opportunity",
+        "Revenue Usd projected to decline 18% over 12 months",
+        "Cost of inaction",
+        "Revenue Usd decline concentrated in Plant-B"
+      ]
+    },
+    "inactionExpansion": [
+      "Revenue Usd continues to deteriorate.",
+      "The underlying pressure compounds the longer it is left.",
+      "The emerging Plant-B opportunity may weaken if it is not resourced."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Act on the identified deterioration now. Performance is gradually eroding over the period. Revenue Usd movement is attributable primarily to Plant-B (Plant), which fell 22,236,640.00 (-60%) — 56% of gross Revenue Usd movement.",
+      "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside. The emerging Plant-B opportunity is time-sensitive.",
+      "whatIfWeWait": "If we wait: Revenue Usd continues to deteriorate. The underlying pressure compounds the longer it is left. The emerging Plant-B opportunity may weaken if it is not resourced.",
+      "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, revenue Usd is projected to decline 18% over the next 12 months.",
+      "whatToExpect": "Realistically: The deterioration slows but Revenue Usd does not fully recover near-term. (confidence High, horizon 6–18 months)."
+    },
+    "uncertain": false,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Act on the identified deterioration now",
+      "expectedOutcome": "The deterioration slows but Revenue Usd does not fully recover near-term.",
+      "confidence": "High",
+      "timeHorizon": "6–18 months",
+      "uncertain": false,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Act on the identified deterioration now",
+    "objective": "Act on the identified deterioration now — The deterioration slows but Revenue Usd does not fully recover near-term.",
+    "ownerType": "Operations",
+    "timeHorizon": "6–18 months",
+    "actions": [
+      {
+        "title": "Confirm and address the driver of the Revenue Usd decline",
+        "description": "Validate the root cause and act on it.",
+        "priority": "high",
+        "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+        "owner": "Leadership",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "Plant-B fell 22,236,640.00 (-60%)",
+          "Plant-B opportunity",
+          "Revenue Usd projected to decline 18% over 12 months"
+        ]
+      },
+      {
+        "title": "Protect the largest revenue base while intervening",
+        "description": "Shield the core base from further erosion during the intervention.",
+        "priority": "high",
+        "rationale": "The largest base is the most expensive to lose.",
+        "owner": "Sales",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Instrument churn / attrition leading indicators",
+        "description": "Track the leading signals of further deterioration.",
+        "priority": "medium",
+        "rationale": "Leading indicators give early warning before revenue confirms it.",
+        "owner": "Operations",
+        "phase": "30–60",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Re-measure the trajectory and confirm or change course",
+        "description": "Reassess at 90 days against the intervention.",
+        "priority": "medium",
+        "rationale": "The strategy must adapt to whether the decline is arrested.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "Plant-B fell 22,236,640.00 (-60%)",
+          "Plant-B opportunity",
+          "Revenue Usd projected to decline 18% over 12 months"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Stabilise",
+        "actions": [
+          "Confirm and address the driver of the Revenue Usd decline",
+          "Protect the largest revenue base while intervening"
+        ],
+        "exitCriteria": "The driver of the decline is confirmed and the bleeding is contained."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Intervene",
+        "actions": [
+          "Instrument churn / attrition leading indicators"
+        ],
+        "exitCriteria": "A targeted intervention on the root cause is in place."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Assess recovery",
+        "actions": [
+          "Re-measure the trajectory and confirm or change course"
+        ],
+        "exitCriteria": "The trajectory is re-measured; the strategy is confirmed or changed."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "Churn / attrition rate",
+        "Stabilisation of the leading indicator"
+      ],
+      "lagging": [
+        "Revenue Usd trajectory"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": false,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Act on the identified deterioration now",
+      "nextStep": "Confirm and address the driver of the Revenue Usd decline",
+      "owner": "Operations",
+      "review": "30-day",
+      "validationFirst": false,
+      "sufficient": true
+    }
+  },
+  "storyPlan": {
+    "subject": "Revenue Usd",
+    "thesisHeadline": "Performance Is Gradually Eroding",
+    "archetype": "controlled_decline",
+    "beatCount": 6,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Performance Is Gradually Eroding",
+        "support": [
+          "Revenue Usd is mixed — strength and weakness coexist."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "situation",
+        "archetype": "big_number",
+        "renderType": "stat",
+        "headline": "Revenue Usd decline is concentrated — Plant-B alone drove 66% of the change YoY.",
+        "support": [],
+        "nodeIds": [
+          "fact_1"
+        ],
+        "priority": 0.95,
+        "focus": "66%",
+        "weight": 3
+      },
+      {
+        "role": "complication",
+        "archetype": "risk",
+        "renderType": "risk",
+        "headline": "Revenue Usd decline concentrated in Plant-B",
+        "support": [
+          "A slowdown in Plant-B would materially reduce Revenue Usd over the next 12 months, since it accounts for 66% of the decline."
+        ],
+        "nodeIds": [
+          "risk_0"
+        ],
+        "priority": 0.85,
+        "focus": "moderate",
+        "weight": 2
+      },
+      {
+        "role": "evidence",
+        "archetype": "comparison",
+        "renderType": "comparison",
+        "headline": "Revenue Usd decline is concentrated — Plant-B alone drove 66% of the change YoY.",
+        "support": [],
+        "nodeIds": [
+          "driver_0",
+          "ev_d0"
+        ],
+        "priority": 0.78,
+        "focus": "66%",
+        "weight": 2
+      },
+      {
+        "role": "decision",
+        "archetype": "decision",
+        "renderType": "decision",
+        "headline": "Diversify Revenue Usd beyond Plant-B",
+        "support": [
+          "A slowdown in Plant-B would materially reduce Revenue Usd over the next 12 months, since it accounts for 66% of the decline. Revenue Usd is projected to decline 18% over the next 12 months (high confidence); best case 3,337,521, worst case 3,335,223."
+        ],
+        "nodeIds": [],
+        "priority": 0.92,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "appendix",
+        "archetype": "trend",
+        "renderType": "chart",
+        "headline": "Revenue Usd is projected to decline 18% over the next 12 months.",
+        "support": [],
+        "nodeIds": [
+          "forecast_0"
+        ],
+        "priority": 0.4,
+        "focus": "18%",
+        "weight": 2
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "situation",
+    "complication",
+    "evidence",
+    "decision",
+    "appendix"
+  ],
+  "canonicalConfidence": {
+    "score": 83.8,
+    "label": "High"
+  },
+  "traceabilityReport": {
+    "checked": 3,
+    "supported": 3,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "down",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 100,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "pruned 1 vanity KPI tile(s)",
+        "reconciled hero subtitle/description to the headline",
+        "factGate: 5 rewrite(s)"
+      ],
+      "dashboard": [
+        "traceability: -2 unsupported rec(s)",
+        "factGate: 14 rewrite(s)"
+      ],
+      "memo": [
+        "traceability: -2 unsupported rec(s)",
+        "factGate: 3 rewrite(s)"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Performance Is Gradually Eroding",
+    "situation": {
+      "currentState": "Revenue Usd is mixed — strength and weakness coexist.",
+      "trendState": "declining",
+      "confidence": 0.862
+    },
+    "supportingPoints": [
+      "Revenue Usd decline is concentrated — Plant-B alone drove 66% of the change YoY.",
+      "A slowdown in Plant-B would materially reduce Revenue Usd over the next 12 months, since it accounts for 66% of the decline.",
+      "Revenue Usd is projected to decline 18% over the next 12 months."
+    ],
+    "businessConsequence": "Revenue Usd is mixed — strength and weakness coexist.",
+    "confidence": 0.83,
+    "whatIsHappening": "Revenue Usd is mixed — strength and weakness coexist.",
+    "whyItMatters": "Revenue Usd is mixed — strength and weakness coexist.",
+    "whatToDo": "Diversify Revenue Usd beyond Plant-B.",
+    "lead": "whatToDo"
+  }
+}

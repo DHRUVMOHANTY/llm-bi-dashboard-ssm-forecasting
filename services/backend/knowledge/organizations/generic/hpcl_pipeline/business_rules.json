@@ -1,0 +1,21 @@
+{
+  "domain": "hpcl_pipeline",
+  "rules": [
+    { "id": "throughput_non_negative", "concept": "pipeline_throughput", "severity": "error",
+      "message": "Transported volume / throughput cannot be negative." },
+    { "id": "pressure_within_band", "concept": "pressure", "severity": "warning",
+      "message": "Operating pressure should stay between the minimum operating pressure and MAOP; readings outside the band indicate a leak, blockage or over-pressure risk and warrant investigation." },
+    { "id": "loss_non_negative", "concept": "pipeline_loss", "severity": "warning",
+      "message": "Pipeline loss below zero (delivered exceeding injected) indicates a metering / reconciliation error, not a real gain." },
+    { "id": "utilization_bound", "concept": "pipeline_utilization", "severity": "warning",
+      "message": "Utilisation above ~100 percent of rated capacity indicates the line is running over design and needs debottlenecking." },
+    { "id": "availability_bound", "concept": "asset_uptime", "severity": "warning",
+      "message": "Availability must fall within 0-100 percent; values outside this range indicate a data error." },
+    { "id": "leak_non_negative", "concept": "leak_rate", "severity": "error",
+      "message": "Leak / spill count cannot be negative." },
+    { "id": "energy_non_negative", "concept": "energy_consumption", "severity": "error",
+      "message": "Energy consumption cannot be negative." },
+    { "id": "reading_date_plausible", "severity": "error",
+      "message": "SCADA reading / event timestamps must fall within a plausible calendar range; implausible dates (e.g. year offsets in the thousands) indicate timestamp corruption and must be rejected before analysis." }
+  ]
+}

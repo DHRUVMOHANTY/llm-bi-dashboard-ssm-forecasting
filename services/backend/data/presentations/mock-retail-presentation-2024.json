@@ -1,0 +1,206 @@
+{
+  "presentationId": "mock-retail-presentation-2024",
+  "title": "Retail Analytics — FY 2024 Executive Review",
+  "subtitle": "AI-Generated Business Intelligence Report",
+  "theme": { "themeId": "executive_dark" },
+  "verbosity": "detailed",
+  "slideCount": 8,
+  "branding": {
+    "companyName": "AI BI Platform",
+    "footer": "Confidential — FY 2024 Executive Review"
+  },
+  "animations": {
+    "transition": "slide",
+    "duration": 350,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "slides": [
+    {
+      "id": "slide_1",
+      "type": "hero",
+      "title": "Retail Analytics FY 2024",
+      "subtitle": "AI-Generated Executive Review",
+      "description": "Annual retail performance across regions, categories, and channels. Powered by Mamba SSM forecasting and transformer-based BI analysis.",
+      "backgroundVisual": "executive_gradient",
+      "presenter": "AI BI Platform",
+      "date": "FY 2024",
+      "company": "RetailCo India",
+      "speakerNotes": "Welcome to the FY 2024 annual review. This presentation was generated entirely by the AI BI platform using transformer-based analysis and Mamba SSM forecasting. Key highlights include 18.4% revenue growth and H1 2025 forecast projections."
+    },
+    {
+      "id": "slide_2",
+      "type": "kpi",
+      "title": "Executive KPI Summary",
+      "subtitle": "Full-year performance against prior period",
+      "kpis": [
+        {
+          "label": "Total Revenue",
+          "value": "₹84.3Cr",
+          "trend": "positive",
+          "changePercent": 18.4,
+          "context": "vs ₹71.2Cr FY 2023",
+          "sparkline": [52, 48, 56, 61, 59, 68, 72, 69, 75, 81, 92, 94]
+        },
+        {
+          "label": "Total Orders",
+          "value": "12.8K",
+          "trend": "positive",
+          "changePercent": 12.1,
+          "context": "vs 11.4K FY 2023",
+          "sparkline": [82, 78, 91, 105, 98, 112, 119, 108, 124, 134, 158, 176]
+        },
+        {
+          "label": "Gross Margin",
+          "value": "34.2%",
+          "trend": "negative",
+          "changePercent": -2.3,
+          "context": "vs 36.5% FY 2023",
+          "sparkline": [37, 37, 37, 36, 35, 35, 34, 34, 34, 34, 35, 34]
+        },
+        {
+          "label": "Active Customers",
+          "value": "4,219",
+          "trend": "positive",
+          "changePercent": 15.6,
+          "context": "vs 3,649 FY 2023",
+          "sparkline": [28, 28, 29, 31, 31, 33, 35, 34, 36, 39, 41, 42]
+        }
+      ],
+      "speakerNotes": "Four key metrics for the year. Revenue and customer count both outperformed targets. Gross margin contracted 2.3pp — logistics cost inflation and mid-year Clothing supplier renegotiations were the primary drivers. This warrants attention in H1 2025 planning."
+    },
+    {
+      "id": "slide_3",
+      "type": "chart",
+      "title": "Monthly Revenue vs Target",
+      "subtitle": "Jan — Dec 2024",
+      "chartType": "line",
+      "summary": "Revenue consistently outperformed targets from June onwards, with festive season (Oct–Dec) driving exceptional performance. December achieved ₹9.4Cr — the strongest single month in company history.",
+      "insight": "Q4 contributed 31% of annual revenue, driven by Electronics gifting and digital channel growth (28% → 41% share).",
+      "computedData": {
+        "categories": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "series": [
+          { "name": "Actual Revenue", "data": [5200000, 4800000, 5600000, 6100000, 5900000, 6800000, 7200000, 6900000, 7500000, 8100000, 9200000, 9400000] },
+          { "name": "Target",         "data": [5000000, 5500000, 5800000, 6000000, 6200000, 6500000, 7000000, 7000000, 7500000, 8000000, 8500000, 9000000] }
+        ]
+      },
+      "speakerNotes": "Note the divergence starting in June — actual revenue consistently exceeded targets from H2 2024. The February dip was seasonal and consistent with prior years. The upward trajectory from September aligns with festive season pre-stocking."
+    },
+    {
+      "id": "slide_4",
+      "type": "chart",
+      "title": "Revenue by Category",
+      "subtitle": "FY 2024 category revenue breakdown",
+      "chartType": "donut",
+      "summary": "Electronics remains the dominant category at 42% of total revenue. Clothing at 28% shows strong margin profile (48–52% gross margin) despite lower absolute revenue.",
+      "insight": "Electronics and Clothing together account for 70% of revenue. Home & Garden at 18% is the fastest-growing category (+23% YoY).",
+      "computedData": {
+        "items": [
+          { "name": "Electronics",   "value": 35416500 },
+          { "name": "Clothing",      "value": 23611000 },
+          { "name": "Home & Garden", "value": 15178500 },
+          { "name": "Sports",        "value": 6746000  },
+          { "name": "Others",        "value": 3373000  }
+        ]
+      },
+      "speakerNotes": "The category mix has shifted towards Electronics (+3pp YoY) at the expense of margin. Home & Garden is a strategic growth lever — higher margin and growing demand. Recommend targeted investment in H1 2025."
+    },
+    {
+      "id": "slide_5",
+      "type": "forecast",
+      "title": "Revenue Forecast — H1 2025",
+      "subtitle": "Mamba SSM 6-month projection with 95% confidence interval",
+      "model": "mamba_ssm",
+      "metric": "Revenue_INR",
+      "forecastDays": 180,
+      "confidenceInterval": true,
+      "summary": "Mamba SSM predicts continued revenue growth through H1 2025, with projected H1 total of ₹67Cr — a 43% improvement over H1 2024 (₹47Cr). Confidence bands widen in May–June, reflecting seasonal uncertainty.",
+      "computedData": {
+        "historical": [5200000, 4800000, 5600000, 6100000, 5900000, 6800000, 7200000, 6900000, 7500000, 8100000, 9200000, 9400000],
+        "forecast":   [9800000, 10200000, 10800000, 11200000, 12500000, 13200000],
+        "lower":      [9100000, 9400000, 9900000, 10200000, 11400000, 12000000],
+        "upper":      [10500000, 11000000, 11700000, 12200000, 13600000, 14400000],
+        "labels":     ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Jan'25", "Feb'25", "Mar'25", "Apr'25", "May'25", "Jun'25"]
+      },
+      "speakerNotes": "The Mamba SSM model was trained on 36 months of historical data. The forecast shows strong momentum with 40%+ growth expected in H1 2025. CI bands widen significantly after April, suggesting macro uncertainty. Recommend re-forecasting after Q1 2025 actuals."
+    },
+    {
+      "id": "slide_6",
+      "type": "insight",
+      "title": "Key Business Insights",
+      "subtitle": "AI-generated analysis from FY 2024 data",
+      "insights": [
+        {
+          "text": "Oct–Dec contributed 31% of annual revenue. Electronics peaked at ₹1.24Cr in December, driven by festival gifting and year-end corporate upgrades.",
+          "severity": "positive",
+          "tags": ["Electronics", "Q4", "Festive"]
+        },
+        {
+          "text": "Gross margin contracted 2.3pp YoY. A 14% rise in last-mile logistics costs and mid-year supplier renegotiations in Clothing were the primary drivers.",
+          "severity": "warning",
+          "tags": ["Margin", "Logistics", "Clothing"]
+        },
+        {
+          "text": "West region missed Q4 targets by 18.4%. Supply chain disruptions in October caused 340+ stockout incidents — estimated ₹24L in lost sales.",
+          "severity": "negative",
+          "tags": ["West", "Supply Chain", "Q4"]
+        },
+        {
+          "text": "Digital channel share grew from 28% to 41% of total orders. Mobile app users show 2.4× higher repeat purchase rate and 19% lower acquisition cost vs web.",
+          "severity": "info",
+          "tags": ["Digital", "Mobile", "Retention"]
+        }
+      ],
+      "speakerNotes": "These four insights capture the most significant signals from FY 2024. The margin compression and West region underperformance are the two items requiring immediate executive attention and H1 2025 action plans."
+    },
+    {
+      "id": "slide_7",
+      "type": "narrative",
+      "title": "The Growth Story",
+      "text": "FY 2024 marks a pivotal year for RetailCo India. Revenue grew 18.4% to ₹84.3Cr, customer base expanded 15.6% to 4,219 active accounts, and digital channel adoption accelerated from 28% to 41% of total orders — all while navigating logistics headwinds and regional supply disruptions.",
+      "quote": "The shift to digital is not a trend — it is the new baseline.",
+      "author": "AI BI Platform Analysis",
+      "highlights": [
+        "Digital channel crossed 40% share for the first time in company history.",
+        "Mobile app users generate 2.4× higher lifetime value than web-only customers.",
+        "Electronics and Clothing together drive 70% of revenue with diverging margin profiles.",
+        "H1 2025 Mamba SSM forecast projects 43% growth over H1 2024 baseline."
+      ],
+      "speakerNotes": "This slide synthesizes the narrative arc of FY 2024. The digital pivot is the most significant structural change and should anchor the H1 2025 investment thesis. Use this slide to set context for the strategic recommendations."
+    },
+    {
+      "id": "slide_8",
+      "type": "recommendation",
+      "title": "Strategic Recommendations",
+      "subtitle": "AI-generated action plan for H1 2025",
+      "recommendations": [
+        {
+          "title": "Accelerate Digital-First Customer Acquisition",
+          "description": "Invest ₹3Cr in mobile app growth and targeted digital acquisition. Mobile users deliver 2.4× higher repeat purchase rate — shift 40% of marketing budget to digital channels.",
+          "priority": "high",
+          "impact": "High",
+          "effort": "Medium",
+          "tags": ["Digital", "Mobile", "Marketing"]
+        },
+        {
+          "title": "Resolve West Region Supply Chain",
+          "description": "Establish buffer stock at West region DCs before Q4 2025. The October 2024 disruption caused ₹24L in lost sales and 340+ stockout incidents — implement safety stock triggers at 21-day cover.",
+          "priority": "high",
+          "impact": "High",
+          "effort": "High",
+          "tags": ["West", "Supply Chain", "Operations"]
+        },
+        {
+          "title": "Margin Recovery — Logistics Cost Reduction",
+          "description": "Renegotiate last-mile logistics contracts for H1 2025. A 7% cost reduction restores 1.5pp gross margin. Consolidate delivery partners in North and South regions.",
+          "priority": "medium",
+          "impact": "Medium",
+          "effort": "Medium",
+          "tags": ["Margin", "Logistics", "Finance"]
+        }
+      ],
+      "speakerNotes": "Three actionable recommendations with clear owners: Digital acquisition (CMO), West supply chain (COO), and logistics renegotiation (CFO). Recommend Q1 2025 progress check-in against these items."
+    }
+  ]
+}

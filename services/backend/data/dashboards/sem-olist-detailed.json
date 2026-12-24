@@ -1,0 +1,3002 @@
+{
+    "dashboardId": "sem-olist-detailed",
+    "title": "olist Analytics",
+    "description": "Semantic dashboard generated from 7 business entities via the analytical runtime.",
+    "industry": "Business",
+    "datasetId": "sqlite:/app/data/olist.db",
+    "source": {
+        "semantic": true,
+        "entities": [
+            "Customer",
+            "Item",
+            "Payment",
+            "Review",
+            "Order",
+            "Product",
+            "Seller"
+        ]
+    },
+    "theme": {
+        "themeId": "forecast"
+    },
+    "verbosity": "detailed",
+    "density": "compact",
+    "gridRowHeight": 72,
+    "gridMargin": 10,
+    "filters": [
+        {
+            "id": "flt_order_purchase_timestamp",
+            "field": "Order Purchase Timestamp",
+            "label": "Order Purchase Timestamp",
+            "type": "date_range",
+            "reasons": [
+                "primary time dimension"
+            ],
+            "score": 1.0,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_customer_state",
+            "field": "Customer State",
+            "label": "Customer State",
+            "type": "multiselect",
+            "options": [
+                "SP",
+                "RJ",
+                "MG",
+                "RS",
+                "PR",
+                "SC",
+                "BA",
+                "DF",
+                "GO",
+                "ES",
+                "PE",
+                "CE",
+                "PA",
+                "MT",
+                "MA",
+                "MS",
+                "PB",
+                "PI",
+                "RN",
+                "AL",
+                "SE",
+                "TO",
+                "RO",
+                "AM",
+                "AC",
+                "AP",
+                "RR"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "drill hierarchy level",
+                "ideal cardinality"
+            ],
+            "score": 0.75,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_seller_state",
+            "field": "Seller State",
+            "label": "Seller State",
+            "type": "multiselect",
+            "options": [
+                "SP",
+                "PR",
+                "MG",
+                "RJ",
+                "SC",
+                "RS",
+                "BA",
+                "DF",
+                "PE",
+                "GO",
+                "ES",
+                "MA",
+                "CE",
+                "PB",
+                "MT",
+                "RN",
+                "MS",
+                "RO",
+                "PI",
+                "SE",
+                "PA",
+                "AM",
+                "AC"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "drill hierarchy level",
+                "ideal cardinality"
+            ],
+            "score": 0.75,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_customer_city",
+            "field": "Customer City",
+            "label": "Customer City",
+            "type": "multiselect",
+            "options": [
+                "sao paulo",
+                "rio de janeiro",
+                "belo horizonte",
+                "brasilia",
+                "curitiba",
+                "porto alegre",
+                "campinas",
+                "salvador",
+                "guarulhos",
+                "niteroi",
+                "goiania",
+                "sao bernardo do campo",
+                "santos",
+                "fortaleza",
+                "santo andre",
+                "recife",
+                "florianopolis",
+                "osasco",
+                "jundiai",
+                "belem",
+                "sao jose dos campos",
+                "sorocaba",
+                "ribeirao preto",
+                "juiz de fora",
+                "nova iguacu",
+                "campo grande",
+                "vitoria",
+                "joao pessoa",
+                "sao goncalo",
+                "piracicaba",
+                "mogi das cruzes",
+                "barueri",
+                "sao luis",
+                "teresina",
+                "contagem",
+                "uberlandia",
+                "vila velha",
+                "sao jose do rio preto",
+                "londrina",
+                "maceio"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "drill hierarchy level"
+            ],
+            "score": 0.63,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_seller_city",
+            "field": "Seller City",
+            "label": "Seller City",
+            "type": "multiselect",
+            "options": [
+                "sao paulo",
+                "ibitinga",
+                "curitiba",
+                "rio de janeiro",
+                "guarulhos",
+                "ribeirao preto",
+                "itaquaquecetuba",
+                "guariba",
+                "santo andre",
+                "lauro de freitas",
+                "piracicaba",
+                "belo horizonte",
+                "maringa",
+                "barueri",
+                "sao jose do rio preto",
+                "sumare",
+                "sao bernardo do campo",
+                "campinas",
+                "teresopolis",
+                "salto",
+                "petropolis",
+                "santa barbara d\u00b4oeste",
+                "limeira",
+                "porto alegre",
+                "ilicinea",
+                "campo limpo paulista",
+                "londrina",
+                "cascavel",
+                "osasco",
+                "jacarei",
+                "sao jose dos campos",
+                "brasilia",
+                "franca",
+                "praia grande",
+                "joinville",
+                "recife",
+                "videira",
+                "itatiba",
+                "diadema",
+                "sorocaba"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "drill hierarchy level"
+            ],
+            "score": 0.63,
+            "tier": "primary"
+        }
+    ],
+    "filterSet": {
+        "primary": [
+            {
+                "id": "flt_order_purchase_timestamp",
+                "field": "Order Purchase Timestamp",
+                "label": "Order Purchase Timestamp",
+                "type": "date_range",
+                "reasons": [
+                    "primary time dimension"
+                ],
+                "score": 1.0,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_customer_state",
+                "field": "Customer State",
+                "label": "Customer State",
+                "type": "multiselect",
+                "options": [
+                    "SP",
+                    "RJ",
+                    "MG",
+                    "RS",
+                    "PR",
+                    "SC",
+                    "BA",
+                    "DF",
+                    "GO",
+                    "ES",
+                    "PE",
+                    "CE",
+                    "PA",
+                    "MT",
+                    "MA",
+                    "MS",
+                    "PB",
+                    "PI",
+                    "RN",
+                    "AL",
+                    "SE",
+                    "TO",
+                    "RO",
+                    "AM",
+                    "AC",
+                    "AP",
+                    "RR"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level",
+                    "ideal cardinality"
+                ],
+                "score": 0.75,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_seller_state",
+                "field": "Seller State",
+                "label": "Seller State",
+                "type": "multiselect",
+                "options": [
+                    "SP",
+                    "PR",
+                    "MG",
+                    "RJ",
+                    "SC",
+                    "RS",
+                    "BA",
+                    "DF",
+                    "PE",
+                    "GO",
+                    "ES",
+                    "MA",
+                    "CE",
+                    "PB",
+                    "MT",
+                    "RN",
+                    "MS",
+                    "RO",
+                    "PI",
+                    "SE",
+                    "PA",
+                    "AM",
+                    "AC"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level",
+                    "ideal cardinality"
+                ],
+                "score": 0.75,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_customer_city",
+                "field": "Customer City",
+                "label": "Customer City",
+                "type": "multiselect",
+                "options": [
+                    "sao paulo",
+                    "rio de janeiro",
+                    "belo horizonte",
+                    "brasilia",
+                    "curitiba",
+                    "porto alegre",
+                    "campinas",
+                    "salvador",
+                    "guarulhos",
+                    "niteroi",
+                    "goiania",
+                    "sao bernardo do campo",
+                    "santos",
+                    "fortaleza",
+                    "santo andre",
+                    "recife",
+                    "florianopolis",
+                    "osasco",
+                    "jundiai",
+                    "belem",
+                    "sao jose dos campos",
+                    "sorocaba",
+                    "ribeirao preto",
+                    "juiz de fora",
+                    "nova iguacu",
+                    "campo grande",
+                    "vitoria",
+                    "joao pessoa",
+                    "sao goncalo",
+                    "piracicaba",
+                    "mogi das cruzes",
+                    "barueri",
+                    "sao luis",
+                    "teresina",
+                    "contagem",
+                    "uberlandia",
+                    "vila velha",
+                    "sao jose do rio preto",
+                    "londrina",
+                    "maceio"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level"
+                ],
+                "score": 0.63,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_seller_city",
+                "field": "Seller City",
+                "label": "Seller City",
+                "type": "multiselect",
+                "options": [
+                    "sao paulo",
+                    "ibitinga",
+                    "curitiba",
+                    "rio de janeiro",
+                    "guarulhos",
+                    "ribeirao preto",
+                    "itaquaquecetuba",
+                    "guariba",
+                    "santo andre",
+                    "lauro de freitas",
+                    "piracicaba",
+                    "belo horizonte",
+                    "maringa",
+                    "barueri",
+                    "sao jose do rio preto",
+                    "sumare",
+                    "sao bernardo do campo",
+                    "campinas",
+                    "teresopolis",
+                    "salto",
+                    "petropolis",
+                    "santa barbara d\u00b4oeste",
+                    "limeira",
+                    "porto alegre",
+                    "ilicinea",
+                    "campo limpo paulista",
+                    "londrina",
+                    "cascavel",
+                    "osasco",
+                    "jacarei",
+                    "sao jose dos campos",
+                    "brasilia",
+                    "franca",
+                    "praia grande",
+                    "joinville",
+                    "recife",
+                    "videira",
+                    "itatiba",
+                    "diadema",
+                    "sorocaba"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level"
+                ],
+                "score": 0.63,
+                "tier": "primary"
+            }
+        ],
+        "secondary": [
+            {
+                "id": "flt_order_status",
+                "field": "Order Status",
+                "label": "Order Status",
+                "type": "multiselect",
+                "options": [
+                    "delivered",
+                    "shipped",
+                    "canceled",
+                    "invoiced",
+                    "processing",
+                    "unavailable",
+                    "approved"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.47,
+                "tier": "secondary"
+            }
+        ]
+    },
+    "sections": [
+        {
+            "id": "kpi_overview",
+            "title": "Key Metrics",
+            "description": "Strategic top-line metrics"
+        },
+        {
+            "id": "executive_summary",
+            "title": "Executive Summary",
+            "description": "At-a-glance briefing"
+        },
+        {
+            "id": "growth_analysis",
+            "title": "Growth Analysis",
+            "description": "Trend and momentum over time"
+        },
+        {
+            "id": "customer_analysis",
+            "title": "Customer Analysis",
+            "description": "Contribution and segments"
+        },
+        {
+            "id": "forecast_outlook",
+            "title": "Forecast & Outlook",
+            "description": "Demand projection and confidence"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "kpi_revenue",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "GMV",
+            "metric": "Revenue",
+            "aggregation": "SUM",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "YoY",
+                "changePercent": 219.86
+            },
+            "computedData": {
+                "value": 13591643.7,
+                "changePercent": 219.9,
+                "sparkline": [
+                    267.36,
+                    49507.66,
+                    10.9,
+                    120312.87,
+                    247303.02,
+                    374344.3,
+                    359927.23,
+                    506071.14,
+                    433038.6,
+                    498031.48,
+                    573971.68,
+                    624401.69,
+                    664219.43,
+                    1010271.37,
+                    743914.17,
+                    950030.36,
+                    844178.71,
+                    983213.44,
+                    996647.75,
+                    996517.68,
+                    865124.31,
+                    895507.22,
+                    854686.33,
+                    145.0
+                ]
+            }
+        },
+        {
+            "id": "exec_summary",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Executive Summary",
+            "text": "Revenue stands at $13.6M. Revenue is grew 219.9% YoY, a healthy trajectory. Revenue grew 219.9% YoY. Looking ahead, Revenue is projected to grow 219908.2% over the next 12 months (high confidence). Overall, the business is in a growth posture.",
+            "severity": "positive",
+            "tags": []
+        },
+        {
+            "id": "exec_insight_0",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Revenue grew 219.9% YoY",
+            "text": "Revenue grew 219.9% YoY.",
+            "severity": "positive",
+            "tags": [
+                "Revenue",
+                "Order Purchase Timestamp"
+            ]
+        },
+        {
+            "id": "exec_insight_1",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Revenue led by SP (64%)",
+            "text": "SP accounts for 64% of Revenue ($8,753,396 of $13,591,644); lowest is AC ($267).",
+            "severity": "positive",
+            "tags": [
+                "Revenue",
+                "Seller State"
+            ]
+        },
+        {
+            "id": "exec_insight_2",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Record Count grew 224.3% YoY",
+            "text": "Record Count grew 224.3% YoY.",
+            "severity": "positive",
+            "tags": [
+                "Record Count",
+                "Order Purchase Timestamp"
+            ]
+        },
+        {
+            "id": "exec_insight_3",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Record Count led by SP (71%)",
+            "text": "SP accounts for 71% of Record Count (80,342 of 112,650); lowest is AC (1).",
+            "severity": "positive",
+            "tags": [
+                "Record Count",
+                "Seller State"
+            ]
+        },
+        {
+            "id": "exec_insight_4",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Freight Value grew 238.0% YoY",
+            "text": "Freight Value grew 238.0% YoY.",
+            "severity": "positive",
+            "tags": [
+                "Freight Value",
+                "Order Purchase Timestamp"
+            ]
+        },
+        {
+            "id": "growth_analysis_chart_2",
+            "type": "chart",
+            "section": "growth_analysis",
+            "title": "Trend Chart \u00b7 Revenue by Order Purchase Timestamp",
+            "chartType": "line",
+            "aggregation": "SUM",
+            "filters": [],
+            "style": {
+                "showLegend": true,
+                "smoothLines": true
+            },
+            "xAxis": "Order Purchase Timestamp",
+            "yAxis": "Revenue",
+            "computedData": {
+                "categories": [
+                    "2016-09-01",
+                    "2016-10-01",
+                    "2016-12-01",
+                    "2017-01-01",
+                    "2017-02-01",
+                    "2017-03-01",
+                    "2017-04-01",
+                    "2017-05-01",
+                    "2017-06-01",
+                    "2017-07-01",
+                    "2017-08-01",
+                    "2017-09-01",
+                    "2017-10-01",
+                    "2017-11-01",
+                    "2017-12-01",
+                    "2018-01-01",
+                    "2018-02-01",
+                    "2018-03-01",
+                    "2018-04-01",
+                    "2018-05-01",
+                    "2018-06-01",
+                    "2018-07-01",
+                    "2018-08-01",
+                    "2018-09-01"
+                ],
+                "series": [
+                    {
+                        "name": "Revenue",
+                        "data": [
+                            267.36,
+                            49507.66,
+                            10.9,
+                            120312.87,
+                            247303.02,
+                            374344.3,
+                            359927.23,
+                            506071.14,
+                            433038.6,
+                            498031.48,
+                            573971.68,
+                            624401.69,
+                            664219.43,
+                            1010271.37,
+                            743914.17,
+                            950030.36,
+                            844178.71,
+                            983213.44,
+                            996647.75,
+                            996517.68,
+                            865124.31,
+                            895507.22,
+                            854686.33,
+                            145.0
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "customer_analysis_chart_1",
+            "type": "chart",
+            "section": "customer_analysis",
+            "title": "Customer Contribution \u00b7 Revenue by Customer City",
+            "chartType": "bar",
+            "aggregation": "SUM",
+            "filters": [],
+            "style": {
+                "showLegend": true,
+                "smoothLines": false
+            },
+            "xAxis": "Customer City",
+            "yAxis": "Revenue",
+            "computedData": {
+                "categories": [
+                    "sao paulo",
+                    "rio de janeiro",
+                    "belo horizonte",
+                    "brasilia",
+                    "curitiba",
+                    "porto alegre",
+                    "campinas",
+                    "salvador",
+                    "guarulhos",
+                    "niteroi"
+                ],
+                "series": [
+                    {
+                        "name": "Revenue",
+                        "data": [
+                            1914924.54,
+                            992538.86,
+                            355611.13,
+                            301920.25,
+                            211738.06,
+                            190562.08,
+                            187844.53,
+                            181104.42,
+                            144268.39,
+                            117907.12
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "customer_analysis_conc_2",
+            "type": "insight",
+            "section": "customer_analysis",
+            "title": "Concentration",
+            "text": "The top 5 Customer City account for 28% of Revenue across 4110 Customer City values \u2014 a healthy spread.",
+            "severity": "info",
+            "tags": [
+                "Revenue",
+                "Customer City"
+            ]
+        },
+        {
+            "id": "forecast_outlook_forecast_chart",
+            "type": "forecast",
+            "section": "forecast_outlook",
+            "title": "Forecast \u00b7 Revenue",
+            "metric": "Revenue",
+            "model": "Mamba SSM",
+            "forecastDays": 360,
+            "confidenceInterval": true,
+            "artifactId": "artifact-revenue",
+            "forecastMeta": {
+                "model": "Mamba SSM",
+                "model_id": "mamba",
+                "horizon_steps": 12,
+                "grain": "month",
+                "horizon_days": 360,
+                "horizon_label": "360 Days",
+                "confidence": 0.846,
+                "confidence_pct": 85,
+                "confidence_label": "high",
+                "interval_pct": 95
+            },
+            "computedData": {
+                "historical": [
+                    267.36,
+                    49507.66,
+                    10.9,
+                    120312.87,
+                    247303.02,
+                    374344.3,
+                    359927.23,
+                    506071.14,
+                    433038.6,
+                    498031.48,
+                    573971.68,
+                    624401.6900000001,
+                    664219.43,
+                    1010271.37,
+                    743914.17,
+                    950030.36,
+                    844178.71,
+                    983213.44,
+                    996647.75,
+                    996517.68,
+                    865124.31,
+                    895507.22,
+                    854686.33,
+                    145.0
+                ],
+                "forecast": [
+                    213700.25,
+                    667285.9375,
+                    798948.75,
+                    632431.0625,
+                    467013.21875,
+                    772618.25,
+                    687135.0625,
+                    572310.6875,
+                    846469.25,
+                    707692.0,
+                    351277.8125,
+                    319011.9375
+                ],
+                "lower": [
+                    213624.71875,
+                    667210.375,
+                    798873.1875,
+                    632355.5,
+                    466937.6875,
+                    772542.6875,
+                    687059.5,
+                    572235.125,
+                    846393.6875,
+                    707616.4375,
+                    351202.28125,
+                    318936.40625
+                ],
+                "upper": [
+                    213775.78125,
+                    667361.5,
+                    799024.3125,
+                    632506.625,
+                    467088.75,
+                    772693.8125,
+                    687210.625,
+                    572386.25,
+                    846544.8125,
+                    707767.5625,
+                    351353.34375,
+                    319087.46875
+                ],
+                "labels": [
+                    "2016-09-01",
+                    "2016-10-01",
+                    "2016-12-01",
+                    "2017-01-01",
+                    "2017-02-01",
+                    "2017-03-01",
+                    "2017-04-01",
+                    "2017-05-01",
+                    "2017-06-01",
+                    "2017-07-01",
+                    "2017-08-01",
+                    "2017-09-01",
+                    "2017-10-01",
+                    "2017-11-01",
+                    "2017-12-01",
+                    "2018-01-01",
+                    "2018-02-01",
+                    "2018-03-01",
+                    "2018-04-01",
+                    "2018-05-01",
+                    "2018-06-01",
+                    "2018-07-01",
+                    "2018-08-01",
+                    "2018-09-01",
+                    "2018-10-01",
+                    "2018-11-01",
+                    "2018-12-01",
+                    "2019-01-01",
+                    "2019-02-01",
+                    "2019-03-01",
+                    "2019-04-01",
+                    "2019-05-01",
+                    "2019-06-01",
+                    "2019-07-01",
+                    "2019-08-01",
+                    "2019-09-01"
+                ]
+            }
+        },
+        {
+            "id": "forecast_outlook_forecast_narr",
+            "type": "insight",
+            "section": "forecast_outlook",
+            "title": "Forecast Outlook",
+            "text": "Revenue is projected to grow 219908.2% over the next 12 months. Forecast confidence is high.",
+            "severity": "positive",
+            "tags": [
+                "Revenue",
+                "high confidence"
+            ]
+        },
+        {
+            "id": "forecast_outlook_proj_revenue",
+            "type": "kpi",
+            "section": "forecast_outlook",
+            "title": "Projected Revenue (per month)",
+            "metric": "Revenue",
+            "format": "currency",
+            "grainLabel": "per month",
+            "comparison": {
+                "type": "percentage_change",
+                "label": "projected per month \u00b7 next 12 months",
+                "changePercent": 219908.23
+            },
+            "computedData": {
+                "value": 319011.94,
+                "changePercent": 219908.23,
+                "sparkline": [
+                    213700.25,
+                    667285.9375,
+                    798948.75,
+                    632431.0625,
+                    467013.21875,
+                    772618.25,
+                    687135.0625,
+                    572310.6875,
+                    846469.25,
+                    707692.0,
+                    351277.8125,
+                    319011.9375
+                ]
+            }
+        },
+        {
+            "id": "forecast_outlook_proj_record_count",
+            "type": "kpi",
+            "section": "forecast_outlook",
+            "title": "Projected Record Count (per month)",
+            "metric": "Record Count",
+            "format": "number",
+            "grainLabel": "per month",
+            "comparison": {
+                "type": "percentage_change",
+                "label": "projected per month \u00b7 next 12 months",
+                "changePercent": 223935.94
+            },
+            "computedData": {
+                "value": 2240.36,
+                "changePercent": 223935.94,
+                "sparkline": [
+                    2046.779296875,
+                    6046.0986328125,
+                    6749.5419921875,
+                    5940.021484375,
+                    4555.4697265625,
+                    6744.2490234375,
+                    5824.81494140625,
+                    5104.04296875,
+                    7076.0400390625,
+                    5778.00439453125,
+                    3472.1259765625,
+                    2240.359375
+                ]
+            }
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_kpi_overview",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_revenue",
+            "x": 0,
+            "y": 1,
+            "w": 2,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_record_count",
+            "x": 2,
+            "y": 1,
+            "w": 2,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_freight_value",
+            "x": 4,
+            "y": 1,
+            "w": 2,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_payment_installments",
+            "x": 6,
+            "y": 1,
+            "w": 2,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_payment_value",
+            "x": 8,
+            "y": 1,
+            "w": 2,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "exec_summary",
+            "x": 0,
+            "y": 5,
+            "w": 12,
+            "h": 3,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "exec_insight_0",
+            "x": 0,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_1",
+            "x": 4,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_2",
+            "x": 8,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_3",
+            "x": 0,
+            "y": 11,
+            "w": 6,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_4",
+            "x": 6,
+            "y": 11,
+            "w": 6,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_growth_analysis",
+            "x": 0,
+            "y": 14,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "growth_analysis_chart_2",
+            "x": 0,
+            "y": 15,
+            "w": 12,
+            "h": 5,
+            "minW": 4,
+            "minH": 3
+        },
+        {
+            "widgetId": "__section_customer_analysis",
+            "x": 0,
+            "y": 20,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "customer_analysis_chart_1",
+            "x": 0,
+            "y": 21,
+            "w": 12,
+            "h": 5,
+            "minW": 4,
+            "minH": 3
+        },
+        {
+            "widgetId": "customer_analysis_conc_2",
+            "x": 0,
+            "y": 26,
+            "w": 12,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_forecast_outlook",
+            "x": 0,
+            "y": 29,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "forecast_outlook_forecast_chart",
+            "x": 0,
+            "y": 30,
+            "w": 12,
+            "h": 6,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "forecast_outlook_proj_revenue",
+            "x": 0,
+            "y": 36,
+            "w": 6,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "forecast_outlook_proj_record_count",
+            "x": 6,
+            "y": 36,
+            "w": 6,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "forecast_outlook_forecast_narr",
+            "x": 0,
+            "y": 39,
+            "w": 12,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        }
+    ],
+    "archetype": "opportunity",
+    "intent": {
+        "themes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "focus": [],
+        "promptDriven": false,
+        "confidence": 0.0,
+        "matched": {},
+        "prompt": "generate the full package with everything"
+    },
+    "sectionPlan": {
+        "sections": [
+            {
+                "id": "kpi_overview",
+                "title": "KPI Overview",
+                "description": "Strategic top-line metrics",
+                "theme": "revenue",
+                "intentPriority": 0.55,
+                "modelSupport": 1.0,
+                "score": 0.55,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "growth_analysis",
+                "title": "Growth Analysis",
+                "description": "Trend and momentum over time",
+                "theme": "growth",
+                "intentPriority": 0.495,
+                "modelSupport": 1.0,
+                "score": 0.495,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "customer_analysis",
+                "title": "Customer Analysis",
+                "description": "Contribution and segments",
+                "theme": "customer",
+                "intentPriority": 0.451,
+                "modelSupport": 1.0,
+                "score": 0.451,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "forecast_outlook",
+                "title": "Forecast & Outlook",
+                "description": "Demand projection and confidence",
+                "theme": "forecast",
+                "intentPriority": 0.4675,
+                "modelSupport": 1.0,
+                "score": 0.4675,
+                "supported": true,
+                "matchedToken": null
+            }
+        ],
+        "requestedThemes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "coveredThemes": [
+            "customer",
+            "forecast",
+            "growth",
+            "revenue"
+        ],
+        "promptCoverage": 1.0
+    },
+    "drillPaths": [
+        {
+            "name": "Customer Geography",
+            "kind": "geographic",
+            "levels": [
+                "Customer State",
+                "Customer City"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "name": "Seller Geography",
+            "kind": "geographic",
+            "levels": [
+                "Seller State",
+                "Seller City"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "name": "Shipping Limit Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Review Creation Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Review Answer Timestamp Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Order Purchase Timestamp Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Order Delivered Carrier Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Order Delivered Customer Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Order Estimated Delivery Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        }
+    ],
+    "validation": {
+        "accepted": [
+            "Revenue by Order Purchase Timestamp \u2014 accepted (score 1.08)",
+            "Revenue by Customer City \u2014 accepted (score 1.11)"
+        ],
+        "repaired": [],
+        "rejected": []
+    },
+    "sectionWidgets": [
+        {
+            "section": "growth_analysis",
+            "support_score": 0.495,
+            "selected_widgets": [
+                "Trend Chart"
+            ],
+            "rejected_widgets": [
+                {
+                    "label": "Growth KPI",
+                    "reason": "duplicate growth KPI (= headline measure)"
+                }
+            ],
+            "reason": "2 widget(s) selected from growth intent map"
+        },
+        {
+            "section": "customer_analysis",
+            "support_score": 0.451,
+            "selected_widgets": [
+                "Customer Contribution",
+                "Concentration"
+            ],
+            "rejected_widgets": [
+                {
+                    "label": "Customer Growth",
+                    "reason": "no customer count measure"
+                }
+            ],
+            "reason": "2 widget(s) selected from customer intent map"
+        },
+        {
+            "section": "forecast_outlook",
+            "support_score": 0.468,
+            "selected_widgets": [
+                "Forecast Chart",
+                "Forecast Narrative",
+                "Projected Revenue",
+                "Projected Record Count"
+            ],
+            "rejected_widgets": [],
+            "reason": "forecast rendered from Mamba projection"
+        }
+    ],
+    "forecast": [
+        {
+            "selected_metric": "Revenue",
+            "forecast_quality": 0.846,
+            "confidence": 0.846,
+            "horizon": 12,
+            "quality_label": "high",
+            "renderable": true,
+            "reason": "24 periods of history, high reliability"
+        },
+        {
+            "selected_metric": "Record Count",
+            "forecast_quality": 0.844,
+            "confidence": 0.844,
+            "horizon": 12,
+            "quality_label": "high",
+            "renderable": true,
+            "reason": "24 periods of history, high reliability"
+        }
+    ],
+    "executiveSummary": {
+        "summary": "Across buyers, sellers and orders, GMV is increasingly concentrated over the period. Revenue movement is attributable primarily to SP (Customer State), which rose 763,270.23 (+34%) \u2014 60% of gross Revenue movement. Revenue stands at $13.6M. Revenue is grew 219.9% YoY, a healthy trajectory. Revenue grew 219.9% YoY. Looking ahead, Revenue is projected to grow 219908.2% over the next 12 months (high confidence). The business is in a growth posture.",
+        "summaryReason": "summary from performance, growth, driver, forecast, posture; polarity=positive",
+        "selectedFindings": [
+            {
+                "category": "growth",
+                "title": "Revenue grew 219.9% YoY",
+                "detail": "Revenue grew 219.9% YoY.",
+                "severity": "positive",
+                "score": 163.625,
+                "column": "Revenue",
+                "dimension": "Order Purchase Timestamp"
+            },
+            {
+                "category": "geography",
+                "title": "Revenue led by SP (64%)",
+                "detail": "SP accounts for 64% of Revenue ($8,753,396 of $13,591,644); lowest is AC ($267).",
+                "severity": "positive",
+                "score": 125.66400000000002,
+                "column": "Revenue",
+                "dimension": "Seller State"
+            },
+            {
+                "category": "growth",
+                "title": "Record Count grew 224.3% YoY",
+                "detail": "Record Count grew 224.3% YoY.",
+                "severity": "positive",
+                "score": 97.94000000000001,
+                "column": "Record Count",
+                "dimension": "Order Purchase Timestamp"
+            },
+            {
+                "category": "geography",
+                "title": "Record Count led by SP (71%)",
+                "detail": "SP accounts for 71% of Record Count (80,342 of 112,650); lowest is AC (1).",
+                "severity": "positive",
+                "score": 78.06880000000001,
+                "column": "Record Count",
+                "dimension": "Seller State"
+            },
+            {
+                "category": "growth",
+                "title": "Freight Value grew 238.0% YoY",
+                "detail": "Freight Value grew 238.0% YoY.",
+                "severity": "positive",
+                "score": 78.4,
+                "column": "Freight Value",
+                "dimension": "Order Purchase Timestamp"
+            }
+        ],
+        "excludedFindings": [
+            {
+                "category": "geography",
+                "title": "Revenue led by SP (38%)",
+                "detail": "SP accounts for 38% of Revenue ($5,202,955 of $13,591,644); lowest is RR ($7,829).",
+                "severity": "info",
+                "score": 101.24180000000001,
+                "column": "Revenue",
+                "dimension": "Customer State"
+            },
+            {
+                "category": "geography",
+                "title": "Revenue led by sao paulo (20%)",
+                "detail": "sao paulo accounts for 20% of Revenue ($2,702,878 of $13,591,644); lowest is palotina ($9.99).",
+                "severity": "info",
+                "score": 84.0378,
+                "column": "Revenue",
+                "dimension": "Seller City"
+            },
+            {
+                "category": "geography",
+                "title": "Record Count led by SP (42%)",
+                "detail": "SP accounts for 42% of Record Count (47,449 of 112,650); lowest is RR (52).",
+                "severity": "info",
+                "score": 60.84080000000001,
+                "column": "Record Count",
+                "dimension": "Customer State"
+            },
+            {
+                "category": "geography",
+                "title": "Freight Value led by SP (66%)",
+                "detail": "SP accounts for 66% of Freight Value (1,482,488 of 2,251,910); lowest is AC (32.84).",
+                "severity": "positive",
+                "score": 59.2116,
+                "column": "Freight Value",
+                "dimension": "Seller State"
+            },
+            {
+                "category": "forecast",
+                "title": "Revenue is forecastable",
+                "detail": "Revenue has a clean time spine (Order Purchase Timestamp) \u2014 projectable with the SSM forecaster.",
+                "severity": "info",
+                "score": 56.1,
+                "column": "Revenue",
+                "dimension": "Order Purchase Timestamp"
+            },
+            {
+                "category": "geography",
+                "title": "Record Count led by sao paulo (25%)",
+                "detail": "sao paulo accounts for 25% of Record Count (27,983 of 112,650); lowest is 04482255 (1).",
+                "severity": "info",
+                "score": 50.64560000000001,
+                "column": "Record Count",
+                "dimension": "Seller City"
+            },
+            {
+                "category": "geography",
+                "title": "Freight Value led by SP (32%)",
+                "detail": "SP accounts for 32% of Freight Value (718,723 of 2,251,910); lowest is RR (2,235).",
+                "severity": "info",
+                "score": 42.5908,
+                "column": "Freight Value",
+                "dimension": "Customer State"
+            },
+            {
+                "category": "geography",
+                "title": "Freight Value led by sao paulo (21%)",
+                "detail": "sao paulo accounts for 21% of Freight Value (478,868 of 2,251,910); lowest is sao pauo (9.56).",
+                "severity": "info",
+                "score": 37.3674,
+                "column": "Freight Value",
+                "dimension": "Seller City"
+            }
+        ],
+        "diversityScore": 0.4,
+        "polarity": "positive",
+        "headline": "GMV Is Concentrated in SP"
+    },
+    "quality": {
+        "overall_score": 0.814,
+        "component_scores": {
+            "prompt_coverage": 1.0,
+            "metric_quality": 0.58,
+            "insight_diversity": 0.4,
+            "filter_coverage": 0.876,
+            "forecast_coverage": 1.0,
+            "layout_quality": 1.0
+        },
+        "strengths": [
+            "prompt_coverage",
+            "filter_coverage",
+            "forecast_coverage",
+            "layout_quality"
+        ],
+        "weaknesses": [
+            "insight_diversity"
+        ],
+        "recommendations": [
+            "Diversify insights across categories; avoid repeating one story."
+        ],
+        "renderable": true,
+        "repairs_applied": []
+    },
+    "executiveInsights": [
+        {
+            "metric": "Revenue",
+            "observation": "Revenue reports a year-over-year change of +220%, which is not a reliable figure: YoY magnitude +220% exceeds \u00b1100% \u2014 likely a ratio denominator crossing zero; verify the base before reporting.",
+            "driver": "This is an analytics data-quality issue, not a business movement \u2014 a ratio whose denominator approaches or crosses zero produces an unbounded percentage.",
+            "impact": "Any planning impact cannot be assessed until the metric's base is corrected; the figure must not be reported to leadership as-is.",
+            "risk": "Reporting this value unqualified would misstate performance and erode trust in the numbers.",
+            "opportunity": "Fixing the metric definition (a stable, non-zero denominator) restores a usable signal.",
+            "recommendation": "Correct the Revenue calculation (guard the ratio base) before including it in any executive view; do not narrate the raw percentage.",
+            "severity": "high",
+            "confidence": 1.0,
+            "polarity": "neutral",
+            "category": "general",
+            "archetype_hints": [
+                "growth_story",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "kpi_move"
+        },
+        {
+            "metric": "Record Count",
+            "observation": "Record Count reports a year-over-year change of +224%, which is not a reliable figure: YoY magnitude +224% exceeds \u00b1100% \u2014 likely a ratio denominator crossing zero; verify the base before reporting.",
+            "driver": "This is an analytics data-quality issue, not a business movement \u2014 a ratio whose denominator approaches or crosses zero produces an unbounded percentage.",
+            "impact": "Any planning impact cannot be assessed until the metric's base is corrected; the figure must not be reported to leadership as-is.",
+            "risk": "Reporting this value unqualified would misstate performance and erode trust in the numbers.",
+            "opportunity": "Fixing the metric definition (a stable, non-zero denominator) restores a usable signal.",
+            "recommendation": "Correct the Record Count calculation (guard the ratio base) before including it in any executive view; do not narrate the raw percentage.",
+            "severity": "high",
+            "confidence": 0.979,
+            "polarity": "neutral",
+            "category": "general",
+            "archetype_hints": [
+                "growth_story",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "kpi_move"
+        },
+        {
+            "metric": "Freight Value",
+            "observation": "Freight Value reports a year-over-year change of +238%, which is not a reliable figure: YoY magnitude +238% exceeds \u00b1100% \u2014 likely a ratio denominator crossing zero; verify the base before reporting.",
+            "driver": "This is an analytics data-quality issue, not a business movement \u2014 a ratio whose denominator approaches or crosses zero produces an unbounded percentage.",
+            "impact": "Any planning impact cannot be assessed until the metric's base is corrected; the figure must not be reported to leadership as-is.",
+            "risk": "Reporting this value unqualified would misstate performance and erode trust in the numbers.",
+            "opportunity": "Fixing the metric definition (a stable, non-zero denominator) restores a usable signal.",
+            "recommendation": "Correct the Freight Value calculation (guard the ratio base) before including it in any executive view; do not narrate the raw percentage.",
+            "severity": "high",
+            "confidence": 0.784,
+            "polarity": "neutral",
+            "category": "general",
+            "archetype_hints": [
+                "growth_story",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "kpi_move"
+        }
+    ],
+    "forecastNarrative": {
+        "metric": "Revenue",
+        "headline": "Revenue is on track to grow 219908.2% over the next 12 months, sustaining the year's momentum into the forecast window.",
+        "baseCase": "The base-case projection confirms the growth trajectory over the next 12 months, with Revenue reaching $319K at the horizon. Mamba SSM models sustained historical momentum as the primary driver \u2014 this is the most likely outcome absent an exogenous disruption.",
+        "bestCase": "In the best-case scenario, Revenue reaches $319K at the horizon \u2014 an outperformance scenario that opens capacity for accelerated investment and market expansion.",
+        "worstCase": "In the worst-case scenario, Revenue falls to $319K. Build contingency for this scenario in financial planning.",
+        "confidence": "Forecast confidence is high \u2014 24 periods of history support this projection. Use it as a reliable planning anchor."
+    },
+    "renderedFigures": [
+        {
+            "figure_id": "revenue",
+            "metric": "Revenue",
+            "value": 13591643.7,
+            "delta_pct": 219.9,
+            "forecast_value": 319011.94,
+            "forecast_growth": 219908.2,
+            "forecast_horizon": 12,
+            "role": "value"
+        },
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 112650.0,
+            "delta_pct": 224.3,
+            "forecast_value": 2240.36,
+            "forecast_growth": 223935.9,
+            "forecast_horizon": 12,
+            "role": "value"
+        },
+        {
+            "figure_id": "freight_value",
+            "metric": "Freight Value",
+            "value": 2251909.54,
+            "delta_pct": 238.0,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null,
+            "role": "value"
+        },
+        {
+            "figure_id": "revenue",
+            "metric": "Revenue",
+            "value": 13591643.7,
+            "delta_pct": 219.9,
+            "forecast_value": 319011.94,
+            "forecast_growth": 219908.2,
+            "forecast_horizon": 12,
+            "role": "forecast"
+        }
+    ],
+    "recommendations": [
+        {
+            "metric": "Revenue",
+            "action": "Monitor Revenue for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+            "rationale": "Revenue shows a neutral movement from its baseline, and the forecast projects continued growth of 219908.2% over the next 12 months (high confidence).",
+            "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Revenue.",
+            "urgency": "high",
+            "confidence": 0.96,
+            "confidence_label": "high",
+            "category": "general",
+            "polarity": "neutral"
+        }
+    ],
+    "analysis": {
+        "objective": "Monitor growth opportunities performance and flag what leadership must act on.",
+        "mode": "monitor",
+        "briefing": {
+            "headline": "Revenue is the period's defining movement \u2014 the movement leadership should focus on first.",
+            "situation": "Performance is broadly steady. 3 strategic metrics moved materially this period.",
+            "complication": "With no acute downside, the key watch-item is Record Count \u2014 monitor it for any reversal of the current trend.",
+            "outlook": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Revenue.",
+            "priorities": [
+                "Monitor Revenue for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+                "Monitor Record Count for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+                "Monitor Freight Value for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on."
+            ],
+            "autonomous": false
+        },
+        "autonomous": false
+    },
+    "unavailable": [],
+    "decisionLayer": {
+        "briefing": {
+            "summary": "Revenue is growing, with clear contributing drivers. Revenue growth is concentrated \u2014 delivered alone drove 98% of the change YoY.",
+            "keyTakeaways": [
+                "Revenue is growing, with clear contributing drivers.",
+                "Revenue growth is concentrated \u2014 delivered alone drove 98% of the change YoY.",
+                "Recommended: Increase investment in delivered to compound its contribution to Revenue growth. Pair the investment with diversification so the 219908% projection does not depend on delivered alone.",
+                "Revenue is projected to grow 219908% over the next 12 months."
+            ],
+            "confidence": 0.899
+        },
+        "drivers": [
+            {
+                "title": "delivered \u2014 Revenue growth driver",
+                "type": "concentration",
+                "contributionPct": 98.2,
+                "direction": "positive",
+                "confidence": 0.95,
+                "evidence": "Revenue growth is concentrated \u2014 delivered alone drove 98% of the change YoY.",
+                "metric": "Revenue",
+                "dimensionValue": "delivered"
+            },
+            {
+                "title": "",
+                "type": "volume",
+                "contributionPct": 108.2,
+                "direction": "positive",
+                "confidence": 0.9,
+                "evidence": "Revenue growth was driven primarily by volume (Freight Value), which accounts for 108% of the change YoY.",
+                "metric": "Revenue",
+                "dimensionValue": null
+            },
+            {
+                "title": "delivered \u2014 Revenue growth driver",
+                "type": "growth",
+                "contributionPct": 98.2,
+                "direction": "positive",
+                "confidence": 0.95,
+                "evidence": "Revenue growth was primarily driven by delivered, which contributed 98% of total Revenue growth YoY.",
+                "metric": "Revenue",
+                "dimensionValue": "delivered"
+            }
+        ],
+        "risks": [
+            {
+                "title": "",
+                "type": "dependency",
+                "severity": 0.841,
+                "severityLabel": "high",
+                "confidence": 0.9,
+                "impact": "",
+                "timeframe": "over the next 12 months",
+                "evidence": [
+                    "Revenue growth was driven primarily by volume (Freight Value), which accounts for 108% of the change YoY.",
+                    ""
+                ],
+                "metric": "Revenue"
+            },
+            {
+                "title": "Revenue outlook depends on delivered",
+                "type": "forecast",
+                "severity": 0.882,
+                "severityLabel": "high",
+                "confidence": 0.846,
+                "impact": "The projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+                "timeframe": "over the next 12 months",
+                "evidence": [
+                    "Revenue growth is concentrated \u2014 delivered alone drove 98% of the change YoY.",
+                    "delivered contributed 98% of Revenue growth YoY.",
+                    "The projected 219908% Revenue growth assumes delivered keeps contributing."
+                ],
+                "metric": "Revenue"
+            }
+        ],
+        "recommendations": [
+            {
+                "title": "Accelerate Revenue growth through delivered",
+                "type": "growth",
+                "action": "Increase investment in delivered to compound its contribution to Revenue growth. Pair the investment with diversification so the 219908% projection does not depend on delivered alone.",
+                "rationale": "delivered contributed 98% of Revenue growth and the outlook is positive \u2014 Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936.",
+                "expectedImpact": "Moves Revenue toward the best case (~319,087) and away from the worst (~318,936).",
+                "urgency": "high",
+                "confidence": 0.898,
+                "metric": "Revenue",
+                "supportingDrivers": [
+                    "Revenue growth is concentrated \u2014 delivered alone drove 98% of the change YoY."
+                ],
+                "supportingRisks": [
+                    "Revenue outlook depends on delivered"
+                ],
+                "supportingForecasts": [
+                    "Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936."
+                ]
+            },
+            {
+                "title": "",
+                "type": "diversification",
+                "action": "",
+                "rationale": "Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936.",
+                "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+                "urgency": "high",
+                "confidence": 0.9,
+                "metric": "Revenue",
+                "supportingDrivers": [],
+                "supportingRisks": [
+                    ""
+                ],
+                "supportingForecasts": [
+                    "Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936."
+                ]
+            }
+        ],
+        "forecastOutlook": {
+            "metric": "Revenue",
+            "statement": "Revenue is projected to grow 219908% over the next 12 months.",
+            "growthPct": 219908.2,
+            "horizon": 12,
+            "confidence": 0.846,
+            "confidenceLabel": "high",
+            "scenarioRange": {
+                "best": 319087.47,
+                "worst": 318936.41,
+                "text": "Best case 319,087, worst case 318,936."
+            }
+        },
+        "fallback": null,
+        "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "forecast"
+        ],
+        "leadershipDecision": {
+            "recommendedAction": "Double-fund the proven growth segment",
+            "why": "A genuine, concentrated growth signal is present.",
+            "expectedImpact": "Moves Revenue toward the best case (~319,087) and away from the worst (~318,936).",
+            "expectedDownside": "Increases concentration risk if the bet does not pay off. Forgoes the alternative: diversify to reduce concentration risk.",
+            "costOfInaction": "If no action is taken, the projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+            "confidence": 84.2,
+            "confidenceLabel": "High",
+            "impact": "High",
+            "urgency": "high",
+            "supportingEvidence": [
+                "largest base SP",
+                "emerging sao paulo",
+                "SP rose 763,270.23 (+34%) (60% of gross Revenue movement).",
+                "Revenue is projected to grow 219908% over the next 12 months (high confidence).",
+                "delivered contributed 98% of Revenue growth and the outlook is positive \u2014 Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936.",
+                "Lead opportunity: SP (Seller State) \u2014 Material base; concentration risk."
+            ],
+            "alternativeAction": "Diversify to reduce concentration risk",
+            "sufficient": true,
+            "score": 8.36,
+            "opportunities": [
+                {
+                    "entity": "SP",
+                    "dimension": "Seller State",
+                    "opportunityScore": 5.19,
+                    "growthScore": 3.25,
+                    "sizeScore": 10.0,
+                    "durabilityScore": 7.2,
+                    "riskScore": 7.0,
+                    "confidence": 0.7,
+                    "ranking": 1,
+                    "reason": "Material base; concentration risk"
+                },
+                {
+                    "entity": "sao paulo",
+                    "dimension": "Customer City",
+                    "opportunityScore": 2.95,
+                    "growthScore": 3.2,
+                    "sizeScore": 2.35,
+                    "durabilityScore": 5.0,
+                    "riskScore": 6.0,
+                    "confidence": 0.6,
+                    "ranking": 2,
+                    "reason": "Fastest sustained growth; small base"
+                }
+            ],
+            "evidenceCount": 6,
+            "evidenceChain": [
+                "SP rose 763,270.23 (+34%)",
+                "SP rose 763,270.23 (+34%)",
+                "SP opportunity",
+                "Cost of inaction",
+                "Revenue projected to grow 219908% over 12 months",
+                "Leadership Decision"
+            ],
+            "evidenceItems": [
+                "SP rose 763,270.23 (+34%)",
+                "SP opportunity",
+                "sao paulo opportunity",
+                "Revenue projected to grow 219908% over 12 months",
+                "Cost of inaction",
+                "Revenue outlook depends on delivered"
+            ],
+            "traceabilityScore": 100,
+            "confidenceTraceability": {
+                "available": true,
+                "score": 84.2,
+                "label": "High",
+                "sources": [
+                    {
+                        "source": "Forecast Confidence",
+                        "value": 84.6
+                    },
+                    {
+                        "source": "Entity Confidence",
+                        "value": 84.8
+                    },
+                    {
+                        "source": "Risk Confidence",
+                        "value": 90.0
+                    },
+                    {
+                        "source": "Opportunity Confidence",
+                        "value": 65.0
+                    }
+                ],
+                "reasons": [
+                    "Strong evidence: concentrated entity cause (85/100).",
+                    "Forecast confidence is available (85/100), used only to corroborate."
+                ]
+            },
+            "challenge": {
+                "whyThis": "Recommended: Double-fund the proven growth segment. Across buyers, sellers and orders, GMV is increasingly concentrated over the period. Revenue movement is attributable primarily to SP (Customer State), which rose 763,270.23 (+34%) \u2014 60% of gross Revenue movement.",
+                "whyNotAlternative": "Why not diversify to reduce concentration risk? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, the projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+                "whatWouldChange": [
+                    "Evidence that the lead driver is weakening would shift toward diversification.",
+                    "A material new risk to the concentrated driver would change the call."
+                ],
+                "evidence": [
+                    "largest base SP",
+                    "emerging sao paulo",
+                    "SP rose 763,270.23 (+34%) (60% of gross Revenue movement).",
+                    "Revenue is projected to grow 219908% over the next 12 months (high confidence).",
+                    "delivered contributed 98% of Revenue growth and the outlook is positive \u2014 Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936.",
+                    "Lead opportunity: SP (Seller State) \u2014 Material base; concentration risk."
+                ]
+            },
+            "expectedOutcome": "Revenue growth continues at roughly its current pace.",
+            "timeHorizon": "6\u201318 months",
+            "outcomeScenarios": {
+                "best": "Revenue accelerates as the proven SP segment scales.",
+                "base": "Revenue growth continues at roughly its current pace.",
+                "worst": "The concentrated driver plateaus and Revenue growth stalls.",
+                "uncertain": false
+            },
+            "inactionExpansion": [
+                "Growth stays dependent on a single driver.",
+                "Concentration risk is carried with no offset.",
+                "The emerging SP opportunity may weaken if it is not resourced."
+            ],
+            "executiveQuestions": {
+                "whyThis": "Recommended: Double-fund the proven growth segment. Across buyers, sellers and orders, GMV is increasingly concentrated over the period. Revenue movement is attributable primarily to SP (Customer State), which rose 763,270.23 (+34%) \u2014 60% of gross Revenue movement.",
+                "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside. The emerging SP opportunity is time-sensitive.",
+                "whatIfWeWait": "If we wait: Growth stays dependent on a single driver. Concentration risk is carried with no offset. The emerging SP opportunity may weaken if it is not resourced.",
+                "whatIfAlternative": "Why not diversify to reduce concentration risk? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, the projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+                "whatToExpect": "Realistically: Revenue growth continues at roughly its current pace. (confidence High, horizon 6\u201318 months)."
+            },
+            "actionPlan": {
+                "nextStep": "Scale SP as a proven growth channel",
+                "owner": "Operations",
+                "review": "30-day",
+                "validationFirst": false,
+                "actions": [
+                    {
+                        "title": "Scale SP as a proven growth channel",
+                        "description": "Increase investment behind SP, the proven contributor.",
+                        "priority": "high",
+                        "rationale": "SP is the strongest, most durable growth driver.",
+                        "owner": "Sales",
+                        "phase": "0\u201330",
+                        "linkedEvidence": [
+                            "SP rose 763,270.23 (+34%)",
+                            "SP opportunity",
+                            "sao paulo opportunity"
+                        ]
+                    },
+                    {
+                        "title": "Stand up the core initiative and track it weekly",
+                        "description": "Mobilise the team, confirm budget, and track leading indicators.",
+                        "priority": "high",
+                        "rationale": "Momentum compounds when executed deliberately.",
+                        "owner": "Operations",
+                        "phase": "30\u201360",
+                        "linkedEvidence": [
+                            "SP rose 763,270.23 (+34%)",
+                            "SP opportunity",
+                            "sao paulo opportunity"
+                        ]
+                    },
+                    {
+                        "title": "Define leading and lagging success metrics",
+                        "description": "Agree the KPIs the initiative will be judged on.",
+                        "priority": "medium",
+                        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                        "owner": "Operations",
+                        "phase": "0\u201330",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Review early results and decide to scale or adjust",
+                        "description": "Make a scale / adjust decision after the first results.",
+                        "priority": "medium",
+                        "rationale": "Early evidence should govern how hard to push.",
+                        "owner": "Leadership",
+                        "phase": "60\u201390",
+                        "linkedEvidence": [
+                            "SP rose 763,270.23 (+34%)",
+                            "SP opportunity",
+                            "sao paulo opportunity"
+                        ]
+                    }
+                ],
+                "successMetrics": {
+                    "leading": [
+                        "New segment / channel contribution",
+                        "Revenue share outside the lead driver"
+                    ],
+                    "lagging": [
+                        "Revenue growth",
+                        "Concentration ratio"
+                    ],
+                    "note": ""
+                }
+            }
+        }
+    },
+    "bundleId": "a1150152b1d5",
+    "consistency": {
+        "alignedToBundle": true,
+        "archetype": "growth_story",
+        "insightMetrics": [
+            "Revenue",
+            "Record Count",
+            "Freight Value"
+        ],
+        "recommendationMetrics": [
+            "Revenue",
+            "Record Count",
+            "Freight Value"
+        ],
+        "forecast": {
+            "metric": "Revenue",
+            "growthPct": 219908.2,
+            "horizon": 12
+        },
+        "narrative": "Growth Story"
+    },
+    "analyticsConsistency": {
+        "metrics_analyzed": [
+            "Record Count",
+            "Revenue"
+        ],
+        "forecast_source": "ForecastOrchestrator (single, cached)",
+        "artifact_ids": {
+            "Revenue": "artifact-revenue",
+            "Record Count": "artifact-record_count"
+        },
+        "surfaces_checked": [
+            "dashboard",
+            "memo",
+            "presentation"
+        ],
+        "checks": 2,
+        "mismatches": [],
+        "passed": true,
+        "consistency_score": 1.0
+    },
+    "crossDatasetAudit": {
+        "consistent": true,
+        "datasets": [
+            "sqlite:/app/data/olist.db"
+        ],
+        "bundles": [
+            "a1150152b1d5"
+        ],
+        "artifacts": [
+            {
+                "artifact_id": "sem-olist-detailed",
+                "kind": "dashboard",
+                "datasetId": "sqlite:/app/data/olist.db",
+                "bundleId": "a1150152b1d5"
+            },
+            {
+                "artifact_id": "pres-olist-18aa1f-detailed",
+                "kind": "presentation",
+                "datasetId": "sqlite:/app/data/olist.db",
+                "bundleId": "a1150152b1d5"
+            },
+            {
+                "artifact_id": "memo-olist-18aa1f-detailed",
+                "kind": "memo",
+                "datasetId": "sqlite:/app/data/olist.db",
+                "bundleId": "a1150152b1d5"
+            }
+        ]
+    },
+    "narrativeAuthority": {
+        "archetype": "growth_concentration",
+        "legacyArchetype": "opportunity",
+        "headline": "GMV Is Concentrated in SP",
+        "executivePosition": "Across buyers, sellers and orders, GMV is increasingly concentrated over the period. Revenue movement is attributable primarily to SP (Customer State), which rose 763,270.23 (+34%) \u2014 60% of gross Revenue movement.",
+        "rootCauseSummary": "Revenue change is concentrated in SP (Customer State), 60% of gross movement.",
+        "decision": {
+            "optionA": "Double-fund the proven growth segment",
+            "optionB": "Diversify to reduce concentration risk",
+            "chosen": "A",
+            "reason": "A genuine, concentrated growth signal is present.",
+            "supporting": [
+                "largest base SP",
+                "emerging sao paulo"
+            ]
+        },
+        "confidence": 0.85,
+        "rationale": [
+            "Concentrated movement \u2192 growth_concentration (lead gain)."
+        ]
+    },
+    "canonicalDecision": {
+        "optionA": "Double-fund the proven growth segment",
+        "optionB": "Diversify to reduce concentration risk",
+        "chosen": "A",
+        "reason": "A genuine, concentrated growth signal is present.",
+        "supporting": [
+            "largest base SP",
+            "emerging sao paulo"
+        ]
+    },
+    "headline": "GMV Is Concentrated in SP",
+    "narrativeConsistency": {
+        "archetype_consistent": true,
+        "headline_consistent": true,
+        "decision_consistent": true,
+        "root_cause_consistent": true,
+        "narrative_consistency_score": 100,
+        "surfaces": 3,
+        "passed": true,
+        "detail": []
+    },
+    "executiveRelevance": {
+        "executiveRelevanceScore": 0.602,
+        "signalDensity": 0.667,
+        "removedMetrics": [
+            "Freight Value",
+            "Payment Installments",
+            "Payment Value",
+            "Record Count"
+        ],
+        "removedSlides": [
+            "What This Means",
+            "The Situation",
+            "The Complication",
+            "Key Business Insights",
+            "The Resolution"
+        ],
+        "removedCharts": [],
+        "keptKpis": [
+            "Revenue"
+        ],
+        "finalSlideCount": 8
+    },
+    "decisionIntelligence": {
+        "metric": "Revenue",
+        "sufficient": true,
+        "recommendedAction": "Double-fund the proven growth segment",
+        "alternativeAction": "Diversify to reduce concentration risk",
+        "costOfInaction": {
+            "metric": "Revenue",
+            "expectedErosion": "The projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+            "forecastSupport": "Revenue is projected to grow 219908% over the next 12 months (high confidence).",
+            "riskSupport": "The projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+            "severity": "high",
+            "summary": "If no action is taken, the projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months."
+        },
+        "decisionConfidence": {
+            "score": 84.2,
+            "label": "High",
+            "forecastConfidence": 84.6,
+            "entityConfidence": 84.8,
+            "riskCertainty": 90.0,
+            "opportunityQuality": 65.0,
+            "reasons": [
+                "Strong evidence: concentrated entity cause (85/100).",
+                "Forecast confidence is available (85/100), used only to corroborate."
+            ]
+        },
+        "decisionScore": {
+            "impact": 10.0,
+            "confidence": 8.42,
+            "urgency": 7.5,
+            "reversibility": 4.5,
+            "executionDifficulty": 6.0,
+            "strategicAlignment": 10.0,
+            "overall": 8.36
+        },
+        "expectedOutcome": "Moves Revenue toward the best case (~319,087) and away from the worst (~318,936).",
+        "supportingEvidence": [
+            "largest base SP",
+            "emerging sao paulo",
+            "SP rose 763,270.23 (+34%) (60% of gross Revenue movement).",
+            "Revenue is projected to grow 219908% over the next 12 months (high confidence).",
+            "delivered contributed 98% of Revenue growth and the outlook is positive \u2014 Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936.",
+            "Lead opportunity: SP (Seller State) \u2014 Material base; concentration risk."
+        ],
+        "recommendedOption": {
+            "title": "Double-fund the proven growth segment",
+            "description": "A genuine, concentrated growth signal is present.",
+            "expectedImpact": "Moves Revenue toward the best case (~319,087) and away from the worst (~318,936).",
+            "expectedDownside": "Increases concentration risk if the bet does not pay off. Forgoes the alternative: diversify to reduce concentration risk.",
+            "confidence": 0.84,
+            "urgency": "high",
+            "supportingEvidence": [
+                "largest base SP",
+                "emerging sao paulo",
+                "SP rose 763,270.23 (+34%) (60% of gross Revenue movement).",
+                "Revenue is projected to grow 219908% over the next 12 months (high confidence).",
+                "delivered contributed 98% of Revenue growth and the outlook is positive \u2014 Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936.",
+                "Lead opportunity: SP (Seller State) \u2014 Material base; concentration risk."
+            ],
+            "score": 8.36,
+            "rationale": "Across buyers, sellers and orders, GMV is increasingly concentrated over the period. Revenue movement is attributable primarily to SP (Customer State), which rose 763,270.23 (+34%) \u2014 60% of gross Revenue movement."
+        },
+        "alternativeOption": {
+            "title": "Diversify to reduce concentration risk",
+            "description": "The path not taken on current evidence.",
+            "expectedImpact": "",
+            "expectedDownside": "Defers acting on: double-fund the proven growth segment.",
+            "confidence": 0.64,
+            "urgency": "low",
+            "supportingEvidence": [],
+            "score": 0.0,
+            "rationale": "A genuine, concentrated growth signal is present."
+        },
+        "opportunities": [
+            {
+                "entity": "SP",
+                "dimension": "Seller State",
+                "opportunityScore": 5.19,
+                "growthScore": 3.25,
+                "sizeScore": 10.0,
+                "durabilityScore": 7.2,
+                "riskScore": 7.0,
+                "confidence": 0.7,
+                "ranking": 1,
+                "reason": "Material base; concentration risk"
+            },
+            {
+                "entity": "sao paulo",
+                "dimension": "Customer City",
+                "opportunityScore": 2.95,
+                "growthScore": 3.2,
+                "sizeScore": 2.35,
+                "durabilityScore": 5.0,
+                "riskScore": 6.0,
+                "confidence": 0.6,
+                "ranking": 2,
+                "reason": "Fastest sustained growth; small base"
+            }
+        ],
+        "archetype": "growth_concentration",
+        "headline": "GMV Is Concentrated in SP",
+        "insufficientReason": ""
+    },
+    "leadershipDecision": {
+        "recommendedAction": "Double-fund the proven growth segment",
+        "why": "A genuine, concentrated growth signal is present.",
+        "expectedImpact": "Moves Revenue toward the best case (~319,087) and away from the worst (~318,936).",
+        "expectedDownside": "Increases concentration risk if the bet does not pay off. Forgoes the alternative: diversify to reduce concentration risk.",
+        "costOfInaction": "If no action is taken, the projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+        "confidence": 84.2,
+        "confidenceLabel": "High",
+        "impact": "High",
+        "urgency": "high",
+        "supportingEvidence": [
+            "largest base SP",
+            "emerging sao paulo",
+            "SP rose 763,270.23 (+34%) (60% of gross Revenue movement).",
+            "Revenue is projected to grow 219908% over the next 12 months (high confidence).",
+            "delivered contributed 98% of Revenue growth and the outlook is positive \u2014 Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936.",
+            "Lead opportunity: SP (Seller State) \u2014 Material base; concentration risk."
+        ],
+        "alternativeAction": "Diversify to reduce concentration risk",
+        "sufficient": true,
+        "score": 8.36,
+        "opportunities": [
+            {
+                "entity": "SP",
+                "dimension": "Seller State",
+                "opportunityScore": 5.19,
+                "growthScore": 3.25,
+                "sizeScore": 10.0,
+                "durabilityScore": 7.2,
+                "riskScore": 7.0,
+                "confidence": 0.7,
+                "ranking": 1,
+                "reason": "Material base; concentration risk"
+            },
+            {
+                "entity": "sao paulo",
+                "dimension": "Customer City",
+                "opportunityScore": 2.95,
+                "growthScore": 3.2,
+                "sizeScore": 2.35,
+                "durabilityScore": 5.0,
+                "riskScore": 6.0,
+                "confidence": 0.6,
+                "ranking": 2,
+                "reason": "Fastest sustained growth; small base"
+            }
+        ],
+        "evidenceCount": 6,
+        "evidenceChain": [
+            "SP rose 763,270.23 (+34%)",
+            "SP rose 763,270.23 (+34%)",
+            "SP opportunity",
+            "Cost of inaction",
+            "Revenue projected to grow 219908% over 12 months",
+            "Leadership Decision"
+        ],
+        "evidenceItems": [
+            "SP rose 763,270.23 (+34%)",
+            "SP opportunity",
+            "sao paulo opportunity",
+            "Revenue projected to grow 219908% over 12 months",
+            "Cost of inaction",
+            "Revenue outlook depends on delivered"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+            "available": true,
+            "score": 84.2,
+            "label": "High",
+            "sources": [
+                {
+                    "source": "Forecast Confidence",
+                    "value": 84.6
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 84.8
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 90.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 65.0
+                }
+            ],
+            "reasons": [
+                "Strong evidence: concentrated entity cause (85/100).",
+                "Forecast confidence is available (85/100), used only to corroborate."
+            ]
+        },
+        "challenge": {
+            "whyThis": "Recommended: Double-fund the proven growth segment. Across buyers, sellers and orders, GMV is increasingly concentrated over the period. Revenue movement is attributable primarily to SP (Customer State), which rose 763,270.23 (+34%) \u2014 60% of gross Revenue movement.",
+            "whyNotAlternative": "Why not diversify to reduce concentration risk? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, the projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+            "whatWouldChange": [
+                "Evidence that the lead driver is weakening would shift toward diversification.",
+                "A material new risk to the concentrated driver would change the call."
+            ],
+            "evidence": [
+                "largest base SP",
+                "emerging sao paulo",
+                "SP rose 763,270.23 (+34%) (60% of gross Revenue movement).",
+                "Revenue is projected to grow 219908% over the next 12 months (high confidence).",
+                "delivered contributed 98% of Revenue growth and the outlook is positive \u2014 Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936.",
+                "Lead opportunity: SP (Seller State) \u2014 Material base; concentration risk."
+            ]
+        },
+        "expectedOutcome": "Revenue growth continues at roughly its current pace.",
+        "timeHorizon": "6\u201318 months",
+        "outcomeScenarios": {
+            "best": "Revenue accelerates as the proven SP segment scales.",
+            "base": "Revenue growth continues at roughly its current pace.",
+            "worst": "The concentrated driver plateaus and Revenue growth stalls.",
+            "uncertain": false
+        },
+        "inactionExpansion": [
+            "Growth stays dependent on a single driver.",
+            "Concentration risk is carried with no offset.",
+            "The emerging SP opportunity may weaken if it is not resourced."
+        ],
+        "executiveQuestions": {
+            "whyThis": "Recommended: Double-fund the proven growth segment. Across buyers, sellers and orders, GMV is increasingly concentrated over the period. Revenue movement is attributable primarily to SP (Customer State), which rose 763,270.23 (+34%) \u2014 60% of gross Revenue movement.",
+            "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside. The emerging SP opportunity is time-sensitive.",
+            "whatIfWeWait": "If we wait: Growth stays dependent on a single driver. Concentration risk is carried with no offset. The emerging SP opportunity may weaken if it is not resourced.",
+            "whatIfAlternative": "Why not diversify to reduce concentration risk? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, the projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+            "whatToExpect": "Realistically: Revenue growth continues at roughly its current pace. (confidence High, horizon 6\u201318 months)."
+        },
+        "actionPlan": {
+            "nextStep": "Scale SP as a proven growth channel",
+            "owner": "Operations",
+            "review": "30-day",
+            "validationFirst": false,
+            "actions": [
+                {
+                    "title": "Scale SP as a proven growth channel",
+                    "description": "Increase investment behind SP, the proven contributor.",
+                    "priority": "high",
+                    "rationale": "SP is the strongest, most durable growth driver.",
+                    "owner": "Sales",
+                    "phase": "0\u201330",
+                    "linkedEvidence": [
+                        "SP rose 763,270.23 (+34%)",
+                        "SP opportunity",
+                        "sao paulo opportunity"
+                    ]
+                },
+                {
+                    "title": "Stand up the core initiative and track it weekly",
+                    "description": "Mobilise the team, confirm budget, and track leading indicators.",
+                    "priority": "high",
+                    "rationale": "Momentum compounds when executed deliberately.",
+                    "owner": "Operations",
+                    "phase": "30\u201360",
+                    "linkedEvidence": [
+                        "SP rose 763,270.23 (+34%)",
+                        "SP opportunity",
+                        "sao paulo opportunity"
+                    ]
+                },
+                {
+                    "title": "Define leading and lagging success metrics",
+                    "description": "Agree the KPIs the initiative will be judged on.",
+                    "priority": "medium",
+                    "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                    "owner": "Operations",
+                    "phase": "0\u201330",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Review early results and decide to scale or adjust",
+                    "description": "Make a scale / adjust decision after the first results.",
+                    "priority": "medium",
+                    "rationale": "Early evidence should govern how hard to push.",
+                    "owner": "Leadership",
+                    "phase": "60\u201390",
+                    "linkedEvidence": [
+                        "SP rose 763,270.23 (+34%)",
+                        "SP opportunity",
+                        "sao paulo opportunity"
+                    ]
+                }
+            ],
+            "successMetrics": {
+                "leading": [
+                    "New segment / channel contribution",
+                    "Revenue share outside the lead driver"
+                ],
+                "lagging": [
+                    "Revenue growth",
+                    "Concentration ratio"
+                ],
+                "note": ""
+            }
+        }
+    },
+    "evidenceGraph": {
+        "graph": {
+            "nodes": [
+                {
+                    "id": "decision",
+                    "type": "decision",
+                    "title": "Leadership Decision",
+                    "description": "GMV Is Concentrated in SP",
+                    "confidence": 0.84,
+                    "source": "decision_package"
+                },
+                {
+                    "id": "recommendation",
+                    "type": "recommendation",
+                    "title": "Double-fund the proven growth segment",
+                    "description": "A genuine, concentrated growth signal is present.",
+                    "confidence": 0.84,
+                    "source": "decision_package"
+                },
+                {
+                    "id": "driver_cause",
+                    "type": "driver",
+                    "title": "SP rose 763,270.23 (+34%)",
+                    "description": "60% of gross Revenue movement",
+                    "confidence": 0.85,
+                    "source": "entity_cause"
+                },
+                {
+                    "id": "opportunity_0",
+                    "type": "opportunity",
+                    "title": "SP opportunity",
+                    "description": "Material base; concentration risk",
+                    "confidence": 0.7,
+                    "source": "entity_opportunity"
+                },
+                {
+                    "id": "opportunity_1",
+                    "type": "opportunity",
+                    "title": "sao paulo opportunity",
+                    "description": "Fastest sustained growth; small base",
+                    "confidence": 0.6,
+                    "source": "entity_opportunity"
+                },
+                {
+                    "id": "forecast",
+                    "type": "forecast",
+                    "title": "Revenue projected to grow 219908% over 12 months",
+                    "description": "high confidence",
+                    "confidence": 0.85,
+                    "source": "forecast"
+                },
+                {
+                    "id": "risk_inaction",
+                    "type": "risk",
+                    "title": "Cost of inaction",
+                    "description": "If no action is taken, the projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+                    "confidence": null,
+                    "source": "cost_of_inaction"
+                },
+                {
+                    "id": "risk_1",
+                    "type": "risk",
+                    "title": "Revenue outlook depends on delivered",
+                    "description": "The projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+                    "confidence": 0.85,
+                    "source": "risk_engine"
+                },
+                {
+                    "id": "confidence",
+                    "type": "confidence",
+                    "title": "Confidence 84/100 (High)",
+                    "description": "Strong evidence: concentrated entity cause (85/100).; Forecast confidence is available (85/100), used only to corroborate.",
+                    "confidence": 0.84,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_forecast_confidence",
+                    "type": "confidence_source",
+                    "title": "Forecast confidence: 85/100",
+                    "description": "",
+                    "confidence": 0.85,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_entity_confidence",
+                    "type": "confidence_source",
+                    "title": "Entity confidence: 85/100",
+                    "description": "",
+                    "confidence": 0.85,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_risk_certainty",
+                    "type": "confidence_source",
+                    "title": "Risk confidence: 90/100",
+                    "description": "",
+                    "confidence": 0.9,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_opportunity_quality",
+                    "type": "confidence_source",
+                    "title": "Opportunity confidence: 65/100",
+                    "description": "",
+                    "confidence": 0.65,
+                    "source": "decision_confidence"
+                }
+            ],
+            "edges": [
+                {
+                    "source": "recommendation",
+                    "target": "decision",
+                    "relationship": "derived_from"
+                },
+                {
+                    "source": "driver_cause",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "opportunity_0",
+                    "target": "recommendation",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "opportunity_1",
+                    "target": "recommendation",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "forecast",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "risk_inaction",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "risk_1",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "confidence",
+                    "target": "decision",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "conf_forecast_confidence",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_entity_confidence",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_risk_certainty",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_opportunity_quality",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                }
+            ],
+            "chain": {
+                "finding": "driver_cause",
+                "driver": "driver_cause",
+                "risk": "risk_inaction",
+                "forecast": "forecast",
+                "opportunity": "opportunity_0",
+                "decision": "decision",
+                "order": [
+                    "driver_cause",
+                    "driver_cause",
+                    "opportunity_0",
+                    "risk_inaction",
+                    "forecast",
+                    "decision"
+                ]
+            },
+            "sufficient": true,
+            "note": "",
+            "evidenceCount": 6,
+            "traceabilityScore": 100
+        },
+        "traceability": {
+            "overall": 100,
+            "recommendationCoverage": 1.0,
+            "forecastCoverage": 1.0,
+            "riskCoverage": 1.0,
+            "decisionCoverage": 1.0,
+            "evidenceCompleteness": 1.0,
+            "components": {
+                "recommendation": 1.0,
+                "evidence": 1.0,
+                "decision": 1.0,
+                "forecast": 1.0,
+                "risk": 1.0
+            }
+        },
+        "challenge": {
+            "whyThis": "Recommended: Double-fund the proven growth segment. Across buyers, sellers and orders, GMV is increasingly concentrated over the period. Revenue movement is attributable primarily to SP (Customer State), which rose 763,270.23 (+34%) \u2014 60% of gross Revenue movement.",
+            "whyNotAlternative": "Why not diversify to reduce concentration risk? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, the projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+            "whatWouldChange": [
+                "Evidence that the lead driver is weakening would shift toward diversification.",
+                "A material new risk to the concentrated driver would change the call."
+            ],
+            "evidence": [
+                "largest base SP",
+                "emerging sao paulo",
+                "SP rose 763,270.23 (+34%) (60% of gross Revenue movement).",
+                "Revenue is projected to grow 219908% over the next 12 months (high confidence).",
+                "delivered contributed 98% of Revenue growth and the outlook is positive \u2014 Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936.",
+                "Lead opportunity: SP (Seller State) \u2014 Material base; concentration risk."
+            ]
+        },
+        "confidenceTraceability": {
+            "available": true,
+            "score": 84.2,
+            "label": "High",
+            "sources": [
+                {
+                    "source": "Forecast Confidence",
+                    "value": 84.6
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 84.8
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 90.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 65.0
+                }
+            ],
+            "reasons": [
+                "Strong evidence: concentrated entity cause (85/100).",
+                "Forecast confidence is available (85/100), used only to corroborate."
+            ]
+        },
+        "evidenceItems": [
+            "SP rose 763,270.23 (+34%)",
+            "SP opportunity",
+            "sao paulo opportunity",
+            "Revenue projected to grow 219908% over 12 months",
+            "Cost of inaction",
+            "Revenue outlook depends on delivered"
+        ],
+        "chain": {
+            "finding": "driver_cause",
+            "driver": "driver_cause",
+            "risk": "risk_inaction",
+            "forecast": "forecast",
+            "opportunity": "opportunity_0",
+            "decision": "decision",
+            "order": [
+                "driver_cause",
+                "driver_cause",
+                "opportunity_0",
+                "risk_inaction",
+                "forecast",
+                "decision"
+            ]
+        },
+        "sufficient": true,
+        "note": ""
+    },
+    "outcomeModel": {
+        "metric": "Revenue",
+        "scenario": {
+            "name": "Double-fund the proven growth segment",
+            "description": "GMV Is Concentrated in SP",
+            "expectedOutcome": "Revenue growth continues at roughly its current pace.",
+            "bestCase": "Revenue accelerates as the proven SP segment scales.",
+            "baseCase": "Revenue growth continues at roughly its current pace.",
+            "worstCase": "The concentrated driver plateaus and Revenue growth stalls.",
+            "confidence": "High",
+            "timeHorizon": "6\u201318 months"
+        },
+        "cases": [
+            {
+                "label": "best",
+                "narrative": "Revenue accelerates as the proven SP segment scales.",
+                "upside": "The leading SP segment compounds faster than trend.",
+                "downside": "Concentration deepens, increasing fragility with no offset.",
+                "riskDrivers": [
+                    "Growth depends heavily on SP.",
+                    "A shock to SP would have no buffer."
+                ],
+                "likelihood": "plausible"
+            },
+            {
+                "label": "base",
+                "narrative": "Revenue growth continues at roughly its current pace.",
+                "upside": "The leading SP segment compounds faster than trend.",
+                "downside": "Concentration deepens, increasing fragility with no offset.",
+                "riskDrivers": [
+                    "Growth depends heavily on SP.",
+                    "A shock to SP would have no buffer."
+                ],
+                "likelihood": "likely"
+            },
+            {
+                "label": "worst",
+                "narrative": "The concentrated driver plateaus and Revenue growth stalls.",
+                "upside": "The leading SP segment compounds faster than trend.",
+                "downside": "Concentration deepens, increasing fragility with no offset.",
+                "riskDrivers": [
+                    "Growth depends heavily on SP.",
+                    "A shock to SP would have no buffer."
+                ],
+                "likelihood": "unlikely"
+            }
+        ],
+        "impact": {
+            "recommendedAction": "Double-fund the proven growth segment",
+            "expectedBenefit": "The leading SP segment compounds faster than trend.",
+            "costOfInaction": "If no action is taken, the projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+            "expectedTimeToEffect": "6\u201318 months",
+            "confidence": "High",
+            "evidenceLinks": [
+                "SP rose 763,270.23 (+34%)",
+                "SP opportunity",
+                "sao paulo opportunity",
+                "Revenue projected to grow 219908% over 12 months",
+                "Cost of inaction",
+                "Revenue outlook depends on delivered"
+            ]
+        },
+        "inactionExpansion": [
+            "Growth stays dependent on a single driver.",
+            "Concentration risk is carried with no offset.",
+            "The emerging SP opportunity may weaken if it is not resourced."
+        ],
+        "questions": {
+            "whyThis": "Recommended: Double-fund the proven growth segment. Across buyers, sellers and orders, GMV is increasingly concentrated over the period. Revenue movement is attributable primarily to SP (Customer State), which rose 763,270.23 (+34%) \u2014 60% of gross Revenue movement.",
+            "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside. The emerging SP opportunity is time-sensitive.",
+            "whatIfWeWait": "If we wait: Growth stays dependent on a single driver. Concentration risk is carried with no offset. The emerging SP opportunity may weaken if it is not resourced.",
+            "whatIfAlternative": "Why not diversify to reduce concentration risk? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, the projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+            "whatToExpect": "Realistically: Revenue growth continues at roughly its current pace. (confidence High, horizon 6\u201318 months)."
+        },
+        "uncertain": false,
+        "insufficient": false,
+        "card": {
+            "recommendedAction": "Double-fund the proven growth segment",
+            "expectedOutcome": "Revenue growth continues at roughly its current pace.",
+            "confidence": "High",
+            "timeHorizon": "6\u201318 months",
+            "uncertain": false,
+            "insufficient": false
+        }
+    },
+    "expectedOutcome": {
+        "recommendedAction": "Double-fund the proven growth segment",
+        "expectedOutcome": "Revenue growth continues at roughly its current pace.",
+        "confidence": "High",
+        "timeHorizon": "6\u201318 months",
+        "uncertain": false,
+        "insufficient": false
+    },
+    "executionPlan": {
+        "decision": "Double-fund the proven growth segment",
+        "objective": "Double-fund the proven growth segment \u2014 Revenue growth continues at roughly its current pace.",
+        "ownerType": "Operations",
+        "timeHorizon": "6\u201318 months",
+        "actions": [
+            {
+                "title": "Scale SP as a proven growth channel",
+                "description": "Increase investment behind SP, the proven contributor.",
+                "priority": "high",
+                "rationale": "SP is the strongest, most durable growth driver.",
+                "owner": "Sales",
+                "phase": "0\u201330",
+                "linkedEvidence": [
+                    "SP rose 763,270.23 (+34%)",
+                    "SP opportunity",
+                    "sao paulo opportunity"
+                ]
+            },
+            {
+                "title": "Stand up the core initiative and track it weekly",
+                "description": "Mobilise the team, confirm budget, and track leading indicators.",
+                "priority": "high",
+                "rationale": "Momentum compounds when executed deliberately.",
+                "owner": "Operations",
+                "phase": "30\u201360",
+                "linkedEvidence": [
+                    "SP rose 763,270.23 (+34%)",
+                    "SP opportunity",
+                    "sao paulo opportunity"
+                ]
+            },
+            {
+                "title": "Define leading and lagging success metrics",
+                "description": "Agree the KPIs the initiative will be judged on.",
+                "priority": "medium",
+                "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                "owner": "Operations",
+                "phase": "0\u201330",
+                "linkedEvidence": []
+            },
+            {
+                "title": "Review early results and decide to scale or adjust",
+                "description": "Make a scale / adjust decision after the first results.",
+                "priority": "medium",
+                "rationale": "Early evidence should govern how hard to push.",
+                "owner": "Leadership",
+                "phase": "60\u201390",
+                "linkedEvidence": [
+                    "SP rose 763,270.23 (+34%)",
+                    "SP opportunity",
+                    "sao paulo opportunity"
+                ]
+            }
+        ],
+        "milestones": [
+            {
+                "window": "Days 0\u201330",
+                "focus": "Mobilise",
+                "actions": [
+                    "Scale SP as a proven growth channel",
+                    "Define leading and lagging success metrics"
+                ],
+                "exitCriteria": "Owner, budget and plan confirmed; baseline metrics captured."
+            },
+            {
+                "window": "Days 30\u201360",
+                "focus": "Execute",
+                "actions": [
+                    "Stand up the core initiative and track it weekly"
+                ],
+                "exitCriteria": "The core initiative is live and tracked."
+            },
+            {
+                "window": "Days 60\u201390",
+                "focus": "Scale & measure",
+                "actions": [
+                    "Review early results and decide to scale or adjust"
+                ],
+                "exitCriteria": "Early results reviewed; scale or adjust decided."
+            }
+        ],
+        "successMetrics": {
+            "leading": [
+                "New segment / channel contribution",
+                "Revenue share outside the lead driver"
+            ],
+            "lagging": [
+                "Revenue growth",
+                "Concentration ratio"
+            ],
+            "note": ""
+        },
+        "reviewSchedule": [
+            {
+                "at": "30-day",
+                "focus": "Execution check",
+                "questions": [
+                    "Is execution actually happening?",
+                    "Are the milestones on schedule?"
+                ]
+            },
+            {
+                "at": "90-day",
+                "focus": "Early outcome check",
+                "questions": [
+                    "Is execution actually happening?",
+                    "Is the expected outcome starting to appear?"
+                ]
+            },
+            {
+                "at": "180-day",
+                "focus": "Strategy review",
+                "questions": [
+                    "Is the expected outcome starting to appear?",
+                    "Should the strategy change based on what we've learned?"
+                ]
+            }
+        ],
+        "health": {
+            "status": "unknown",
+            "note": "Execution has not started \u2014 status will update from the first review as milestones report progress."
+        },
+        "validationFirst": false,
+        "sufficient": true,
+        "card": {
+            "recommendedAction": "Double-fund the proven growth segment",
+            "nextStep": "Scale SP as a proven growth channel",
+            "owner": "Operations",
+            "review": "30-day",
+            "validationFirst": false,
+            "sufficient": true
+        }
+    },
+    "actionPlan": {
+        "recommendedAction": "Double-fund the proven growth segment",
+        "nextStep": "Scale SP as a proven growth channel",
+        "owner": "Operations",
+        "review": "30-day",
+        "validationFirst": false,
+        "sufficient": true
+    },
+    "canonicalConfidence": {
+        "score": 84.2,
+        "label": "High"
+    },
+    "traceabilityReport": {
+        "checked": 5,
+        "supported": 3,
+        "suppressed": 2,
+        "traceabilityScore": 60
+    },
+    "governanceVerdict": {
+        "direction": "up",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 87,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+            "presentation": [
+                "collapsed 1 empty scaffold slide(s)",
+                "pruned 1 vanity KPI tile(s)",
+                "reconciled hero subtitle/description to the headline",
+                "traceability: -2 unsupported rec(s)",
+                "factGate: 8 rewrite(s)"
+            ],
+            "dashboard": [
+                "neutralised contradictory/banned legacy prose",
+                "traceability: -2 unsupported rec(s)",
+                "factGate: 16 rewrite(s)"
+            ],
+            "memo": [
+                "neutralised contradictory/banned legacy prose",
+                "traceability: -1 unsupported rec(s)"
+            ]
+        }
+    },
+    "storyThesis": {
+        "headline": "GMV Is Concentrated in SP",
+        "situation": {
+            "currentState": "Revenue is growing, with clear contributing drivers.",
+            "trendState": "growing",
+            "confidence": 0.899
+        },
+        "supportingPoints": [
+            "Revenue growth is concentrated \u2014 delivered alone drove 98% of the change YoY.",
+            "Revenue is projected to grow 219908% over the next 12 months."
+        ],
+        "businessConsequence": "Revenue growth is concentrated \u2014 delivered alone drove 98% of the change YoY.",
+        "confidence": 0.898,
+        "whatIsHappening": "Revenue is growing, with clear contributing drivers.",
+        "whyItMatters": "Revenue growth is concentrated \u2014 delivered alone drove 98% of the change YoY.",
+        "whatToDo": "Increase investment in delivered to compound its contribution to Revenue growth. Pair the investment with diversification so the 219908% projection does not depend on delivered alone.",
+        "lead": "whatIsHappening"
+    }
+}

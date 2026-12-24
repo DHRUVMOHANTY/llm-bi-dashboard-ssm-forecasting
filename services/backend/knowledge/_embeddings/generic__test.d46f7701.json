@@ -1,0 +1,22 @@
+{
+  "pack": "generic/test",
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "checksum": "fdfa488dc18689fed38774d23fb165869533db516eafe5b94c625d9c0ed04f35",
+  "forms": [
+    "widget",
+    "alpha",
+    "beta",
+    "gamma",
+    "delta"
+  ],
+  "owner": [
+    "c1",
+    "c1",
+    "c1",
+    "c1",
+    "c1"
+  ],
+  "dims": 384,
+  "count": 5,
+  "concepts": 1
+}

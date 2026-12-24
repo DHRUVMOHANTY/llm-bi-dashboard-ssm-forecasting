@@ -1,0 +1,848 @@
+{
+  "domain": "hpcl_refinery",
+  "kpis": [
+    {
+      "id": "refinery_throughput",
+      "name": "Refinery Throughput",
+      "concept": "refinery_throughput",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Crude processed through the refinery per period.",
+      "business_meaning": "How much crude the refinery actually ran.",
+      "executive_meaning": "Operating scale and the base for margin and utilisation.",
+      "operational_meaning": "Crude charged to the CDU, summed across the period.",
+      "formula": "SUM(refinery_throughput)",
+      "thresholds": {
+        "watch": "throughput plateau while demand strong = unit constraint"
+      },
+      "related_kpis": [
+        "unit_utilization",
+        "product_yield",
+        "gross_refining_margin"
+      ],
+      "business_questions": [
+        "Which refinery unit is limiting throughput?",
+        "Is throughput crude-supply or capacity constrained?"
+      ],
+      "executive_decisions": [
+        "Increase throughput",
+        "Optimize crude slate",
+        "Debottleneck the limiting unit"
+      ],
+      "narrative_template": "Refinery throughput {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit",
+        "crude",
+        "region"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "crude_throughput",
+      "name": "Crude Throughput",
+      "concept": "refinery_throughput",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Crude oil intake at the distillation units.",
+      "business_meaning": "Barrels of crude charged.",
+      "executive_meaning": "The feed that all downstream yield and margin scale from.",
+      "operational_meaning": "Crude intake at CDU/VDU.",
+      "formula": "SUM(refinery_throughput)",
+      "thresholds": {
+        "watch": "intake below plan = supply or tankage issue"
+      },
+      "related_kpis": [
+        "refinery_throughput",
+        "inventory"
+      ],
+      "business_questions": [
+        "Is crude intake matching plan?"
+      ],
+      "executive_decisions": [
+        "Optimize crude slate",
+        "Adjust crude procurement"
+      ],
+      "narrative_template": "Crude throughput {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "crude",
+        "process_unit"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "unit_utilization",
+      "name": "Unit / Capacity Utilization",
+      "concept": "unit_utilization",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Unit throughput as a share of rated capacity.",
+      "business_meaning": "How hard each unit is worked against nameplate.",
+      "executive_meaning": "Signals which unit constrains the plant and where to debottleneck.",
+      "operational_meaning": "Unit throughput divided by rated capacity.",
+      "formula": "SUM(refinery_throughput) / rated_capacity",
+      "thresholds": {
+        "watch": "one unit near 100% caps the whole plant",
+        "review_below": "underused-unit threshold"
+      },
+      "related_kpis": [
+        "refinery_throughput",
+        "oee"
+      ],
+      "business_questions": [
+        "Which unit is the bottleneck?",
+        "Where is utilization declining?"
+      ],
+      "executive_decisions": [
+        "Increase throughput",
+        "Debottleneck the limiting unit",
+        "Schedule turnaround"
+      ],
+      "narrative_template": "Unit utilization {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "oee",
+      "name": "OEE",
+      "concept": "oee",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Overall equipment effectiveness (availability x performance x quality).",
+      "business_meaning": "Blended effectiveness of a unit's use.",
+      "executive_meaning": "One number that separates availability, rate and quality losses.",
+      "operational_meaning": "Availability x performance x quality.",
+      "formula": "availability * performance_rate * quality_rate",
+      "thresholds": {
+        "review_below": "world-class OEE benchmark"
+      },
+      "related_kpis": [
+        "unit_utilization",
+        "equipment_availability"
+      ],
+      "business_questions": [
+        "Is the loss availability, rate or quality?"
+      ],
+      "executive_decisions": [
+        "Increase reliability",
+        "Improve catalyst performance"
+      ],
+      "narrative_template": "OEE {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit",
+        "process_equipment"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "yield",
+      "name": "Yield",
+      "concept": "product_yield",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Share of feed converted into product / valuable slate.",
+      "business_meaning": "How much valuable product each barrel of feed makes.",
+      "executive_meaning": "The core conversion lever on margin after throughput.",
+      "operational_meaning": "Product volume divided by feed volume.",
+      "formula": "SUM(product_volume) / SUM(refinery_throughput)",
+      "thresholds": {
+        "watch": "distillate yield falling = severity or catalyst issue"
+      },
+      "related_kpis": [
+        "gross_refining_margin",
+        "catalyst_activity",
+        "product_recovery"
+      ],
+      "business_questions": [
+        "Why has yield declined?",
+        "Which unit or catalyst is dragging yield?"
+      ],
+      "executive_decisions": [
+        "Improve catalyst performance",
+        "Optimize crude slate",
+        "Optimize blending"
+      ],
+      "narrative_template": "Yield {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit",
+        "product_blend",
+        "crude"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "grm",
+      "name": "Gross Refining Margin",
+      "concept": "gross_refining_margin",
+      "direction": "higher_is_better",
+      "format": "currency",
+      "description": "Product value less crude/feed cost per barrel.",
+      "business_meaning": "Profit made from refining each barrel.",
+      "executive_meaning": "The headline profitability of the refining business.",
+      "operational_meaning": "(Product value - crude cost - variable cost) / barrels.",
+      "formula": "(product_value - crude_cost) / SUM(refinery_throughput)",
+      "thresholds": {
+        "review_below": "regional benchmark GRM",
+        "watch": "crack spread compression"
+      },
+      "related_kpis": [
+        "product_yield",
+        "specific_energy_consumption",
+        "refinery_loss"
+      ],
+      "business_questions": [
+        "What is reducing refining margin?",
+        "Is it crude cost, yield or energy?"
+      ],
+      "executive_decisions": [
+        "Optimize crude slate",
+        "Reduce energy consumption",
+        "Optimize blending"
+      ],
+      "narrative_template": "Gross refining margin {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "crude",
+        "product_blend",
+        "region"
+      ],
+      "expected_units": "currency",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "specific_energy_consumption",
+      "name": "Specific Energy Consumption",
+      "concept": "specific_energy_consumption",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Energy per unit throughput (MBTU/bbl / EII).",
+      "business_meaning": "How much energy it takes to process a barrel.",
+      "executive_meaning": "The dominant controllable operating cost and decarbonisation lever.",
+      "operational_meaning": "Total energy divided by throughput, or EII vs standard.",
+      "formula": "SUM(energy) / SUM(refinery_throughput)",
+      "thresholds": {
+        "review_above": "EII benchmark (100)",
+        "watch": "SEC drifting up = fouling / efficiency loss"
+      },
+      "related_kpis": [
+        "steam_consumption",
+        "power_import",
+        "gross_refining_margin"
+      ],
+      "business_questions": [
+        "Which process consumes the most energy?",
+        "Where is energy intensity worst?"
+      ],
+      "executive_decisions": [
+        "Reduce energy consumption",
+        "Replace equipment",
+        "Improve heat integration"
+      ],
+      "narrative_template": "Specific energy consumption {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "steam_consumption",
+      "name": "Steam Consumption",
+      "concept": "steam_consumption",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Steam consumed by units and utilities.",
+      "business_meaning": "Steam used across the refinery.",
+      "executive_meaning": "A large utility-cost line tied to energy intensity.",
+      "operational_meaning": "Sum of HP/MP/LP steam consumed.",
+      "formula": "SUM(steam_consumption)",
+      "thresholds": {
+        "watch": "steam per barrel rising"
+      },
+      "related_kpis": [
+        "specific_energy_consumption"
+      ],
+      "business_questions": [
+        "Where is steam use highest?"
+      ],
+      "executive_decisions": [
+        "Reduce energy consumption",
+        "Optimize steam balance"
+      ],
+      "narrative_template": "Steam consumption {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "power_consumption",
+      "name": "Power Consumption",
+      "concept": "power_import",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Electrical power drawn by the refinery.",
+      "business_meaning": "Power the refinery consumed.",
+      "executive_meaning": "A utility cost and Scope-2 emissions driver.",
+      "operational_meaning": "Imported plus captive power (MWh).",
+      "formula": "SUM(power_import)",
+      "thresholds": {
+        "watch": "power per barrel rising"
+      },
+      "related_kpis": [
+        "specific_energy_consumption"
+      ],
+      "business_questions": [
+        "Which units are power-intensive?"
+      ],
+      "executive_decisions": [
+        "Reduce energy consumption",
+        "Optimize rotating-equipment load"
+      ],
+      "narrative_template": "Power consumption {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "hydrogen_consumption",
+      "name": "Hydrogen Consumption",
+      "concept": "hydrogen_consumption",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Hydrogen consumed by hydrotreaters and hydrocracker.",
+      "business_meaning": "Hydrogen used to desulfurise and convert.",
+      "executive_meaning": "A rising cost as fuel specs tighten; balances against sulfur.",
+      "operational_meaning": "Makeup hydrogen to hydroprocessing units.",
+      "formula": "SUM(hydrogen_consumption)",
+      "thresholds": {
+        "watch": "H2 rising faster than throughput"
+      },
+      "related_kpis": [
+        "sulfur_content",
+        "product_yield"
+      ],
+      "business_questions": [
+        "Is hydrogen cost justified by sulfur reduction?"
+      ],
+      "executive_decisions": [
+        "Reduce sulfur",
+        "Optimize hydrogen network"
+      ],
+      "narrative_template": "Hydrogen consumption {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "catalyst_activity",
+      "name": "Catalyst Activity",
+      "concept": "catalyst_activity",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Activity / selectivity of unit catalyst.",
+      "business_meaning": "How well the catalyst is still working.",
+      "executive_meaning": "Declining activity cuts yield and forces a costly changeout.",
+      "operational_meaning": "WABT / activity index vs start-of-run.",
+      "formula": "AVG(catalyst_activity)",
+      "thresholds": {
+        "review_below": "end-of-run activity",
+        "watch": "rapid deactivation"
+      },
+      "related_kpis": [
+        "product_yield",
+        "hydrogen_consumption"
+      ],
+      "business_questions": [
+        "Which catalyst is nearing end of run?"
+      ],
+      "executive_decisions": [
+        "Improve catalyst performance",
+        "Schedule changeout"
+      ],
+      "narrative_template": "Catalyst activity {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "product_recovery",
+      "name": "Product Recovery",
+      "concept": "product_recovery",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Valuable product recovered versus potential in feed.",
+      "business_meaning": "How much valuable product we keep rather than lose.",
+      "executive_meaning": "Recovery losses go straight to fuel gas / flare and margin.",
+      "operational_meaning": "Recovered product divided by potential.",
+      "formula": "SUM(recovered) / SUM(potential)",
+      "thresholds": {
+        "watch": "light-ends recovery falling"
+      },
+      "related_kpis": [
+        "product_yield",
+        "refinery_loss"
+      ],
+      "business_questions": [
+        "Where are recoverable products being lost?"
+      ],
+      "executive_decisions": [
+        "Increase recovery",
+        "Optimize vapour recovery"
+      ],
+      "narrative_template": "Product recovery {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit",
+        "product_blend"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "refinery_loss",
+      "name": "Losses",
+      "concept": "refinery_loss",
+      "direction": "lower_is_better",
+      "format": "percent",
+      "description": "Hydrocarbon lost as fuel, flare, evaporation or off-spec (Fuel & Loss).",
+      "business_meaning": "Product that went in but was not sold.",
+      "executive_meaning": "A direct margin leak and an emissions / integrity signal.",
+      "operational_meaning": "Crude in minus products out, as a percentage.",
+      "formula": "(crude_in - products_out) / crude_in",
+      "thresholds": {
+        "review_above": "F&L target",
+        "watch": "loss rising on one unit = leak / flaring"
+      },
+      "related_kpis": [
+        "product_recovery",
+        "product_yield"
+      ],
+      "business_questions": [
+        "Where are product losses occurring?",
+        "Is loss flaring, evaporation or off-spec?"
+      ],
+      "executive_decisions": [
+        "Increase recovery",
+        "Reduce flaring",
+        "Inspect for leaks"
+      ],
+      "narrative_template": "Refinery loss {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "downtime",
+      "name": "Downtime",
+      "concept": "unit_downtime",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Hours a unit was not operating.",
+      "business_meaning": "Time units could not run.",
+      "executive_meaning": "The deferred-throughput exposure behind availability.",
+      "operational_meaning": "Sum of planned and forced outage hours.",
+      "formula": "SUM(unit_downtime)",
+      "thresholds": {
+        "watch": "forced outages clustering on one unit"
+      },
+      "related_kpis": [
+        "equipment_availability",
+        "mtbf"
+      ],
+      "business_questions": [
+        "Which equipment has highest downtime?"
+      ],
+      "executive_decisions": [
+        "Schedule turnaround",
+        "Replace equipment",
+        "Increase reliability"
+      ],
+      "narrative_template": "Downtime {direction} to {value} hours, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit",
+        "process_equipment"
+      ],
+      "expected_units": "hours",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "mtbf",
+      "name": "MTBF",
+      "concept": "mtbf",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Mean time between failures.",
+      "business_meaning": "How long assets run before failing.",
+      "executive_meaning": "The headline reliability trend of the plant.",
+      "operational_meaning": "Operating time divided by number of failures.",
+      "formula": "operating_hours / failure_count",
+      "thresholds": {
+        "watch": "MTBF falling = ageing / maintenance gap"
+      },
+      "related_kpis": [
+        "mttr",
+        "downtime"
+      ],
+      "business_questions": [
+        "Which assets fail most often?"
+      ],
+      "executive_decisions": [
+        "Increase reliability",
+        "Replace equipment"
+      ],
+      "narrative_template": "MTBF {direction} to {value} hours, {driver_clause}.",
+      "related_dimensions": [
+        "process_equipment",
+        "process_unit"
+      ],
+      "expected_units": "hours",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "mttr",
+      "name": "MTTR",
+      "concept": "mttr",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Mean time to repair after a failure.",
+      "business_meaning": "How quickly failures are fixed.",
+      "executive_meaning": "A maintenance-response measure that caps availability.",
+      "operational_meaning": "Mean hours from failure to restoration.",
+      "formula": "AVG(mttr)",
+      "thresholds": {
+        "review_above": "repair-response SLA"
+      },
+      "related_kpis": [
+        "mtbf",
+        "downtime"
+      ],
+      "business_questions": [
+        "Where are repairs slowest?"
+      ],
+      "executive_decisions": [
+        "Increase reliability",
+        "Improve spares / crew"
+      ],
+      "narrative_template": "MTTR {direction} to {value} hours, {driver_clause}.",
+      "related_dimensions": [
+        "process_equipment"
+      ],
+      "expected_units": "hours",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "turnaround_duration",
+      "name": "Turnaround Duration",
+      "concept": "turnaround_duration",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Duration of a planned turnaround (T&I).",
+      "business_meaning": "How long a unit is down for planned maintenance.",
+      "executive_meaning": "A major planned-availability and cost event; overruns defer margin.",
+      "operational_meaning": "Days from shutdown to restart of a turnaround.",
+      "formula": "AVG(turnaround_duration)",
+      "thresholds": {
+        "review_above": "planned duration",
+        "watch": "overrun trend"
+      },
+      "related_kpis": [
+        "downtime",
+        "unit_utilization"
+      ],
+      "business_questions": [
+        "Which turnaround should be accelerated?",
+        "Are turnarounds overrunning?"
+      ],
+      "executive_decisions": [
+        "Schedule turnaround",
+        "Accelerate critical-path turnaround"
+      ],
+      "narrative_template": "Turnaround duration {direction} to {value} days, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit"
+      ],
+      "expected_units": "hours",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "shutdown_frequency",
+      "name": "Shutdown Frequency",
+      "concept": "shutdown_frequency",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Count of unplanned unit trips / shutdowns.",
+      "business_meaning": "How often units tripped unexpectedly.",
+      "executive_meaning": "A reliability and process-safety outcome that destroys throughput.",
+      "operational_meaning": "Count of unplanned shutdowns / trips.",
+      "formula": "SUM(shutdown_frequency)",
+      "thresholds": {
+        "review_above": "reliability target",
+        "watch": "repeat trips on one unit"
+      },
+      "related_kpis": [
+        "downtime",
+        "mtbf"
+      ],
+      "business_questions": [
+        "What is tripping the units?"
+      ],
+      "executive_decisions": [
+        "Increase reliability",
+        "Root-cause and remediate"
+      ],
+      "narrative_template": "Shutdown frequency {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "equipment_availability",
+      "name": "Equipment Availability",
+      "concept": "asset_uptime",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Share of time a unit / asset was available to operate.",
+      "business_meaning": "How much of the time assets could run.",
+      "executive_meaning": "A controllable driver of throughput and margin.",
+      "operational_meaning": "1 minus downtime share over operating hours.",
+      "formula": "1 - (SUM(unit_downtime) / operating_hours)",
+      "thresholds": {
+        "review_below": "availability target",
+        "watch": "forced-outage share rising"
+      },
+      "related_kpis": [
+        "downtime",
+        "mtbf"
+      ],
+      "business_questions": [
+        "Where is availability declining?"
+      ],
+      "executive_decisions": [
+        "Schedule turnaround",
+        "Increase reliability"
+      ],
+      "narrative_template": "Equipment availability {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "process_unit",
+        "region"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "sulfur_content",
+      "name": "Sulfur Content",
+      "concept": "sulfur_content",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Sulfur in product or feed (ppm / wt%).",
+      "business_meaning": "How clean the product is on sulfur.",
+      "executive_meaning": "A fuel-spec and emissions constraint balanced against hydrogen cost.",
+      "operational_meaning": "Lab-measured sulfur in the stream.",
+      "formula": "AVG(sulfur_content)",
+      "thresholds": {
+        "review_above": "product sulfur spec (e.g. 10 ppm)"
+      },
+      "related_kpis": [
+        "hydrogen_consumption",
+        "octane"
+      ],
+      "business_questions": [
+        "Are products meeting sulfur spec?"
+      ],
+      "executive_decisions": [
+        "Reduce sulfur",
+        "Optimize hydrotreating severity"
+      ],
+      "narrative_template": "Sulfur content {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "product_blend",
+        "process_unit"
+      ],
+      "expected_units": "ppm",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "octane",
+      "name": "Octane",
+      "concept": "octane",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Octane rating (RON / MON) of gasoline.",
+      "business_meaning": "The anti-knock quality of gasoline.",
+      "executive_meaning": "A quality spec that commands a price premium.",
+      "operational_meaning": "Lab / analyser RON and MON.",
+      "formula": "AVG(octane)",
+      "thresholds": {
+        "review_below": "grade octane spec"
+      },
+      "related_kpis": [
+        "product_yield",
+        "sulfur_content"
+      ],
+      "business_questions": [
+        "Is octane giveaway or shortfall occurring?"
+      ],
+      "executive_decisions": [
+        "Optimize blending",
+        "Optimize reformer severity"
+      ],
+      "narrative_template": "Octane {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "product_blend"
+      ],
+      "expected_units": "index",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "flash_point",
+      "name": "Flash Point",
+      "concept": "flash_point",
+      "direction": "neutral",
+      "format": "number",
+      "description": "Flash point of a product (deg C).",
+      "business_meaning": "A safety / quality spec of the product.",
+      "executive_meaning": "Off-spec flash forces reprocessing and loss.",
+      "operational_meaning": "Lab-measured flash point.",
+      "formula": "AVG(flash_point)",
+      "thresholds": {
+        "review_below": "product flash spec"
+      },
+      "related_kpis": [
+        "product_recovery"
+      ],
+      "business_questions": [
+        "Are flash specs being met?"
+      ],
+      "executive_decisions": [
+        "Optimize blending",
+        "Adjust stripping"
+      ],
+      "narrative_template": "Flash point {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "product_blend"
+      ],
+      "expected_units": "celsius",
+      "expected_range": "any",
+      "impossible_values": "none defined",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "an implausible jump with no corresponding process change is a data quality flag"
+    },
+    {
+      "id": "inventory",
+      "name": "Inventory",
+      "concept": "inventory",
+      "direction": "neutral",
+      "format": "number",
+      "description": "Crude and product stock in tankage at period end.",
+      "business_meaning": "How much stock is held.",
+      "executive_meaning": "Working capital and supply-buffer against demurrage / stockout.",
+      "operational_meaning": "Latest tank stock (do not sum across days).",
+      "formula": "LATEST(inventory)",
+      "thresholds": {
+        "watch": "inventory near tank-top or tank-bottom"
+      },
+      "related_kpis": [
+        "crude_throughput",
+        "product_recovery"
+      ],
+      "business_questions": [
+        "Is stock cover adequate without tank-tops?"
+      ],
+      "executive_decisions": [
+        "Optimize crude slate",
+        "Balance dispatch and production"
+      ],
+      "narrative_template": "Inventory {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "storage_tank",
+        "crude",
+        "product_blend"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    }
+  ]
+}

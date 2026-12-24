@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "id": "startup_modern",
+    "label": "Startup Modern",
+    "description": "Deep purple with vibrant violet and cyan — modern SaaS product",
+    "isDark": true,
+    "version": "1.0.0",
+    "category": "dashboard"
+  },
+  "color": {
+    "background": "#0a0614",
+    "foreground": "#f0ecff",
+    "card": "#100b1e",
+    "cardForeground": "#f0ecff",
+    "primary": "#7c3aed",
+    "primaryForeground": "#ffffff",
+    "secondary": "#160e28",
+    "secondaryForeground": "#f0ecff",
+    "muted": "#1a1232",
+    "mutedForeground": "#7c6fa0",
+    "accent": "#06b6d4",
+    "accentForeground": "#0a0614",
+    "border": "#241b3d",
+    "input": "#1a1232",
+    "ring": "#7c3aed",
+    "destructive": "#ef4444",
+    "success": "#10b981",
+    "warning": "#f59e0b"
+  },
+  "gradient": {
+    "hero": "radial-gradient(ellipse at 25% 45%, rgba(124, 58, 237, 0.18) 0%, rgba(6, 182, 212, 0.06) 50%, transparent 70%)",
+    "card": "linear-gradient(135deg, rgba(124, 58, 237, 0.06) 0%, rgba(6, 182, 212, 0.02) 100%)",
+    "primary": "linear-gradient(135deg, #7c3aed 0%, #4c1d95 100%)",
+    "sidebar": "linear-gradient(180deg, #0a0614 0%, #100b1e 100%)",
+    "chartArea": "linear-gradient(180deg, rgba(124, 58, 237, 0.08) 0%, transparent 100%)"
+  },
+  "glass": {
+    "bg": "rgba(124, 58, 237, 0.04)",
+    "bgHover": "rgba(124, 58, 237, 0.08)",
+    "border": "rgba(124, 58, 237, 0.2)",
+    "blur": "20px",
+    "shadow": "0 8px 40px rgba(124, 58, 237, 0.15), 0 0 0 1px rgba(124, 58, 237, 0.08)",
+    "saturate": "200%"
+  },
+  "typography": {
+    "fontSans": "Inter",
+    "fontMono": "JetBrains Mono",
+    "fontDisplay": "Inter",
+    "fontHeading": "Inter",
+    "fontBody": "Inter",
+    "radius": "0.625rem"
+  },
+  "chart": {
+    "palette": ["#7c3aed", "#06b6d4", "#f59e0b", "#ef4444", "#10b981", "#a855f7", "#0ea5e9", "#f97316"],
+    "grid": "rgba(124, 58, 237, 0.08)",
+    "axis": "#7c6fa0",
+    "tooltipBg": "rgba(10, 6, 20, 0.96)",
+    "tooltipBorder": "rgba(124, 58, 237, 0.3)"
+  },
+  "ppt": {
+    "background": "#0a0614",
+    "text": "#f0ecff",
+    "accent": "#7c3aed",
+    "accentSecondary": "#06b6d4",
+    "fontHeading": "Inter",
+    "fontBody": "Inter"
+  }
+}

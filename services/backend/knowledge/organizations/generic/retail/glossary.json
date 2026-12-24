@@ -1,0 +1,23 @@
+{
+  "domain": "retail",
+  "terms": [
+    { "term": "Shrinkage",
+      "definition": "Loss of inventory between purchase and sale — from theft, damage, or administrative error.",
+      "concept": "inventory_on_hand" },
+    { "term": "Sell-Through",
+      "definition": "The percentage of received inventory that is sold within a defined period.",
+      "concept": "sell_through" },
+    { "term": "Markdown",
+      "definition": "A deliberate reduction in the selling price of an item, often to clear ageing stock.",
+      "concept": "discount" },
+    { "term": "Basket",
+      "definition": "The set of items purchased together in a single transaction.",
+      "concept": "units_sold" },
+    { "term": "Footfall",
+      "definition": "The number of customers entering a store over a period, regardless of whether they purchase.",
+      "concept": "footfall" },
+    { "term": "SKU",
+      "definition": "Stock Keeping Unit — a unique identifier for a distinct sellable product.",
+      "concept": "product" }
+  ]
+}

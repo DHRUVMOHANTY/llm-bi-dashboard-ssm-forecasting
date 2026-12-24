@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "id": "bloomberg_terminal",
+    "label": "Bloomberg Terminal",
+    "description": "Dark navy with cyan accents — financial data terminal aesthetic",
+    "isDark": true,
+    "version": "1.0.0",
+    "category": "dashboard"
+  },
+  "color": {
+    "background": "#090e1a",
+    "foreground": "#dce8f4",
+    "card": "#0d1628",
+    "cardForeground": "#dce8f4",
+    "primary": "#00bfff",
+    "primaryForeground": "#090e1a",
+    "secondary": "#0f1d36",
+    "secondaryForeground": "#dce8f4",
+    "muted": "#172237",
+    "mutedForeground": "#5d7a9e",
+    "accent": "#00bfff",
+    "accentForeground": "#090e1a",
+    "border": "#1e3052",
+    "input": "#172237",
+    "ring": "#00bfff",
+    "destructive": "#ef4444",
+    "success": "#22c55e",
+    "warning": "#f59e0b"
+  },
+  "gradient": {
+    "hero": "radial-gradient(ellipse at 20% 50%, rgba(0, 191, 255, 0.12) 0%, transparent 60%)",
+    "card": "linear-gradient(135deg, rgba(0, 191, 255, 0.04) 0%, transparent 100%)",
+    "primary": "linear-gradient(135deg, #00bfff 0%, #0077b6 100%)",
+    "sidebar": "linear-gradient(180deg, #090e1a 0%, #0d1628 100%)",
+    "chartArea": "linear-gradient(180deg, rgba(0, 191, 255, 0.06) 0%, transparent 100%)"
+  },
+  "glass": {
+    "bg": "rgba(255, 255, 255, 0.03)",
+    "bgHover": "rgba(255, 255, 255, 0.06)",
+    "border": "rgba(0, 191, 255, 0.12)",
+    "blur": "16px",
+    "shadow": "0 8px 32px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(0, 191, 255, 0.05)",
+    "saturate": "180%"
+  },
+  "typography": {
+    "fontSans": "Inter",
+    "fontMono": "JetBrains Mono",
+    "fontDisplay": "Inter",
+    "fontHeading": "Inter",
+    "fontBody": "Inter",
+    "radius": "0.5rem"
+  },
+  "chart": {
+    "palette": ["#00bfff", "#2ecc71", "#f39c12", "#9b59b6", "#e74c3c", "#1abc9c", "#e67e22", "#3498db"],
+    "grid": "rgba(255, 255, 255, 0.06)",
+    "axis": "#5d7a9e",
+    "tooltipBg": "rgba(9, 14, 26, 0.96)",
+    "tooltipBorder": "rgba(0, 191, 255, 0.2)"
+  },
+  "ppt": {
+    "background": "#090e1a",
+    "text": "#dce8f4",
+    "accent": "#00bfff",
+    "accentSecondary": "#0077b6",
+    "fontHeading": "Inter",
+    "fontBody": "Inter"
+  }
+}

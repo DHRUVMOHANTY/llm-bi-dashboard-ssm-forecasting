@@ -1,0 +1,2232 @@
+{
+  "presentationId": "pres-perfect-demo-ee9364-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Sales Is Gradually Eroding",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "risk_alert",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 10,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Sales Is Gradually Eroding",
+      "description": "This Business review spanning 17 months of monthly data centres on revenue (+121%), with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 02, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Sales Is Gradually Eroding",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Revenue +120.6%",
+      "kpis": [
+        {
+          "label": "Revenue",
+          "value": "$16.5M",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 120.6,
+          "timeframe": "YoY",
+          "figureId": "revenue"
+        },
+        {
+          "label": "Units Sold",
+          "value": "312.6K",
+          "trend": "positive",
+          "changePercent": 28.2,
+          "timeframe": "YoY",
+          "sparkline": [
+            14359.0,
+            14731.0,
+            17559.0,
+            17487.0,
+            17534.0,
+            15751.0,
+            14530.0,
+            13064.0,
+            11984.0,
+            12454.0,
+            13553.0,
+            22583.0,
+            19046.0,
+            19921.0,
+            22826.0,
+            22627.0,
+            22428.0,
+            20163.0
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.57,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.56
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Revenue +120.6%",
+        "implication": "",
+        "action": ""
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_risk",
+      "type": "risk",
+      "title": "What could break this",
+      "subtitle": "The tension to confront",
+      "risks": [
+        {
+          "title": "Revenue growth is decelerating",
+          "detail": "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+          "severity": "high",
+          "timeframe": "over the next 12 months"
+        }
+      ],
+      "storyRole": "complication"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "insight",
+      "title": "Where the Change Came From",
+      "insights": [
+        {
+          "text": "Revenue movement was concentrated in Online (Channel).",
+          "severity": "info"
+        },
+        {
+          "text": "Approximately 53% of gross Revenue movement originated from Online; it fell 1,684,667.26 (-32%).",
+          "severity": "info"
+        },
+        {
+          "text": "Other entities contributed materially less.",
+          "severity": "info"
+        }
+      ],
+      "text": "Revenue movement was concentrated in Online (Channel). Approximately 53% of gross Revenue movement originated from Online; it fell 1,684,667.26 (-32%). Other entities contributed materially less.",
+      "highlights": [
+        "Revenue movement was concentrated in Online (Channel).",
+        "Approximately 53% of gross Revenue movement originated from Online; it fell 1,684,667.26 (-32%).",
+        "Other entities contributed materially less."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Revenue Analysis",
+      "chartType": "line",
+      "summary": "Revenue trend over time",
+      "computedData": {
+        "categories": [
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06"
+        ],
+        "series": [
+          {
+            "name": "Revenue",
+            "data": [
+              760324.97,
+              779663.41,
+              929394.38,
+              921140.88,
+              923619.25,
+              832350.89,
+              773320.45,
+              699825.15,
+              635362.44,
+              670020.28,
+              721485.47,
+              1184041.41,
+              1002098.3,
+              1048567.78,
+              1201127.9,
+              1181138.0,
+              1175591.38,
+              1058959.61
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Revenue growth remains positive but momentum is slowing, with the forecast pointing to further growth of about 23% ahead",
+        "evidence": "Revenue trend over time",
+        "implication": "",
+        "action": "Increase investment in Online to compound its contribution to Revenue growth."
+      },
+      "transitionSubtitle": "The Complication",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Units Sold Analysis",
+      "chartType": "bar",
+      "summary": "Units Sold comparison by Region",
+      "computedData": {
+        "categories": [
+          "North",
+          "West",
+          "East",
+          "South"
+        ],
+        "series": [
+          {
+            "name": "Units Sold",
+            "data": [
+              121594.0,
+              82745.0,
+              64642.0,
+              43619.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.53,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "What Units Sold Analysis tells us",
+        "evidence": "Units Sold comparison by Region",
+        "implication": "",
+        "action": ""
+      },
+      "transitionSubtitle": "Key Business Insights",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Act on the identified deterioration now",
+      "leadershipDecision": {
+        "recommendedAction": "Act on the identified deterioration now",
+        "why": "A concentrated negative signal is present.",
+        "expectedImpact": "Moves Revenue toward the best case (~1,487,099) and away from the worst (~1,112,779).",
+        "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+        "costOfInaction": "If no action is taken, momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+        "confidence": 80.4,
+        "confidenceLabel": "High",
+        "impact": "High",
+        "urgency": "high",
+        "supportingEvidence": [
+          "largest base Online",
+          "Online fell 1,684,667.26 (-32%) (53% of gross Revenue movement).",
+          "",
+          ""
+        ],
+        "alternativeAction": "Hold and monitor for confirmation",
+        "sufficient": true,
+        "score": 8.0,
+        "opportunities": [],
+        "evidenceCount": 4,
+        "evidenceChain": [
+          "Online fell 1,684,667.26 (-32%)",
+          "Online fell 1,684,667.26 (-32%)",
+          "Cost of inaction",
+          "",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Online fell 1,684,667.26 (-32%)",
+          "Cost of inaction",
+          "Revenue growth is decelerating"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 80.4,
+          "label": "High",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 87.7
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 81.6
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 90.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "Strong evidence: concentrated entity cause (82/100).",
+            "Forecast confidence is available (88/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Act on the identified deterioration now. Across outlets, products and customers, sales is gradually eroding over the period. Revenue movement is attributable primarily to Online (Channel), which fell 1,684,667.26 (-32%) — 53% of gross Revenue movement.",
+          "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+          "whatWouldChange": [
+            "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+            "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+          ],
+          "evidence": [
+            "largest base Online",
+            "Online fell 1,684,667.26 (-32%) (53% of gross Revenue movement).",
+            "",
+            ""
+          ]
+        },
+        "expectedOutcome": "The deterioration slows but Revenue does not fully recover near-term.",
+        "timeHorizon": "6–18 months",
+        "outcomeScenarios": {
+          "best": "Decisive action arrests the slide and Revenue stabilises.",
+          "base": "The deterioration slows but Revenue does not fully recover near-term.",
+          "worst": "The decline continues despite action; pressure persists.",
+          "uncertain": false
+        },
+        "inactionExpansion": [
+          "Revenue continues to deteriorate.",
+          "The underlying pressure compounds the longer it is left."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Act on the identified deterioration now. Across outlets, products and customers, sales is gradually eroding over the period. Revenue movement is attributable primarily to Online (Channel), which fell 1,684,667.26 (-32%) — 53% of gross Revenue movement.",
+          "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+          "whatIfWeWait": "If we wait: Revenue continues to deteriorate. The underlying pressure compounds the longer it is left.",
+          "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+          "whatToExpect": "Realistically: The deterioration slows but Revenue does not fully recover near-term. (confidence High, horizon 6–18 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Confirm and address the driver of the Revenue decline",
+          "owner": "Operations",
+          "review": "30-day",
+          "validationFirst": false,
+          "actions": [
+            {
+              "title": "Confirm and address the driver of the Revenue decline",
+              "description": "Validate the root cause and act on it.",
+              "priority": "high",
+              "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+              "owner": "Leadership",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "Online fell 1,684,667.26 (-32%)",
+                "",
+                "Cost of inaction"
+              ]
+            },
+            {
+              "title": "Protect the largest revenue base while intervening",
+              "description": "Shield the core base from further erosion during the intervention.",
+              "priority": "high",
+              "rationale": "The largest base is the most expensive to lose.",
+              "owner": "Sales",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Instrument churn / attrition leading indicators",
+              "description": "Track the leading signals of further deterioration.",
+              "priority": "medium",
+              "rationale": "Leading indicators give early warning before revenue confirms it.",
+              "owner": "Operations",
+              "phase": "30–60",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Re-measure the trajectory and confirm or change course",
+              "description": "Reassess at 90 days against the intervention.",
+              "priority": "medium",
+              "rationale": "The strategy must adapt to whether the decline is arrested.",
+              "owner": "Leadership",
+              "phase": "60–90",
+              "linkedEvidence": [
+                "Online fell 1,684,667.26 (-32%)",
+                "",
+                "Cost of inaction"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "Churn / attrition rate",
+              "Stabilisation of the leading indicator"
+            ],
+            "lagging": [
+              "Revenue trajectory"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "If no action is taken, momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Act on the identified deterioration now · High confidence · 6–18 months",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Decisive action arrests the slide and Revenue stabilises.",
+          "upside": "Early intervention preserves the base before erosion compounds.",
+          "downside": "Action is mis-targeted or too late and the decline continues.",
+          "riskDrivers": [
+            "The driver of the Revenue decline may be structural.",
+            "The forward trajectory points to further softening."
+          ],
+          "likelihood": "plausible"
+        },
+        {
+          "label": "base",
+          "narrative": "The deterioration slows but Revenue does not fully recover near-term.",
+          "upside": "Early intervention preserves the base before erosion compounds.",
+          "downside": "Action is mis-targeted or too late and the decline continues.",
+          "riskDrivers": [
+            "The driver of the Revenue decline may be structural.",
+            "The forward trajectory points to further softening."
+          ],
+          "likelihood": "likely"
+        },
+        {
+          "label": "worst",
+          "narrative": "The decline continues despite action; pressure persists.",
+          "upside": "Early intervention preserves the base before erosion compounds.",
+          "downside": "Action is mis-targeted or too late and the decline continues.",
+          "riskDrivers": [
+            "The driver of the Revenue decline may be structural.",
+            "The forward trajectory points to further softening."
+          ],
+          "likelihood": "unlikely"
+        }
+      ],
+      "expectedOutcome": "The deterioration slows but Revenue does not fully recover near-term.",
+      "inactionExpansion": [
+        "Revenue continues to deteriorate.",
+        "The underlying pressure compounds the longer it is left."
+      ],
+      "uncertain": false,
+      "insufficient": false,
+      "speakerNotes": "Realistically: The deterioration slows but Revenue does not fully recover near-term. (confidence High, horizon 6–18 months).",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap — The First 90 Days",
+      "subtitle": "Act on the identified deterioration now · Owner: Operations · 6–18 months",
+      "objective": "Act on the identified deterioration now — The deterioration slows but Revenue does not fully recover near-term.",
+      "owner": "Operations",
+      "validationFirst": false,
+      "milestones": [
+        {
+          "window": "Days 0–30",
+          "focus": "Stabilise",
+          "actions": [
+            "Confirm and address the driver of the Revenue decline",
+            "Protect the largest revenue base while intervening"
+          ],
+          "exitCriteria": "The driver of the decline is confirmed and the bleeding is contained."
+        },
+        {
+          "window": "Days 30–60",
+          "focus": "Intervene",
+          "actions": [
+            "Instrument churn / attrition leading indicators"
+          ],
+          "exitCriteria": "A targeted intervention on the root cause is in place."
+        },
+        {
+          "window": "Days 60–90",
+          "focus": "Assess recovery",
+          "actions": [
+            "Re-measure the trajectory and confirm or change course"
+          ],
+          "exitCriteria": "The trajectory is re-measured; the strategy is confirmed or changed."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "Churn / attrition rate",
+          "Stabilisation of the leading indicator"
+        ],
+        "lagging": [
+          "Revenue trajectory"
+        ],
+        "note": ""
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Act on the identified deterioration now — The deterioration slows but Revenue does not fully recover near-term.",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Revenue Forecast",
+      "model": "Mamba SSM",
+      "metric": "Revenue",
+      "forecastDays": 360,
+      "confidenceInterval": true,
+      "artifactId": "artifact-revenue",
+      "forecastMeta": {
+        "model": "Mamba SSM",
+        "model_id": "exponential_smoothing_fallback",
+        "horizon_steps": 12,
+        "grain": "month",
+        "horizon_days": 360,
+        "horizon_label": "360 Days",
+        "confidence": 0.877,
+        "confidence_pct": 88,
+        "confidence_label": "high",
+        "interval_pct": 95
+      },
+      "summary": "Mamba SSM projects Revenue to grow 22.8% over the next 12 months.",
+      "computedData": {
+        "historical": [
+          760324.97,
+          779663.41,
+          929394.38,
+          921140.88,
+          923619.25,
+          832350.89,
+          773320.45,
+          699825.15,
+          635362.44,
+          670020.28,
+          721485.47,
+          1184041.41,
+          1002098.3,
+          1048567.78,
+          1201127.9,
+          1181138.0,
+          1175591.38,
+          1058959.61
+        ],
+        "forecast": [
+          1106704.9710958514,
+          1124271.7146252631,
+          1141838.458154675,
+          1159405.2016840868,
+          1176971.9452134985,
+          1194538.6887429103,
+          1212105.432272322,
+          1229672.1758017337,
+          1247238.9193311455,
+          1264805.6628605574,
+          1282372.4063899692,
+          1299939.149919381
+        ],
+        "lower": [
+          919544.7926338175,
+          937111.5361632293,
+          954678.2796926412,
+          972245.023222053,
+          989811.7667514647,
+          1007378.5102808764,
+          1024945.2538102882,
+          1042511.9973396999,
+          1060078.7408691116,
+          1077645.4843985236,
+          1095212.2279279353,
+          1112778.971457347
+        ],
+        "upper": [
+          1293865.1495578852,
+          1311431.893087297,
+          1328998.636616709,
+          1346565.3801461207,
+          1364132.1236755324,
+          1381698.8672049441,
+          1399265.6107343559,
+          1416832.3542637676,
+          1434399.0977931793,
+          1451965.8413225913,
+          1469532.584852003,
+          1487099.3283814148
+        ],
+        "labels": [
+          "2023-01-01",
+          "2023-02-01",
+          "2023-03-01",
+          "2023-04-01",
+          "2023-05-01",
+          "2023-06-01",
+          "2023-07-01",
+          "2023-08-01",
+          "2023-09-01",
+          "2023-10-01",
+          "2023-11-01",
+          "2023-12-01",
+          "2024-01-01",
+          "2024-02-01",
+          "2024-03-01",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-06-01",
+          "2024-07-01",
+          "2024-08-01",
+          "2024-09-01",
+          "2024-10-01",
+          "2024-11-01",
+          "2024-12-01",
+          "2025-01-01",
+          "2025-02-01",
+          "2025-03-01",
+          "2025-04-01",
+          "2025-05-01",
+          "2025-06-01"
+        ]
+      },
+      "speakerNotes": "",
+      "figureId": "revenue",
+      "scenarioBest": 1487099.33,
+      "scenarioWorst": 1112778.97,
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "Revenue growth remains positive but momentum is slowing, with the forecast pointing to further growth of about 23% ahead",
+        "evidence": "Mamba SSM projects Revenue to grow 22.8% over the next 12 months.",
+        "implication": "",
+        "action": "Increase investment in Online to compound its contribution to Revenue growth."
+      },
+      "transitionSubtitle": "The Resolution",
+      "storyRole": "appendix"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "growth_story",
+    "title": "Risk Briefing",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Situation",
+        "headline": "Performance is up — here is what is driving it.",
+        "insights": [],
+        "narrative_hook": "But every growth story has a complication."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Complication",
+        "headline": "What could erode this momentum — and what to watch.",
+        "insights": [],
+        "narrative_hook": "The data points to a clear path forward."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Resolution",
+        "headline": "Where this trajectory leads and what to do to sustain it.",
+        "insights": [
+          {
+            "metric": "Revenue",
+            "observation": "Revenue reports a year-over-year change of +121%, which is not a reliable figure: YoY magnitude +121% exceeds ±100% — likely a ratio denominator crossing zero; verify the base before reporting.",
+            "driver": "This is an analytics data-quality issue, not a business movement — a ratio whose denominator approaches or crosses zero produces an unbounded percentage.",
+            "impact": "Any planning impact cannot be assessed until the metric's base is corrected; the figure must not be reported to leadership as-is.",
+            "risk": "Reporting this value unqualified would misstate performance and erode trust in the numbers.",
+            "opportunity": "Fixing the metric definition (a stable, non-zero denominator) restores a usable signal.",
+            "recommendation": "Correct the Revenue calculation (guard the ratio base) before including it in any executive view; do not narrate the raw percentage.",
+            "severity": "high",
+            "confidence": 1.0,
+            "polarity": "neutral",
+            "category": "general",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "kpi_move"
+          },
+          {
+            "metric": "Record Count",
+            "observation": "Record Count reports a year-over-year change of +102%, which is not a reliable figure: YoY magnitude +102% exceeds ±100% — likely a ratio denominator crossing zero; verify the base before reporting.",
+            "driver": "This is an analytics data-quality issue, not a business movement — a ratio whose denominator approaches or crosses zero produces an unbounded percentage.",
+            "impact": "Any planning impact cannot be assessed until the metric's base is corrected; the figure must not be reported to leadership as-is.",
+            "risk": "Reporting this value unqualified would misstate performance and erode trust in the numbers.",
+            "opportunity": "Fixing the metric definition (a stable, non-zero denominator) restores a usable signal.",
+            "recommendation": "Correct the Record Count calculation (guard the ratio base) before including it in any executive view; do not narrate the raw percentage.",
+            "severity": "high",
+            "confidence": 0.944,
+            "polarity": "neutral",
+            "category": "general",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "kpi_move"
+          },
+          {
+            "metric": "Average Value Per Unit",
+            "observation": "Average Value Per Unit held broadly flat year-over-year (-0.9%), essentially level with the prior period.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Average Value Per Unit as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "medium",
+            "confidence": 0.458,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": -0.9,
+            "source_kind": "kpi_move"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Revenue",
+      "observation": "Revenue reports a year-over-year change of +121%, which is not a reliable figure: YoY magnitude +121% exceeds ±100% — likely a ratio denominator crossing zero; verify the base before reporting.",
+      "driver": "This is an analytics data-quality issue, not a business movement — a ratio whose denominator approaches or crosses zero produces an unbounded percentage.",
+      "impact": "Any planning impact cannot be assessed until the metric's base is corrected; the figure must not be reported to leadership as-is.",
+      "risk": "Reporting this value unqualified would misstate performance and erode trust in the numbers.",
+      "opportunity": "Fixing the metric definition (a stable, non-zero denominator) restores a usable signal.",
+      "recommendation": "Correct the Revenue calculation (guard the ratio base) before including it in any executive view; do not narrate the raw percentage.",
+      "severity": "high",
+      "confidence": 1.0,
+      "polarity": "neutral",
+      "category": "general",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "kpi_move"
+    },
+    {
+      "metric": "Record Count",
+      "observation": "Record Count reports a year-over-year change of +102%, which is not a reliable figure: YoY magnitude +102% exceeds ±100% — likely a ratio denominator crossing zero; verify the base before reporting.",
+      "driver": "This is an analytics data-quality issue, not a business movement — a ratio whose denominator approaches or crosses zero produces an unbounded percentage.",
+      "impact": "Any planning impact cannot be assessed until the metric's base is corrected; the figure must not be reported to leadership as-is.",
+      "risk": "Reporting this value unqualified would misstate performance and erode trust in the numbers.",
+      "opportunity": "Fixing the metric definition (a stable, non-zero denominator) restores a usable signal.",
+      "recommendation": "Correct the Record Count calculation (guard the ratio base) before including it in any executive view; do not narrate the raw percentage.",
+      "severity": "high",
+      "confidence": 0.944,
+      "polarity": "neutral",
+      "category": "general",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "kpi_move"
+    },
+    {
+      "metric": "Average Value Per Unit",
+      "observation": "Average Value Per Unit held broadly flat year-over-year (-0.9%), essentially level with the prior period.",
+      "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Average Value Per Unit as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "medium",
+      "confidence": 0.458,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": -0.9,
+      "source_kind": "kpi_move"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Investigate Online (Channel): it drove 53% of the gross Reve",
+      "detail": "Investigate Online (Channel): it drove 53% of the gross Revenue movement (-1,684,667). Confirm whether the shift is structural before reallocating."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Revenue is growing, with clear contributing drivers. Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+      "keyTakeaways": [
+        "Revenue is growing, with clear contributing drivers.",
+        "",
+        "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+        "Recommended: Increase investment in Online to compound its contribution to Revenue growth.",
+        ""
+      ],
+      "confidence": 0.869
+    },
+    "drivers": [
+      {
+        "title": "",
+        "type": "volume",
+        "contributionPct": 100.3,
+        "direction": "positive",
+        "confidence": 0.9,
+        "evidence": "",
+        "metric": "Revenue",
+        "dimensionValue": null
+      },
+      {
+        "title": "Online — Revenue growth driver",
+        "type": "growth",
+        "contributionPct": 53.5,
+        "direction": "positive",
+        "confidence": 0.77,
+        "evidence": "Revenue growth was primarily driven by Online, which contributed 53% of total Revenue growth YoY.",
+        "metric": "Revenue",
+        "dimensionValue": "Online"
+      },
+      {
+        "title": "Retail — Revenue growth driver",
+        "type": "growth",
+        "contributionPct": 46.5,
+        "direction": "positive",
+        "confidence": 0.73,
+        "evidence": "Revenue growth was also driven by Retail, which contributed 47% of total Revenue growth YoY.",
+        "metric": "Revenue",
+        "dimensionValue": "Retail"
+      }
+    ],
+    "risks": [
+      {
+        "title": "Revenue growth is decelerating",
+        "type": "deceleration",
+        "severity": 0.9,
+        "severityLabel": "high",
+        "confidence": 0.877,
+        "impact": "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "",
+          "That is a 98-point slowdown in momentum."
+        ],
+        "metric": "Revenue"
+      },
+      {
+        "title": "",
+        "type": "dependency",
+        "severity": 0.801,
+        "severityLabel": "high",
+        "confidence": 0.9,
+        "impact": "",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "",
+          ""
+        ],
+        "metric": "Revenue"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Mitigate fading Revenue momentum",
+        "type": "mitigation",
+        "action": "",
+        "rationale": "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+        "expectedImpact": "Moves Revenue toward the best case (~1,487,099) and away from the worst (~1,112,779).",
+        "urgency": "high",
+        "confidence": 0.877,
+        "metric": "Revenue",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Revenue growth is decelerating"
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      },
+      {
+        "title": "Capture upside from Retail",
+        "type": "opportunity",
+        "action": "Scale up Retail, an underexploited Revenue contributor, while the outlook is favorable.",
+        "rationale": "",
+        "expectedImpact": "Moves Revenue toward the best case (~1,487,099) and away from the worst (~1,112,779).",
+        "urgency": "moderate",
+        "confidence": 0.803,
+        "metric": "Revenue",
+        "supportingDrivers": [
+          "Revenue growth was also driven by Retail, which contributed 47% of total Revenue growth YoY."
+        ],
+        "supportingRisks": [],
+        "supportingForecasts": [
+          ""
+        ]
+      },
+      {
+        "title": "",
+        "type": "diversification",
+        "action": "",
+        "rationale": "",
+        "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.9,
+        "metric": "Revenue",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          ""
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Revenue",
+      "statement": "Sales Is Gradually Eroding",
+      "growthPct": 22.8,
+      "horizon": 12,
+      "confidence": 0.877,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 1487099.33,
+        "worst": 1112778.97,
+        "text": "Best case 1,487,099, worst case 1,112,779."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Act on the identified deterioration now",
+      "why": "A concentrated negative signal is present.",
+      "expectedImpact": "Moves Revenue toward the best case (~1,487,099) and away from the worst (~1,112,779).",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+      "costOfInaction": "If no action is taken, momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+      "confidence": 80.4,
+      "confidenceLabel": "High",
+      "impact": "High",
+      "urgency": "high",
+      "supportingEvidence": [
+        "largest base Online",
+        "Online fell 1,684,667.26 (-32%) (53% of gross Revenue movement).",
+        "",
+        ""
+      ],
+      "alternativeAction": "Hold and monitor for confirmation",
+      "sufficient": true,
+      "score": 8.0,
+      "opportunities": [],
+      "evidenceCount": 4,
+      "evidenceChain": [
+        "Online fell 1,684,667.26 (-32%)",
+        "Online fell 1,684,667.26 (-32%)",
+        "Cost of inaction",
+        "",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Online fell 1,684,667.26 (-32%)",
+        "Cost of inaction",
+        "Revenue growth is decelerating"
+      ],
+      "traceabilityScore": 100,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 80.4,
+        "label": "High",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 87.7
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 81.6
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 90.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "Strong evidence: concentrated entity cause (82/100).",
+          "Forecast confidence is available (88/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Act on the identified deterioration now. Across outlets, products and customers, sales is gradually eroding over the period. Revenue movement is attributable primarily to Online (Channel), which fell 1,684,667.26 (-32%) — 53% of gross Revenue movement.",
+        "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+        "whatWouldChange": [
+          "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+          "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+        ],
+        "evidence": [
+          "largest base Online",
+          "Online fell 1,684,667.26 (-32%) (53% of gross Revenue movement).",
+          "",
+          ""
+        ]
+      },
+      "expectedOutcome": "The deterioration slows but Revenue does not fully recover near-term.",
+      "timeHorizon": "6–18 months",
+      "outcomeScenarios": {
+        "best": "Decisive action arrests the slide and Revenue stabilises.",
+        "base": "The deterioration slows but Revenue does not fully recover near-term.",
+        "worst": "The decline continues despite action; pressure persists.",
+        "uncertain": false
+      },
+      "inactionExpansion": [
+        "Revenue continues to deteriorate.",
+        "The underlying pressure compounds the longer it is left."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Act on the identified deterioration now. Across outlets, products and customers, sales is gradually eroding over the period. Revenue movement is attributable primarily to Online (Channel), which fell 1,684,667.26 (-32%) — 53% of gross Revenue movement.",
+        "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+        "whatIfWeWait": "If we wait: Revenue continues to deteriorate. The underlying pressure compounds the longer it is left.",
+        "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+        "whatToExpect": "Realistically: The deterioration slows but Revenue does not fully recover near-term. (confidence High, horizon 6–18 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Confirm and address the driver of the Revenue decline",
+        "owner": "Operations",
+        "review": "30-day",
+        "validationFirst": false,
+        "actions": [
+          {
+            "title": "Confirm and address the driver of the Revenue decline",
+            "description": "Validate the root cause and act on it.",
+            "priority": "high",
+            "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+            "owner": "Leadership",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "Online fell 1,684,667.26 (-32%)",
+              "",
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Protect the largest revenue base while intervening",
+            "description": "Shield the core base from further erosion during the intervention.",
+            "priority": "high",
+            "rationale": "The largest base is the most expensive to lose.",
+            "owner": "Sales",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Instrument churn / attrition leading indicators",
+            "description": "Track the leading signals of further deterioration.",
+            "priority": "medium",
+            "rationale": "Leading indicators give early warning before revenue confirms it.",
+            "owner": "Operations",
+            "phase": "30–60",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Re-measure the trajectory and confirm or change course",
+            "description": "Reassess at 90 days against the intervention.",
+            "priority": "medium",
+            "rationale": "The strategy must adapt to whether the decline is arrested.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "Online fell 1,684,667.26 (-32%)",
+              "",
+              "Cost of inaction"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "Churn / attrition rate",
+            "Stabilisation of the leading indicator"
+          ],
+          "lagging": [
+            "Revenue trajectory"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 4,
+    "diagnostic": 2,
+    "predictive": 0,
+    "prescriptive": 4,
+    "quality_score": 0.6,
+    "valid_slides": 6,
+    "total_slides": 10,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 16498031.95,
+      "delta_pct": 120.6,
+      "forecast_value": 1299939.15,
+      "forecast_growth": 22.8,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 13128.0,
+      "delta_pct": 102.2,
+      "forecast_value": 711.77,
+      "forecast_growth": -1.1,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 16498031.95,
+      "delta_pct": 120.6,
+      "forecast_value": 1299939.15,
+      "forecast_growth": 22.8,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "10be2fc2ac82",
+  "datasetId": "csv:/app/data/perfect_demo_sales.csv",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "risk_alert",
+    "insightMetrics": [
+      "Revenue",
+      "Record Count",
+      "Average Value Per Unit"
+    ],
+    "recommendationMetrics": [
+      "Revenue",
+      "Record Count",
+      "Average Value Per Unit"
+    ],
+    "forecast": {
+      "metric": "Revenue",
+      "growthPct": 22.8,
+      "horizon": 12
+    },
+    "narrative": "Risk Briefing"
+  },
+  "entityRootCause": {
+    "metric": "Revenue",
+    "headline": "Revenue change is concentrated in Online (Channel), 53% of gross movement.",
+    "stasis": null,
+    "attributions": [
+      {
+        "dimension": "Region",
+        "stability": "diffuse",
+        "net_delta": -3163066.01,
+        "gross_movement": 3163066.01,
+        "confidence": 0.4,
+        "note": "Revenue movement is spread across 3 Region members with no dominant driver (largest 36% of gross). The shift is broad-based, not concentrated.",
+        "top_movers": [
+          {
+            "member": "South",
+            "delta": -1132688.06,
+            "pct_change": -65.2,
+            "share_of_gross": 0.358,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "East",
+            "delta": -930134.76,
+            "pct_change": -42.7,
+            "share_of_gross": 0.294,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "West",
+            "delta": -744643.96,
+            "pct_change": -29.2,
+            "share_of_gross": 0.235,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "North",
+            "delta": -355599.23,
+            "pct_change": -10.6,
+            "share_of_gross": 0.112,
+            "direction": "stable"
+          }
+        ]
+      },
+      {
+        "dimension": "City",
+        "stability": "diffuse",
+        "net_delta": -3163066.01,
+        "gross_movement": 3163066.01,
+        "confidence": 0.4,
+        "note": "Revenue movement is spread across 9 City members with no dominant driver (largest 19% of gross). The shift is broad-based, not concentrated.",
+        "top_movers": [
+          {
+            "member": "Boston",
+            "delta": -599441.54,
+            "pct_change": -30.7,
+            "share_of_gross": 0.19,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Dallas",
+            "delta": -398719.18,
+            "pct_change": -68.1,
+            "share_of_gross": 0.126,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Atlanta",
+            "delta": -370482.4,
+            "pct_change": -64.1,
+            "share_of_gross": 0.117,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Miami",
+            "delta": -363486.48,
+            "pct_change": -63.6,
+            "share_of_gross": 0.115,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "NewYork",
+            "delta": -297099.98,
+            "pct_change": -42.7,
+            "share_of_gross": 0.094,
+            "direction": "deteriorating"
+          }
+        ]
+      },
+      {
+        "dimension": "Channel",
+        "stability": "concentrated",
+        "net_delta": -3163066.01,
+        "gross_movement": 3163066.01,
+        "confidence": 0.82,
+        "note": "Online accounts for 53% of gross Revenue movement across Channel — a genuine concentration.",
+        "top_movers": [
+          {
+            "member": "Online",
+            "delta": -1684667.26,
+            "pct_change": -32.1,
+            "share_of_gross": 0.533,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Retail",
+            "delta": -1478398.75,
+            "pct_change": -32.3,
+            "share_of_gross": 0.467,
+            "direction": "deteriorating"
+          }
+        ]
+      },
+      {
+        "dimension": "Product Category",
+        "stability": "concentrated",
+        "net_delta": -3163066.01,
+        "gross_movement": 3163066.01,
+        "confidence": 0.81,
+        "note": "Premium accounts for 53% of gross Revenue movement across Product Category — a genuine concentration.",
+        "top_movers": [
+          {
+            "member": "Premium",
+            "delta": -1671077.14,
+            "pct_change": -32.2,
+            "share_of_gross": 0.528,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Standard",
+            "delta": -954921.22,
+            "pct_change": -32.2,
+            "share_of_gross": 0.302,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Economy",
+            "delta": -537067.65,
+            "pct_change": -32.1,
+            "share_of_gross": 0.17,
+            "direction": "deteriorating"
+          }
+        ]
+      }
+    ],
+    "chain": {
+      "observation": "Revenue moved -3,163,066.01 across Channel.",
+      "causes": [
+        {
+          "entity": "Online",
+          "dimension": "Channel",
+          "behavior": "fell 1,684,667.26 (-32%)",
+          "metric": "Revenue",
+          "contribution": "53% of gross Revenue movement",
+          "confidence": 0.82
+        }
+      ],
+      "business_impact": "Online is the single largest contributor to the change in Revenue.",
+      "confidence": 0.82,
+      "evidence_sufficient": true
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Investigate Online (Channel): it drove 53% of the gross Revenue movement (-1,684,667). Confirm whether the shift is structural before reallocating."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "controlled_decline",
+    "legacyArchetype": "risk_alert",
+    "headline": "Sales Is Gradually Eroding",
+    "executivePosition": "Across outlets, products and customers, sales is gradually eroding over the period. Revenue movement is attributable primarily to Online (Channel), which fell 1,684,667.26 (-32%) — 53% of gross Revenue movement.",
+    "rootCauseSummary": "Revenue change is concentrated in Online (Channel), 53% of gross movement.",
+    "decision": {
+      "optionA": "Act on the identified deterioration now",
+      "optionB": "Hold and monitor for confirmation",
+      "chosen": "A",
+      "reason": "A concentrated negative signal is present.",
+      "supporting": [
+        "largest base Online"
+      ]
+    },
+    "confidence": 0.82,
+    "rationale": [
+      "Concentrated movement → controlled_decline (lead decline)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Act on the identified deterioration now",
+    "optionB": "Hold and monitor for confirmation",
+    "chosen": "A",
+    "reason": "A concentrated negative signal is present.",
+    "supporting": [
+      "largest base Online"
+    ]
+  },
+  "headline": "Sales Is Gradually Eroding",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.627,
+    "signalDensity": 0.9,
+    "removedMetrics": [
+      "Record Count"
+    ],
+    "removedSlides": [
+      "What This Means",
+      "The Situation",
+      "The Complication",
+      "Key Business Insights",
+      "The Resolution",
+      "Strategic Recommendations",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Revenue",
+      "Units Sold"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Revenue",
+    "sufficient": true,
+    "recommendedAction": "Act on the identified deterioration now",
+    "alternativeAction": "Hold and monitor for confirmation",
+    "costOfInaction": {
+      "metric": "Revenue",
+      "expectedErosion": "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+      "forecastSupport": "",
+      "riskSupport": "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+      "severity": "high",
+      "summary": "If no action is taken, momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months."
+    },
+    "decisionConfidence": {
+      "score": 80.4,
+      "label": "High",
+      "forecastConfidence": 87.7,
+      "entityConfidence": 81.6,
+      "riskCertainty": 90.0,
+      "opportunityQuality": 30.0,
+      "reasons": [
+        "Strong evidence: concentrated entity cause (82/100).",
+        "Forecast confidence is available (88/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action."
+      ]
+    },
+    "decisionScore": {
+      "impact": 8.9,
+      "confidence": 8.04,
+      "urgency": 7.5,
+      "reversibility": 5.5,
+      "executionDifficulty": 5.5,
+      "strategicAlignment": 10.0,
+      "overall": 8.0
+    },
+    "expectedOutcome": "Moves Revenue toward the best case (~1,487,099) and away from the worst (~1,112,779).",
+    "supportingEvidence": [
+      "largest base Online",
+      "Online fell 1,684,667.26 (-32%) (53% of gross Revenue movement).",
+      "",
+      ""
+    ],
+    "recommendedOption": {
+      "title": "Act on the identified deterioration now",
+      "description": "A concentrated negative signal is present.",
+      "expectedImpact": "Moves Revenue toward the best case (~1,487,099) and away from the worst (~1,112,779).",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+      "confidence": 0.8,
+      "urgency": "high",
+      "supportingEvidence": [
+        "largest base Online",
+        "Online fell 1,684,667.26 (-32%) (53% of gross Revenue movement).",
+        "",
+        ""
+      ],
+      "score": 8.0,
+      "rationale": "Across outlets, products and customers, sales is gradually eroding over the period. Revenue movement is attributable primarily to Online (Channel), which fell 1,684,667.26 (-32%) — 53% of gross Revenue movement."
+    },
+    "alternativeOption": {
+      "title": "Hold and monitor for confirmation",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: act on the identified deterioration now.",
+      "confidence": 0.6,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "A concentrated negative signal is present."
+    },
+    "opportunities": [],
+    "archetype": "controlled_decline",
+    "headline": "Sales Is Gradually Eroding",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Sales Is Gradually Eroding",
+          "confidence": 0.8,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Act on the identified deterioration now",
+          "description": "A concentrated negative signal is present.",
+          "confidence": 0.8,
+          "source": "decision_package"
+        },
+        {
+          "id": "driver_cause",
+          "type": "driver",
+          "title": "Online fell 1,684,667.26 (-32%)",
+          "description": "53% of gross Revenue movement",
+          "confidence": 0.82,
+          "source": "entity_cause"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "If no action is taken, momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "risk_0",
+          "type": "risk",
+          "title": "Revenue growth is decelerating",
+          "description": "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+          "confidence": 0.88,
+          "source": "risk_engine"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 80/100 (High)",
+          "description": "Strong evidence: concentrated entity cause (82/100).; Forecast confidence is available (88/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.",
+          "confidence": 0.8,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 88/100",
+          "description": "",
+          "confidence": 0.88,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 82/100",
+          "description": "",
+          "confidence": 0.82,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 90/100",
+          "description": "",
+          "confidence": 0.9,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "driver_cause",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "forecast",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_0",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": "driver_cause",
+        "driver": "driver_cause",
+        "risk": "risk_inaction",
+        "forecast": "forecast",
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "driver_cause",
+          "driver_cause",
+          "risk_inaction",
+          "forecast",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 4,
+      "traceabilityScore": 100
+    },
+    "traceability": {
+      "overall": 100,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": 1.0,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 1.0,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 1.0,
+        "decision": 1.0,
+        "forecast": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Act on the identified deterioration now. Across outlets, products and customers, sales is gradually eroding over the period. Revenue movement is attributable primarily to Online (Channel), which fell 1,684,667.26 (-32%) — 53% of gross Revenue movement.",
+      "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+      "whatWouldChange": [
+        "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+        "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+      ],
+      "evidence": [
+        "largest base Online",
+        "Online fell 1,684,667.26 (-32%) (53% of gross Revenue movement).",
+        "",
+        ""
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 80.4,
+      "label": "High",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 87.7
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 81.6
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 90.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "Strong evidence: concentrated entity cause (82/100).",
+        "Forecast confidence is available (88/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action."
+      ]
+    },
+    "evidenceItems": [
+      "Online fell 1,684,667.26 (-32%)",
+      "Cost of inaction",
+      "Revenue growth is decelerating"
+    ],
+    "chain": {
+      "finding": "driver_cause",
+      "driver": "driver_cause",
+      "risk": "risk_inaction",
+      "forecast": "forecast",
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "driver_cause",
+        "driver_cause",
+        "risk_inaction",
+        "forecast",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Revenue",
+    "scenario": {
+      "name": "Act on the identified deterioration now",
+      "description": "Sales Is Gradually Eroding",
+      "expectedOutcome": "The deterioration slows but Revenue does not fully recover near-term.",
+      "bestCase": "Decisive action arrests the slide and Revenue stabilises.",
+      "baseCase": "The deterioration slows but Revenue does not fully recover near-term.",
+      "worstCase": "The decline continues despite action; pressure persists.",
+      "confidence": "High",
+      "timeHorizon": "6–18 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Decisive action arrests the slide and Revenue stabilises.",
+        "upside": "Early intervention preserves the base before erosion compounds.",
+        "downside": "Action is mis-targeted or too late and the decline continues.",
+        "riskDrivers": [
+          "The driver of the Revenue decline may be structural.",
+          "The forward trajectory points to further softening."
+        ],
+        "likelihood": "plausible"
+      },
+      {
+        "label": "base",
+        "narrative": "The deterioration slows but Revenue does not fully recover near-term.",
+        "upside": "Early intervention preserves the base before erosion compounds.",
+        "downside": "Action is mis-targeted or too late and the decline continues.",
+        "riskDrivers": [
+          "The driver of the Revenue decline may be structural.",
+          "The forward trajectory points to further softening."
+        ],
+        "likelihood": "likely"
+      },
+      {
+        "label": "worst",
+        "narrative": "The decline continues despite action; pressure persists.",
+        "upside": "Early intervention preserves the base before erosion compounds.",
+        "downside": "Action is mis-targeted or too late and the decline continues.",
+        "riskDrivers": [
+          "The driver of the Revenue decline may be structural.",
+          "The forward trajectory points to further softening."
+        ],
+        "likelihood": "unlikely"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Act on the identified deterioration now",
+      "expectedBenefit": "Early intervention preserves the base before erosion compounds.",
+      "costOfInaction": "If no action is taken, momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+      "expectedTimeToEffect": "6–18 months",
+      "confidence": "High",
+      "evidenceLinks": [
+        "Online fell 1,684,667.26 (-32%)",
+        "",
+        "Cost of inaction",
+        "Revenue growth is decelerating"
+      ]
+    },
+    "inactionExpansion": [
+      "Revenue continues to deteriorate.",
+      "The underlying pressure compounds the longer it is left."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Act on the identified deterioration now. Across outlets, products and customers, sales is gradually eroding over the period. Revenue movement is attributable primarily to Online (Channel), which fell 1,684,667.26 (-32%) — 53% of gross Revenue movement.",
+      "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+      "whatIfWeWait": "If we wait: Revenue continues to deteriorate. The underlying pressure compounds the longer it is left.",
+      "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+      "whatToExpect": "Realistically: The deterioration slows but Revenue does not fully recover near-term. (confidence High, horizon 6–18 months)."
+    },
+    "uncertain": false,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Act on the identified deterioration now",
+      "expectedOutcome": "The deterioration slows but Revenue does not fully recover near-term.",
+      "confidence": "High",
+      "timeHorizon": "6–18 months",
+      "uncertain": false,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Act on the identified deterioration now",
+    "objective": "Act on the identified deterioration now — The deterioration slows but Revenue does not fully recover near-term.",
+    "ownerType": "Operations",
+    "timeHorizon": "6–18 months",
+    "actions": [
+      {
+        "title": "Confirm and address the driver of the Revenue decline",
+        "description": "Validate the root cause and act on it.",
+        "priority": "high",
+        "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+        "owner": "Leadership",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "Online fell 1,684,667.26 (-32%)",
+          "",
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Protect the largest revenue base while intervening",
+        "description": "Shield the core base from further erosion during the intervention.",
+        "priority": "high",
+        "rationale": "The largest base is the most expensive to lose.",
+        "owner": "Sales",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Instrument churn / attrition leading indicators",
+        "description": "Track the leading signals of further deterioration.",
+        "priority": "medium",
+        "rationale": "Leading indicators give early warning before revenue confirms it.",
+        "owner": "Operations",
+        "phase": "30–60",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Re-measure the trajectory and confirm or change course",
+        "description": "Reassess at 90 days against the intervention.",
+        "priority": "medium",
+        "rationale": "The strategy must adapt to whether the decline is arrested.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "Online fell 1,684,667.26 (-32%)",
+          "",
+          "Cost of inaction"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Stabilise",
+        "actions": [
+          "Confirm and address the driver of the Revenue decline",
+          "Protect the largest revenue base while intervening"
+        ],
+        "exitCriteria": "The driver of the decline is confirmed and the bleeding is contained."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Intervene",
+        "actions": [
+          "Instrument churn / attrition leading indicators"
+        ],
+        "exitCriteria": "A targeted intervention on the root cause is in place."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Assess recovery",
+        "actions": [
+          "Re-measure the trajectory and confirm or change course"
+        ],
+        "exitCriteria": "The trajectory is re-measured; the strategy is confirmed or changed."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "Churn / attrition rate",
+        "Stabilisation of the leading indicator"
+      ],
+      "lagging": [
+        "Revenue trajectory"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": false,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Act on the identified deterioration now",
+      "nextStep": "Confirm and address the driver of the Revenue decline",
+      "owner": "Operations",
+      "review": "30-day",
+      "validationFirst": false,
+      "sufficient": true
+    }
+  },
+  "storyPlan": {
+    "subject": "Revenue",
+    "thesisHeadline": "Sales Is Gradually Eroding",
+    "archetype": "controlled_decline",
+    "beatCount": 6,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Sales Is Gradually Eroding",
+        "support": [
+          "Revenue is growing, with clear contributing drivers."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "situation",
+        "archetype": "big_number",
+        "renderType": "stat",
+        "headline": "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+        "support": [],
+        "nodeIds": [
+          "fact_1"
+        ],
+        "priority": 0.95,
+        "focus": "98",
+        "weight": 3
+      },
+      {
+        "role": "complication",
+        "archetype": "risk",
+        "renderType": "risk",
+        "headline": "Revenue growth is decelerating",
+        "support": [
+          "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months."
+        ],
+        "nodeIds": [
+          "risk_0"
+        ],
+        "priority": 0.85,
+        "focus": "high",
+        "weight": 2
+      },
+      {
+        "role": "evidence",
+        "archetype": "comparison",
+        "renderType": "comparison",
+        "headline": "Revenue growth was primarily driven by Online, which contributed 53% of total Revenue growth YoY.",
+        "support": [],
+        "nodeIds": [
+          "driver_1",
+          "ev_d1"
+        ],
+        "priority": 0.78,
+        "focus": "54%",
+        "weight": 2
+      },
+      {
+        "role": "decision",
+        "archetype": "decision",
+        "renderType": "decision",
+        "headline": "Increase investment in Online to compound its contribution to Revenue growth.",
+        "support": [
+          ""
+        ],
+        "nodeIds": [],
+        "priority": 0.92,
+        "focus": null,
+        "weight": 3
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "situation",
+    "complication",
+    "evidence",
+    "decision",
+    "appendix"
+  ],
+  "canonicalConfidence": {
+    "score": 80.4,
+    "label": "High"
+  },
+  "traceabilityReport": {
+    "checked": 4,
+    "supported": 4,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "down",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 98,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "pruned 1 vanity KPI tile(s)",
+        "reconciled hero subtitle/description to the headline",
+        "factGate: 7 rewrite(s)"
+      ],
+      "dashboard": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -2 unsupported rec(s)",
+        "factGate: 5 rewrite(s)"
+      ],
+      "memo": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -2 unsupported rec(s)"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Sales Is Gradually Eroding",
+    "situation": {
+      "currentState": "Revenue is growing, with clear contributing drivers.",
+      "trendState": "growing",
+      "confidence": 0.869
+    },
+    "supportingPoints": [
+      "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+      "Revenue is projected to grow 23% over the next 12 months."
+    ],
+    "businessConsequence": "Revenue is projected to grow 23% over the next 12 months.",
+    "confidence": 0.824,
+    "whatIsHappening": "Revenue is growing, with clear contributing drivers.",
+    "whyItMatters": "Revenue is projected to grow 23% over the next 12 months.",
+    "whatToDo": "Increase investment in Online to compound its contribution to Revenue growth.",
+    "lead": "whatToDo"
+  }
+}

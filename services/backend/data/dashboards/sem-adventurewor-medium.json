@@ -1,0 +1,1298 @@
+{
+    "dashboardId": "sem-adventurewor-medium",
+    "title": "adventureworks Analytics",
+    "description": "Semantic dashboard generated from 8 business entities via the analytical runtime.",
+    "industry": "Business",
+    "datasetId": "sqlite:/app/data/adventureworks.db",
+    "source": {
+        "semantic": true,
+        "entities": [
+            "Calendar",
+            "Customer",
+            "Category",
+            "Subcategory",
+            "Product",
+            "Return",
+            "Sale",
+            "Territory"
+        ]
+    },
+    "theme": {
+        "themeId": "forecast"
+    },
+    "verbosity": "medium",
+    "density": "standard",
+    "gridRowHeight": 80,
+    "gridMargin": 14,
+    "filters": [
+        {
+            "id": "flt_birth_date",
+            "field": "Birth Date",
+            "label": "Birth Date",
+            "type": "date_range",
+            "reasons": [
+                "primary time dimension"
+            ],
+            "score": 1.0,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_category_name",
+            "field": "Category Name",
+            "label": "Category Name",
+            "type": "multiselect",
+            "options": [
+                "Bikes",
+                "Components",
+                "Clothing",
+                "Accessories"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "drill hierarchy level",
+                "ideal cardinality"
+            ],
+            "score": 0.63,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_product_color",
+            "field": "Product Color",
+            "label": "Product Color",
+            "type": "multiselect",
+            "options": [
+                "Black",
+                "Red",
+                "Yellow",
+                "Silver",
+                "Blue",
+                "Multi",
+                "Silver/Black",
+                "Grey",
+                "White"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "ideal cardinality"
+            ],
+            "score": 0.53,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_product_size",
+            "field": "Product Size",
+            "label": "Product Size",
+            "type": "multiselect",
+            "options": [
+                "44",
+                "48",
+                "42",
+                "52",
+                "38",
+                "46",
+                "60",
+                "58",
+                "54",
+                "50",
+                "62",
+                "40",
+                "0",
+                "56",
+                "M",
+                "L",
+                "S",
+                "XL",
+                "70"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "ideal cardinality"
+            ],
+            "score": 0.53,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_product_style",
+            "field": "Product Style",
+            "label": "Product Style",
+            "type": "multiselect",
+            "options": [
+                "U",
+                "W",
+                "0",
+                "M"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "ideal cardinality"
+            ],
+            "score": 0.53,
+            "tier": "primary"
+        }
+    ],
+    "filterSet": {
+        "primary": [
+            {
+                "id": "flt_birth_date",
+                "field": "Birth Date",
+                "label": "Birth Date",
+                "type": "date_range",
+                "reasons": [
+                    "primary time dimension"
+                ],
+                "score": 1.0,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_category_name",
+                "field": "Category Name",
+                "label": "Category Name",
+                "type": "multiselect",
+                "options": [
+                    "Bikes",
+                    "Components",
+                    "Clothing",
+                    "Accessories"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level",
+                    "ideal cardinality"
+                ],
+                "score": 0.63,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_product_color",
+                "field": "Product Color",
+                "label": "Product Color",
+                "type": "multiselect",
+                "options": [
+                    "Black",
+                    "Red",
+                    "Yellow",
+                    "Silver",
+                    "Blue",
+                    "Multi",
+                    "Silver/Black",
+                    "Grey",
+                    "White"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.53,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_product_size",
+                "field": "Product Size",
+                "label": "Product Size",
+                "type": "multiselect",
+                "options": [
+                    "44",
+                    "48",
+                    "42",
+                    "52",
+                    "38",
+                    "46",
+                    "60",
+                    "58",
+                    "54",
+                    "50",
+                    "62",
+                    "40",
+                    "0",
+                    "56",
+                    "M",
+                    "L",
+                    "S",
+                    "XL",
+                    "70"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.53,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_product_style",
+                "field": "Product Style",
+                "label": "Product Style",
+                "type": "multiselect",
+                "options": [
+                    "U",
+                    "W",
+                    "0",
+                    "M"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.53,
+                "tier": "primary"
+            }
+        ],
+        "secondary": [
+            {
+                "id": "flt_continent",
+                "field": "Continent",
+                "label": "Continent",
+                "type": "multiselect",
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level",
+                    "ideal cardinality"
+                ],
+                "score": 0.75,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_region",
+                "field": "Region",
+                "label": "Region",
+                "type": "multiselect",
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level",
+                    "ideal cardinality"
+                ],
+                "score": 0.75,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_country",
+                "field": "Country",
+                "label": "Country",
+                "type": "multiselect",
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level",
+                    "ideal cardinality"
+                ],
+                "score": 0.71,
+                "tier": "secondary"
+            }
+        ]
+    },
+    "sections": [
+        {
+            "id": "kpi_overview",
+            "title": "Key Metrics",
+            "description": "Strategic top-line metrics"
+        },
+        {
+            "id": "executive_summary",
+            "title": "Executive Summary",
+            "description": "At-a-glance briefing"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "kpi_product_cost",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "Product Cost",
+            "metric": "Product Cost",
+            "aggregation": "SUM",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "vs previous period"
+            },
+            "computedData": {
+                "value": 121202.68
+            }
+        },
+        {
+            "id": "exec_summary",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Executive Summary",
+            "text": "Product Cost stands at $121.2K. U accounts for 90% of Product Cost ($106,075 of $117,792); lowest is M ($210). Overall, the business is in a growth posture.",
+            "severity": "positive",
+            "tags": []
+        },
+        {
+            "id": "exec_insight_0",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Product Cost led by U (90%)",
+            "text": "U accounts for 90% of Product Cost ($106,075 of $117,792); lowest is M ($210).",
+            "severity": "positive",
+            "tags": [
+                "Product Cost",
+                "Product Style"
+            ]
+        },
+        {
+            "id": "exec_insight_1",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Product Cost is forecastable",
+            "text": "Product Cost has a clean time spine (Birth Date) \u2014 projectable with the SSM forecaster.",
+            "severity": "info",
+            "tags": [
+                "Product Cost",
+                "Birth Date"
+            ]
+        },
+        {
+            "id": "exec_insight_2",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Record Count led by U (83%)",
+            "text": "U accounts for 83% of Record Count (174 of 209); lowest is M (7).",
+            "severity": "positive",
+            "tags": [
+                "Record Count",
+                "Product Style"
+            ]
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_kpi_overview",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_product_cost",
+            "x": 0,
+            "y": 1,
+            "w": 4,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_record_count",
+            "x": 4,
+            "y": 1,
+            "w": 4,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_total_children",
+            "x": 8,
+            "y": 1,
+            "w": 4,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "exec_summary",
+            "x": 0,
+            "y": 5,
+            "w": 12,
+            "h": 3,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "exec_insight_0",
+            "x": 0,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_1",
+            "x": 4,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_2",
+            "x": 8,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        }
+    ],
+    "archetype": "steady_state",
+    "intent": {
+        "themes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "focus": [],
+        "promptDriven": false,
+        "confidence": 0.0,
+        "matched": {},
+        "prompt": "build a complete executive package: dashboard, presentation and memo"
+    },
+    "sectionPlan": {
+        "sections": [
+            {
+                "id": "kpi_overview",
+                "title": "KPI Overview",
+                "description": "Strategic top-line metrics",
+                "theme": "revenue",
+                "intentPriority": 0.55,
+                "modelSupport": 1.0,
+                "score": 0.55,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "growth_analysis",
+                "title": "Growth Analysis",
+                "description": "Trend and momentum over time",
+                "theme": "growth",
+                "intentPriority": 0.495,
+                "modelSupport": 1.0,
+                "score": 0.495,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "customer_analysis",
+                "title": "Customer Analysis",
+                "description": "Contribution and segments",
+                "theme": "customer",
+                "intentPriority": 0.451,
+                "modelSupport": 0.5,
+                "score": 0.2255,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "forecast_outlook",
+                "title": "Forecast & Outlook",
+                "description": "Demand projection and confidence",
+                "theme": "forecast",
+                "intentPriority": 0.4675,
+                "modelSupport": 1.0,
+                "score": 0.4675,
+                "supported": true,
+                "matchedToken": null
+            }
+        ],
+        "requestedThemes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "coveredThemes": [
+            "customer",
+            "forecast",
+            "growth",
+            "revenue"
+        ],
+        "promptCoverage": 1.0
+    },
+    "drillPaths": [
+        {
+            "name": "Category \u25b8 Return",
+            "kind": "entity",
+            "levels": [
+                "Category Name",
+                "Subcategory Name",
+                "Product Name",
+                "Return Quantity"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Category \u25b8 Sale",
+            "kind": "entity",
+            "levels": [
+                "Category Name",
+                "Subcategory Name",
+                "Product Name",
+                "Order Line Item"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Territory \u25b8 Return",
+            "kind": "entity",
+            "levels": [
+                "Region",
+                "Return Quantity"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Territory \u25b8 Sale",
+            "kind": "entity",
+            "levels": [
+                "Region",
+                "Order Line Item"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Territory Geography",
+            "kind": "geographic",
+            "levels": [
+                "Continent",
+                "Country",
+                "Region"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "name": "Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Birth Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Return Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Order Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Stock Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        }
+    ],
+    "validation": {
+        "accepted": [],
+        "repaired": [],
+        "rejected": [
+            "Product Cost by Birth Date \u2014 rejected: empty result",
+            "Product Cost by First Name \u2014 rejected: low dimension quality, empty result"
+        ]
+    },
+    "sectionWidgets": [
+        {
+            "section": "growth_analysis",
+            "support_score": 0.495,
+            "selected_widgets": [],
+            "rejected_widgets": [
+                {
+                    "label": "Growth KPI",
+                    "reason": "duplicate growth KPI (= headline measure)"
+                },
+                {
+                    "label": "Trend Chart",
+                    "reason": "failed semantic validation"
+                }
+            ],
+            "reason": "2 widget(s) selected from growth intent map"
+        },
+        {
+            "section": "customer_analysis",
+            "support_score": 0.226,
+            "selected_widgets": [],
+            "rejected_widgets": [
+                {
+                    "label": "Customer Growth",
+                    "reason": "no customer count measure"
+                },
+                {
+                    "label": "Customer Contribution",
+                    "reason": "failed semantic validation"
+                },
+                {
+                    "label": "Concentration",
+                    "reason": "no data for concentration"
+                }
+            ],
+            "reason": "2 widget(s) selected from customer intent map"
+        },
+        {
+            "section": "forecast_outlook",
+            "support_score": 0.468,
+            "selected_widgets": [],
+            "rejected_widgets": [
+                {
+                    "label": "Projected Product Cost",
+                    "reason": "series too short to forecast"
+                },
+                {
+                    "label": "Projected Record Count",
+                    "reason": "series too short to forecast"
+                },
+                {
+                    "label": "Projected Subcategory Count",
+                    "reason": "series too short to forecast"
+                }
+            ],
+            "reason": "no forecast cleared the quality threshold"
+        }
+    ],
+    "forecast": [],
+    "executiveSummary": {
+        "summary": "Across customers, products and stores, sales has held broadly flat over the period. Product Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Product Cost stands at $121.2K. U accounts for 90% of Product Cost ($106,075 of $117,792); lowest is M ($210). Overall, the business is in a growth posture.",
+        "summaryReason": "summary from performance, driver, posture; polarity=positive",
+        "selectedFindings": [
+            {
+                "category": "product",
+                "title": "Product Cost led by U (90%)",
+                "detail": "U accounts for 90% of Product Cost ($106,075 of $117,792); lowest is M ($210).",
+                "severity": "positive",
+                "score": 110.44139999999999,
+                "column": "Product Cost",
+                "dimension": "Product Style"
+            },
+            {
+                "category": "forecast",
+                "title": "Product Cost is forecastable",
+                "detail": "Product Cost has a clean time spine (Birth Date) \u2014 projectable with the SSM forecaster.",
+                "severity": "info",
+                "score": 41.4,
+                "column": "Product Cost",
+                "dimension": "Birth Date"
+            },
+            {
+                "category": "product",
+                "title": "Record Count led by U (83%)",
+                "detail": "U accounts for 83% of Record Count (174 of 209); lowest is M (7).",
+                "severity": "positive",
+                "score": 85.11340000000001,
+                "column": "Record Count",
+                "dimension": "Product Style"
+            }
+        ],
+        "excludedFindings": [
+            {
+                "category": "product",
+                "title": "Product Cost led by Black (29%)",
+                "detail": "Black accounts for 29% of Product Cost ($34,639 of $120,043); lowest is White ($13.52).",
+                "severity": "info",
+                "score": 68.2134,
+                "column": "Product Cost",
+                "dimension": "Product Color"
+            },
+            {
+                "category": "product",
+                "title": "Product Cost led by 44 (17%)",
+                "detail": "44 accounts for 17% of Product Cost ($19,441 of $117,807); lowest is 70 ($20.57).",
+                "severity": "info",
+                "score": 59.684999999999995,
+                "column": "Product Cost",
+                "dimension": "Product Size"
+            },
+            {
+                "category": "product",
+                "title": "Record Count led by Black (36%)",
+                "detail": "Black accounts for 36% of Record Count (88 of 243); lowest is Grey (1).",
+                "severity": "info",
+                "score": 57.35980000000001,
+                "column": "Record Count",
+                "dimension": "Product Color"
+            }
+        ],
+        "diversityScore": 0.667,
+        "polarity": "positive",
+        "headline": "Sales Has Plateaued"
+    },
+    "quality": {
+        "overall_score": 0.671,
+        "component_scores": {
+            "prompt_coverage": 0.5,
+            "metric_quality": 0.767,
+            "insight_diversity": 0.667,
+            "filter_coverage": 0.822,
+            "forecast_coverage": 0.4,
+            "layout_quality": 0.85
+        },
+        "strengths": [
+            "metric_quality",
+            "filter_coverage",
+            "layout_quality"
+        ],
+        "weaknesses": [
+            "forecast_coverage"
+        ],
+        "recommendations": [
+            "Add a forecast section for the requested outlook."
+        ],
+        "renderable": true,
+        "repairs_applied": []
+    },
+    "executiveInsights": [
+        {
+            "metric": "Product Cost",
+            "observation": "A reliable year-over-year change could not be established for Product Cost in this dataset \u2014 the current level, not a trend, is the basis.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Product Cost as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 1.0,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "growth_story",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+        },
+        {
+            "metric": "Record Count",
+            "observation": "A reliable year-over-year change could not be established for Record Count in this dataset \u2014 the current level, not a trend, is the basis.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.851,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "growth_story",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+        }
+    ],
+    "forecastNarrative": {
+        "metric": "Product Cost",
+        "headline": "Product Cost forecast data is insufficient for a reliable projection.",
+        "baseCase": "Insufficient historical data to generate a reliable base-case projection.",
+        "bestCase": "Best-case scenario unavailable \u2014 data quality is below the projection threshold.",
+        "worstCase": "Worst-case scenario unavailable \u2014 data quality is below the projection threshold.",
+        "confidence": "Forecast confidence is low \u2014 this projection should not drive planning decisions."
+    },
+    "renderedFigures": [
+        {
+            "figure_id": "product_cost",
+            "metric": "Product Cost",
+            "value": 121202.67569999999,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": 12,
+            "role": "value"
+        },
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 293.0,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": 12,
+            "role": "value"
+        },
+        {
+            "figure_id": "product_cost",
+            "metric": "Product Cost",
+            "value": 121202.67569999999,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": 12,
+            "role": "forecast"
+        }
+    ],
+    "recommendations": [
+        {
+            "metric": "Product Cost",
+            "action": "Monitor Product Cost for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+            "rationale": "",
+            "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Product Cost.",
+            "urgency": "high",
+            "confidence": 0.74,
+            "confidence_label": "high",
+            "category": "stable",
+            "polarity": "neutral"
+        }
+    ],
+    "analysis": {
+        "objective": "Monitor growth performance and flag what leadership must act on.",
+        "mode": "monitor",
+        "briefing": {
+            "headline": "Product Cost is the period's defining movement \u2014 the movement leadership should focus on first.",
+            "situation": "Performance is broadly steady. 2 strategic metrics moved materially this period.",
+            "complication": "With no acute downside, the key watch-item is Record Count \u2014 monitor it for any reversal of the current trend.",
+            "outlook": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Product Cost.",
+            "priorities": [
+                "Monitor Product Cost for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+                "Monitor Record Count for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on."
+            ],
+            "autonomous": false
+        },
+        "autonomous": false
+    },
+    "unavailable": [],
+    "decisionLayer": {
+        "briefing": {
+            "summary": "Business performance is stable with no material drivers, risks, or actions identified.",
+            "keyTakeaways": [
+                "Business performance is stable with no material drivers, risks, or actions identified."
+            ],
+            "confidence": 0.4
+        },
+        "drivers": [],
+        "risks": [],
+        "recommendations": [],
+        "forecastOutlook": null,
+        "fallback": "Business performance is stable with no material drivers, risks, or actions identified.",
+        "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "forecast"
+        ],
+        "leadershipDecision": {
+            "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+            "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+            "expectedImpact": "Gather more data before committing capital.",
+            "expectedDownside": "Acting without evidence risks misallocating resources.",
+            "costOfInaction": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+            "confidence": 31.5,
+            "confidenceLabel": "Low",
+            "impact": "Low",
+            "urgency": "low",
+            "supportingEvidence": [],
+            "alternativeAction": "Commission additional data before deciding",
+            "sufficient": false,
+            "score": 4.03,
+            "opportunities": [],
+            "evidenceCount": 0,
+            "evidenceChain": [
+                "Leadership Decision"
+            ],
+            "evidenceItems": [],
+            "traceabilityScore": 0,
+            "confidenceTraceability": {
+                "available": true,
+                "score": 31.5,
+                "label": "Low",
+                "sources": [
+                    {
+                        "source": "Forecast Confidence",
+                        "value": 0.0
+                    },
+                    {
+                        "source": "Entity Confidence",
+                        "value": 35.0
+                    },
+                    {
+                        "source": "Risk Confidence",
+                        "value": 50.0
+                    },
+                    {
+                        "source": "Opportunity Confidence",
+                        "value": 30.0
+                    }
+                ],
+                "reasons": [
+                    "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                    "Forecast confidence is available (0/100), used only to corroborate.",
+                    "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                    "Confidence label held at the diagnosis: no reliable cause caps it below High."
+                ]
+            },
+            "challenge": {
+                "whyThis": "Insufficient evidence available.",
+                "whyNotAlternative": "No evidence supports preferring either path.",
+                "whatWouldChange": [
+                    "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+                ],
+                "evidence": []
+            },
+            "expectedOutcome": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "timeHorizon": "Unknown",
+            "outcomeScenarios": {
+                "best": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "base": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "worst": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "uncertain": true
+            },
+            "inactionExpansion": [
+                "Outcome uncertain \u2014 the cost of inaction cannot be estimated on current evidence."
+            ],
+            "executiveQuestions": {
+                "whyThis": "Insufficient evidence available to answer with confidence.",
+                "whyNow": "Insufficient evidence available to answer with confidence.",
+                "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+                "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+                "whatToExpect": "Insufficient evidence available to answer with confidence."
+            },
+            "actionPlan": {
+                "nextStep": "Gather more evidence before committing to a strategic action",
+                "owner": "Strategy",
+                "review": "30-day",
+                "validationFirst": true,
+                "actions": [
+                    {
+                        "title": "Gather more evidence before committing to a strategic action",
+                        "description": "Collect more history or a clearer signal before allocating capital.",
+                        "priority": "high",
+                        "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+                        "owner": "Strategy",
+                        "phase": "0\u201330",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Re-run the analysis once a clearer signal is available",
+                        "description": "Repeat the decision analysis when more data exists.",
+                        "priority": "medium",
+                        "rationale": "Avoids acting on noise.",
+                        "owner": "Leadership",
+                        "phase": "30\u201360",
+                        "linkedEvidence": []
+                    }
+                ],
+                "successMetrics": {
+                    "leading": [],
+                    "lagging": [],
+                    "note": "No reliable KPI identified \u2014 validate the signal before setting targets."
+                }
+            }
+        }
+    },
+    "bundleId": "8012843776d6",
+    "consistency": {
+        "alignedToBundle": true,
+        "archetype": "growth_story",
+        "insightMetrics": [
+            "Product Cost",
+            "Record Count"
+        ],
+        "recommendationMetrics": [
+            "Product Cost",
+            "Record Count"
+        ],
+        "forecast": {
+            "metric": "Product Cost",
+            "growthPct": null,
+            "horizon": 12
+        },
+        "narrative": "Growth Story"
+    },
+    "analyticsConsistency": {
+        "metrics_analyzed": [
+            "Product Cost",
+            "Record Count",
+            "Subcategory Count"
+        ],
+        "forecast_source": "ForecastOrchestrator (single, cached)",
+        "artifact_ids": {
+            "Product Cost": "artifact-product_cost",
+            "Record Count": "artifact-record_count",
+            "Subcategory Count": "artifact-subcategory_count"
+        },
+        "surfaces_checked": [
+            "dashboard",
+            "memo",
+            "presentation"
+        ],
+        "checks": 0,
+        "mismatches": [],
+        "passed": true,
+        "consistency_score": 1.0
+    },
+    "crossDatasetAudit": {
+        "consistent": true,
+        "datasets": [
+            "sqlite:/app/data/adventureworks.db"
+        ],
+        "bundles": [
+            "8012843776d6"
+        ],
+        "artifacts": [
+            {
+                "artifact_id": "sem-adventurewor-medium",
+                "kind": "dashboard",
+                "datasetId": "sqlite:/app/data/adventureworks.db",
+                "bundleId": "8012843776d6"
+            },
+            {
+                "artifact_id": "pres-adventureworks-b8af98-medium",
+                "kind": "presentation",
+                "datasetId": "sqlite:/app/data/adventureworks.db",
+                "bundleId": "8012843776d6"
+            },
+            {
+                "artifact_id": "memo-adventureworks-b8af98-medium",
+                "kind": "memo",
+                "datasetId": "sqlite:/app/data/adventureworks.db",
+                "bundleId": "8012843776d6"
+            }
+        ]
+    },
+    "narrativeAuthority": {
+        "archetype": "strategic_stagnation",
+        "legacyArchetype": "steady_state",
+        "headline": "Sales Has Plateaued",
+        "executivePosition": "Across customers, products and stores, sales has held broadly flat over the period. Product Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "rootCauseSummary": "Product Cost: insufficient dimensional data for an entity-level explanation.",
+        "decision": {
+            "optionA": "Build a new growth engine",
+            "optionB": "Continue optimising the existing base",
+            "chosen": "A",
+            "reason": "No organic growth signal exists in the current portfolio.",
+            "supporting": []
+        },
+        "confidence": 0.6,
+        "rationale": [
+            "Movement below noise \u2192 strategic_stagnation (broadly unchanged)."
+        ]
+    },
+    "canonicalDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "chosen": null,
+        "reason": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "sufficient": false,
+        "confidence": 31.5,
+        "confidenceLabel": "Low"
+    },
+    "headline": "Sales Has Plateaued",
+    "narrativeConsistency": {
+        "archetype_consistent": true,
+        "headline_consistent": true,
+        "decision_consistent": true,
+        "root_cause_consistent": true,
+        "narrative_consistency_score": 100,
+        "surfaces": 3,
+        "passed": true,
+        "detail": []
+    },
+    "executiveRelevance": {
+        "executiveRelevanceScore": 0.644,
+        "signalDensity": 1.0,
+        "removedMetrics": [
+            "Total Children",
+            "Record Count"
+        ],
+        "removedSlides": [
+            "What This Means",
+            "The Situation",
+            "The Complication",
+            "Key Business Insights",
+            "The Resolution"
+        ],
+        "removedCharts": [],
+        "keptKpis": [
+            "Product Cost"
+        ],
+        "finalSlideCount": 4
+    },
+    "decisionIntelligence": null,
+    "leadershipDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "expectedImpact": "Gather more data before committing capital.",
+        "expectedDownside": "Acting without evidence risks misallocating resources.",
+        "costOfInaction": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+        "confidence": 31.5,
+        "confidenceLabel": "Low",
+        "impact": "Low",
+        "urgency": "low",
+        "supportingEvidence": [],
+        "alternativeAction": "Commission additional data before deciding",
+        "sufficient": false,
+        "score": 4.03,
+        "opportunities": [],
+        "evidenceCount": 0,
+        "evidenceChain": [
+            "Leadership Decision"
+        ],
+        "evidenceItems": [],
+        "traceabilityScore": 0,
+        "confidenceTraceability": {
+            "available": true,
+            "score": 31.5,
+            "label": "Low",
+            "sources": [
+                {
+                    "source": "Forecast Confidence",
+                    "value": 0.0
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 35.0
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 50.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 30.0
+                }
+            ],
+            "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (0/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ]
+        },
+        "challenge": {
+            "whyThis": "Insufficient evidence available.",
+            "whyNotAlternative": "No evidence supports preferring either path.",
+            "whatWouldChange": [
+                "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+            ],
+            "evidence": []
+        },
+        "expectedOutcome": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+        "timeHorizon": "Unknown",
+        "outcomeScenarios": {
+            "best": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "base": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "worst": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "uncertain": true
+        },
+        "inactionExpansion": [
+            "Outcome uncertain \u2014 the cost of inaction cannot be estimated on current evidence."
+        ],
+        "executiveQuestions": {
+            "whyThis": "Insufficient evidence available to answer with confidence.",
+            "whyNow": "Insufficient evidence available to answer with confidence.",
+            "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+            "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+            "whatToExpect": "Insufficient evidence available to answer with confidence."
+        },
+        "actionPlan": {
+            "nextStep": "Gather more evidence before committing to a strategic action",
+            "owner": "Strategy",
+            "review": "30-day",
+            "validationFirst": true,
+            "actions": [
+                {
+                    "title": "Gather more evidence before committing to a strategic action",
+                    "description": "Collect more history or a clearer signal before allocating capital.",
+                    "priority": "high",
+                    "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+                    "owner": "Strategy",
+                    "phase": "0\u201330",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Re-run the analysis once a clearer signal is available",
+                    "description": "Repeat the decision analysis when more data exists.",
+                    "priority": "medium",
+                    "rationale": "Avoids acting on noise.",
+                    "owner": "Leadership",
+                    "phase": "30\u201360",
+                    "linkedEvidence": []
+                }
+            ],
+            "successMetrics": {
+                "leading": [],
+                "lagging": [],
+                "note": "No reliable KPI identified \u2014 validate the signal before setting targets."
+            }
+        }
+    },
+    "evidenceGraph": null,
+    "outcomeModel": null,
+    "expectedOutcome": null,
+    "executionPlan": null,
+    "actionPlan": null,
+    "canonicalConfidence": {
+        "score": 31.5,
+        "label": "Low"
+    },
+    "traceabilityReport": {
+        "checked": 2,
+        "supported": 1,
+        "suppressed": 1,
+        "traceabilityScore": 50
+    },
+    "governanceVerdict": {
+        "direction": "none",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 99,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+            "dashboard": [
+                "decision: canonicalDecision realigned to 'insufficient evidence'",
+                "removed 3 non-renderable forecast block(s)",
+                "neutralised contradictory/banned legacy prose",
+                "traceability: -1 unsupported rec(s)"
+            ],
+            "presentation": [
+                "decision: canonicalDecision realigned to 'insufficient evidence'",
+                "collapsed 3 empty scaffold slide(s)",
+                "pruned 1 vanity KPI tile(s)",
+                "removed manufactured 'Number to Watch' stat slide",
+                "reconciled hero subtitle/description to the headline"
+            ],
+            "memo": [
+                "decision: canonicalDecision realigned to 'insufficient evidence'",
+                "nulled empty elaboration blocks",
+                "neutralised contradictory/banned legacy prose"
+            ]
+        }
+    }
+}

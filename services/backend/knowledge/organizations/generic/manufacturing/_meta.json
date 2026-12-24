@@ -1,0 +1,22 @@
+{
+  "pack_id": "generic/manufacturing",
+  "version": "1.0.0",
+  "compatibility_version": "ekl-1",
+  "status": "approved",
+  "owner": "manufacturing-knowledge",
+  "reviewer": "domain-review-board",
+  "approved_by": "domain-review-board",
+  "created_at": "2026-07-09T00:00:00Z",
+  "updated_at": "2026-07-09T00:00:00Z",
+  "last_review": null,
+  "next_review_due": "2027-07-09T00:00:00Z",
+  "change_note": "Phase 58B: Production-grade generic Manufacturing Enterprise Knowledge Pack. Covers OEE, discrete/process/batch manufacturing, production lines, machines, work orders, quality inspection, defects, scrap, rework, yield, capacity planning, downtime, changeover, scheduling, and WIP/inventory turnover. ISOLATION: does NOT re-author reliability/MTBF/MTTR concepts ceded to hpcl_asset_mgmt (uses machine_mtbf/machine_mttr as manufacturing-scoped concept ids); does NOT use refinery-specific throughput or yield aliases (GRM, crude, bpd); does NOT use logistics/supply-chain inventory_turnover or on_time_delivery aliases; does NOT use core/assets.facility aliases (plant, site, depot). Table-tokens (production, assembly, batch, bom, routing, scrap, rework, defect, oee_data, shop_floor) are deliberately distinct from asset_mgmt, logistics, refinery, and supply_chain to prevent cross-domain hijack.",
+  "embedding_model": null,
+  "checksum": null,
+  "vectors_checksum": null,
+  "deprecation_status": {
+    "deprecated": false,
+    "superseded_by": null,
+    "sunset_date": null
+  }
+}

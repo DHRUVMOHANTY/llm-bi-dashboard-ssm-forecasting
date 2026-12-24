@@ -1,0 +1,1164 @@
+{
+  "presentationId": "pres-cardekho-8a4bd3-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Current Business Structure",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "steady_state",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 10,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Current Business Structure",
+      "description": "This Business review centres on record count (+62%), with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 01, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "this is a cross-sectional snapshot",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Tracking 1 key performance indicators",
+      "kpis": [
+        {
+          "label": "Record Count",
+          "value": "15.4K",
+          "trend": "neutral",
+          "figureId": "record_count"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.53,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Tracking 1 key performance indicators",
+        "implication": "",
+        "action": ""
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_risk",
+      "type": "risk",
+      "title": "What could break this",
+      "subtitle": "The tension to confront",
+      "risks": [
+        {
+          "title": "Record Count outlook rests on weak evidence",
+          "detail": "Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history.",
+          "severity": "low",
+          "timeframe": "over the next 12 months"
+        }
+      ],
+      "storyRole": "complication"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "insight",
+      "title": "No Reliable Root Cause",
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Record Count movement falls within a normal cross-sectional range.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Record Count movement falls within a normal cross-sectional range. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Record Count movement falls within a normal cross-sectional range.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "The Growth Story",
+      "text": "performance is the headline. Business performance tells a clear story. Dealer accounts for 62% of Record Count (9,539 of 15,411); lowest is Trustmark Dealer (173). Km Driven ranges from 59,662 in Individual to 31,339 in Trustmark Dealer — a 47% spread worth investigating.",
+      "highlights": [
+        "Record Count (+62%)",
+        "Km Driven (+47%)",
+        "Engine (+21%)"
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.4,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "text_to_aside",
+        "cinematicLevel": 0.39
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "The Growth Story",
+        "evidence": "performance is the headline. Business performance tells a clear story. Dealer accounts for 62% of Record Count (9,539 of 15,411); lowest is Trustmark Dealer (173). Km Driven ranges from 59,662 in Individual to 31,339 in Trustmark Dealer — a 47% spread worth investigating.",
+        "implication": "",
+        "action": ""
+      },
+      "transitionSubtitle": "What This Means",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Record Count Analysis",
+      "chartType": "bar",
+      "summary": "Record Count comparison by Brand",
+      "computedData": {
+        "categories": [
+          "Maruti",
+          "Hyundai",
+          "Honda",
+          "Mahindra",
+          "Toyota",
+          "Ford",
+          "Volkswagen",
+          "Renault",
+          "BMW",
+          "Tata",
+          "Mercedes-Benz",
+          "Skoda"
+        ],
+        "series": [
+          {
+            "name": "Record Count",
+            "data": [
+              4992.0,
+              2982.0,
+              1485.0,
+              1011.0,
+              793.0,
+              790.0,
+              620.0,
+              536.0,
+              439.0,
+              430.0,
+              337.0,
+              334.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Dealer accounts for 62% of Record Count (9,539 of 15,411); lowest is Trustmark Dealer (173).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "The Record Count outlook rests on thin evidence",
+        "evidence": "Record Count comparison by Brand",
+        "implication": "Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history.",
+        "action": "Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count outlook."
+      },
+      "transitionSubtitle": "The Complication",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_comparison",
+      "type": "comparison",
+      "title": "The picture cuts both ways",
+      "left": {
+        "label": "Strength",
+        "points": [
+          "The business is distributed, with clear contributing drivers."
+        ],
+        "tone": "positive"
+      },
+      "right": {
+        "label": "Pressure",
+        "points": [
+          "Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history."
+        ],
+        "tone": "negative"
+      },
+      "verdict": null,
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Insufficient evidence for a forward-looking recommendation — review the current business structure",
+      "leadershipDecision": {
+        "recommendedAction": "Insufficient evidence for a forward-looking recommendation — review the current business structure",
+        "why": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+        "expectedImpact": "Narrows the gap between the best- and worst-case Record Count scenarios, making plans more robust to surprise.",
+        "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "If no action is taken, decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history.",
+        "confidence": 32.2,
+        "confidenceLabel": "Low",
+        "impact": "Low",
+        "urgency": "moderate",
+        "supportingEvidence": [
+          "Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history."
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": false,
+        "score": 4.49,
+        "opportunities": [],
+        "evidenceCount": 1,
+        "evidenceChain": [
+          "Cost of inaction",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Cost of inaction"
+        ],
+        "traceabilityScore": 80,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 32.2,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "outlook Confidence",
+              "value": 0.0
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 60.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "outlook confidence is available (0/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+          "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatWouldChange": [
+            "A sustained decline (rather than a flat structure) would shift the priority to defending the base.",
+            "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+          ],
+          "evidence": [
+            "Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history."
+          ]
+        },
+        "expectedOutcome": "Record Count growth resumes slowly; the flat structure begins to lift.",
+        "timeHorizon": "12–24 months",
+        "outcomeScenarios": {
+          "best": "Record Count current contribution is restored as new channels take hold. (uncertain on current evidence)",
+          "base": "Record Count growth resumes slowly; the flat structure begins to lift.",
+          "worst": "No measurable improvement — Record Count remains flat.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "The business remains flat — Record Count does not grow.",
+          "."
+        ],
+        "executiveQuestions": {
+          "whyThis": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+          "whyNow": "Now, because acting while the business is stable is cheaper than acting once the structure has already turned.",
+          "whatIfWeWait": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+          "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatToExpect": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure."
+        },
+        "actionPlan": {
+          "nextStep": "Launch a growth-engine validation experiment",
+          "owner": "Marketing",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Launch a growth-engine validation experiment",
+              "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+              "priority": "high",
+              "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+              "owner": "Marketing",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "Cost of inaction"
+              ]
+            },
+            {
+              "title": "Run a pilot and instrument leading indicators",
+              "description": "Stand up the pilot and put leading-indicator tracking in place.",
+              "priority": "high",
+              "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+              "owner": "Strategy",
+              "phase": "30–60",
+              "linkedEvidence": [
+                "Cost of inaction"
+              ]
+            },
+            {
+              "title": "Define leading and lagging success metrics",
+              "description": "Agree the KPIs the pilot will be judged on.",
+              "priority": "medium",
+              "rationale": "A plan without measurable success criteria cannot be reviewed.",
+              "owner": "Operations",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Review pilot results before committing further investment",
+              "description": "Make an evidence-based go / no-go call after the pilot.",
+              "priority": "medium",
+              "rationale": "Investing ahead of evidence risks misallocating capital.",
+              "owner": "Leadership",
+              "phase": "60–90",
+              "linkedEvidence": [
+                "Cost of inaction"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "New customer acquisition"
+            ],
+            "lagging": [
+              "Record Count growth"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "If no action is taken, decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history.",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_recommendations",
+      "type": "recommendation",
+      "title": "Strategic Recommendations",
+      "recommendations": [
+        {
+          "title": "Gather evidence before acting",
+          "description": "Collect more data and validate the signal before committing capital.",
+          "detail": "Collect more data and validate the signal before committing capital."
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.44,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "list_flow",
+        "cinematicLevel": 0.34
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "What Strategic Recommendations tells us",
+        "evidence": "Scale Record Count Success Model",
+        "implication": "Replicate the Record Count success model across lower-performing regions or segments.",
+        "action": "Scale Record Count Success Model"
+      },
+      "transitionSubtitle": "Key Business Insights",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_summary",
+      "type": "summary",
+      "title": "Key Takeaways",
+      "points": [
+        "Dataset: 15,411 records across 14 fields",
+        "Record Count",
+        "Km Driven",
+        "Engine"
+      ],
+      "conclusion": "Dealer accounts for 62% of Record Count (9,539 of 15,411); lowest is Trustmark Dealer (173).",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.62,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "close",
+        "layoutStyle": "editorial",
+        "attentionFlow": "list_centered",
+        "cinematicLevel": 0.63
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "What Key Takeaways tells us",
+        "evidence": "Dataset: 15,411 records across 14 fields",
+        "implication": "Dealer accounts for 62% of Record Count (9,539 of 15,411); lowest is Trustmark Dealer (173).",
+        "action": ""
+      },
+      "storyRole": "close"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "growth_story",
+    "title": "Growth Story",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Situation",
+        "headline": "Performance is up — here is what is driving it.",
+        "insights": [],
+        "narrative_hook": "But every growth story has a complication."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Complication",
+        "headline": "What could erode this performance — and what to watch.",
+        "insights": [],
+        "narrative_hook": "The data points to a clear path forward."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Resolution",
+        "headline": "Where this structure leads and what to do to sustain it.",
+        "insights": [
+          {
+            "metric": "Record Count",
+            "observation": "A reliable across segments change could not be established for Record Count in this dataset — the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.778,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+          },
+          {
+            "metric": "Km Driven",
+            "observation": "A reliable across segments change could not be established for Km Driven in this dataset — the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Km Driven as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "medium",
+            "confidence": 0.4,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "risk_alert",
+              "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+          },
+          {
+            "metric": "Engine",
+            "observation": "A reliable across segments change could not be established for Engine in this dataset — the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Engine as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "medium",
+            "confidence": 0.318,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Record Count",
+      "observation": "A reliable across segments change could not be established for Record Count in this dataset — the current level, not a patterns, is the basis.",
+      "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "high",
+      "confidence": 0.778,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Km Driven",
+      "observation": "A reliable across segments change could not be established for Km Driven in this dataset — the current level, not a patterns, is the basis.",
+      "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Km Driven as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "medium",
+      "confidence": 0.4,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "risk_alert",
+        "turnaround"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Engine",
+      "observation": "A reliable across segments change could not be established for Engine in this dataset — the current level, not a patterns, is the basis.",
+      "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Engine as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "medium",
+      "confidence": 0.318,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "signal"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Record Count; the distribution is broad-based churn (no dominant members). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "The business is distributed, with clear contributing drivers. Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history. Recommended: Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count outlook.",
+      "keyTakeaways": [
+        "The business is distributed, with clear contributing drivers.",
+        "Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history.",
+        "Recommended: Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count outlook."
+      ],
+      "confidence": 0.6
+    },
+    "drivers": [],
+    "risks": [
+      {
+        "title": "Record Count outlook rests on weak evidence",
+        "type": "confidence",
+        "severity": 0.35,
+        "severityLabel": "low",
+        "confidence": 0.6,
+        "impact": "Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "outlook confidence for Record Count is low (1.00)."
+        ],
+        "metric": "Record Count"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Stabilize the Record Count outlook",
+        "type": "stabilization",
+        "action": "Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count outlook.",
+        "rationale": "Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history.",
+        "expectedImpact": "Narrows the gap between the best- and worst-case Record Count scenarios, making plans more robust to surprise.",
+        "urgency": "moderate",
+        "confidence": 0.6,
+        "metric": "Record Count",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Record Count outlook rests on weak evidence"
+        ],
+        "supportingForecasts": []
+      }
+    ],
+    "forecastOutlook": null,
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "outlook"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Insufficient evidence for a forward-looking recommendation — review the current business structure",
+      "why": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+      "expectedImpact": "Narrows the gap between the best- and worst-case Record Count scenarios, making plans more robust to surprise.",
+      "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "If no action is taken, decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history.",
+      "confidence": 32.2,
+      "confidenceLabel": "Low",
+      "impact": "Low",
+      "urgency": "moderate",
+      "supportingEvidence": [
+        "Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history."
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": false,
+      "score": 4.49,
+      "opportunities": [],
+      "evidenceCount": 1,
+      "evidenceChain": [
+        "Cost of inaction",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction"
+      ],
+      "traceabilityScore": 80,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 32.2,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "outlook Confidence",
+            "value": 0.0
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 60.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "outlook confidence is available (0/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat structure) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history."
+        ]
+      },
+      "expectedOutcome": "Record Count growth resumes slowly; the flat structure begins to lift.",
+      "timeHorizon": "12–24 months",
+      "outcomeScenarios": {
+        "best": "Record Count current contribution is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Record Count growth resumes slowly; the flat structure begins to lift.",
+        "worst": "No measurable improvement — Record Count remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat — Record Count does not grow.",
+        "."
+      ],
+      "executiveQuestions": {
+        "whyThis": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+        "whyNow": "Now, because acting while the business is stable is cheaper than acting once the structure has already turned.",
+        "whatIfWeWait": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a growth-engine validation experiment",
+        "owner": "Marketing",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a growth-engine validation experiment",
+            "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+            "priority": "high",
+            "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+            "owner": "Marketing",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "Cost of inaction"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New customer acquisition"
+          ],
+          "lagging": [
+            "Record Count growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 3,
+    "diagnostic": 2,
+    "predictive": 0,
+    "prescriptive": 4,
+    "quality_score": 0.667,
+    "valid_slides": 6,
+    "total_slides": 9,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 15411.0,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 15411.0,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "667511fa1d00",
+  "datasetId": "csv:/app/data/cardekho.csv",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "growth_story",
+    "insightMetrics": [
+      "Record Count",
+      "Km Driven",
+      "Engine"
+    ],
+    "recommendationMetrics": [
+      "Record Count",
+      "Km Driven",
+      "Engine"
+    ],
+    "forecast": {
+      "metric": "Record Count",
+      "growthPct": null,
+      "horizon": 12
+    },
+    "narrative": "Growth Story"
+  },
+  "entityRootCause": {
+    "metric": "Record Count",
+    "headline": "Record Count: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Record Count change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Record Count; the distribution is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Current Business Structure",
+    "executivePosition": "Record Count is distributed across segments; no statistically reliable root cause dominates the structure — the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Record Count: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Insufficient evidence for a forward-looking recommendation — review the current business structure",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "recommendedAction": "Insufficient evidence for a forward-looking recommendation — review the current business structure",
+    "chosen": null,
+    "reason": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+    "sufficient": false,
+    "confidence": 32.2,
+    "confidenceLabel": "Low"
+  },
+  "headline": "Current Business Structure",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.516,
+    "signalDensity": 0.5,
+    "removedMetrics": [
+      "Vehicle Age",
+      "Record Count"
+    ],
+    "removedSlides": [
+      "What This Means",
+      "The Situation",
+      "The Complication",
+      "Key Business Insights",
+      "The Resolution"
+    ],
+    "removedCharts": [
+      "Record Count Analysis"
+    ],
+    "keptKpis": [],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": null,
+  "evidenceGraph": null,
+  "outcomeModel": null,
+  "executionPlan": null,
+  "storyPlan": {
+    "subject": "Record Count",
+    "thesisHeadline": "this is a cross-sectional snapshot",
+    "archetype": "strategic_stagnation",
+    "beatCount": 4,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "this is a cross-sectional snapshot",
+        "support": [
+          "The business is distributed, with clear contributing drivers."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "complication",
+        "archetype": "risk",
+        "renderType": "risk",
+        "headline": "Record Count outlook rests on weak evidence",
+        "support": [
+          "Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history."
+        ],
+        "nodeIds": [
+          "risk_0"
+        ],
+        "priority": 0.85,
+        "focus": "low",
+        "weight": 2
+      },
+      {
+        "role": "evidence",
+        "archetype": "evidence",
+        "renderType": "insight",
+        "headline": "The evidence behind the call",
+        "support": [
+          "outlook confidence for Record Count is low (1.00)."
+        ],
+        "nodeIds": [
+          "ev_r0_0"
+        ],
+        "priority": 0.7,
+        "focus": null,
+        "weight": 1
+      },
+      {
+        "role": "decision",
+        "archetype": "decision",
+        "renderType": "decision",
+        "headline": "Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count outlook.",
+        "support": [
+          "Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history."
+        ],
+        "nodeIds": [],
+        "priority": 0.92,
+        "focus": null,
+        "weight": 3
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "complication",
+    "evidence",
+    "decision"
+  ],
+  "trendAnalysisUnavailable": "Trend analysis is unavailable — this dataset has no reliable time dimension, so findings describe the current cross-sectional structure, not a trajectory.",
+  "canonicalConfidence": {
+    "score": 32.2,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 3,
+    "supported": 3,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "none",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 100,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "dashboard": [
+        "reframed to cross-sectional (no time dimension)",
+        "nulled empty elaboration blocks",
+        "neutralised contradictory/banned legacy prose"
+      ],
+      "presentation": [
+        "reframed to cross-sectional (no time dimension)",
+        "recommendations reconciled to decision",
+        "collapsed 2 empty scaffold slide(s)",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline"
+      ],
+      "memo": [
+        "reframed to cross-sectional (no time dimension)",
+        "nulled empty elaboration blocks",
+        "neutralised contradictory/banned legacy prose"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "The Business Is Standing Still",
+    "situation": {
+      "currentState": "The business is growing, with clear contributing drivers.",
+      "trendState": "stable",
+      "confidence": 0.6
+    },
+    "supportingPoints": [],
+    "businessConsequence": null,
+    "confidence": 0.6,
+    "whatIsHappening": "The business is growing, with clear contributing drivers.",
+    "whyItMatters": "The business is growing, with clear contributing drivers.",
+    "whatToDo": "Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count forecast.",
+    "lead": "whatToDo"
+  }
+}

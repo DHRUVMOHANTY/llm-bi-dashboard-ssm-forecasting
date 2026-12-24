@@ -1,0 +1,14 @@
+
+==========================================================================================
+### formula1_dashboard.json
+==========================================================================================
+TITLE: 'Formula 1 Analytics'
+HEADLINE: 'The Business Is Standing Still'
+ARCHETYPE: steady_state | canonicalDecision: {"recommendedAction": "Insufficient evidence for a high-confidence recommendation.", "chosen": null, "reason": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.", "sufficient": false, "confidence": 32.2, "confidenceLabel": "Low"}
+  governanceVerdict: ok=None score=None reason=''
+  narrativeConsistency: score=None archetype=None
+EXEC SUMMARY: {"summary": "Circuit Count moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Overall, the business is in a steady posture.", "summaryReason": "summary from posture; polarity=neutral", "selectedFindings": [{"category": "forecast", "title": "Circuit Count is forecastable", "detail": "Circuit Count has a clean time spine (Time) \u2014 projectable with the SSM forecaster.", "severity": "info", "score": 35.400000000000006, "column": "Circuit Count", "dimension": "Time"}], "excludedFindings": [], "diversityScore": 1.0, "polarity": "neutral", "headline": "The Business Is Standing Still"}
+KPIs:
+   - 'Circuit Count' = None  ()
+   - 'Race Count' = None  ()
+DECISION: {"recommendedAction": "Insufficient evidence for a high-confidence recommendation.", "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.", "expectedImpact": "Gather more data before committing capital.", "expectedDownside": "Acting without evidence risks misallocating resources.", "costOfInaction": "If no action is taken, decisions anchored to the Record Count forecast carry elevated risk \u2014 the projection is not well-supported by the available history.", "confidence": 32.2, "confidenceLabel": "Low", "impact": "Low", "ur

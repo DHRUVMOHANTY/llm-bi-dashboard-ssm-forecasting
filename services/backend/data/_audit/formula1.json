@@ -1,0 +1,1586 @@
+{
+  "dataset": "formula1",
+  "kind": "sqlite",
+  "semantic": {
+    "source_name": "formula1",
+    "measures": [
+      "Lat",
+      "Lng",
+      "Alt",
+      "Result Points",
+      "Record Count",
+      "Constructor Count",
+      "Race Count",
+      "Circuit Count",
+      "Standing Points",
+      "Standing Position",
+      "Wins",
+      "Standing Points",
+      "Standing Position",
+      "Lap",
+      "Duration",
+      "Grid",
+      "Result Position",
+      "Result Points",
+      "Laps",
+      "Milliseconds",
+      "Rank",
+      "Fastest Lap Speed"
+    ],
+    "ratios": [
+      "Laptime Position",
+      "Stop"
+    ],
+    "dimensions": [
+      "Circuit Ref",
+      "Circuit Name",
+      "Location",
+      "Country",
+      "Circuit Url",
+      "Result Status",
+      "Standing Position Text",
+      "Standing Position Text",
+      "Wins",
+      "Driver Ref",
+      "Number",
+      "Forename",
+      "Surname",
+      "Dob",
+      "Nationality",
+      "Driver Url",
+      "Q1",
+      "Q2",
+      "Q3",
+      "Race Name",
+      "Race Url",
+      "Result Position Text",
+      "Fastest Lap",
+      "Season Url",
+      "Statu Status"
+    ],
+    "dimension_count": 25,
+    "time_dimension": "Time",
+    "forecastable": true,
+    "entities": [
+      {
+        "name": "Circuit",
+        "table": "circuits",
+        "role": "fact",
+        "n_measures": 3,
+        "n_dimensions": 5,
+        "time_dims": []
+      },
+      {
+        "name": "Result",
+        "table": "constructor_results",
+        "role": "fact",
+        "n_measures": 5,
+        "n_dimensions": 1,
+        "time_dims": []
+      },
+      {
+        "name": "Standing",
+        "table": "constructor_standings",
+        "role": "fact",
+        "n_measures": 3,
+        "n_dimensions": 1,
+        "time_dims": []
+      },
+      {
+        "name": "Constructor",
+        "table": "constructors",
+        "role": "unknown",
+        "n_measures": 0,
+        "n_dimensions": 0,
+        "time_dims": []
+      },
+      {
+        "name": "Standing",
+        "table": "driver_standings",
+        "role": "fact",
+        "n_measures": 2,
+        "n_dimensions": 2,
+        "time_dims": []
+      },
+      {
+        "name": "Driver",
+        "table": "drivers",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 7,
+        "time_dims": []
+      },
+      {
+        "name": "Laptime",
+        "table": "laptimes",
+        "role": "fact",
+        "n_measures": 1,
+        "n_dimensions": 0,
+        "time_dims": [
+          "Time"
+        ]
+      },
+      {
+        "name": "Pitstop",
+        "table": "pitstops",
+        "role": "fact",
+        "n_measures": 3,
+        "n_dimensions": 0,
+        "time_dims": [
+          "Time"
+        ]
+      },
+      {
+        "name": "Qualifying",
+        "table": "qualifying",
+        "role": "bridge",
+        "n_measures": 0,
+        "n_dimensions": 3,
+        "time_dims": []
+      },
+      {
+        "name": "Race",
+        "table": "races",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 2,
+        "time_dims": [
+          "Date",
+          "Time"
+        ]
+      },
+      {
+        "name": "Result",
+        "table": "results",
+        "role": "fact",
+        "n_measures": 7,
+        "n_dimensions": 2,
+        "time_dims": [
+          "Time",
+          "Fastest Lap Time"
+        ]
+      },
+      {
+        "name": "Season",
+        "table": "seasons",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 1,
+        "time_dims": []
+      },
+      {
+        "name": "Statu",
+        "table": "status",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 1,
+        "time_dims": []
+      }
+    ],
+    "relationships": [
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Circuit",
+        "tcol": "circuitId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Standing",
+        "tcol": "constructorStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Constructor",
+        "tcol": "constructorId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Standing",
+        "tcol": "driverStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Qualifying",
+        "tcol": "qualifyId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "raceId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Statu",
+        "tcol": "statusId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "constructorId",
+        "to": "Circuit",
+        "tcol": "circuitId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "constructorId",
+        "to": "Result",
+        "tcol": "constructorResultsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "constructorId",
+        "to": "Constructor",
+        "tcol": "constructorId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "constructorId",
+        "to": "Standing",
+        "tcol": "driverStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "constructorId",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "constructorId",
+        "to": "Qualifying",
+        "tcol": "qualifyId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "raceId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "constructorId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "constructorId",
+        "to": "Statu",
+        "tcol": "statusId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "driverId",
+        "to": "Circuit",
+        "tcol": "circuitId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "driverId",
+        "to": "Result",
+        "tcol": "constructorResultsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "driverId",
+        "to": "Standing",
+        "tcol": "constructorStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "driverId",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "driverId",
+        "to": "Qualifying",
+        "tcol": "qualifyId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "raceId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "driverId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Standing",
+        "fcol": "driverId",
+        "to": "Statu",
+        "tcol": "statusId",
+        "card": "N:1"
+      },
+      {
+        "from": "Laptime",
+        "fcol": "lap",
+        "to": "Circuit",
+        "tcol": "circuitId",
+        "card": "N:1"
+      },
+      {
+        "from": "Laptime",
+        "fcol": "lap",
+        "to": "Result",
+        "tcol": "constructorResultsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Laptime",
+        "fcol": "lap",
+        "to": "Standing",
+        "tcol": "constructorStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Laptime",
+        "fcol": "lap",
+        "to": "Standing",
+        "tcol": "driverStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Laptime",
+        "fcol": "driverId",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Laptime",
+        "fcol": "lap",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Laptime",
+        "fcol": "lap",
+        "to": "Qualifying",
+        "tcol": "qualifyId",
+        "card": "N:1"
+      },
+      {
+        "from": "Laptime",
+        "fcol": "raceId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Laptime",
+        "fcol": "lap",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Laptime",
+        "fcol": "lap",
+        "to": "Statu",
+        "tcol": "statusId",
+        "card": "N:1"
+      },
+      {
+        "from": "Pitstop",
+        "fcol": "driverId",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Pitstop",
+        "fcol": "raceId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "constructorId",
+        "to": "Circuit",
+        "tcol": "circuitId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "position",
+        "to": "Circuit",
+        "tcol": "circuitId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "driverId",
+        "to": "Circuit",
+        "tcol": "circuitId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "constructorId",
+        "to": "Result",
+        "tcol": "constructorResultsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "position",
+        "to": "Result",
+        "tcol": "constructorResultsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "driverId",
+        "to": "Result",
+        "tcol": "constructorResultsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "constructorId",
+        "to": "Standing",
+        "tcol": "constructorStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "position",
+        "to": "Standing",
+        "tcol": "constructorStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "driverId",
+        "to": "Standing",
+        "tcol": "constructorStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "constructorId",
+        "to": "Constructor",
+        "tcol": "constructorId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "constructorId",
+        "to": "Standing",
+        "tcol": "driverStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "position",
+        "to": "Standing",
+        "tcol": "driverStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "driverId",
+        "to": "Standing",
+        "tcol": "driverStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "driverId",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "constructorId",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "position",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "raceId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "constructorId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "position",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "driverId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "constructorId",
+        "to": "Statu",
+        "tcol": "statusId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "position",
+        "to": "Statu",
+        "tcol": "statusId",
+        "card": "N:1"
+      },
+      {
+        "from": "Qualifying",
+        "fcol": "driverId",
+        "to": "Statu",
+        "tcol": "statusId",
+        "card": "N:1"
+      },
+      {
+        "from": "Race",
+        "fcol": "circuitId",
+        "to": "Circuit",
+        "tcol": "circuitId",
+        "card": "N:1"
+      },
+      {
+        "from": "Race",
+        "fcol": "round",
+        "to": "Circuit",
+        "tcol": "circuitId",
+        "card": "N:1"
+      },
+      {
+        "from": "Race",
+        "fcol": "round",
+        "to": "Result",
+        "tcol": "constructorResultsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Race",
+        "fcol": "circuitId",
+        "to": "Result",
+        "tcol": "constructorResultsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Race",
+        "fcol": "round",
+        "to": "Standing",
+        "tcol": "constructorStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Race",
+        "fcol": "circuitId",
+        "to": "Standing",
+        "tcol": "constructorStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Race",
+        "fcol": "round",
+        "to": "Standing",
+        "tcol": "driverStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Race",
+        "fcol": "circuitId",
+        "to": "Standing",
+        "tcol": "driverStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Race",
+        "fcol": "round",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Race",
+        "fcol": "circuitId",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Race",
+        "fcol": "round",
+        "to": "Qualifying",
+        "tcol": "qualifyId",
+        "card": "N:1"
+      },
+      {
+        "from": "Race",
+        "fcol": "circuitId",
+        "to": "Qualifying",
+        "tcol": "qualifyId",
+        "card": "N:1"
+      },
+      {
+        "from": "Race",
+        "fcol": "round",
+        "to": "Statu",
+        "tcol": "statusId",
+        "card": "N:1"
+      },
+      {
+        "from": "Race",
+        "fcol": "circuitId",
+        "to": "Statu",
+        "tcol": "statusId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "driverId",
+        "to": "Circuit",
+        "tcol": "circuitId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Circuit",
+        "tcol": "circuitId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "positionOrder",
+        "to": "Circuit",
+        "tcol": "circuitId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "statusId",
+        "to": "Circuit",
+        "tcol": "circuitId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "driverId",
+        "to": "Result",
+        "tcol": "constructorResultsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Result",
+        "tcol": "constructorResultsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "positionOrder",
+        "to": "Result",
+        "tcol": "constructorResultsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "statusId",
+        "to": "Result",
+        "tcol": "constructorResultsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "driverId",
+        "to": "Standing",
+        "tcol": "constructorStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Standing",
+        "tcol": "constructorStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "positionOrder",
+        "to": "Standing",
+        "tcol": "constructorStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "statusId",
+        "to": "Standing",
+        "tcol": "constructorStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Constructor",
+        "tcol": "constructorId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "driverId",
+        "to": "Standing",
+        "tcol": "driverStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Standing",
+        "tcol": "driverStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "positionOrder",
+        "to": "Standing",
+        "tcol": "driverStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "statusId",
+        "to": "Standing",
+        "tcol": "driverStandingsId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "driverId",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "positionOrder",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "statusId",
+        "to": "Driver",
+        "tcol": "driverId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "driverId",
+        "to": "Qualifying",
+        "tcol": "qualifyId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Qualifying",
+        "tcol": "qualifyId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "positionOrder",
+        "to": "Qualifying",
+        "tcol": "qualifyId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "statusId",
+        "to": "Qualifying",
+        "tcol": "qualifyId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "raceId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "driverId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "positionOrder",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "statusId",
+        "to": "Race",
+        "tcol": "raceId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "driverId",
+        "to": "Statu",
+        "tcol": "statusId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "constructorId",
+        "to": "Statu",
+        "tcol": "statusId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "positionOrder",
+        "to": "Statu",
+        "tcol": "statusId",
+        "card": "N:1"
+      },
+      {
+        "from": "Result",
+        "fcol": "statusId",
+        "to": "Statu",
+        "tcol": "statusId",
+        "card": "N:1"
+      }
+    ],
+    "relationship_count": 109,
+    "grain": {
+      "primary_fact": "Result",
+      "grain_label": "Constructor Result",
+      "raw": "primary_fact='Result' table='constructor_results' grain_label='Constructor Result' centrality_score=1.0 selection_reason=\"'Result' chosen as the Constructor Result grain — richest strategic metrics, most measures, own time spine, central in the join graph.\" candidates=[FactScore(entity='Result', tab"
+    },
+    "enrichment": {
+      "domain": "sports",
+      "confidence": 1.0,
+      "isConfident": true,
+      "label": "Sports / Competition",
+      "kpiConcepts": [
+        "performance",
+        "quantity"
+      ],
+      "measureConcepts": {
+        "Lat": "other",
+        "Lng": "other",
+        "Alt": "other",
+        "Result Points": "performance",
+        "Record Count": "quantity",
+        "Constructor Count": "quantity",
+        "Race Count": "quantity",
+        "Circuit Count": "quantity",
+        "Standing Points": "performance",
+        "Standing Position": "performance",
+        "Wins": "performance",
+        "Laptime Position": "performance",
+        "Stop": "other",
+        "Lap": "other",
+        "Duration": "other",
+        "Grid": "performance",
+        "Result Position": "performance",
+        "Laps": "performance",
+        "Milliseconds": "other",
+        "Rank": "performance",
+        "Fastest Lap Speed": "other"
+      },
+      "metricNoun": "championship performance",
+      "n_annotations": 55,
+      "columns": [
+        {
+          "col": "lat",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "lng",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "alt",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "circuitRef",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "name",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "location",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "country",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "url",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "points",
+          "role": null,
+          "evidence": "name=points/wins/position"
+        },
+        {
+          "col": "constructorResultsId",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "constructorId",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "raceId",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "circuitId",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "status",
+          "role": null,
+          "evidence": "low-cardinality status/state"
+        },
+        {
+          "col": "points",
+          "role": null,
+          "evidence": "name=points/wins/position"
+        },
+        {
+          "col": "position",
+          "role": null,
+          "evidence": "name=points/wins/position"
+        },
+        {
+          "col": "wins",
+          "role": null,
+          "evidence": "name=points/wins/position"
+        },
+        {
+          "col": "positionText",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "points",
+          "role": null,
+          "evidence": "name=points/wins/position"
+        },
+        {
+          "col": "position",
+          "role": null,
+          "evidence": "name=points/wins/position"
+        },
+        {
+          "col": "positionText",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "wins",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "driverRef",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "number",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "forename",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "surname",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "dob",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "nationality",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "url",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "position",
+          "role": null,
+          "evidence": "name=points/wins/position"
+        },
+        {
+          "col": "time",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "stop",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "lap",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "duration",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "time",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "q1",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "q2",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "q3",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "name",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "url",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "date",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "time",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "grid",
+          "role": null,
+          "evidence": "name=points/wins/position"
+        },
+        {
+          "col": "position",
+          "role": null,
+          "evidence": "name=points/wins/position"
+        },
+        {
+          "col": "points",
+          "role": null,
+          "evidence": "name=points/wins/position"
+        },
+        {
+          "col": "laps",
+          "role": null,
+          "evidence": "name=points/wins/position"
+        },
+        {
+          "col": "milliseconds",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "rank",
+          "role": null,
+          "evidence": "name=points/wins/position"
+        },
+        {
+          "col": "fastestLapSpeed",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "positionText",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "fastestLap",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "time",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "fastestLapTime",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "url",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "status",
+          "role": null,
+          "evidence": "descriptive label"
+        }
+      ]
+    },
+    "ekl_evidence_hits": 0
+  },
+  "reply": "Built the full package (dashboard, presentation, memo) — one analysis, three surfaces, same story.",
+  "artifact_kinds": [
+    "dashboard",
+    "presentation",
+    "memo"
+  ],
+  "story_thesis": {
+    "headline": "Championship Performance Has Plateaued",
+    "situation": {
+      "currentState": "Business performance is stable with no material drivers, risks, or actions identified.",
+      "trendState": "stable",
+      "confidence": 0.4
+    },
+    "supportingPoints": [],
+    "businessConsequence": null,
+    "confidence": 0.4,
+    "whatIsHappening": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "whyItMatters": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "whatToDo": null
+  },
+  "artifacts": {
+    "dashboard": {
+      "present": true,
+      "widget_count": 4,
+      "widget_types": [
+        "insight",
+        "kpi"
+      ],
+      "kpis": [
+        "Result Points",
+        "Standing Points",
+        "Wins"
+      ],
+      "insight_titles": [
+        "Executive Summary"
+      ],
+      "chart_titles": [],
+      "quality": {
+        "overall_score": 0.71,
+        "component_scores": {
+          "prompt_coverage": 0.5,
+          "metric_quality": 0.91,
+          "insight_diversity": 1.0,
+          "filter_coverage": 0.625,
+          "forecast_coverage": 0.4,
+          "layout_quality": 0.75
+        },
+        "strengths": [
+          "metric_quality",
+          "insight_diversity",
+          "layout_quality"
+        ],
+        "weaknesses": [
+          "forecast_coverage"
+        ],
+        "recommendations": [
+          "Add a forecast section for the requested outlook."
+        ],
+        "renderable": true,
+        "repairs_applied": []
+      },
+      "sections": [
+        "Key Metrics",
+        "Executive Summary"
+      ],
+      "section_supported": [
+        [
+          "kpi_overview",
+          true
+        ],
+        [
+          "growth_analysis",
+          true
+        ],
+        [
+          "customer_analysis",
+          true
+        ],
+        [
+          "forecast_outlook",
+          true
+        ]
+      ],
+      "prompt_coverage": 1.0,
+      "filters": [
+        null
+      ],
+      "executiveSummary": {
+        "summary": "Across drivers, constructors and races, championship performance has held broadly flat over the period. Result Points moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Result Points moved +229.6% over the period (per-period totals; latest 10,439). The business is in a growth posture.",
+        "summaryReason": "summary from driver, posture; polarity=positive",
+        "selectedFindings": [],
+        "excludedFindings": [
+          {
+            "category": "forecast",
+            "title": "Result Points is forecastable",
+            "detail": "Result Points has a clean time spine (Time) — projectable with the SSM forecaster.",
+            "severity": "info",
+            "score": 41.4,
+            "column": "Result Points",
+            "dimension": "Time"
+          }
+        ],
+        "diversityScore": 1.0,
+        "polarity": "positive",
+        "headline": "Championship Performance Has Plateaued"
+      },
+      "forecast_present": false,
+      "headline": "Championship Performance Has Plateaued",
+      "industry": "Business",
+      "governanceVerdict": {
+        "direction": "none",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 96,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+          "dashboard": [
+            "decision: canonicalDecision realigned to 'insufficient evidence'",
+            "removed 4 non-renderable forecast block(s)",
+            "neutralised contradictory/banned legacy prose"
+          ],
+          "presentation": [
+            "decision: canonicalDecision realigned to 'insufficient evidence'",
+            "recommendations reconciled to decision",
+            "collapsed 3 empty scaffold slide(s)",
+            "neutralised contradictory/banned legacy prose",
+            "pruned 1 vanity KPI tile(s)",
+            "removed manufactured 'Number to Watch' stat slide",
+            "reconciled hero subtitle/description to the headline"
+          ],
+          "memo": [
+            "decision: canonicalDecision realigned to 'insufficient evidence'",
+            "nulled empty elaboration blocks",
+            "neutralised contradictory/banned legacy prose"
+          ]
+        }
+      },
+      "title": "formula1 Analytics"
+    },
+    "presentation": {
+      "present": true,
+      "slide_count": 7,
+      "slide_types": [
+        "hero",
+        "kpi",
+        "insight",
+        "narrative",
+        "decisionRecommendation",
+        "recommendation",
+        "summary"
+      ],
+      "story_roles": [
+        "opening",
+        "situation",
+        "evidence",
+        "evidence",
+        "decision",
+        "action",
+        "close"
+      ],
+      "storyPlan_present": true,
+      "storyArc": [
+        "opening"
+      ],
+      "has_focal_stat": false,
+      "hero": "Business Analytics Report",
+      "qualityAudit": {
+        "descriptive": 4,
+        "diagnostic": 2,
+        "predictive": 0,
+        "prescriptive": 1,
+        "quality_score": 0.429,
+        "valid_slides": 3,
+        "total_slides": 7,
+        "slides": [
+          {
+            "id": "decision",
+            "type": "decision",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_narrative",
+            "type": "narrative",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_stat",
+            "type": "stat",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_kpi",
+            "type": "kpi",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_insights",
+            "type": "insight",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_recommendations",
+            "type": "recommendation",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_summary",
+            "type": "summary",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          }
+        ]
+      },
+      "headline": "Championship Performance Has Plateaued",
+      "title": "Business Analytics Report"
+    },
+    "memo": {
+      "present": true,
+      "sections": [
+        "Executive Summary",
+        "Key Drivers",
+        "Emerging Risks",
+        "Growth Opportunities",
+        "Forecast Outlook",
+        "Strategic Recommendations",
+        "Decision Required",
+        "Expected Outcomes",
+        "Execution Plan",
+        "Supporting Evidence"
+      ],
+      "word_count": 267,
+      "summary": "Result Points moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "recommendations": [],
+      "metrics": [
+        {
+          "label": "Result Points",
+          "value": "38.1K",
+          "change": 229.6,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "result_points"
+        },
+        {
+          "label": "Race Count",
+          "value": "913.00",
+          "change": null,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "race_count"
+        },
+        {
+          "label": "Circuit Count",
+          "value": "72.00",
+          "change": null,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "circuit_count"
+        },
+        {
+          "label": "Record Count",
+          "value": "11.1K",
+          "change": null,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "record_count"
+        },
+        {
+          "label": "Constructor Count",
+          "value": "172.00",
+          "change": null,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "constructor_count"
+        }
+      ],
+      "decision_present": true,
+      "headline": "Championship Performance Has Plateaued",
+      "title": "Business: The Growth Story"
+    }
+  },
+  "ekl_resolve": {
+    "n_columns": 0,
+    "domain": null,
+    "mapped": 0
+  },
+  "status": "ok"
+}

@@ -1,0 +1,26 @@
+{
+  "domain": "hpcl_pipeline",
+  "subject_singular": "the pipeline network",
+  "subject_plural": "pipelines and sections",
+  "metric_noun": "throughput",
+  "actor_terms": ["pipelines", "sections", "pump stations", "commodities"],
+  "motifs": [
+    "capacity constraint on a trunk line",
+    "unaccounted product loss on a section",
+    "pressure anomaly signalling a leak",
+    "energy cost per kilolitre moved",
+    "integrity-inspection backlog"
+  ],
+  "templates": {
+    "capacity": "Throughput on {subject} {direction} to {value}; {constraint_clause} is the binding constraint on capacity.",
+    "losses": "Pipeline loss {direction} to {value}; the {worst_segment} section carries the largest unaccounted volume.",
+    "leak": "{leak_count} leak event(s) were detected, concentrated on {worst_segment}; leak-driven loss and shutdown risk are elevated.",
+    "pressure": "Line pressure {direction} to {value}; readings on {worst_segment} fall outside the safe operating band and warrant inspection.",
+    "energy": "Energy per kilolitre {direction} to {value}; {worst_station} shows the weakest pump efficiency and the largest energy-cost opportunity.",
+    "maintenance": "Maintenance cost {direction} to {value}, driven by {driver_clause}; repair time on {worst_asset} lags the response SLA.",
+    "reliability": "Availability {direction} to {value}%; forced outages on {worst_asset} account for most of the deferred throughput.",
+    "safety": "{esd_count} emergency shutdown(s) occurred; {worst_segment} is the dominant safety-risk contributor.",
+    "inspection": "Inspection compliance {direction} to {value}%; a backlog is building on {worst_segment}, raising future leak risk.",
+    "forecast": "On current trend, throughput on {subject} is projected to {direction} to {value} by {horizon}, assuming {assumption_clause}."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "domain": "hpcl_terminal",
+  "rules": [
+    { "id": "gate_utilization_bound", "concept": "gate_utilization", "severity": "warning",
+      "message": "Gate utilisation above 100 percent (up to ~120 percent tolerance) indicates the gate is running over rated capacity and needs relief." },
+    { "id": "dwell_non_negative", "concept": "dwell_time", "severity": "error",
+      "message": "Dwell time cannot be negative." },
+    { "id": "driver_wait_non_negative", "concept": "driver_wait", "severity": "error",
+      "message": "Driver waiting time cannot be negative." },
+    { "id": "truck_count_non_negative", "concept": "truck_count", "severity": "error",
+      "message": "Truck / movement count cannot be negative." },
+    { "id": "load_within_capacity", "concept": "load_efficiency", "severity": "warning",
+      "message": "Tonnes per truck should not exceed truck capacity; values above 1.0 fill ratio indicate overload or a data error." },
+    { "id": "entry_date_plausible", "severity": "error",
+      "message": "Movement entry / exit timestamps must fall within a plausible calendar range; implausible dates (e.g. year offsets in the thousands) indicate timestamp corruption and must be rejected before analysis." }
+  ]
+}

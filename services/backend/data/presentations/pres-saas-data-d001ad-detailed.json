@@ -1,0 +1,2172 @@
+{
+  "presentationId": "pres-saas-data-d001ad-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Mrr Has Plateaued",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "steady_state",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 11,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Mrr Has Plateaued.",
+      "description": "This Business review spanning 11 months of monthly data centres on mrr (+28%), with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 20, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Mrr Has Plateaued",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Mrr +8.9% · Bookings -12.9%.",
+      "kpis": [
+        {
+          "label": "Mrr",
+          "value": "$769.4M",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 8.9,
+          "timeframe": "YoY",
+          "figureId": "mrr"
+        },
+        {
+          "label": "Arr",
+          "value": "$9.2B",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 8.9,
+          "timeframe": "YoY",
+          "figureId": "arr"
+        },
+        {
+          "label": "Bookings",
+          "value": "86.80M",
+          "trend": "negative",
+          "changePercent": -12.9,
+          "timeframe": "YoY",
+          "sparkline": [
+            8520127.0,
+            8565871.0,
+            9557948.0,
+            7311005.0,
+            5976189.0,
+            6995383.0,
+            7610118.0,
+            6871010.0,
+            6118063.0,
+            6448080.0,
+            6054063.0,
+            6769649.0
+          ]
+        },
+        {
+          "label": "Saas Cac",
+          "value": "5.56M",
+          "trend": "negative",
+          "changePercent": -14.1,
+          "timeframe": "YoY",
+          "sparkline": [
+            554118.0,
+            582518.0,
+            568557.0,
+            515372.0,
+            429833.0,
+            366161.0,
+            447589.0,
+            428157.0,
+            399429.0,
+            399925.0,
+            412006.0,
+            458754.0
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.5,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Mrr +8.9% · Bookings -12.9%",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Mrr +8.9% · Bookings -12.9%"
+        ]
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_risk",
+      "type": "risk",
+      "title": "What could break this",
+      "subtitle": "The tension to confront.",
+      "risks": [
+        {
+          "title": "Mrr growth concentrated in Referral",
+          "detail": "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth.",
+          "severity": "high",
+          "timeframe": "over the next 12 months"
+        },
+        {
+          "title": "Mrr growth is decelerating",
+          "detail": "Momentum is fading: the 42-point gap between realised and projected Mrr growth signals the current trajectory is cooling over the next 12 months.",
+          "severity": "high",
+          "timeframe": "over the next 12 months"
+        }
+      ],
+      "storyRole": "complication"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "rootCause",
+      "title": "No Reliable Root Cause",
+      "case": "below_noise",
+      "statements": [
+        "No statistically reliable root cause identified.",
+        "Recent Mrr movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "rootCause": {
+        "metric": "Mrr",
+        "headline": "Mrr: insufficient dimensional data for an entity-level explanation.",
+        "stasis": null,
+        "attributions": [],
+        "chain": {
+          "observation": "Mrr change is not attributable to a single entity.",
+          "causes": [],
+          "business_impact": "No dimensional attribution available.",
+          "confidence": 0.3,
+          "evidence_sufficient": false
+        },
+        "opportunities": [],
+        "recommendations": [
+          "Evidence does not support a single entity-level intervention for Mrr; the movement is broad-based churn (no dominant members). Monitor before acting."
+        ]
+      },
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Mrr movement falls within normal period-to-period variation.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Mrr movement falls within normal period-to-period variation. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Mrr movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "The Growth Story",
+      "text": "Momentum is the headline. Business performance covering 11 months of data tells a clear story. Enterprise accounts for 28% of Mrr ($213,413,950 of $769,368,701); lowest is Self-Serve ($160,608,451). Enterprise accounts for 28% of Arr ($2,560,967,400 of $9,232,424,412); lowest is Self-Serve ($1,927,301,412).",
+      "highlights": [
+        "Mrr (+28%)",
+        "Arr (+28%)",
+        "Contraction Mrr (+28%)"
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.37,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "text_to_aside",
+        "cinematicLevel": 0.39
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "The Growth Story",
+        "evidence": "Momentum is the headline. Business performance covering 11 months of data tells a clear story. Enterprise accounts for 28% of Mrr ($213,413,950 of $769,368,701); lowest is Self-Serve ($160,608,451). Enterprise accounts for 28% of Arr ($2,560,967,400 of $9,232,424,412); lowest is Self-Serve ($1,927,301,412).",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Momentum is the headline. Business performance covering 11 months of data tells a clear story. Enterprise accounts for 28% of Mrr ($213,413,950 of $769,368,701); lowest is Self-Serve ($160,608,451). Enterprise accounts for 28% of Arr ($2,560,967,400 of $9,232,424,412); lowest is Self-Serve ($1,927,301,412)."
+        ]
+      },
+      "transitionSubtitle": "What This Means",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Mrr Analysis",
+      "chartType": "line",
+      "summary": "Mrr trend over time",
+      "computedData": {
+        "categories": [
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "series": [
+          {
+            "name": "Mrr",
+            "data": [
+              77616910.0,
+              75617434.0,
+              80344678.0,
+              66100741.0,
+              55764170.0,
+              60579661.0,
+              64731458.0,
+              61170917.0,
+              55675409.0,
+              56461943.0,
+              55184271.0,
+              60121109.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Enterprise accounts for 28% of Mrr ($213,413,950 of $769,368,701); lowest is Self-Serve ($160,608,451).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Mrr Has Plateaued",
+        "evidence": "Mrr trend over time",
+        "implication": "",
+        "action": "Build secondary Mrr drivers so the outlook does not rest on Referral.",
+        "confidence": 0.742,
+        "evidenceList": [
+          "Mrr trend over time",
+          "",
+          "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth."
+        ]
+      },
+      "transitionSubtitle": "The Complication",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_comparison",
+      "type": "comparison",
+      "title": "The picture cuts both ways",
+      "left": {
+        "label": "Strength",
+        "points": [
+          "Mrr is growing, with clear contributing drivers."
+        ],
+        "tone": "positive"
+      },
+      "right": {
+        "label": "Pressure",
+        "points": [
+          "Mrr growth is concentrated — Referral alone drove 133% of the change MoM.",
+          "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth."
+        ],
+        "tone": "negative"
+      },
+      "verdict": null,
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Arr Analysis",
+      "chartType": "bar",
+      "summary": "Arr comparison by Acquisition Channel",
+      "computedData": {
+        "categories": [
+          "Partner",
+          "Referral",
+          "PLG",
+          "Outbound Sales",
+          "Inbound Marketing"
+        ],
+        "series": [
+          {
+            "name": "Arr",
+            "data": [
+              1996696848.0,
+              1934427108.0,
+              1848432960.0,
+              1730288988.0,
+              1722578508.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Enterprise accounts for 28% of Arr ($2,560,967,400 of $9,232,424,412); lowest is Self-Serve ($1,927,301,412).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.53,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Arr is growing steadily",
+        "evidence": "Arr comparison by Acquisition Channel",
+        "implication": "Arr is holding steady; the story here is one of stability rather than change.",
+        "action": "",
+        "confidence": 0.5,
+        "evidenceList": [
+          "Arr comparison by Acquisition Channel",
+          "Arr is growing steadily."
+        ]
+      },
+      "transitionSubtitle": "Key Business Insights",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Launch a Recurring Revenue Growth Initiative.",
+      "leadershipDecision": {
+        "recommendedAction": "Launch a Recurring Revenue Growth Initiative",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "expectedImpact": "Reduces the exposure of projected Mrr performance to a single point of failure, narrowing downside risk.",
+        "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "",
+        "confidence": 44.1,
+        "confidenceLabel": "Low",
+        "confidenceExplanation": {
+          "score": 44.1,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (74/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (90/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 74.2,
+              "level": "Strong"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 95.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 90.4,
+              "level": "Strong"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "impact": "High",
+        "urgency": "high",
+        "supportingEvidence": [
+          "",
+          "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth."
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": true,
+        "score": 7.61,
+        "opportunities": [],
+        "explainabilityCard": {
+          "whatHappened": "Mrr Has Plateaued",
+          "why": "No organic growth signal exists in the current portfolio.",
+          "evidence": [
+            "",
+            "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth."
+          ],
+          "confidence": {
+            "score": 44.1,
+            "label": "Low",
+            "reasons": [
+              "No statistically reliable entity-level cause — directional confidence is limited.",
+              "Forecast confidence is available (74/100), used only to corroborate.",
+              "Limited opportunity sample — no material growth signal to corroborate the action.",
+              "Driver reliability from the driver engine's own confidence (90/100).",
+              "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ],
+            "evidenceStrength": [
+              {
+                "factor": "Causal evidence",
+                "score": 35.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Forecast evidence",
+                "score": 74.2,
+                "level": "Strong"
+              },
+              {
+                "factor": "Risk evidence",
+                "score": 95.0,
+                "level": "Strong"
+              },
+              {
+                "factor": "Opportunity evidence",
+                "score": 30.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Driver reliability",
+                "score": 90.4,
+                "level": "Strong"
+              },
+              {
+                "factor": "Business traceability",
+                "score": 40.0,
+                "level": "Weak"
+              }
+            ],
+            "howToImprove": [
+              "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+              "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+              "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+            ]
+          },
+          "businessImpact": "Reduces the exposure of projected Mrr performance to a single point of failure, narrowing downside risk.",
+          "recommendedAction": "Launch a Recurring Revenue Growth Initiative",
+          "expectedOutcome": "Reduces the exposure of projected Mrr performance to a single point of failure, narrowing downside risk.",
+          "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+          "dataLimitations": "No material data limitations identified for this decision.",
+          "missingEvidence": [
+            "Causal evidence is weak (35.0/100).",
+            "Opportunity evidence is weak (30.0/100).",
+            "Business traceability is weak (40.0/100)."
+          ]
+        },
+        "evidenceCount": 4,
+        "evidenceChain": [
+          "Cost of inaction",
+          "",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Cost of inaction",
+          "Mrr growth concentrated in Referral",
+          "Mrr growth is decelerating"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 44.1,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 74.2
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 95.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (74/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (90/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Launch a Recurring Revenue Growth Initiative. Across accounts, subscriptions and users, recurring revenue has held broadly flat over the period. Mrr moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatWouldChange": [
+            "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+            "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+          ],
+          "evidence": [
+            "",
+            "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth."
+          ]
+        },
+        "expectedOutcome": "Mrr growth resumes slowly; the flat trajectory begins to lift.",
+        "timeHorizon": "6–18 months",
+        "outcomeScenarios": {
+          "best": "Mrr growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "base": "Mrr growth resumes slowly; the flat trajectory begins to lift.",
+          "worst": "No measurable improvement — Mrr remains flat.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "The business remains flat — Mrr does not grow.",
+          "No durable growth engine forms."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Launch a Recurring Revenue Growth Initiative. Across accounts, subscriptions and users, recurring revenue has held broadly flat over the period. Mrr moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+          "whatIfWeWait": "If we wait: The business remains flat — Mrr does not grow. No durable growth engine forms.",
+          "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatToExpect": "Realistically: Mrr growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Launch a Recurring Revenue Growth Initiative",
+          "owner": "Strategy",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Launch a Recurring Revenue Growth Initiative",
+              "description": "Run a time-boxed pilot before committing further investment in Mrr.",
+              "priority": "high",
+              "rationale": "No single emerging segment identified — validate mrr improvement directly.",
+              "owner": "Strategy",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Mrr growth concentrated in Referral"
+              ]
+            },
+            {
+              "title": "Run a pilot and instrument leading indicators",
+              "description": "Stand up the pilot and put leading-indicator tracking in place.",
+              "priority": "high",
+              "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+              "owner": "Strategy",
+              "phase": "30–60",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Mrr growth concentrated in Referral"
+              ]
+            },
+            {
+              "title": "Define leading and lagging success metrics",
+              "description": "Agree the KPIs the pilot will be judged on.",
+              "priority": "medium",
+              "rationale": "A plan without measurable success criteria cannot be reviewed.",
+              "owner": "Operations",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Review pilot results before committing further investment",
+              "description": "Make an evidence-based go / no-go call after the pilot.",
+              "priority": "medium",
+              "rationale": "Investing ahead of evidence risks misallocating capital.",
+              "owner": "Leadership",
+              "phase": "60–90",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Mrr growth concentrated in Referral"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "New customer acquisition"
+            ],
+            "lagging": [
+              "Mrr growth"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Launch a Recurring Revenue Growth Initiative · Low confidence · 6–18 months.",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Mrr growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Mrr growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "base",
+          "narrative": "Mrr growth resumes slowly; the flat trajectory begins to lift.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Mrr growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "worst",
+          "narrative": "No measurable improvement — Mrr remains flat.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Mrr growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        }
+      ],
+      "expectedOutcome": "Mrr growth resumes slowly; the flat trajectory begins to lift.",
+      "inactionExpansion": [
+        "The business remains flat — Mrr does not grow.",
+        "No durable growth engine forms."
+      ],
+      "uncertain": true,
+      "insufficient": false,
+      "speakerNotes": "Realistically: Mrr growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months).",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap — The First 90 Days",
+      "subtitle": "Launch a Recurring Revenue Growth Initiative · Owner: Strategy · 6–18 months.",
+      "objective": "Launch a Recurring Revenue Growth Initiative — Mrr growth resumes slowly; the flat trajectory begins to lift.",
+      "owner": "Strategy",
+      "validationFirst": true,
+      "milestones": [
+        {
+          "window": "Days 0–30",
+          "focus": "Validate the opportunity",
+          "actions": [
+            "Launch a Recurring Revenue Growth Initiative",
+            "Define leading and lagging success metrics"
+          ],
+          "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+        },
+        {
+          "window": "Days 30–60",
+          "focus": "Launch a pilot",
+          "actions": [
+            "Run a pilot and instrument leading indicators"
+          ],
+          "exitCriteria": "Pilot is live with leading indicators instrumented."
+        },
+        {
+          "window": "Days 60–90",
+          "focus": "Measure results",
+          "actions": [
+            "Review pilot results before committing further investment"
+          ],
+          "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "New customer acquisition"
+        ],
+        "lagging": [
+          "Mrr growth"
+        ],
+        "note": ""
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Launch a Recurring Revenue Growth Initiative — Mrr growth resumes slowly; the flat trajectory begins to lift.",
+      "storyRole": "action"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "growth_story",
+    "title": "Performance Review",
+    "total_insights": 4,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Situation",
+        "headline": "Performance is up — here is what is driving it.",
+        "insights": [],
+        "narrative_hook": "But every growth story has a complication."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Complication",
+        "headline": "What could erode this momentum — and what to watch.",
+        "insights": [],
+        "narrative_hook": "The data points to a clear path forward."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Resolution",
+        "headline": "Where this trajectory leads and what to do to sustain it.",
+        "insights": [],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Mrr; the movement is broad-based churn (no dominant members). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Mrr is growing, with clear contributing drivers. Mrr growth is concentrated — Referral alone drove 133% of the change MoM. A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth.",
+      "keyTakeaways": [
+        "Mrr is growing, with clear contributing drivers.",
+        "Mrr growth is concentrated — Referral alone drove 133% of the change MoM.",
+        "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth.",
+        "",
+        ""
+      ],
+      "confidence": 0.898
+    },
+    "drivers": [
+      {
+        "title": "Referral — Mrr growth driver",
+        "type": "concentration",
+        "contributionPct": 132.5,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Mrr growth is concentrated — Referral alone drove 133% of the change MoM.",
+        "metric": "Mrr",
+        "dimensionValue": "Referral"
+      },
+      {
+        "title": "Referral — Mrr growth driver",
+        "type": "growth",
+        "contributionPct": 132.5,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Mrr growth was primarily driven by Referral, which contributed 133% of total Mrr growth MoM.",
+        "metric": "Mrr",
+        "dimensionValue": "Referral"
+      },
+      {
+        "title": "",
+        "type": "volume",
+        "contributionPct": 132.1,
+        "direction": "positive",
+        "confidence": 0.9,
+        "evidence": "Mrr growth was driven primarily by volume (Bookings), which accounts for 132% of the change MoM.",
+        "metric": "Mrr",
+        "dimensionValue": null
+      },
+      {
+        "title": "Inbound Marketing — Mrr decline driver",
+        "type": "decline",
+        "contributionPct": -121.8,
+        "direction": "negative",
+        "confidence": 0.95,
+        "evidence": "Inbound Marketing moved against the trend, offsetting 122% of Mrr growth MoM.",
+        "metric": "Mrr",
+        "dimensionValue": "Inbound Marketing"
+      },
+      {
+        "title": "Outbound Sales — Mrr growth driver",
+        "type": "growth",
+        "contributionPct": 54.8,
+        "direction": "positive",
+        "confidence": 0.77,
+        "evidence": "Mrr growth was also driven by Outbound Sales, which contributed 55% of total Mrr growth MoM.",
+        "metric": "Mrr",
+        "dimensionValue": "Outbound Sales"
+      }
+    ],
+    "risks": [
+      {
+        "title": "Mrr growth concentrated in Referral",
+        "type": "concentration",
+        "severity": 0.95,
+        "severityLabel": "high",
+        "confidence": 0.95,
+        "impact": "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Mrr growth is concentrated — Referral alone drove 133% of the change MoM.",
+          "Referral contributed 132% of Mrr growth MoM."
+        ],
+        "metric": "Mrr"
+      },
+      {
+        "title": "",
+        "type": "dependency",
+        "severity": 0.92,
+        "severityLabel": "high",
+        "confidence": 0.9,
+        "impact": "",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Mrr growth was driven primarily by volume (Bookings), which accounts for 132% of the change MoM.",
+          ""
+        ],
+        "metric": "Mrr"
+      },
+      {
+        "title": "Mrr growth is decelerating",
+        "type": "deceleration",
+        "severity": 0.723,
+        "severityLabel": "high",
+        "confidence": 0.742,
+        "impact": "Momentum is fading: the 42-point gap between realised and projected Mrr growth signals the current trajectory is cooling over the next 12 months.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "",
+          "That is a 42-point slowdown in momentum."
+        ],
+        "metric": "Mrr"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Diversify Mrr beyond Referral",
+        "type": "diversification",
+        "action": "Build secondary Mrr drivers so the outlook does not rest on Referral.",
+        "rationale": "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth.",
+        "expectedImpact": "Reduces the exposure of projected Mrr performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.95,
+        "metric": "Mrr",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Mrr growth concentrated in Referral"
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      },
+      {
+        "title": "Mitigate fading Mrr momentum",
+        "type": "mitigation",
+        "action": "Investigate what powered recent Mrr performance and reinforce the repeatable drivers before the trajectory cools further.",
+        "rationale": "Momentum is fading: the 42-point gap between realised and projected Mrr growth signals the current trajectory is cooling over the next 12 months.",
+        "expectedImpact": "Moves Mrr toward the best case (~48,699,007) and away from the worst (~31,390,619).",
+        "urgency": "high",
+        "confidence": 0.742,
+        "metric": "Mrr",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Mrr growth is decelerating"
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Mrr",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": -33.4,
+      "horizon": 12,
+      "confidence": 0.742,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 48699006.68,
+        "worst": 31390618.94,
+        "text": "Best case 48,699,007, worst case 31,390,619."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Launch a Recurring Revenue Growth Initiative",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Mrr performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "",
+      "confidence": 44.1,
+      "confidenceLabel": "Low",
+      "confidenceExplanation": {
+        "score": 44.1,
+        "label": "Low",
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (74/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Driver reliability from the driver engine's own confidence (90/100).",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ],
+        "evidenceStrength": [
+          {
+            "factor": "Causal evidence",
+            "score": 35.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Forecast evidence",
+            "score": 74.2,
+            "level": "Strong"
+          },
+          {
+            "factor": "Risk evidence",
+            "score": 95.0,
+            "level": "Strong"
+          },
+          {
+            "factor": "Opportunity evidence",
+            "score": 30.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Driver reliability",
+            "score": 90.4,
+            "level": "Strong"
+          },
+          {
+            "factor": "Business traceability",
+            "score": 40.0,
+            "level": "Weak"
+          }
+        ],
+        "howToImprove": [
+          "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+          "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+          "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+        ]
+      },
+      "impact": "High",
+      "urgency": "high",
+      "supportingEvidence": [
+        "",
+        "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth."
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 7.61,
+      "opportunities": [],
+      "explainabilityCard": {
+        "whatHappened": "Mrr Has Plateaued",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "evidence": [
+          "",
+          "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth."
+        ],
+        "confidence": {
+          "score": 44.1,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (74/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (90/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 74.2,
+              "level": "Strong"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 95.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 90.4,
+              "level": "Strong"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "businessImpact": "Reduces the exposure of projected Mrr performance to a single point of failure, narrowing downside risk.",
+        "recommendedAction": "Launch a Recurring Revenue Growth Initiative",
+        "expectedOutcome": "Reduces the exposure of projected Mrr performance to a single point of failure, narrowing downside risk.",
+        "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "dataLimitations": "No material data limitations identified for this decision.",
+        "missingEvidence": [
+          "Causal evidence is weak (35.0/100).",
+          "Opportunity evidence is weak (30.0/100).",
+          "Business traceability is weak (40.0/100)."
+        ]
+      },
+      "evidenceCount": 4,
+      "evidenceChain": [
+        "Cost of inaction",
+        "",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction",
+        "Mrr growth concentrated in Referral",
+        "Mrr growth is decelerating"
+      ],
+      "traceabilityScore": 100,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 44.1,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 74.2
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 95.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (74/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Driver reliability from the driver engine's own confidence (90/100).",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Launch a Recurring Revenue Growth Initiative. Across accounts, subscriptions and users, recurring revenue has held broadly flat over the period. Mrr moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "",
+          "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth."
+        ]
+      },
+      "expectedOutcome": "Mrr growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "6–18 months",
+      "outcomeScenarios": {
+        "best": "Mrr growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Mrr growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement — Mrr remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat — Mrr does not grow.",
+        "No durable growth engine forms."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Launch a Recurring Revenue Growth Initiative. Across accounts, subscriptions and users, recurring revenue has held broadly flat over the period. Mrr moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+        "whatIfWeWait": "If we wait: The business remains flat — Mrr does not grow. No durable growth engine forms.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Mrr growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a Recurring Revenue Growth Initiative",
+        "owner": "Strategy",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a Recurring Revenue Growth Initiative",
+            "description": "Run a time-boxed pilot before committing further investment in Mrr.",
+            "priority": "high",
+            "rationale": "No single emerging segment identified — validate mrr improvement directly.",
+            "owner": "Strategy",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Mrr growth concentrated in Referral"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Mrr growth concentrated in Referral"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Mrr growth concentrated in Referral"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New customer acquisition"
+          ],
+          "lagging": [
+            "Mrr growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 3,
+    "diagnostic": 3,
+    "predictive": 0,
+    "prescriptive": 4,
+    "quality_score": 0.7,
+    "valid_slides": 7,
+    "total_slides": 10,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "arr",
+      "metric": "Arr",
+      "value": 9232424412.0,
+      "delta_pct": 8.9,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "mrr",
+      "metric": "Mrr",
+      "value": 769368701.0,
+      "delta_pct": 8.9,
+      "forecast_value": 40044812.81,
+      "forecast_growth": -33.4,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "mrr",
+      "metric": "Mrr",
+      "value": 769368701.0,
+      "delta_pct": 8.9,
+      "forecast_value": 40044812.81,
+      "forecast_growth": -33.4,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "0225e32e539b",
+  "datasetId": "csv:/app/data/saas_data.csv",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Mrr",
+      "Arr",
+      "Contraction Mrr"
+    ],
+    "recommendationMetrics": [
+      "Mrr",
+      "Arr",
+      "Contraction Mrr"
+    ],
+    "forecast": {
+      "metric": "Mrr",
+      "growthPct": -33.4,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "entityRootCause": {
+    "metric": "Mrr",
+    "headline": "Mrr: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Mrr change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Mrr; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Mrr Has Plateaued",
+    "executivePosition": "Across accounts, subscriptions and users, recurring revenue has held broadly flat over the period. Mrr moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Mrr: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Launch a Recurring Revenue Growth Initiative",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Launch a Recurring Revenue Growth Initiative",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": []
+  },
+  "headline": "Mrr Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.679,
+    "signalDensity": 0.857,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "The Situation",
+      "The Complication",
+      "Key Business Insights",
+      "The Resolution",
+      "Strategic Recommendations",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Mrr",
+      "Contraction Mrr",
+      "Expansion Mrr",
+      "Arr",
+      "Saas Ltv",
+      "Bookings"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Mrr",
+    "sufficient": true,
+    "recommendedAction": "Launch a Recurring Revenue Growth Initiative",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Mrr",
+      "expectedErosion": "",
+      "forecastSupport": "",
+      "riskSupport": "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth.",
+      "severity": "critical",
+      "summary": ""
+    },
+    "decisionConfidence": {
+      "score": 44.1,
+      "label": "Low",
+      "forecastConfidence": 74.2,
+      "entityConfidence": 35.0,
+      "riskCertainty": 95.0,
+      "opportunityQuality": 30.0,
+      "driverReliability": 90.4,
+      "traceability": 40.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (74/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Driver reliability from the driver engine's own confidence (90/100).",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 10.0,
+      "confidence": 4.41,
+      "urgency": 7.5,
+      "reversibility": 5.5,
+      "executionDifficulty": 5.5,
+      "strategicAlignment": 10.0,
+      "overall": 7.61
+    },
+    "expectedOutcome": "Reduces the exposure of projected Mrr performance to a single point of failure, narrowing downside risk.",
+    "supportingEvidence": [
+      "",
+      "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth."
+    ],
+    "recommendedOption": {
+      "title": "Launch a Recurring Revenue Growth Initiative",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Mrr performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.44,
+      "urgency": "high",
+      "supportingEvidence": [
+        "",
+        "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth."
+      ],
+      "score": 7.61,
+      "rationale": "Across accounts, subscriptions and users, recurring revenue has held broadly flat over the period. Mrr moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: launch a recurring revenue growth initiative.",
+      "confidence": 0.24,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [],
+    "archetype": "strategic_stagnation",
+    "headline": "Mrr Has Plateaued",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Mrr Has Plateaued",
+          "confidence": 0.44,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Launch a Recurring Revenue Growth Initiative",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.44,
+          "source": "decision_package"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "risk_0",
+          "type": "risk",
+          "title": "Mrr growth concentrated in Referral",
+          "description": "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth.",
+          "confidence": 0.95,
+          "source": "risk_engine"
+        },
+        {
+          "id": "risk_2",
+          "type": "risk",
+          "title": "Mrr growth is decelerating",
+          "description": "Momentum is fading: the 42-point gap between realised and projected Mrr growth signals the current trajectory is cooling over the next 12 months.",
+          "confidence": 0.74,
+          "source": "risk_engine"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 44/100 (Low)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is available (74/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.; Driver reliability from the driver engine's own confidence (90/100).; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.44,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 74/100",
+          "description": "",
+          "confidence": 0.74,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 95/100",
+          "description": "",
+          "confidence": 0.95,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "forecast",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_0",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_2",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": "forecast",
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "risk_inaction",
+          "forecast",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 4,
+      "traceabilityScore": 100
+    },
+    "traceability": {
+      "overall": 100,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": 1.0,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 1.0,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 1.0,
+        "decision": 1.0,
+        "forecast": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Launch a Recurring Revenue Growth Initiative. Across accounts, subscriptions and users, recurring revenue has held broadly flat over the period. Mrr moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": [
+        "",
+        "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth."
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 44.1,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 74.2
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 95.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (74/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Driver reliability from the driver engine's own confidence (90/100).",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Cost of inaction",
+      "Mrr growth concentrated in Referral",
+      "Mrr growth is decelerating"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": "forecast",
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "risk_inaction",
+        "forecast",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Mrr",
+    "scenario": {
+      "name": "Launch a Recurring Revenue Growth Initiative",
+      "description": "Mrr Has Plateaued",
+      "expectedOutcome": "Mrr growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Mrr growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+      "baseCase": "Mrr growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement — Mrr remains flat.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Mrr growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Mrr growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "base",
+        "narrative": "Mrr growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Mrr growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement — Mrr remains flat.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Mrr growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Launch a Recurring Revenue Growth Initiative",
+      "expectedBenefit": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+      "costOfInaction": "",
+      "expectedTimeToEffect": "6–18 months",
+      "confidence": "Low",
+      "evidenceLinks": [
+        "",
+        "Cost of inaction",
+        "Mrr growth concentrated in Referral",
+        "Mrr growth is decelerating"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat — Mrr does not grow.",
+      "No durable growth engine forms."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Launch a Recurring Revenue Growth Initiative. Across accounts, subscriptions and users, recurring revenue has held broadly flat over the period. Mrr moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+      "whatIfWeWait": "If we wait: The business remains flat — Mrr does not grow. No durable growth engine forms.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Mrr growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+    },
+    "uncertain": true,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Launch a Recurring Revenue Growth Initiative",
+      "expectedOutcome": "Mrr growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months",
+      "uncertain": true,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Launch a Recurring Revenue Growth Initiative",
+    "objective": "Launch a Recurring Revenue Growth Initiative — Mrr growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Strategy",
+    "timeHorizon": "6–18 months",
+    "actions": [
+      {
+        "title": "Launch a Recurring Revenue Growth Initiative",
+        "description": "Run a time-boxed pilot before committing further investment in Mrr.",
+        "priority": "high",
+        "rationale": "No single emerging segment identified — validate mrr improvement directly.",
+        "owner": "Strategy",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Mrr growth concentrated in Referral"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Mrr growth concentrated in Referral"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Mrr growth concentrated in Referral"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch a Recurring Revenue Growth Initiative",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "New customer acquisition"
+      ],
+      "lagging": [
+        "Mrr growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Launch a Recurring Revenue Growth Initiative",
+      "nextStep": "Launch a Recurring Revenue Growth Initiative",
+      "owner": "Strategy",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "storyPlan": {
+    "subject": "Mrr",
+    "thesisHeadline": "Mrr Has Plateaued",
+    "archetype": "strategic_stagnation",
+    "beatCount": 6,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Mrr Has Plateaued",
+        "support": [
+          "Mrr is growing, with clear contributing drivers."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "situation",
+        "archetype": "big_number",
+        "renderType": "stat",
+        "headline": "Mrr growth is concentrated — Referral alone drove 133% of the change MoM.",
+        "support": [],
+        "nodeIds": [
+          "fact_1"
+        ],
+        "priority": 0.95,
+        "focus": "133%",
+        "weight": 3
+      },
+      {
+        "role": "complication",
+        "archetype": "risk",
+        "renderType": "risk",
+        "headline": "Mrr growth concentrated in Referral",
+        "support": [
+          "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth."
+        ],
+        "nodeIds": [
+          "risk_0"
+        ],
+        "priority": 0.85,
+        "focus": "high",
+        "weight": 2
+      },
+      {
+        "role": "evidence",
+        "archetype": "comparison",
+        "renderType": "comparison",
+        "headline": "Mrr growth is concentrated — Referral alone drove 133% of the change MoM.",
+        "support": [],
+        "nodeIds": [
+          "driver_0",
+          "ev_d0"
+        ],
+        "priority": 0.78,
+        "focus": "132% contribution",
+        "weight": 2
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "situation",
+    "complication",
+    "evidence",
+    "decision",
+    "appendix"
+  ],
+  "canonicalConfidence": {
+    "score": 44.1,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 3,
+    "supported": 3,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 99,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "memo": [
+        "forecast confidence capped to decision (Low)",
+        "neutralised contradictory/banned legacy prose"
+      ],
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline"
+      ],
+      "dashboard": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -2 unsupported rec(s)"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Mrr Has Plateaued",
+    "situation": {
+      "currentState": "Mrr is growing, with clear contributing drivers.",
+      "trendState": "stable",
+      "confidence": 0.898
+    },
+    "supportingPoints": [
+      "Mrr growth is concentrated — Referral alone drove 133% of the change MoM.",
+      "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth.",
+      "Mrr is projected to decline 33% over the next 12 months."
+    ],
+    "businessConsequence": "Mrr growth is concentrated — Referral alone drove 133% of the change MoM.",
+    "confidence": 0.95,
+    "whatIsHappening": "Mrr is growing, with clear contributing drivers.",
+    "whyItMatters": "Mrr growth is concentrated — Referral alone drove 133% of the change MoM.",
+    "whatToDo": "Build secondary Mrr drivers so the outlook does not rest on Referral.",
+    "lead": "whatToDo"
+  }
+}

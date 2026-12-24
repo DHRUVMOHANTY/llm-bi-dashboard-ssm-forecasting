@@ -1,0 +1,12 @@
+{
+  "units": [
+    { "id": "currency", "kind": "money", "symbol_hint": ["$", "₹", "€", "£"] },
+    { "id": "percent", "kind": "ratio", "symbol_hint": ["%"] },
+    { "id": "count", "kind": "count" },
+    { "id": "kl", "kind": "volume", "label": "kilolitres" },
+    { "id": "mt", "kind": "mass", "label": "metric tonnes" },
+    { "id": "days", "kind": "duration" },
+    { "id": "hours", "kind": "duration" },
+    { "id": "ratio", "kind": "ratio" }
+  ]
+}

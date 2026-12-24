@@ -1,0 +1,20 @@
+{
+  "domain": "hpcl_terminal",
+  "dimensions": [
+    { "id": "gate", "concept": "gate", "label": "Gate",
+      "hierarchy": ["facility", "gate"],
+      "description": "Loading / dispatch gate or lane, nested within the terminal facility." },
+    { "id": "commodity", "concept": "commodity", "label": "Commodity",
+      "hierarchy": ["commodity"],
+      "description": "Product / cargo type handled (MS, HSD, LPG, bitumen)." },
+    { "id": "operation_type", "concept": "operation_type", "label": "Operation",
+      "hierarchy": ["operation_type"],
+      "description": "Process performed on a movement (loading / unloading, export / import)." },
+    { "id": "facility", "concept": "facility", "label": "Terminal",
+      "hierarchy": ["region", "facility"],
+      "description": "The terminal / depot site (from core/assets), nested within geography." },
+    { "id": "period", "concept": "period", "label": "Period",
+      "hierarchy": ["fiscal_year", "quarter", "month"],
+      "description": "Reporting calendar (from core/time) for throughput trend and forecasting." }
+  ]
+}

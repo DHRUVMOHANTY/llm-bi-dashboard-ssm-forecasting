@@ -1,0 +1,1082 @@
+{
+  "presentationId": "pres-us-demo-773436-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Performance Review",
+  "theme": {
+    "themeId": "executive_dark"
+  },
+  "archetype": "steady_state",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 13,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Performance Review",
+      "description": "This Business review spanning 29 months of monthly data centres on sales (+34%), with supporting indicators across 1 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "June 19, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation"
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "title": "What This Means",
+      "subtitle": "Drivers, risks and recommended actions",
+      "decision": {
+        "briefing": {
+          "summary": "Sales is broadly stable. Sales decline was primarily driven by East, which contributed 52% of total Sales decline YoY. Recommended: Investigate what powered recent Sales performance and reinforce the repeatable drivers before the trajectory cools further.",
+          "keyTakeaways": [
+            "Sales is broadly stable.",
+            "Sales decline was primarily driven by East, which contributed 52% of total Sales decline YoY.",
+            "Recommended: Investigate what powered recent Sales performance and reinforce the repeatable drivers before the trajectory cools further.",
+            "Sales is projected to decline 10% over the next 12 months."
+          ],
+          "confidence": 0.773
+        },
+        "drivers": [
+          {
+            "title": "East — Sales decline driver",
+            "type": "decline",
+            "contributionPct": 51.9,
+            "direction": "negative",
+            "confidence": 0.76,
+            "evidence": "Sales decline was primarily driven by East, which contributed 52% of total Sales decline YoY.",
+            "metric": "Sales",
+            "dimensionValue": "East"
+          },
+          {
+            "title": "South — Sales decline driver",
+            "type": "decline",
+            "contributionPct": 35.2,
+            "direction": "negative",
+            "confidence": 0.68,
+            "evidence": "Sales decline was also driven by South, which contributed 35% of total Sales decline YoY.",
+            "metric": "Sales",
+            "dimensionValue": "South"
+          },
+          {
+            "title": "West — Sales decline driver",
+            "type": "decline",
+            "contributionPct": 12.9,
+            "direction": "negative",
+            "confidence": 0.56,
+            "evidence": "Sales decline was also driven by West, which contributed 13% of total Sales decline YoY.",
+            "metric": "Sales",
+            "dimensionValue": "West"
+          }
+        ],
+        "risks": [],
+        "recommendations": [
+          {
+            "title": "Mitigate fading Sales momentum",
+            "type": "mitigation",
+            "action": "Investigate what powered recent Sales performance and reinforce the repeatable drivers before the trajectory cools further.",
+            "rationale": "Sales is projected to decline 10% — momentum is deteriorating. Sales is projected to decline 10% over the next 12 months (high confidence); best case 10,447, worst case 10,428.",
+            "expectedImpact": "Moves Sales toward the best case (~10,447) and away from the worst (~10,428).",
+            "urgency": "high",
+            "confidence": 0.6,
+            "metric": "Sales",
+            "supportingDrivers": [],
+            "supportingRisks": [
+              "Sales is projected to decline"
+            ],
+            "supportingForecasts": [
+              "Sales is projected to decline 10% over the next 12 months (high confidence); best case 10,447, worst case 10,428."
+            ]
+          }
+        ],
+        "forecastOutlook": {
+          "metric": "Sales",
+          "statement": "Sales is projected to decline 10% over the next 12 months.",
+          "growthPct": -10.5,
+          "horizon": 12,
+          "confidence": 0.96,
+          "confidenceLabel": "high",
+          "scenarioRange": {
+            "best": 10446.66,
+            "worst": 10428.19,
+            "text": "Best case 10,447, worst case 10,428."
+          }
+        },
+        "fallback": null,
+        "emptyMessages": {
+          "drivers": "No material drivers identified.",
+          "risks": "No material risks identified.",
+          "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+          "briefing",
+          "drivers",
+          "risks",
+          "recommendations",
+          "forecast"
+        ]
+      },
+      "narrative": {
+        "headline": "What the numbers mean for the decisions ahead",
+        "evidence": "Sales decline was primarily driven by East, which contributed 52% of total Sales decline YoY.",
+        "implication": "Sales is projected to decline 10% over the next 12 months.",
+        "action": "Investigate what powered recent Sales performance and reinforce the repeatable drivers before the trajectory cools further."
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_situation",
+      "act": "situation",
+      "label": "The Current State",
+      "title": "The Current State",
+      "headline": "Performance is stable — the baseline is holding.",
+      "hook": "The question is: what comes next?",
+      "points": [
+        "Record Count held broadly flat year-over-year (+0.3%), essentially level with the prior period."
+      ]
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "Holding Steady",
+      "text": "Performance is stable. Business performance covering 29 months of data tells a clear story. South accounts for 34% of Sales ($254,019 of $737,304); lowest is West ($232,988). South accounts for 34% of Record Count (309 of 900); lowest is West (285).",
+      "highlights": [
+        "Sales (+34%)",
+        "Record Count (+34%)"
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "text_to_aside",
+        "cinematicLevel": 0.39
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Holding Steady tells us",
+        "evidence": "Performance is stable. Business performance covering 29 months of data tells a clear story. South accounts for 34% of Sales ($254,019 of $737,304); lowest is West ($232,988). South accounts for 34% of Record Count (309 of 900); lowest is West (285).",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "grid",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Record Count +0.3% · Sales -16.6%",
+      "kpis": [
+        {
+          "label": "Sales",
+          "value": "$737.3K",
+          "trend": "negative",
+          "unit": "USD",
+          "changePercent": -16.6,
+          "timeframe": "YoY",
+          "figureId": "sales"
+        },
+        {
+          "label": "Record Count",
+          "value": "900.00",
+          "trend": "positive",
+          "changePercent": 0.3,
+          "timeframe": "YoY",
+          "figureId": "record_count"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.5,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "kpi_grid",
+        "cinematicLevel": 0.3
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Record Count +0.3% · Sales -16.6%",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_complication",
+      "act": "complication",
+      "label": "The Horizon",
+      "title": "The Horizon",
+      "headline": "Forecast and emerging signals that will shape the next period.",
+      "hook": "Stability creates the window to act.",
+      "points": [],
+      "drivers": []
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Sales Analysis",
+      "chartType": "line",
+      "summary": "Sales trend over time",
+      "computedData": {
+        "categories": [
+          "2022-01",
+          "2022-02",
+          "2022-03",
+          "2022-04",
+          "2022-05",
+          "2022-06",
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2022-11",
+          "2022-12",
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06"
+        ],
+        "series": [
+          {
+            "name": "Sales",
+            "data": [
+              30681.45,
+              27483.82,
+              29937.64,
+              28846.79,
+              29125.34,
+              28094.19,
+              28796.66,
+              28030.28,
+              26834.52,
+              27320.58,
+              26013.07,
+              26697.15,
+              26252.21,
+              23508.98,
+              25324.83,
+              24088.14,
+              24899.89,
+              23630.96,
+              24091.91,
+              23820.41,
+              22473.66,
+              22872.34,
+              21941.56,
+              22013.72,
+              21818.92,
+              19888.52,
+              20844.25,
+              20251.38,
+              20059.35,
+              11660.99
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "South accounts for 34% of Sales ($254,019 of $737,304); lowest is West ($232,988).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Sales is contracting, with the forecast pointing to further decline of about 10% ahead",
+        "evidence": "Sales trend over time",
+        "implication": "Sales momentum is building, which strengthens the case for the forward outlook.",
+        "action": "Investigate what powered recent Sales performance and reinforce the repeatable drivers before the trajectory cools further."
+      }
+    },
+    {
+      "id": "slide_insights",
+      "type": "insight",
+      "title": "Key Business Insights",
+      "insights": [
+        {
+          "text": "South accounts for 34% of Sales ($254,019 of $737,304); lowest is West ($232,988).",
+          "severity": "positive",
+          "source": "Sales",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "Sales decreased 16.6% YoY.",
+          "severity": "negative",
+          "source": "Sales",
+          "tags": [
+            "decline_risk"
+          ]
+        },
+        {
+          "text": "South accounts for 34% of Record Count (309 of 900); lowest is West (285).",
+          "severity": "positive",
+          "source": "Record Count",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "Sales has a clean time spine (Order Date) — projectable with the SSM forecaster.",
+          "severity": "warning",
+          "source": "Sales",
+          "tags": [
+            "anomaly"
+          ]
+        },
+        {
+          "text": "Record Count increased 0.3% YoY.",
+          "severity": "warning",
+          "source": "Record Count",
+          "tags": [
+            "anomaly"
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.43,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "card_grid",
+        "cinematicLevel": 0.34
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "What Key Business Insights tells us",
+        "evidence": "South accounts for 34% of Sales ($254,019 of $737,304); lowest is West ($232,988).",
+        "implication": "South accounts for 34% of Sales ($254,019 of $737,304); lowest is West ($232,988).",
+        "action": ""
+      }
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Record Count Analysis",
+      "chartType": "bar",
+      "summary": "Record Count comparison by Region",
+      "computedData": {
+        "categories": [
+          "South",
+          "East",
+          "West"
+        ],
+        "series": [
+          {
+            "name": "Record Count",
+            "data": [
+              309.0,
+              306.0,
+              285.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "South accounts for 34% of Record Count (309 of 900); lowest is West (285).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.53,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Record Count is holding broadly flat, with the forecast pointing to growth of about 13% ahead",
+        "evidence": "Record Count comparison by Region",
+        "implication": "Record Count momentum is building, which strengthens the case for the forward outlook.",
+        "action": ""
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_resolution",
+      "act": "resolution",
+      "label": "The Opportunity",
+      "title": "The Opportunity",
+      "headline": "With the baseline secure, here is where to invest for growth.",
+      "hook": "",
+      "points": [
+        "Sales declined 16.6% year-over-year, a notable decline from the prior period."
+      ],
+      "forecastOutlook": "Sales is projected to decline 10.5% over the next 12 months.",
+      "forecastBase": "The base-case projection calls for a continued decline over the next 12 months, putting Sales at $10K at the horizon. This assumes no structural change to current trend drivers.",
+      "recommendations": [
+        {
+          "action": "Commission a root-cause review of Sales: segment the 16.6% decline by channel and region, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+          "expectedImpact": "Left unaddressed, the trajectory points toward $10K; acting now can arrest the 16.6% decline and protect the plan.",
+          "urgency": "critical"
+        },
+        {
+          "action": "Monitor Record Count for directional confirmation before committing resources — the signal is not yet decisive enough to act on.",
+          "expectedImpact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Record Count.",
+          "urgency": "medium"
+        }
+      ]
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Sales Forecast",
+      "model": "Mamba SSM",
+      "metric": "Sales",
+      "forecastDays": 360,
+      "confidenceInterval": true,
+      "artifactId": "artifact-sales",
+      "forecastMeta": {
+        "model": "Mamba SSM",
+        "model_id": "mamba",
+        "horizon_steps": 12,
+        "grain": "month",
+        "horizon_days": 360,
+        "horizon_label": "360 Days",
+        "confidence": 0.96,
+        "confidence_pct": 96,
+        "confidence_label": "high",
+        "interval_pct": 95
+      },
+      "summary": "Mamba SSM projects Sales to decline 10.5% over the next 12 months.",
+      "computedData": {
+        "historical": [
+          30681.45,
+          27483.82,
+          29937.64,
+          28846.79,
+          29125.34,
+          28094.19,
+          28796.66,
+          28030.28,
+          26834.52,
+          27320.58,
+          26013.07,
+          26697.15,
+          26252.21,
+          23508.98,
+          25324.83,
+          24088.14,
+          24899.89,
+          23630.96,
+          24091.91,
+          23820.41,
+          22473.66,
+          22872.34,
+          21941.559999999998,
+          22013.72,
+          21818.92,
+          19888.52,
+          20844.25,
+          20251.38,
+          20059.35,
+          11660.99
+        ],
+        "forecast": [
+          24818.517578125,
+          23895.123046875,
+          23537.607421875,
+          23468.3203125,
+          23458.724609375,
+          24130.5625,
+          23644.259765625,
+          21371.404296875,
+          24470.052734375,
+          23894.384765625,
+          24168.517578125,
+          10437.421875
+        ],
+        "lower": [
+          24809.28125,
+          23885.88671875,
+          23528.37109375,
+          23459.083984375,
+          23449.48828125,
+          24121.326171875,
+          23635.0234375,
+          21362.16796875,
+          24460.81640625,
+          23885.1484375,
+          24159.28125,
+          10428.1865234375
+        ],
+        "upper": [
+          24827.75390625,
+          23904.359375,
+          23546.84375,
+          23477.556640625,
+          23467.9609375,
+          24139.798828125,
+          23653.49609375,
+          21380.640625,
+          24479.2890625,
+          23903.62109375,
+          24177.75390625,
+          10446.6572265625
+        ],
+        "labels": [
+          "2022-01-01",
+          "2022-02-01",
+          "2022-03-01",
+          "2022-04-01",
+          "2022-05-01",
+          "2022-06-01",
+          "2022-07-01",
+          "2022-08-01",
+          "2022-09-01",
+          "2022-10-01",
+          "2022-11-01",
+          "2022-12-01",
+          "2023-01-01",
+          "2023-02-01",
+          "2023-03-01",
+          "2023-04-01",
+          "2023-05-01",
+          "2023-06-01",
+          "2023-07-01",
+          "2023-08-01",
+          "2023-09-01",
+          "2023-10-01",
+          "2023-11-01",
+          "2023-12-01",
+          "2024-01-01",
+          "2024-02-01",
+          "2024-03-01",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-06-01",
+          "2024-07-01",
+          "2024-08-01",
+          "2024-09-01",
+          "2024-10-01",
+          "2024-11-01",
+          "2024-12-01",
+          "2025-01-01",
+          "2025-02-01",
+          "2025-03-01",
+          "2025-04-01",
+          "2025-05-01",
+          "2025-06-01"
+        ]
+      },
+      "speakerNotes": "",
+      "figureId": "sales",
+      "scenarioBest": 10446.66,
+      "scenarioWorst": 10428.19,
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "calm",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "Sales is contracting, with the forecast pointing to further decline of about 10% ahead",
+        "evidence": "Mamba SSM projects Sales to decline 10.5% over the next 12 months.",
+        "implication": "Sales is projected to decline 10% over the next 12 months.",
+        "action": "Investigate what powered recent Sales performance and reinforce the repeatable drivers before the trajectory cools further."
+      }
+    },
+    {
+      "id": "slide_recommendations",
+      "type": "recommendation",
+      "title": "Strategic Recommendations",
+      "recommendations": [
+        {
+          "title": "Scale Sales Success Model",
+          "description": "Replicate the Sales success model across lower-performing regions or segments.",
+          "priority": "high",
+          "impact": "high",
+          "effort": "medium"
+        },
+        {
+          "title": "Reverse Sales Decline",
+          "description": "Launch a targeted Sales recovery programme — investigate root causes and set measurable milestones.",
+          "priority": "medium",
+          "impact": "medium",
+          "effort": "medium"
+        },
+        {
+          "title": "Scale Record Count Success Model",
+          "description": "Replicate the Record Count success model across lower-performing regions or segments.",
+          "priority": "medium",
+          "impact": "medium",
+          "effort": "medium"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.42,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "list_flow",
+        "cinematicLevel": 0.34
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "What Strategic Recommendations tells us",
+        "evidence": "Scale Sales Success Model",
+        "implication": "Replicate the Sales success model across lower-performing regions or segments.",
+        "action": "Scale Sales Success Model"
+      }
+    },
+    {
+      "id": "slide_summary",
+      "type": "summary",
+      "title": "Key Takeaways",
+      "points": [
+        "Dataset: 90 records across 4 fields",
+        "Sales (+34%)",
+        "Record Count (+34%)"
+      ],
+      "conclusion": "Business data reveals measurable trends requiring strategic action.",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.59,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "close",
+        "layoutStyle": "editorial",
+        "attentionFlow": "list_centered",
+        "cinematicLevel": 0.63
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "What Key Takeaways tells us",
+        "evidence": "Dataset: 90 records across 4 fields",
+        "implication": "Business data reveals measurable trends requiring strategic action.",
+        "action": ""
+      }
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "steady_state",
+    "title": "Performance Review",
+    "total_insights": 2,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Current State",
+        "headline": "Performance is stable — the baseline is holding.",
+        "insights": [
+          {
+            "metric": "Record Count",
+            "observation": "Record Count held broadly flat year-over-year (+0.3%), essentially level with the prior period.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "medium",
+            "confidence": 0.563,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": 0.3,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": "The question is: what comes next?"
+      },
+      {
+        "act_id": "complication",
+        "label": "The Horizon",
+        "headline": "Forecast and emerging signals that will shape the next period.",
+        "insights": [],
+        "narrative_hook": "Stability creates the window to act."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Opportunity",
+        "headline": "With the baseline secure, here is where to invest for growth.",
+        "insights": [
+          {
+            "metric": "Sales",
+            "observation": "Sales declined 16.6% year-over-year, a notable decline from the prior period.",
+            "driver": "The 16.6% decline points to demand softness, competitive pressure, or mix deterioration. Segment-level analysis is needed to isolate the primary driver before corrective action.",
+            "impact": "At this rate, full-year headwinds are material — financial posture and investment capacity face direct pressure if unaddressed this quarter.",
+            "risk": "Continued deterioration compounds quarterly — financial reserves and investment capacity face direct pressure if the trend is not arrested within the current period.",
+            "opportunity": "Arresting the highest-impact areas of decline first will have outsized effect on overall recovery and restore leadership confidence.",
+            "recommendation": "Initiate a root-cause analysis for Sales immediately: segment the 16.6% decline by channel and geography, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+            "severity": "critical",
+            "confidence": 0.721,
+            "polarity": "negative",
+            "category": "risk",
+            "archetype_hints": [
+              "risk_alert",
+              "turnaround"
+            ],
+            "magnitude_pct": -16.6,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Sales",
+      "observation": "Sales declined 16.6% year-over-year, a notable decline from the prior period.",
+      "driver": "The 16.6% decline points to demand softness, competitive pressure, or mix deterioration. Segment-level analysis is needed to isolate the primary driver before corrective action.",
+      "impact": "At this rate, full-year headwinds are material — financial posture and investment capacity face direct pressure if unaddressed this quarter.",
+      "risk": "Continued deterioration compounds quarterly — financial reserves and investment capacity face direct pressure if the trend is not arrested within the current period.",
+      "opportunity": "Arresting the highest-impact areas of decline first will have outsized effect on overall recovery and restore leadership confidence.",
+      "recommendation": "Initiate a root-cause analysis for Sales immediately: segment the 16.6% decline by channel and geography, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+      "severity": "critical",
+      "confidence": 0.721,
+      "polarity": "negative",
+      "category": "risk",
+      "archetype_hints": [
+        "risk_alert",
+        "turnaround"
+      ],
+      "magnitude_pct": -16.6,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Record Count",
+      "observation": "Record Count held broadly flat year-over-year (+0.3%), essentially level with the prior period.",
+      "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "medium",
+      "confidence": 0.563,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": 0.3,
+      "source_kind": "signal"
+    }
+  ],
+  "recommendations": [
+    {
+      "metric": "Sales",
+      "action": "Commission a root-cause review of Sales: segment the 16.6% decline by channel and region, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+      "rationale": "Sales fell 16.6% year-over-year, and the forecast projects further decline of 10.5% over the next 12 months (high confidence).",
+      "expected_impact": "Left unaddressed, the trajectory points toward $10K; acting now can arrest the 16.6% decline and protect the plan.",
+      "urgency": "critical",
+      "confidence": 0.79,
+      "confidence_label": "high",
+      "category": "risk",
+      "polarity": "negative"
+    },
+    {
+      "metric": "Record Count",
+      "action": "Monitor Record Count for directional confirmation before committing resources — the signal is not yet decisive enough to act on.",
+      "rationale": "Record Count rose 0.3% year-over-year, and the forecast projects continued growth of 12.7% over the next 12 months (high confidence).",
+      "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Record Count.",
+      "urgency": "medium",
+      "confidence": 0.7,
+      "confidence_label": "moderate",
+      "category": "stable",
+      "polarity": "neutral"
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Sales is broadly stable. Sales decline was primarily driven by East, which contributed 52% of total Sales decline YoY. Recommended: Investigate what powered recent Sales performance and reinforce the repeatable drivers before the trajectory cools further.",
+      "keyTakeaways": [
+        "Sales is broadly stable.",
+        "Sales decline was primarily driven by East, which contributed 52% of total Sales decline YoY.",
+        "Recommended: Investigate what powered recent Sales performance and reinforce the repeatable drivers before the trajectory cools further.",
+        "Sales is projected to decline 10% over the next 12 months."
+      ],
+      "confidence": 0.773
+    },
+    "drivers": [
+      {
+        "title": "East — Sales decline driver",
+        "type": "decline",
+        "contributionPct": 51.9,
+        "direction": "negative",
+        "confidence": 0.76,
+        "evidence": "Sales decline was primarily driven by East, which contributed 52% of total Sales decline YoY.",
+        "metric": "Sales",
+        "dimensionValue": "East"
+      },
+      {
+        "title": "South — Sales decline driver",
+        "type": "decline",
+        "contributionPct": 35.2,
+        "direction": "negative",
+        "confidence": 0.68,
+        "evidence": "Sales decline was also driven by South, which contributed 35% of total Sales decline YoY.",
+        "metric": "Sales",
+        "dimensionValue": "South"
+      },
+      {
+        "title": "West — Sales decline driver",
+        "type": "decline",
+        "contributionPct": 12.9,
+        "direction": "negative",
+        "confidence": 0.56,
+        "evidence": "Sales decline was also driven by West, which contributed 13% of total Sales decline YoY.",
+        "metric": "Sales",
+        "dimensionValue": "West"
+      }
+    ],
+    "risks": [],
+    "recommendations": [
+      {
+        "title": "Mitigate fading Sales momentum",
+        "type": "mitigation",
+        "action": "Investigate what powered recent Sales performance and reinforce the repeatable drivers before the trajectory cools further.",
+        "rationale": "Sales is projected to decline 10% — momentum is deteriorating. Sales is projected to decline 10% over the next 12 months (high confidence); best case 10,447, worst case 10,428.",
+        "expectedImpact": "Moves Sales toward the best case (~10,447) and away from the worst (~10,428).",
+        "urgency": "high",
+        "confidence": 0.6,
+        "metric": "Sales",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Sales is projected to decline"
+        ],
+        "supportingForecasts": [
+          "Sales is projected to decline 10% over the next 12 months (high confidence); best case 10,447, worst case 10,428."
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Sales",
+      "statement": "Sales is projected to decline 10% over the next 12 months.",
+      "growthPct": -10.5,
+      "horizon": 12,
+      "confidence": 0.96,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 10446.66,
+        "worst": 10428.19,
+        "text": "Best case 10,447, worst case 10,428."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ]
+  },
+  "presentationQualityAudit": {
+    "descriptive": 2,
+    "diagnostic": 3,
+    "predictive": 0,
+    "prescriptive": 4,
+    "quality_score": 0.778,
+    "valid_slides": 7,
+    "total_slides": 9,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 900.0,
+      "delta_pct": 0.3,
+      "forecast_value": 20.29,
+      "forecast_growth": 12.7,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "sales",
+      "metric": "Sales",
+      "value": 737303.51,
+      "delta_pct": -16.6,
+      "forecast_value": 10437.42,
+      "forecast_growth": -10.5,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "sales",
+      "metric": "Sales",
+      "value": 737303.51,
+      "delta_pct": -16.6,
+      "forecast_value": 10437.42,
+      "forecast_growth": -10.5,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  }
+}

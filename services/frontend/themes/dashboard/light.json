@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "id": "light",
+    "label": "Clarity",
+    "description": "Stripe-restraint light system — ink navy, one confident indigo, flat hairline surfaces, no glass or glow",
+    "isDark": false,
+    "version": "2.0.0",
+    "category": "dashboard"
+  },
+  "color": {
+    "background": "#ffffff",
+    "foreground": "#0a2540",
+    "card": "#ffffff",
+    "cardForeground": "#0a2540",
+    "primary": "#0C5B52",
+    "primaryForeground": "#ffffff",
+    "secondary": "#f6f9fc",
+    "secondaryForeground": "#0a2540",
+    "muted": "#f6f9fc",
+    "mutedForeground": "#3f4b5b",
+    "accent": "#0C5B52",
+    "accentForeground": "#ffffff",
+    "border": "#e3e8ee",
+    "input": "#f6f9fc",
+    "ring": "#0C5B52",
+    "destructive": "#df1b41",
+    "success": "#15803d",
+    "warning": "#b45309"
+  },
+  "gradient": {
+    "hero": "radial-gradient(ellipse at 70% 0%, rgba(12, 91, 82, 0.05) 0%, transparent 62%)",
+    "card": "none",
+    "primary": "linear-gradient(180deg, #0C5B52 0%, #0a4a43 100%)",
+    "sidebar": "linear-gradient(180deg, #ffffff 0%, #ffffff 100%)",
+    "chartArea": "linear-gradient(180deg, rgba(12, 91, 82, 0.06) 0%, transparent 100%)"
+  },
+  "glass": {
+    "bg": "#ffffff",
+    "bgHover": "#f6f9fc",
+    "border": "rgba(10, 37, 64, 0.08)",
+    "blur": "0px",
+    "shadow": "0 1px 2px rgba(10, 37, 64, 0.04), 0 1px 3px rgba(10, 37, 64, 0.06)",
+    "saturate": "100%"
+  },
+  "typography": {
+    "fontSans": "Inter",
+    "fontMono": "JetBrains Mono",
+    "fontDisplay": "Space Grotesk",
+    "fontHeading": "Space Grotesk",
+    "fontBody": "Inter",
+    "radius": "0.625rem"
+  },
+  "chart": {
+    "palette": ["#0C5B52", "#0B1220", "#3FB8A6", "#586173", "#00857a", "#9AA3B2", "#B42318", "#15803D"],
+    "grid": "rgba(10, 37, 64, 0.06)",
+    "axis": "#8792a2",
+    "tooltipBg": "#ffffff",
+    "tooltipBorder": "rgba(10, 37, 64, 0.10)"
+  },
+  "ppt": {
+    "background": "#ffffff",
+    "text": "#0a2540",
+    "accent": "#0C5B52",
+    "accentSecondary": "#0a2540",
+    "fontHeading": "Inter",
+    "fontBody": "Inter"
+  }
+}

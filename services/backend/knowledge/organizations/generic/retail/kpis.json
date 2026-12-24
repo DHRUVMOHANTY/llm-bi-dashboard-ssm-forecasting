@@ -1,0 +1,107 @@
+{
+  "domain": "retail",
+  "kpis": [
+    {
+      "id": "net_revenue",
+      "name": "Net Revenue",
+      "concept": "revenue",
+      "direction": "higher_is_better",
+      "format": "currency",
+      "description": "Total sales value net of discounts and returns.",
+      "related_dimensions": [
+        "outlet",
+        "product",
+        "region"
+      ],
+      "expected_units": "currency",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "gross_margin_pct",
+      "name": "Gross Margin %",
+      "concept": "gross_margin",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Gross profit as a share of revenue.",
+      "related_dimensions": [
+        "product",
+        "outlet"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "units_sold",
+      "name": "Units Sold",
+      "concept": "units_sold",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Total product units sold in the period.",
+      "related_dimensions": [
+        "product",
+        "outlet"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "sell_through_rate",
+      "name": "Sell-Through Rate",
+      "concept": "sell_through",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Share of received inventory sold within the period.",
+      "related_dimensions": [
+        "product"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "footfall",
+      "name": "Footfall",
+      "concept": "footfall",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Number of customer visits to outlets.",
+      "related_dimensions": [
+        "outlet",
+        "region"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "markdown_spend",
+      "name": "Markdown Spend",
+      "concept": "discount",
+      "direction": "lower_is_better",
+      "format": "currency",
+      "description": "Total value of price reductions applied to move stock.",
+      "related_dimensions": [
+        "product",
+        "outlet"
+      ],
+      "expected_units": "currency",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    }
+  ]
+}

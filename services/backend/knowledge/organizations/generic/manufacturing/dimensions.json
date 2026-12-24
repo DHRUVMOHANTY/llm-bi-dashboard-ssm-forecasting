@@ -1,0 +1,89 @@
+{
+  "domain": "manufacturing",
+  "dimensions": [
+    {
+      "id": "production_line",
+      "concept": "production_line",
+      "label": "Production Line",
+      "hierarchy": ["plant_area", "production_line"],
+      "description": "The production or assembly line on which work is performed — the primary drill-down dimension for OEE and throughput analysis."
+    },
+    {
+      "id": "machine",
+      "concept": "machine",
+      "label": "Machine",
+      "hierarchy": ["production_line", "machine"],
+      "description": "Individual machine or production asset; child of its production line. The grain at which MTBF, MTTR and downtime are recorded."
+    },
+    {
+      "id": "work_station",
+      "concept": "work_station",
+      "label": "Work Station",
+      "hierarchy": ["production_line", "work_station"],
+      "description": "Discrete station within a line or cell where a defined manufacturing operation is performed."
+    },
+    {
+      "id": "production_cell",
+      "concept": "production_cell",
+      "label": "Production Cell",
+      "hierarchy": ["plant_area", "production_cell"],
+      "description": "A self-contained cluster of machines arranged for cellular (lean) manufacturing of a product family."
+    },
+    {
+      "id": "shift",
+      "concept": "shift",
+      "label": "Production Shift",
+      "hierarchy": ["production_period", "shift"],
+      "description": "The shift (day / afternoon / night) within which production and OEE are measured."
+    },
+    {
+      "id": "work_order",
+      "concept": "work_order",
+      "label": "Work Order",
+      "hierarchy": ["work_order"],
+      "description": "Manufacturing instruction to produce a specific quantity of a part — the transactional grain for schedule adherence and attainment tracking."
+    },
+    {
+      "id": "production_batch",
+      "concept": "production_batch",
+      "label": "Production Batch / Lot",
+      "hierarchy": ["work_order", "production_batch"],
+      "description": "A defined quantity produced under the same conditions in one run — the grain for yield, scrap and quality tracking in process and batch manufacturing."
+    },
+    {
+      "id": "product_part",
+      "concept": "product_part",
+      "label": "Product / Part",
+      "hierarchy": ["product_part"],
+      "description": "The specific part number, assembly or finished good being produced — the product dimension for quality and throughput analysis."
+    },
+    {
+      "id": "defect_type",
+      "concept": "defect_type",
+      "label": "Defect Type",
+      "hierarchy": ["defect_type"],
+      "description": "Classification of the non-conformance (dimensional, surface, functional, cosmetic) used to direct root-cause action."
+    },
+    {
+      "id": "operator",
+      "concept": "operator",
+      "label": "Operator",
+      "hierarchy": ["shift", "operator"],
+      "description": "Individual production operator or machine technician; used for operator-level quality and output analysis."
+    },
+    {
+      "id": "plant_area",
+      "concept": "plant_area",
+      "label": "Plant Area",
+      "hierarchy": ["plant_area"],
+      "description": "Functional section of the factory floor (machining bay, assembly hall, paint shop, quality lab) for area-level roll-up."
+    },
+    {
+      "id": "production_period",
+      "concept": "production_period",
+      "label": "Production Period",
+      "hierarchy": ["fiscal_year", "quarter", "month"],
+      "description": "Reporting calendar period (from core/time) for trend and period-over-period manufacturing analysis."
+    }
+  ]
+}

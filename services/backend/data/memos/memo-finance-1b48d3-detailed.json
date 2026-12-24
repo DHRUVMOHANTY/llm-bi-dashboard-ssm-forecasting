@@ -1,0 +1,1225 @@
+{
+  "memoId": "memo-finance-1b48d3-detailed",
+  "datasetId": "csv:/app/data/hpcl_finance_data.csv",
+  "type": "memo",
+  "title": "Revenue Growth Has Plateaued",
+  "subtitle": "Business · Prepared July 21, 2026",
+  "audience": null,
+  "archetype": "steady_state",
+  "themeId": "boardroom_light",
+  "accent": "#a78bfa",
+  "generatedAt": "2026-07-21T14:14:16.279482",
+  "summary": "Revenue Growth moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+  "metrics": [
+    {
+      "label": "Revenue",
+      "value": "$1518.6B",
+      "change": 2.4,
+      "format": "currency",
+      "timeframe": "YoY",
+      "figureId": "revenue"
+    },
+    {
+      "label": "Net Income",
+      "value": "$121.1B",
+      "change": 1.6,
+      "format": "currency",
+      "timeframe": "YoY",
+      "figureId": "net_income"
+    },
+    {
+      "label": "Revenue Growth",
+      "value": "$7.7K",
+      "change": 13.4,
+      "format": "currency",
+      "timeframe": "YoY",
+      "figureId": "revenue_growth"
+    },
+    {
+      "label": "Margin %",
+      "value": "13.1%",
+      "change": -1.3,
+      "format": "percent",
+      "timeframe": "YoY",
+      "figureId": "margin"
+    },
+    {
+      "label": "Record Count",
+      "value": "1.2K",
+      "change": null,
+      "format": "number",
+      "timeframe": "YoY",
+      "figureId": "record_count"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Net Income held broadly flat year-over-year (+1.6%), essentially level with the prior period",
+      "detail": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "severity": "info"
+    },
+    {
+      "title": "Margin % held broadly flat year-over-year (-1.3%), essentially level with the prior period",
+      "detail": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "severity": "info"
+    }
+  ],
+  "recommendations": [],
+  "outlook": "This assumes no structural change to current trend drivers. Forecast confidence is high — 12 periods of history support this projection. Use it as a reliable planning anchor.",
+  "footer": "Prepared by AI Analytics · Business · July 21, 2026",
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Revenue Growth is growing, with clear contributing drivers. Revenue Growth growth is concentrated — Refinery Mumbai alone drove 159% of the change MoM. A slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth.",
+      "keyTakeaways": [
+        "Revenue Growth is growing, with clear contributing drivers.",
+        "Revenue Growth growth is concentrated — Refinery Mumbai alone drove 159% of the change MoM.",
+        "A slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth.",
+        ""
+      ],
+      "confidence": 0.95
+    },
+    "drivers": [
+      {
+        "title": "Refinery Mumbai — Revenue Growth growth driver",
+        "type": "concentration",
+        "contributionPct": 158.6,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Revenue Growth growth is concentrated — Refinery Mumbai alone drove 159% of the change MoM.",
+        "metric": "Revenue Growth",
+        "dimensionValue": "Refinery Mumbai"
+      },
+      {
+        "title": "Refinery Mumbai — Revenue Growth growth driver",
+        "type": "growth",
+        "contributionPct": 158.6,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Revenue Growth growth was primarily driven by Refinery Mumbai, which contributed 159% of total Revenue Growth growth MoM.",
+        "metric": "Revenue Growth",
+        "dimensionValue": "Refinery Mumbai"
+      },
+      {
+        "title": "Aviation Fuels — Revenue Growth growth driver",
+        "type": "growth",
+        "contributionPct": 120.1,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Revenue Growth growth was also driven by Aviation Fuels, which contributed 120% of total Revenue Growth growth MoM.",
+        "metric": "Revenue Growth",
+        "dimensionValue": "Aviation Fuels"
+      },
+      {
+        "title": "LPG Division — Revenue Growth decline driver",
+        "type": "decline",
+        "contributionPct": -117.3,
+        "direction": "negative",
+        "confidence": 0.95,
+        "evidence": "LPG Division moved against the trend, offsetting 117% of Revenue Growth growth MoM.",
+        "metric": "Revenue Growth",
+        "dimensionValue": "LPG Division"
+      }
+    ],
+    "risks": [
+      {
+        "title": "Revenue Growth growth concentrated in Refinery Mumbai",
+        "type": "concentration",
+        "severity": 0.95,
+        "severityLabel": "high",
+        "confidence": 0.95,
+        "impact": "A slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Revenue Growth growth is concentrated — Refinery Mumbai alone drove 159% of the change MoM.",
+          "Refinery Mumbai contributed 159% of Revenue Growth growth MoM."
+        ],
+        "metric": "Revenue Growth"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Diversify Revenue Growth beyond Refinery Mumbai",
+        "type": "diversification",
+        "action": "Build secondary Revenue Growth drivers so the outlook does not rest on Refinery Mumbai.",
+        "rationale": "Restates the same evidence already covered under \"Revenue Growth growth concentrated in Refinery Mumbai\" — see that section for detail.",
+        "expectedImpact": "Reduces the exposure of projected Revenue Growth performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.95,
+        "metric": "Revenue Growth",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Revenue Growth growth concentrated in Refinery Mumbai"
+        ],
+        "supportingForecasts": []
+      }
+    ],
+    "forecastOutlook": null,
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Revenue Growth",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Revenue Growth performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "If no action is taken, a slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth.",
+      "confidence": 42.2,
+      "confidenceLabel": "Low",
+      "confidenceExplanation": {
+        "score": 42.2,
+        "label": "Low",
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Driver reliability from the driver engine's own confidence (95/100).",
+          "Evidence is thin; confidence capped — leadership judgement required.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ],
+        "evidenceStrength": [
+          {
+            "factor": "Causal evidence",
+            "score": 35.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Forecast evidence",
+            "score": 50.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Risk evidence",
+            "score": 95.0,
+            "level": "Strong"
+          },
+          {
+            "factor": "Opportunity evidence",
+            "score": 30.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Driver reliability",
+            "score": 95.0,
+            "level": "Strong"
+          },
+          {
+            "factor": "Business traceability",
+            "score": 40.0,
+            "level": "Weak"
+          }
+        ],
+        "howToImprove": [
+          "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+          "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+          "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+        ]
+      },
+      "impact": "High",
+      "urgency": "high",
+      "supportingEvidence": [
+        "A slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth."
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 6.89,
+      "opportunities": [],
+      "explainabilityCard": {
+        "whatHappened": "Revenue Growth Has Plateaued",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "evidence": [
+          "A slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth."
+        ],
+        "confidence": {
+          "score": 42.2,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (95/100).",
+            "Evidence is thin; confidence capped — leadership judgement required.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 95.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 95.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "businessImpact": "Reduces the exposure of projected Revenue Growth performance to a single point of failure, narrowing downside risk.",
+        "recommendedAction": "Launch a Targeted Improvement Initiative for Revenue Growth",
+        "expectedOutcome": "Reduces the exposure of projected Revenue Growth performance to a single point of failure, narrowing downside risk.",
+        "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "dataLimitations": "No material data limitations identified for this decision.",
+        "missingEvidence": [
+          "Causal evidence is weak (35.0/100).",
+          "Opportunity evidence is weak (30.0/100).",
+          "Business traceability is weak (40.0/100)."
+        ]
+      },
+      "evidenceCount": 2,
+      "evidenceChain": [
+        "Cost of inaction",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction",
+        "Revenue Growth growth concentrated in Refinery Mumbai"
+      ],
+      "traceabilityScore": 90,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 42.2,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 50.0
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 95.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Driver reliability from the driver engine's own confidence (95/100).",
+          "Evidence is thin; confidence capped — leadership judgement required.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Revenue Growth. Across business units, profit centres and segments, profitability and cash has held broadly flat over the period. Revenue Growth moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "A slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth."
+        ]
+      },
+      "expectedOutcome": "Revenue Growth growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "6–18 months",
+      "outcomeScenarios": {
+        "best": "Revenue Growth growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Revenue Growth growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement — Revenue Growth remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat — Revenue Growth does not grow.",
+        "No durable growth engine forms."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Revenue Growth. Across business units, profit centres and segments, profitability and cash has held broadly flat over the period. Revenue Growth moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+        "whatIfWeWait": "If we wait: The business remains flat — Revenue Growth does not grow. No durable growth engine forms.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Revenue Growth growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a Targeted Improvement Initiative for Revenue Growth",
+        "owner": "Strategy",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a Targeted Improvement Initiative for Revenue Growth",
+            "description": "Run a time-boxed pilot before committing further investment in Revenue Growth.",
+            "priority": "high",
+            "rationale": "No single emerging segment identified — validate revenue growth improvement directly.",
+            "owner": "Strategy",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "Cost of inaction",
+              "Revenue Growth growth concentrated in Refinery Mumbai"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "Cost of inaction",
+              "Revenue Growth growth concentrated in Refinery Mumbai"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "Cost of inaction",
+              "Revenue Growth growth concentrated in Refinery Mumbai"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New initiative activity"
+          ],
+          "lagging": [
+            "Revenue Growth growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "paragraphs": [
+        "Revenue Growth moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+      ]
+    },
+    {
+      "title": "Key Drivers",
+      "paragraphs": [
+        "No statistically reliable root cause identified.",
+        "Notably, recent Revenue Growth movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ]
+    },
+    {
+      "title": "Emerging Risks",
+      "paragraphs": [
+        "The data surfaces no concentration, deceleration, or volatility signals of sufficient magnitude to threaten the near-term outlook. The absence of a flagged risk is itself a data point: it reflects operational breadth and a lack of dangerous dependency on any single segment. This position of resilience should be actively maintained — not treated as a permanent condition — through disciplined monitoring of the leading indicators identified in the Drivers section."
+      ]
+    },
+    {
+      "title": "Growth Opportunities",
+      "paragraphs": [
+        "No entity currently shows growth momentum on a material base — the portfolio lacks an organic growth signal. This is itself the finding."
+      ]
+    },
+    {
+      "title": "Forecast Outlook",
+      "paragraphs": [
+        "Confidence in this outlook is low."
+      ]
+    },
+    {
+      "title": "Strategic Recommendations",
+      "paragraphs": [
+        "Evidence does not support a single entity-level intervention for Revenue Growth; the movement is broad-based churn (no dominant members). Monitor before acting."
+      ]
+    },
+    {
+      "title": "Decision Required",
+      "paragraphs": [
+        "Recommended Action: Launch a Targeted Improvement Initiative for Revenue Growth.",
+        "Why: No organic growth signal exists in the current portfolio.",
+        "Expected Impact: Reduces the exposure of projected Revenue Growth performance to a single point of failure, narrowing downside risk.",
+        "Expected Downside: Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "Cost Of Inaction: If no action is taken, a slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth.",
+        "Confidence: Low (42/100).",
+        "Supporting Evidence: A slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth."
+      ]
+    },
+    {
+      "title": "Expected Outcomes",
+      "paragraphs": [
+        "If we act:.",
+        "Notably, best — Revenue Growth growth momentum is restored as new channels take hold. (uncertain on current evidence).",
+        "At the same time, base — Revenue Growth growth resumes slowly; the flat trajectory begins to lift.",
+        "Worst — No measurable improvement — Revenue Growth remains flat.",
+        "Notably, expected — Revenue Growth growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months).",
+        "Confidence is low — treat these scenarios as directional, not point estimates.",
+        "If we do nothing: The business remains flat — Revenue Growth does not grow. No durable growth engine forms."
+      ]
+    },
+    {
+      "title": "Execution Plan",
+      "paragraphs": [
+        "Objective: Launch a Targeted Improvement Initiative for Revenue Growth — Revenue Growth growth resumes slowly; the flat trajectory begins to lift.",
+        "This is a validate-first plan — prove the opportunity with a pilot before committing major investment.",
+        "What happens next: Launch a Targeted Improvement Initiative for Revenue Growth; Run a pilot and instrument leading indicators; Define leading and lagging success metrics; Review pilot results before committing further investment.",
+        "Who owns it: Strategy (Leadership sponsors).",
+        "How success is measured: leading — New initiative activity; lagging — Revenue Growth growth.",
+        "When leadership reviews progress: 30-day (Execution check); 90-day (Early outcome check); 180-day (Strategy review)."
+      ]
+    },
+    {
+      "title": "Supporting Evidence",
+      "paragraphs": [
+        "1. Cost of inaction.",
+        "At the same time, 2. Revenue Growth growth concentrated in Refinery Mumbai."
+      ]
+    }
+  ],
+  "wordCount": 425,
+  "renderedFigures": [
+    {
+      "figure_id": "margin",
+      "metric": "Margin %",
+      "value": 0.13068855013130992,
+      "delta_pct": -1.3,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue_growth",
+      "metric": "Revenue Growth",
+      "value": 7655.36,
+      "delta_pct": 13.4,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "net_income",
+      "metric": "Net Income",
+      "value": 121052219739.0,
+      "delta_pct": 1.6,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 1518619939961.0,
+      "delta_pct": 2.4,
+      "forecast_value": 109255692139.52,
+      "forecast_growth": -4.9,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 1200.0,
+      "delta_pct": null,
+      "forecast_value": 91.69,
+      "forecast_growth": -1.4,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 1518619939961.0,
+      "delta_pct": 2.4,
+      "forecast_value": 109255692139.52,
+      "forecast_growth": -4.9,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "bundleId": "e3004ecbc327",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Revenue",
+      "Net Income",
+      "Revenue Growth"
+    ],
+    "recommendationMetrics": [
+      "Revenue",
+      "Revenue Growth"
+    ],
+    "forecast": {
+      "metric": "Revenue",
+      "growthPct": -4.9,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "entityRootCause": {
+    "metric": "Revenue Growth",
+    "headline": "Revenue Growth: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Revenue Growth change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Revenue Growth; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Revenue Growth Has Plateaued",
+    "executivePosition": "Across business units, profit centres and segments, profitability and cash has held broadly flat over the period. Revenue Growth moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Revenue Growth: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Launch a Targeted Improvement Initiative for Revenue Growth",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Launch a Targeted Improvement Initiative for Revenue Growth",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": []
+  },
+  "headline": "Revenue Growth Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.702,
+    "signalDensity": 0.846,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "The Situation",
+      "The Complication",
+      "Key Business Insights",
+      "The Resolution",
+      "Strategic Recommendations",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Revenue",
+      "Revenue Growth",
+      "Operating Profit",
+      "Net Income",
+      "Margin %"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Revenue Growth",
+    "sufficient": true,
+    "recommendedAction": "Launch a Targeted Improvement Initiative for Revenue Growth",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Revenue Growth",
+      "expectedErosion": "A slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth.",
+      "forecastSupport": "",
+      "riskSupport": "A slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth.",
+      "severity": "high",
+      "summary": "If no action is taken, a slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth."
+    },
+    "decisionConfidence": {
+      "score": 42.2,
+      "label": "Low",
+      "forecastConfidence": 50.0,
+      "entityConfidence": 35.0,
+      "riskCertainty": 95.0,
+      "opportunityQuality": 30.0,
+      "driverReliability": 95.0,
+      "traceability": 40.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Driver reliability from the driver engine's own confidence (95/100).",
+        "Evidence is thin; confidence capped — leadership judgement required.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 7.75,
+      "confidence": 4.22,
+      "urgency": 7.5,
+      "reversibility": 5.5,
+      "executionDifficulty": 5.5,
+      "strategicAlignment": 10.0,
+      "overall": 6.89
+    },
+    "expectedOutcome": "Reduces the exposure of projected Revenue Growth performance to a single point of failure, narrowing downside risk.",
+    "supportingEvidence": [
+      "A slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth."
+    ],
+    "recommendedOption": {
+      "title": "Launch a Targeted Improvement Initiative for Revenue Growth",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Revenue Growth performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.42,
+      "urgency": "high",
+      "supportingEvidence": [
+        "A slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth."
+      ],
+      "score": 6.89,
+      "rationale": "Across business units, profit centres and segments, profitability and cash has held broadly flat over the period. Revenue Growth moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: launch a targeted improvement initiative for revenue growth.",
+      "confidence": 0.22,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [],
+    "archetype": "strategic_stagnation",
+    "headline": "Revenue Growth Has Plateaued",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Revenue Growth Has Plateaued",
+          "confidence": 0.42,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Launch a Targeted Improvement Initiative for Revenue Growth",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.42,
+          "source": "decision_package"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "If no action is taken, a slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth.",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "risk_0",
+          "type": "risk",
+          "title": "Revenue Growth growth concentrated in Refinery Mumbai",
+          "description": "A slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth.",
+          "confidence": 0.95,
+          "source": "risk_engine"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 42/100 (Low)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is moderate by default (50/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.; Driver reliability from the driver engine's own confidence (95/100).; Evidence is thin; confidence capped — leadership judgement required.; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.42,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 50/100",
+          "description": "",
+          "confidence": 0.5,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 95/100",
+          "description": "",
+          "confidence": 0.95,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_0",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": null,
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "risk_inaction",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 2,
+      "traceabilityScore": 90
+    },
+    "traceability": {
+      "overall": 90,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": null,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 0.67,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 0.67,
+        "decision": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Revenue Growth. Across business units, profit centres and segments, profitability and cash has held broadly flat over the period. Revenue Growth moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": [
+        "A slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth."
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 42.2,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 50.0
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 95.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Driver reliability from the driver engine's own confidence (95/100).",
+        "Evidence is thin; confidence capped — leadership judgement required.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Cost of inaction",
+      "Revenue Growth growth concentrated in Refinery Mumbai"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": null,
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "risk_inaction",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Revenue Growth",
+    "scenario": {
+      "name": "Launch a Targeted Improvement Initiative for Revenue Growth",
+      "description": "Revenue Growth Has Plateaued",
+      "expectedOutcome": "Revenue Growth growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Revenue Growth growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+      "baseCase": "Revenue Growth growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement — Revenue Growth remains flat.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Revenue Growth growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Revenue Growth growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "base",
+        "narrative": "Revenue Growth growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Revenue Growth growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement — Revenue Growth remains flat.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Revenue Growth growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Revenue Growth",
+      "expectedBenefit": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+      "costOfInaction": "If no action is taken, a slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth.",
+      "expectedTimeToEffect": "6–18 months",
+      "confidence": "Low",
+      "evidenceLinks": [
+        "Cost of inaction",
+        "Revenue Growth growth concentrated in Refinery Mumbai"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat — Revenue Growth does not grow.",
+      "No durable growth engine forms."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Revenue Growth. Across business units, profit centres and segments, profitability and cash has held broadly flat over the period. Revenue Growth moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+      "whatIfWeWait": "If we wait: The business remains flat — Revenue Growth does not grow. No durable growth engine forms.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Revenue Growth growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+    },
+    "uncertain": true,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Revenue Growth",
+      "expectedOutcome": "Revenue Growth growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months",
+      "uncertain": true,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Launch a Targeted Improvement Initiative for Revenue Growth",
+    "objective": "Launch a Targeted Improvement Initiative for Revenue Growth — Revenue Growth growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Strategy",
+    "timeHorizon": "6–18 months",
+    "actions": [
+      {
+        "title": "Launch a Targeted Improvement Initiative for Revenue Growth",
+        "description": "Run a time-boxed pilot before committing further investment in Revenue Growth.",
+        "priority": "high",
+        "rationale": "No single emerging segment identified — validate revenue growth improvement directly.",
+        "owner": "Strategy",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "Cost of inaction",
+          "Revenue Growth growth concentrated in Refinery Mumbai"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "Cost of inaction",
+          "Revenue Growth growth concentrated in Refinery Mumbai"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "Cost of inaction",
+          "Revenue Growth growth concentrated in Refinery Mumbai"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch a Targeted Improvement Initiative for Revenue Growth",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "New initiative activity"
+      ],
+      "lagging": [
+        "Revenue Growth growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Revenue Growth",
+      "nextStep": "Launch a Targeted Improvement Initiative for Revenue Growth",
+      "owner": "Strategy",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "canonicalConfidence": {
+    "score": 42.2,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 1,
+    "supported": 1,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 99,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "memo": [
+        "forecast confidence capped to decision (Low)",
+        "neutralised contradictory/banned legacy prose"
+      ],
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline"
+      ],
+      "dashboard": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -1 unsupported rec(s)"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Revenue Growth Has Plateaued",
+    "situation": {
+      "currentState": "Revenue Growth is growing, with clear contributing drivers.",
+      "trendState": "stable",
+      "confidence": 0.95
+    },
+    "supportingPoints": [
+      "Revenue Growth growth is concentrated — Refinery Mumbai alone drove 159% of the change MoM.",
+      "A slowdown in Refinery Mumbai would materially reduce Revenue Growth over the next 12 months, since it accounts for 159% of the growth."
+    ],
+    "businessConsequence": "Revenue Growth growth is concentrated — Refinery Mumbai alone drove 159% of the change MoM.",
+    "confidence": 0.95,
+    "whatIsHappening": "Revenue Growth is growing, with clear contributing drivers.",
+    "whyItMatters": "Revenue Growth growth is concentrated — Refinery Mumbai alone drove 159% of the change MoM.",
+    "whatToDo": "Build secondary Revenue Growth drivers so the outlook does not rest on Refinery Mumbai.",
+    "lead": "whyItMatters"
+  }
+}

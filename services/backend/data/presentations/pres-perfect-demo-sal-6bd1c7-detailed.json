@@ -1,0 +1,1334 @@
+{
+  "presentationId": "pres-perfect-demo-sal-6bd1c7-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Opportunity Scan",
+  "theme": {
+    "themeId": "executive_dark"
+  },
+  "archetype": "opportunity",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 14,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Opportunity Scan",
+      "description": "This Business review spanning 17 months of monthly data centres on revenue (+121%), with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "June 18, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation"
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "title": "What This Means",
+      "subtitle": "Drivers, risks and recommended actions",
+      "decision": {
+        "briefing": {
+          "summary": "Revenue shows an exploitable opportunity. Revenue growth was driven primarily by volume (Units Sold), which accounts for 100% of the change YoY. Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+          "keyTakeaways": [
+            "Revenue shows an exploitable opportunity.",
+            "Revenue growth was driven primarily by volume (Units Sold), which accounts for 100% of the change YoY.",
+            "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+            "Recommended: Increase investment in Online to compound its contribution to Revenue growth.",
+            "Revenue is projected to grow 23% over the next 12 months."
+          ],
+          "confidence": 0.869
+        },
+        "drivers": [
+          {
+            "title": "Revenue growth driven by volume",
+            "type": "volume",
+            "contributionPct": 100.3,
+            "direction": "positive",
+            "confidence": 0.9,
+            "evidence": "Revenue growth was driven primarily by volume (Units Sold), which accounts for 100% of the change YoY.",
+            "metric": "Revenue",
+            "dimensionValue": null
+          },
+          {
+            "title": "Online — Revenue growth driver",
+            "type": "growth",
+            "contributionPct": 53.5,
+            "direction": "positive",
+            "confidence": 0.77,
+            "evidence": "Revenue growth was primarily driven by Online, which contributed 53% of total Revenue growth YoY.",
+            "metric": "Revenue",
+            "dimensionValue": "Online"
+          },
+          {
+            "title": "Retail — Revenue growth driver",
+            "type": "growth",
+            "contributionPct": 46.5,
+            "direction": "positive",
+            "confidence": 0.73,
+            "evidence": "Revenue growth was also driven by Retail, which contributed 47% of total Revenue growth YoY.",
+            "metric": "Revenue",
+            "dimensionValue": "Retail"
+          }
+        ],
+        "risks": [
+          {
+            "title": "Revenue growth is decelerating",
+            "type": "deceleration",
+            "severity": 0.9,
+            "severityLabel": "high",
+            "confidence": 0.877,
+            "impact": "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+            "timeframe": "over the next 12 months",
+            "evidence": [
+              "Revenue grew 121% YoY but is projected to grow only 23%.",
+              "That is a 98-point slowdown in momentum."
+            ],
+            "metric": "Revenue"
+          },
+          {
+            "title": "Revenue change depends almost entirely on volume",
+            "type": "dependency",
+            "severity": 0.801,
+            "severityLabel": "high",
+            "confidence": 0.9,
+            "impact": "Revenue growth relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+            "timeframe": "over the next 12 months",
+            "evidence": [
+              "Revenue growth was driven primarily by volume (Units Sold), which accounts for 100% of the change YoY.",
+              "volume accounts for 100% of the Revenue change."
+            ],
+            "metric": "Revenue"
+          }
+        ],
+        "recommendations": [
+          {
+            "title": "Accelerate Revenue growth through Online",
+            "type": "growth",
+            "action": "Increase investment in Online to compound its contribution to Revenue growth.",
+            "rationale": "Online contributed 54% of Revenue growth and the outlook is positive — Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779.",
+            "expectedImpact": "Moves Revenue toward the best case (~1,487,099) and away from the worst (~1,112,779).",
+            "urgency": "high",
+            "confidence": 0.824,
+            "metric": "Revenue",
+            "supportingDrivers": [
+              "Revenue growth was primarily driven by Online, which contributed 53% of total Revenue growth YoY."
+            ],
+            "supportingRisks": [],
+            "supportingForecasts": [
+              "Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779."
+            ]
+          },
+          {
+            "title": "Mitigate fading Revenue momentum",
+            "type": "mitigation",
+            "action": "Investigate what powered recent Revenue performance and reinforce the repeatable drivers before the trajectory cools further.",
+            "rationale": "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months. Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779.",
+            "expectedImpact": "Moves Revenue toward the best case (~1,487,099) and away from the worst (~1,112,779).",
+            "urgency": "high",
+            "confidence": 0.877,
+            "metric": "Revenue",
+            "supportingDrivers": [],
+            "supportingRisks": [
+              "Revenue growth is decelerating"
+            ],
+            "supportingForecasts": [
+              "Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779."
+            ]
+          },
+          {
+            "title": "Capture upside from Retail",
+            "type": "opportunity",
+            "action": "Scale up Retail, an underexploited Revenue contributor, while the outlook is favorable.",
+            "rationale": "Retail already contributes 46% of Revenue growth with room to expand, and Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779.",
+            "expectedImpact": "Moves Revenue toward the best case (~1,487,099) and away from the worst (~1,112,779).",
+            "urgency": "moderate",
+            "confidence": 0.803,
+            "metric": "Revenue",
+            "supportingDrivers": [
+              "Revenue growth was also driven by Retail, which contributed 47% of total Revenue growth YoY."
+            ],
+            "supportingRisks": [],
+            "supportingForecasts": [
+              "Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779."
+            ]
+          },
+          {
+            "title": "Diversify Revenue beyond volume",
+            "type": "diversification",
+            "action": "Build secondary Revenue drivers so the outlook does not rest on volume.",
+            "rationale": "Revenue growth relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it. Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779.",
+            "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+            "urgency": "high",
+            "confidence": 0.9,
+            "metric": "Revenue",
+            "supportingDrivers": [],
+            "supportingRisks": [
+              "Revenue change depends almost entirely on volume"
+            ],
+            "supportingForecasts": [
+              "Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779."
+            ]
+          }
+        ],
+        "forecastOutlook": {
+          "metric": "Revenue",
+          "statement": "Revenue is projected to grow 23% over the next 12 months.",
+          "growthPct": 22.8,
+          "horizon": 12,
+          "confidence": 0.877,
+          "confidenceLabel": "high",
+          "scenarioRange": {
+            "best": 1487099.33,
+            "worst": 1112778.97,
+            "text": "Best case 1,487,099, worst case 1,112,779."
+          }
+        },
+        "fallback": null,
+        "emptyMessages": {
+          "drivers": "No material drivers identified.",
+          "risks": "No material risks identified.",
+          "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+          "briefing",
+          "drivers",
+          "risks",
+          "recommendations",
+          "forecast"
+        ]
+      },
+      "narrative": {
+        "headline": "What the numbers mean for the decisions ahead",
+        "evidence": "Revenue growth was driven primarily by volume (Units Sold), which accounts for 100% of the change YoY.",
+        "implication": "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+        "action": "Increase investment in Online to compound its contribution to Revenue growth."
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_situation",
+      "act": "situation",
+      "label": "The Baseline",
+      "title": "The Baseline",
+      "headline": "Current performance — stable enough to act from.",
+      "hook": "The data reveals an opening.",
+      "points": [
+        "Revenue grew 120.6% year-over-year, a significant performance gain above the prior period.",
+        "Average Value Per Unit moved 0.9% year-over-year — a marginal shift from the prior period."
+      ]
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "Where the Upside Is",
+      "text": "An opening is visible in the data. Business performance covering 17 months of data tells a clear story. Revenue increased 120.6% YoY. Margin % ranges from 0.0% in Miami to 0.0% in Boston — a 76% spread worth investigating.",
+      "highlights": [
+        "Revenue (+121%)",
+        "Margin % (+76%)",
+        "Units Sold up 28.2%"
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.43,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "text_to_aside",
+        "cinematicLevel": 0.39
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Where the Upside Is tells us",
+        "evidence": "An opening is visible in the data. Business performance covering 17 months of data tells a clear story. Revenue increased 120.6% YoY. Margin % ranges from 0.0% in Miami to 0.0% in Boston — a 76% spread worth investigating.",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "id": "slide_stat",
+      "type": "stat",
+      "layout": "spotlight",
+      "emphasis": "hero",
+      "title": "The Standout Number",
+      "label": "Revenue",
+      "value": "$16.5M",
+      "trend": "positive",
+      "context": "Revenue increased 120.6% YoY.",
+      "supporting": [
+        "Margin % (+76%)",
+        "Units Sold up 28.2%"
+      ],
+      "unit": "USD",
+      "change": 121.0,
+      "timeframe": "YoY",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.95,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "climax",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "stat_reveal",
+        "cinematicLevel": 1.0
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What The Standout Number tells us",
+        "evidence": "Revenue increased 120.6% YoY.",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "grid",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Revenue +120.6%",
+      "kpis": [
+        {
+          "label": "Revenue",
+          "value": "$16.5M",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 120.6,
+          "timeframe": "YoY",
+          "figureId": "revenue"
+        },
+        {
+          "label": "Units Sold",
+          "value": "312.6K",
+          "trend": "positive",
+          "changePercent": 28.2,
+          "timeframe": "YoY",
+          "sparkline": [
+            14359.0,
+            14731.0,
+            17559.0,
+            17487.0,
+            17534.0,
+            15751.0,
+            14530.0,
+            13064.0,
+            11984.0,
+            12454.0,
+            13553.0,
+            22583.0,
+            19046.0,
+            19921.0,
+            22826.0,
+            22627.0,
+            22428.0,
+            20163.0
+          ]
+        },
+        {
+          "label": "Record Count",
+          "value": "13.1K",
+          "trend": "neutral",
+          "figureId": "record_count"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.57,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "kpi_grid",
+        "cinematicLevel": 0.31
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Revenue +120.6%",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_complication",
+      "act": "complication",
+      "label": "The Opportunity",
+      "title": "The Opportunity",
+      "headline": "A structural signal in the data points to untapped upside.",
+      "hook": "Here is how to capture it.",
+      "points": [],
+      "drivers": []
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Revenue Analysis",
+      "chartType": "line",
+      "summary": "Revenue trend over time",
+      "computedData": {
+        "categories": [
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06"
+        ],
+        "series": [
+          {
+            "name": "Revenue",
+            "data": [
+              760324.97,
+              779663.41,
+              929394.38,
+              921140.88,
+              923619.25,
+              832350.89,
+              773320.45,
+              699825.15,
+              635362.44,
+              670020.28,
+              721485.47,
+              1184041.41,
+              1002098.3,
+              1048567.78,
+              1201127.9,
+              1181138.0,
+              1175591.38,
+              1058959.61
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Revenue increased 120.6% YoY.",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Revenue growth remains positive but momentum is slowing, with the forecast pointing to further growth of about 23% ahead",
+        "evidence": "Revenue trend over time",
+        "implication": "The business relies heavily on volume to drive Revenue, but that driver is now weakening.",
+        "action": "Increase investment in Online to compound its contribution to Revenue growth."
+      }
+    },
+    {
+      "id": "slide_insights",
+      "type": "insight",
+      "title": "Key Business Insights",
+      "insights": [
+        {
+          "text": "Revenue increased 120.6% YoY.",
+          "severity": "positive",
+          "source": "Revenue",
+          "tags": [
+            "growth_leader"
+          ]
+        },
+        {
+          "text": "Online accounts for 53% of Revenue ($8,823,237 of $16,498,032); lowest is Retail ($7,674,795).",
+          "severity": "positive",
+          "source": "Revenue",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "Margin % ranges from 0.0% in Miami to 0.0% in Boston — a 76% spread worth investigating.",
+          "severity": "warning",
+          "source": "Margin %",
+          "tags": [
+            "outlier_high"
+          ]
+        },
+        {
+          "text": "North accounts for 39% of Revenue ($6,374,479 of $16,498,032); lowest is South ($2,339,393).",
+          "severity": "positive",
+          "source": "Revenue",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "Margin % ranges from 0.0% in South to 0.0% in North — a 63% spread worth investigating.",
+          "severity": "warning",
+          "source": "Margin %",
+          "tags": [
+            "outlier_high"
+          ]
+        },
+        {
+          "text": "Margin % increased 47.0% YoY.",
+          "severity": "positive",
+          "source": "Margin %",
+          "tags": [
+            "growth_leader"
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.49,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "card_grid",
+        "cinematicLevel": 0.35
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "What Key Business Insights tells us",
+        "evidence": "Revenue increased 120.6% YoY.",
+        "implication": "Revenue increased 120.6% YoY.",
+        "action": ""
+      }
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Units Sold Analysis",
+      "chartType": "bar",
+      "summary": "Units Sold comparison by Region",
+      "computedData": {
+        "categories": [
+          "North",
+          "West",
+          "East",
+          "South"
+        ],
+        "series": [
+          {
+            "name": "Units Sold",
+            "data": [
+              121594.0,
+              82745.0,
+              64642.0,
+              43619.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Units Sold moved +28.2% across the analysed period.",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.53,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "What Units Sold Analysis tells us",
+        "evidence": "Units Sold comparison by Region",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_resolution",
+      "act": "resolution",
+      "label": "The Capture Plan",
+      "title": "The Capture Plan",
+      "headline": "Forecast trajectory and specific actions to convert insight into outcome.",
+      "hook": "",
+      "points": [
+        "Margin % declined 76.4% year-over-year, a significant decline from the prior period."
+      ],
+      "forecastOutlook": "Revenue is projected to grow 22.8% over the next 12 months.",
+      "forecastBase": "The base-case projection points to 22.8% growth over the next 12 months, with Revenue reaching $1.3M at the horizon. This reflects sustained historical trend momentum as modelled by Mamba SSM.",
+      "recommendations": [
+        {
+          "action": "Double down on the segments driving Revenue's 120.6% gain — fund capacity and lock in the conditions producing it before competitors respond.",
+          "expectedImpact": "Sustaining momentum tracks toward $1.5M; capturing it converts the 120.6% gain into durable upside in the annual plan.",
+          "urgency": "high"
+        },
+        {
+          "action": "Commission a root-cause review of Margin %: segment the 76.4% decline by channel and region, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+          "expectedImpact": "Unaddressed, this 76.4% compounds each period and narrows the window for cost-effective corrective action.",
+          "urgency": "critical"
+        },
+        {
+          "action": "Monitor Average Value Per Unit for directional confirmation before committing resources — the signal is not yet decisive enough to act on.",
+          "expectedImpact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Average Value Per Unit.",
+          "urgency": "medium"
+        }
+      ]
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Revenue Forecast",
+      "model": "Mamba SSM",
+      "metric": "Revenue",
+      "forecastDays": 360,
+      "confidenceInterval": true,
+      "artifactId": "artifact-revenue",
+      "forecastMeta": {
+        "model": "Mamba SSM",
+        "model_id": "exponential_smoothing_fallback",
+        "horizon_steps": 12,
+        "grain": "month",
+        "horizon_days": 360,
+        "horizon_label": "360 Days",
+        "confidence": 0.877,
+        "confidence_pct": 88,
+        "confidence_label": "high",
+        "interval_pct": 95
+      },
+      "summary": "Mamba SSM projects Revenue to grow 22.8% over the next 12 months.",
+      "computedData": {
+        "historical": [
+          760324.97,
+          779663.41,
+          929394.38,
+          921140.88,
+          923619.25,
+          832350.89,
+          773320.45,
+          699825.15,
+          635362.44,
+          670020.28,
+          721485.47,
+          1184041.41,
+          1002098.3,
+          1048567.78,
+          1201127.9,
+          1181138.0,
+          1175591.38,
+          1058959.61
+        ],
+        "forecast": [
+          1106704.9710958514,
+          1124271.7146252631,
+          1141838.458154675,
+          1159405.2016840868,
+          1176971.9452134985,
+          1194538.6887429103,
+          1212105.432272322,
+          1229672.1758017337,
+          1247238.9193311455,
+          1264805.6628605574,
+          1282372.4063899692,
+          1299939.149919381
+        ],
+        "lower": [
+          919544.7926338175,
+          937111.5361632293,
+          954678.2796926412,
+          972245.023222053,
+          989811.7667514647,
+          1007378.5102808764,
+          1024945.2538102882,
+          1042511.9973396999,
+          1060078.7408691116,
+          1077645.4843985236,
+          1095212.2279279353,
+          1112778.971457347
+        ],
+        "upper": [
+          1293865.1495578852,
+          1311431.893087297,
+          1328998.636616709,
+          1346565.3801461207,
+          1364132.1236755324,
+          1381698.8672049441,
+          1399265.6107343559,
+          1416832.3542637676,
+          1434399.0977931793,
+          1451965.8413225913,
+          1469532.584852003,
+          1487099.3283814148
+        ],
+        "labels": [
+          "2023-01-01",
+          "2023-02-01",
+          "2023-03-01",
+          "2023-04-01",
+          "2023-05-01",
+          "2023-06-01",
+          "2023-07-01",
+          "2023-08-01",
+          "2023-09-01",
+          "2023-10-01",
+          "2023-11-01",
+          "2023-12-01",
+          "2024-01-01",
+          "2024-02-01",
+          "2024-03-01",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-06-01",
+          "2024-07-01",
+          "2024-08-01",
+          "2024-09-01",
+          "2024-10-01",
+          "2024-11-01",
+          "2024-12-01",
+          "2025-01-01",
+          "2025-02-01",
+          "2025-03-01",
+          "2025-04-01",
+          "2025-05-01",
+          "2025-06-01"
+        ]
+      },
+      "speakerNotes": "",
+      "figureId": "revenue",
+      "scenarioBest": 1487099.33,
+      "scenarioWorst": 1112778.97,
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "curious",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "Revenue growth remains positive but momentum is slowing, with the forecast pointing to further growth of about 23% ahead",
+        "evidence": "Mamba SSM projects Revenue to grow 22.8% over the next 12 months.",
+        "implication": "The business relies heavily on volume to drive Revenue, but that driver is now weakening.",
+        "action": "Increase investment in Online to compound its contribution to Revenue growth."
+      }
+    },
+    {
+      "id": "slide_recommendations",
+      "type": "recommendation",
+      "title": "Strategic Recommendations",
+      "recommendations": [
+        {
+          "title": "Accelerate Revenue Growth",
+          "description": "Accelerate Revenue investment to sustain the growth momentum and maximise peak-period returns.",
+          "priority": "high",
+          "impact": "high",
+          "effort": "medium"
+        },
+        {
+          "title": "Investigate Revenue Anomaly",
+          "description": "Conduct root-cause analysis on the Revenue anomaly and implement controls to prevent recurrence.",
+          "priority": "medium",
+          "impact": "medium",
+          "effort": "medium"
+        },
+        {
+          "title": "Accelerate Revenue Growth",
+          "description": "Accelerate Revenue investment to sustain the growth momentum and maximise peak-period returns.",
+          "priority": "medium",
+          "impact": "medium",
+          "effort": "medium"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.48,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "list_flow",
+        "cinematicLevel": 0.35
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "What Strategic Recommendations tells us",
+        "evidence": "Accelerate Revenue Growth",
+        "implication": "Accelerate Revenue investment to sustain the growth momentum and maximise peak-period returns.",
+        "action": "Accelerate Revenue Growth"
+      }
+    },
+    {
+      "id": "slide_summary",
+      "type": "summary",
+      "title": "Key Takeaways",
+      "points": [
+        "Dataset: 216 records across 6 fields",
+        "Revenue (+121%)",
+        "Margin % (+76%)",
+        "Units Sold up 28.2%"
+      ],
+      "conclusion": "Business data reveals measurable trends requiring strategic action.",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.67,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "close",
+        "layoutStyle": "editorial",
+        "attentionFlow": "list_centered",
+        "cinematicLevel": 0.64
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "What Key Takeaways tells us",
+        "evidence": "Dataset: 216 records across 6 fields",
+        "implication": "Business data reveals measurable trends requiring strategic action.",
+        "action": ""
+      }
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "opportunity",
+    "title": "Opportunity Scan",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Baseline",
+        "headline": "Current performance — stable enough to act from.",
+        "insights": [
+          {
+            "metric": "Revenue",
+            "observation": "Revenue grew 120.6% year-over-year, a significant performance gain above the prior period.",
+            "driver": "Volume expansion and improving activity mix drove this 120.6% gain. A segment-level drill-down will confirm which channels or products are the primary lever.",
+            "impact": "This positions the business to outperform full-year targets if momentum is sustained through the remainder of the period.",
+            "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Revenue for demand or margin reversals that could erode gains quickly.",
+            "opportunity": "Identifying the segments contributing most to this performance and reinforcing those conditions can create a durable, compounding advantage.",
+            "recommendation": "Prioritize capacity planning and resource allocation to sustain this 120.6% growth rate into the next period. Identify the top-performing segments and double down on what is working.",
+            "severity": "high",
+            "confidence": 1.0,
+            "polarity": "positive",
+            "category": "growth",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": 120.57,
+            "source_kind": "kpi_move"
+          },
+          {
+            "metric": "Average Value Per Unit",
+            "observation": "Average Value Per Unit moved 0.9% year-over-year — a marginal shift from the prior period.",
+            "driver": "The 0.9% decline points to demand softness, competitive pressure, or mix deterioration. Segment-level analysis is needed to isolate the primary driver before corrective action.",
+            "impact": "While contained for now, this warrants monitoring as an early-warning indicator of a potential structural shift.",
+            "risk": "Continued deterioration narrows the window for corrective action — each quarter of delay raises the cost and complexity of recovery.",
+            "opportunity": "Stabilizing the top-performing segments can arrest the decline and provide a platform for broader recovery.",
+            "recommendation": "Monitor Average Value Per Unit closely over the next two periods and investigate early-stage drivers before the trend becomes structurally entrenched.",
+            "severity": "medium",
+            "confidence": 0.411,
+            "polarity": "neutral",
+            "category": "general",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": -0.9,
+            "source_kind": "kpi_move"
+          }
+        ],
+        "narrative_hook": "The data reveals an opening."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Opportunity",
+        "headline": "A structural signal in the data points to untapped upside.",
+        "insights": [],
+        "narrative_hook": "Here is how to capture it."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Capture Plan",
+        "headline": "Forecast trajectory and specific actions to convert insight into outcome.",
+        "insights": [
+          {
+            "metric": "Margin %",
+            "observation": "Margin % declined 76.4% year-over-year, a significant decline from the prior period.",
+            "driver": "The 76.4% decline points to demand softness, competitive pressure, or mix deterioration. Segment-level analysis is needed to isolate the primary driver before corrective action.",
+            "impact": "At this rate, full-year headwinds are material — financial posture and investment capacity face direct pressure if unaddressed this quarter.",
+            "risk": "Continued deterioration compounds quarterly — financial reserves and investment capacity face direct pressure if the trend is not arrested within the current period.",
+            "opportunity": "Arresting the highest-impact areas of decline first will have outsized effect on overall recovery and restore leadership confidence.",
+            "recommendation": "Initiate a root-cause analysis for Margin % immediately: segment the 76.4% decline by channel and geography, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+            "severity": "critical",
+            "confidence": 0.793,
+            "polarity": "negative",
+            "category": "risk",
+            "archetype_hints": [
+              "risk_alert",
+              "turnaround"
+            ],
+            "magnitude_pct": 76.4376500066343,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Margin %",
+      "observation": "Margin % declined 76.4% year-over-year, a significant decline from the prior period.",
+      "driver": "The 76.4% decline points to demand softness, competitive pressure, or mix deterioration. Segment-level analysis is needed to isolate the primary driver before corrective action.",
+      "impact": "At this rate, full-year headwinds are material — financial posture and investment capacity face direct pressure if unaddressed this quarter.",
+      "risk": "Continued deterioration compounds quarterly — financial reserves and investment capacity face direct pressure if the trend is not arrested within the current period.",
+      "opportunity": "Arresting the highest-impact areas of decline first will have outsized effect on overall recovery and restore leadership confidence.",
+      "recommendation": "Initiate a root-cause analysis for Margin % immediately: segment the 76.4% decline by channel and geography, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+      "severity": "critical",
+      "confidence": 0.793,
+      "polarity": "negative",
+      "category": "risk",
+      "archetype_hints": [
+        "risk_alert",
+        "turnaround"
+      ],
+      "magnitude_pct": 76.4376500066343,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Revenue",
+      "observation": "Revenue grew 120.6% year-over-year, a significant performance gain above the prior period.",
+      "driver": "Volume expansion and improving activity mix drove this 120.6% gain. A segment-level drill-down will confirm which channels or products are the primary lever.",
+      "impact": "This positions the business to outperform full-year targets if momentum is sustained through the remainder of the period.",
+      "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Revenue for demand or margin reversals that could erode gains quickly.",
+      "opportunity": "Identifying the segments contributing most to this performance and reinforcing those conditions can create a durable, compounding advantage.",
+      "recommendation": "Prioritize capacity planning and resource allocation to sustain this 120.6% growth rate into the next period. Identify the top-performing segments and double down on what is working.",
+      "severity": "high",
+      "confidence": 1.0,
+      "polarity": "positive",
+      "category": "growth",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": 120.57,
+      "source_kind": "kpi_move"
+    },
+    {
+      "metric": "Average Value Per Unit",
+      "observation": "Average Value Per Unit moved 0.9% year-over-year — a marginal shift from the prior period.",
+      "driver": "The 0.9% decline points to demand softness, competitive pressure, or mix deterioration. Segment-level analysis is needed to isolate the primary driver before corrective action.",
+      "impact": "While contained for now, this warrants monitoring as an early-warning indicator of a potential structural shift.",
+      "risk": "Continued deterioration narrows the window for corrective action — each quarter of delay raises the cost and complexity of recovery.",
+      "opportunity": "Stabilizing the top-performing segments can arrest the decline and provide a platform for broader recovery.",
+      "recommendation": "Monitor Average Value Per Unit closely over the next two periods and investigate early-stage drivers before the trend becomes structurally entrenched.",
+      "severity": "medium",
+      "confidence": 0.411,
+      "polarity": "neutral",
+      "category": "general",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": -0.9,
+      "source_kind": "kpi_move"
+    }
+  ],
+  "recommendations": [
+    {
+      "metric": "Revenue",
+      "action": "Double down on the segments driving Revenue's 120.6% gain — fund capacity and lock in the conditions producing it before competitors respond.",
+      "rationale": "Revenue rose 120.6% year-over-year, and the forecast projects continued growth of 22.8% over the next 12 months (high confidence).",
+      "expected_impact": "Sustaining momentum tracks toward $1.5M; capturing it converts the 120.6% gain into durable upside in the annual plan.",
+      "urgency": "high",
+      "confidence": 0.96,
+      "confidence_label": "high",
+      "category": "growth",
+      "polarity": "positive"
+    },
+    {
+      "metric": "Margin %",
+      "action": "Commission a root-cause review of Margin %: segment the 76.4% decline by channel and region, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+      "rationale": "Margin % rose 76.4% year-over-year — a signal material enough to warrant a decision.",
+      "expected_impact": "Unaddressed, this 76.4% compounds each period and narrows the window for cost-effective corrective action.",
+      "urgency": "critical",
+      "confidence": 0.79,
+      "confidence_label": "high",
+      "category": "risk",
+      "polarity": "negative"
+    },
+    {
+      "metric": "Average Value Per Unit",
+      "action": "Monitor Average Value Per Unit for directional confirmation before committing resources — the signal is not yet decisive enough to act on.",
+      "rationale": "Average Value Per Unit fell 0.9% year-over-year — a signal material enough to warrant a decision.",
+      "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Average Value Per Unit.",
+      "urgency": "medium",
+      "confidence": 0.41,
+      "confidence_label": "low",
+      "category": "general",
+      "polarity": "neutral"
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Revenue shows an exploitable opportunity. Revenue growth was driven primarily by volume (Units Sold), which accounts for 100% of the change YoY. Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+      "keyTakeaways": [
+        "Revenue shows an exploitable opportunity.",
+        "Revenue growth was driven primarily by volume (Units Sold), which accounts for 100% of the change YoY.",
+        "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+        "Recommended: Increase investment in Online to compound its contribution to Revenue growth.",
+        "Revenue is projected to grow 23% over the next 12 months."
+      ],
+      "confidence": 0.869
+    },
+    "drivers": [
+      {
+        "title": "Revenue growth driven by volume",
+        "type": "volume",
+        "contributionPct": 100.3,
+        "direction": "positive",
+        "confidence": 0.9,
+        "evidence": "Revenue growth was driven primarily by volume (Units Sold), which accounts for 100% of the change YoY.",
+        "metric": "Revenue",
+        "dimensionValue": null
+      },
+      {
+        "title": "Online — Revenue growth driver",
+        "type": "growth",
+        "contributionPct": 53.5,
+        "direction": "positive",
+        "confidence": 0.77,
+        "evidence": "Revenue growth was primarily driven by Online, which contributed 53% of total Revenue growth YoY.",
+        "metric": "Revenue",
+        "dimensionValue": "Online"
+      },
+      {
+        "title": "Retail — Revenue growth driver",
+        "type": "growth",
+        "contributionPct": 46.5,
+        "direction": "positive",
+        "confidence": 0.73,
+        "evidence": "Revenue growth was also driven by Retail, which contributed 47% of total Revenue growth YoY.",
+        "metric": "Revenue",
+        "dimensionValue": "Retail"
+      }
+    ],
+    "risks": [
+      {
+        "title": "Revenue growth is decelerating",
+        "type": "deceleration",
+        "severity": 0.9,
+        "severityLabel": "high",
+        "confidence": 0.877,
+        "impact": "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Revenue grew 121% YoY but is projected to grow only 23%.",
+          "That is a 98-point slowdown in momentum."
+        ],
+        "metric": "Revenue"
+      },
+      {
+        "title": "Revenue change depends almost entirely on volume",
+        "type": "dependency",
+        "severity": 0.801,
+        "severityLabel": "high",
+        "confidence": 0.9,
+        "impact": "Revenue growth relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Revenue growth was driven primarily by volume (Units Sold), which accounts for 100% of the change YoY.",
+          "volume accounts for 100% of the Revenue change."
+        ],
+        "metric": "Revenue"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Accelerate Revenue growth through Online",
+        "type": "growth",
+        "action": "Increase investment in Online to compound its contribution to Revenue growth.",
+        "rationale": "Online contributed 54% of Revenue growth and the outlook is positive — Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779.",
+        "expectedImpact": "Moves Revenue toward the best case (~1,487,099) and away from the worst (~1,112,779).",
+        "urgency": "high",
+        "confidence": 0.824,
+        "metric": "Revenue",
+        "supportingDrivers": [
+          "Revenue growth was primarily driven by Online, which contributed 53% of total Revenue growth YoY."
+        ],
+        "supportingRisks": [],
+        "supportingForecasts": [
+          "Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779."
+        ]
+      },
+      {
+        "title": "Mitigate fading Revenue momentum",
+        "type": "mitigation",
+        "action": "Investigate what powered recent Revenue performance and reinforce the repeatable drivers before the trajectory cools further.",
+        "rationale": "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months. Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779.",
+        "expectedImpact": "Moves Revenue toward the best case (~1,487,099) and away from the worst (~1,112,779).",
+        "urgency": "high",
+        "confidence": 0.877,
+        "metric": "Revenue",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Revenue growth is decelerating"
+        ],
+        "supportingForecasts": [
+          "Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779."
+        ]
+      },
+      {
+        "title": "Capture upside from Retail",
+        "type": "opportunity",
+        "action": "Scale up Retail, an underexploited Revenue contributor, while the outlook is favorable.",
+        "rationale": "Retail already contributes 46% of Revenue growth with room to expand, and Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779.",
+        "expectedImpact": "Moves Revenue toward the best case (~1,487,099) and away from the worst (~1,112,779).",
+        "urgency": "moderate",
+        "confidence": 0.803,
+        "metric": "Revenue",
+        "supportingDrivers": [
+          "Revenue growth was also driven by Retail, which contributed 47% of total Revenue growth YoY."
+        ],
+        "supportingRisks": [],
+        "supportingForecasts": [
+          "Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779."
+        ]
+      },
+      {
+        "title": "Diversify Revenue beyond volume",
+        "type": "diversification",
+        "action": "Build secondary Revenue drivers so the outlook does not rest on volume.",
+        "rationale": "Revenue growth relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it. Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779.",
+        "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.9,
+        "metric": "Revenue",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Revenue change depends almost entirely on volume"
+        ],
+        "supportingForecasts": [
+          "Revenue is projected to grow 23% over the next 12 months (high confidence); best case 1,487,099, worst case 1,112,779."
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Revenue",
+      "statement": "Revenue is projected to grow 23% over the next 12 months.",
+      "growthPct": 22.8,
+      "horizon": 12,
+      "confidence": 0.877,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 1487099.33,
+        "worst": 1112778.97,
+        "text": "Best case 1,487,099, worst case 1,112,779."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ]
+  },
+  "presentationQualityAudit": {
+    "descriptive": 4,
+    "diagnostic": 2,
+    "predictive": 0,
+    "prescriptive": 4,
+    "quality_score": 0.6,
+    "valid_slides": 6,
+    "total_slides": 10,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 13128.0,
+      "delta_pct": null,
+      "forecast_value": 711.77,
+      "forecast_growth": -1.1,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 16498031.95,
+      "delta_pct": 120.6,
+      "forecast_value": 1299939.15,
+      "forecast_growth": 22.8,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 16498031.95,
+      "delta_pct": 120.6,
+      "forecast_value": 1299939.15,
+      "forecast_growth": 22.8,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  }
+}

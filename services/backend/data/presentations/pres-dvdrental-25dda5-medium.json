@@ -1,0 +1,1757 @@
+{
+  "presentationId": "pres-dvdrental-25dda5-medium",
+  "title": "Business Analytics Report",
+  "subtitle": "Rental Revenue Has Plateaued",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "steady_state",
+  "verbosity": "medium",
+  "density": "standard",
+  "slideCount": 10,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Rental Revenue Has Plateaued.",
+      "description": "This Business review spanning 2 months of monthly data centres on amount (-98%), with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 10, 2026",
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "urgent",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Rental Revenue Has Plateaued",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "",
+      "kpis": [
+        {
+          "label": "Amount",
+          "value": "$61.3K",
+          "trend": "negative",
+          "unit": "USD",
+          "changePercent": -98.2,
+          "timeframe": "YoY",
+          "figureId": "amount"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.57,
+        "mood": "urgent",
+        "hierarchy": "primary",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.56
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          ""
+        ]
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_risk",
+      "type": "risk",
+      "title": "What could break this",
+      "subtitle": "The tension to confront.",
+      "risks": [
+        {
+          "title": "Amount decline concentrated in True",
+          "detail": "Amount decline concentrated in True",
+          "severity": "high",
+          "timeframe": "over the next 12 months"
+        },
+        {
+          "title": "Amount outlook rests on weak evidence",
+          "detail": "Decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history.",
+          "severity": "high",
+          "timeframe": "over the next 12 months"
+        },
+        {
+          "title": "Amount is volatile across periods",
+          "detail": "High period-to-period variation makes the Amount projection fragile — actuals could diverge sharply from plan over the next 12 months.",
+          "severity": "high",
+          "timeframe": "over the next 12 months"
+        }
+      ],
+      "storyRole": "complication"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "rootCause",
+      "title": "No Reliable Root Cause",
+      "case": "below_noise",
+      "statements": [
+        "No statistically reliable root cause identified.",
+        "Recent Amount movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "rootCause": {
+        "metric": "Amount",
+        "headline": "Amount: insufficient dimensional data for an entity-level explanation.",
+        "stasis": null,
+        "attributions": [],
+        "chain": {
+          "observation": "Amount change is not attributable to a single entity.",
+          "causes": [],
+          "business_impact": "No dimensional attribution available.",
+          "confidence": 0.3,
+          "evidence_sufficient": false
+        },
+        "opportunities": [],
+        "recommendations": [
+          "Evidence does not support a single entity-level intervention for Amount; the movement is broad-based churn (no dominant members). Monitor before acting."
+        ]
+      },
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Amount movement falls within normal period-to-period variation.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Amount movement falls within normal period-to-period variation. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Amount movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Amount Analysis",
+      "chartType": "line",
+      "summary": "Amount trend over time",
+      "computedData": {
+        "categories": [
+          "2007-02",
+          "2007-03",
+          "2007-04",
+          "2007-05"
+        ],
+        "series": [
+          {
+            "name": "Amount",
+            "data": [
+              8351.84,
+              23886.56,
+              28559.46,
+              514.18
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Amount decreased 98.2% MoM.",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "urgent",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Rental Revenue Has Plateaued",
+        "evidence": "Amount trend over time",
+        "implication": "The business relies heavily on True to drive Amount, but that driver is now weakening.",
+        "action": "",
+        "confidence": 0.7,
+        "evidenceList": [
+          "Amount trend over time",
+          "",
+          ""
+        ]
+      },
+      "transitionSubtitle": "The Complication",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_comparison",
+      "type": "comparison",
+      "title": "The picture cuts both ways",
+      "left": {
+        "label": "Strength",
+        "points": [
+          "Amount is growing, with clear contributing drivers."
+        ],
+        "tone": "positive"
+      },
+      "right": {
+        "label": "Pressure",
+        "points": [],
+        "tone": "negative"
+      },
+      "verdict": null,
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Record Count Analysis",
+      "chartType": "bar",
+      "summary": "Record Count comparison by City",
+      "computedData": {
+        "categories": [
+          "Abha",
+          "A Corua (La Corua)"
+        ],
+        "series": [
+          {
+            "name": "Record Count",
+            "data": [
+              7304.0,
+              7292.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Record Count decreased 97.3% MoM.",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.61,
+        "mood": "urgent",
+        "hierarchy": "primary",
+        "density": "standard",
+        "pacingRole": "close",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.56
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Rental Revenue Has Plateaued",
+        "evidence": "Record Count comparison by City",
+        "implication": "Record Count momentum is fading, which limits how much of the recent trajectory can be relied on.",
+        "action": "",
+        "confidence": 0.246,
+        "evidenceList": [
+          "Record Count comparison by City",
+          ""
+        ]
+      },
+      "transitionSubtitle": "Key Business Insights",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Build a new growth engine.",
+      "leadershipDecision": {
+        "recommendedAction": "Build a new growth engine",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "expectedImpact": "Reduces the exposure of projected Amount performance to a single point of failure, narrowing downside risk.",
+        "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "",
+        "confidence": 37.9,
+        "confidenceLabel": "Low",
+        "impact": "High",
+        "urgency": "high",
+        "supportingEvidence": [
+          "",
+          ""
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": true,
+        "score": 7.18,
+        "opportunities": [],
+        "evidenceCount": 5,
+        "evidenceChain": [
+          "Cost of inaction",
+          "",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Cost of inaction",
+          "Amount decline concentrated in True",
+          "Amount outlook rests on weak evidence",
+          "Amount is volatile across periods"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 37.9,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 24.2
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 95.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (24/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Build a new growth engine. Across rentals, titles and customers, rental revenue has held broadly flat over the period. Amount moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatWouldChange": [
+            "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+            "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+          ],
+          "evidence": [
+            "",
+            ""
+          ]
+        },
+        "expectedOutcome": "Amount growth resumes slowly; the flat trajectory begins to lift.",
+        "timeHorizon": "12–24 months",
+        "outcomeScenarios": {
+          "best": "Amount growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "base": "Amount growth resumes slowly; the flat trajectory begins to lift.",
+          "worst": "No measurable improvement — Amount remains flat.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "The business remains flat — Amount does not grow.",
+          "No durable growth engine forms."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Build a new growth engine. Across rentals, titles and customers, rental revenue has held broadly flat over the period. Amount moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+          "whatIfWeWait": "If we wait: The business remains flat — Amount does not grow. No durable growth engine forms.",
+          "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatToExpect": "Realistically: Amount growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Launch a growth-engine validation experiment",
+          "owner": "Marketing",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Launch a growth-engine validation experiment",
+              "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+              "priority": "high",
+              "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+              "owner": "Marketing",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Amount decline concentrated in True"
+              ]
+            },
+            {
+              "title": "Run a pilot and instrument leading indicators",
+              "description": "Stand up the pilot and put leading-indicator tracking in place.",
+              "priority": "high",
+              "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+              "owner": "Strategy",
+              "phase": "30–60",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Amount decline concentrated in True"
+              ]
+            },
+            {
+              "title": "Define leading and lagging success metrics",
+              "description": "Agree the KPIs the pilot will be judged on.",
+              "priority": "medium",
+              "rationale": "A plan without measurable success criteria cannot be reviewed.",
+              "owner": "Operations",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Review pilot results before committing further investment",
+              "description": "Make an evidence-based go / no-go call after the pilot.",
+              "priority": "medium",
+              "rationale": "Investing ahead of evidence risks misallocating capital.",
+              "owner": "Leadership",
+              "phase": "60–90",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Amount decline concentrated in True"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "New customer acquisition"
+            ],
+            "lagging": [
+              "Amount growth"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Build a new growth engine · Low confidence · 12–24 months.",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Amount growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Amount growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "base",
+          "narrative": "Amount growth resumes slowly; the flat trajectory begins to lift.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Amount growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "worst",
+          "narrative": "No measurable improvement — Amount remains flat.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Amount growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        }
+      ],
+      "expectedOutcome": "Amount growth resumes slowly; the flat trajectory begins to lift.",
+      "inactionExpansion": [
+        "The business remains flat — Amount does not grow.",
+        "No durable growth engine forms."
+      ],
+      "uncertain": true,
+      "insufficient": false,
+      "speakerNotes": "Realistically: Amount growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months).",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap — The First 90 Days",
+      "subtitle": "Build a new growth engine · Owner: Marketing · 12–24 months.",
+      "objective": "Build a new growth engine — Amount growth resumes slowly; the flat trajectory begins to lift.",
+      "owner": "Marketing",
+      "validationFirst": true,
+      "milestones": [
+        {
+          "window": "Days 0–30",
+          "focus": "Validate the opportunity",
+          "actions": [
+            "Launch a growth-engine validation experiment",
+            "Define leading and lagging success metrics"
+          ],
+          "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+        },
+        {
+          "window": "Days 30–60",
+          "focus": "Launch a pilot",
+          "actions": [
+            "Run a pilot and instrument leading indicators"
+          ],
+          "exitCriteria": "Pilot is live with leading indicators instrumented."
+        },
+        {
+          "window": "Days 60–90",
+          "focus": "Measure results",
+          "actions": [
+            "Review pilot results before committing further investment"
+          ],
+          "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "New customer acquisition"
+        ],
+        "lagging": [
+          "Amount growth"
+        ],
+        "note": ""
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Build a new growth engine — Amount growth resumes slowly; the flat trajectory begins to lift.",
+      "storyRole": "action"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": false,
+  "narrativeArc": {
+    "archetype_id": "growth_story",
+    "title": "Performance Review",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Situation",
+        "headline": "Performance is up — here is what is driving it.",
+        "insights": [],
+        "narrative_hook": "But every growth story has a complication."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Complication",
+        "headline": "What could erode this momentum — and what to watch.",
+        "insights": [],
+        "narrative_hook": "The data points to a clear path forward."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Resolution",
+        "headline": "Where this trajectory leads and what to do to sustain it.",
+        "insights": [],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Amount; the movement is broad-based churn (no dominant members). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Amount is growing, with clear contributing drivers.",
+      "keyTakeaways": [
+        "Amount is growing, with clear contributing drivers.",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "confidence": 0.773
+    },
+    "drivers": [
+      {
+        "title": "True — Amount decline driver",
+        "type": "concentration",
+        "contributionPct": 100.0,
+        "direction": "negative",
+        "confidence": 0.95,
+        "evidence": "",
+        "metric": "Amount",
+        "dimensionValue": "True"
+      },
+      {
+        "title": "True — Amount decline driver",
+        "type": "decline",
+        "contributionPct": 100.0,
+        "direction": "negative",
+        "confidence": 0.95,
+        "evidence": "Amount decline was primarily driven by True, which contributed 100% of total Amount decline MoM.",
+        "metric": "Amount",
+        "dimensionValue": "True"
+      }
+    ],
+    "risks": [
+      {
+        "title": "Amount decline concentrated in True",
+        "type": "concentration",
+        "severity": 0.85,
+        "severityLabel": "high",
+        "confidence": 0.95,
+        "impact": "",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "",
+          "True contributed 100% of Amount decline MoM."
+        ],
+        "metric": "Amount"
+      },
+      {
+        "title": "Amount outlook rests on weak evidence",
+        "type": "confidence",
+        "severity": 0.729,
+        "severityLabel": "high",
+        "confidence": 0.7,
+        "impact": "Decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Forecast confidence for Amount is low (0.24).",
+          "Only 4 periods of history are available to project from."
+        ],
+        "metric": "Amount"
+      },
+      {
+        "title": "Amount is volatile across periods",
+        "type": "volatility",
+        "severity": 0.671,
+        "severityLabel": "high",
+        "confidence": 0.55,
+        "impact": "High period-to-period variation makes the Amount projection fragile — actuals could diverge sharply from plan over the next 12 months.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Amount varies 74% period-to-period (coefficient of variation).",
+          "Forecast reliability is low as a result."
+        ],
+        "metric": "Amount"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Diversify Amount beyond True",
+        "type": "diversification",
+        "action": "",
+        "rationale": "",
+        "expectedImpact": "Reduces the exposure of projected Amount performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.95,
+        "metric": "Amount",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Amount decline concentrated in True"
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      },
+      {
+        "title": "Mitigate fading Amount momentum",
+        "type": "mitigation",
+        "action": "",
+        "rationale": "",
+        "expectedImpact": "Moves Amount toward the best case (~-7,460) and away from the worst (~-30,186).",
+        "urgency": "high",
+        "confidence": 0.6,
+        "metric": "Amount",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          ""
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      },
+      {
+        "title": "Stabilize the Amount outlook",
+        "type": "stabilization",
+        "action": "Gather more history (or a leading indicator) and plan against a range before committing targets to the Amount forecast.",
+        "rationale": "Decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history.",
+        "expectedImpact": "Narrows the gap between the best- and worst-case Amount scenarios, making plans more robust to surprise.",
+        "urgency": "moderate",
+        "confidence": 0.7,
+        "metric": "Amount",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Amount outlook rests on weak evidence"
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Amount",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": -3760.8,
+      "horizon": 12,
+      "confidence": 0.242,
+      "confidenceLabel": "low",
+      "scenarioRange": {
+        "best": -7460.27,
+        "worst": -30185.51,
+        "text": "Best case -7,460, worst case -30,186."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Build a new growth engine",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Amount performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "",
+      "confidence": 37.9,
+      "confidenceLabel": "Low",
+      "impact": "High",
+      "urgency": "high",
+      "supportingEvidence": [
+        "",
+        ""
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 7.18,
+      "opportunities": [],
+      "evidenceCount": 5,
+      "evidenceChain": [
+        "Cost of inaction",
+        "",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction",
+        "Amount decline concentrated in True",
+        "Amount outlook rests on weak evidence",
+        "Amount is volatile across periods"
+      ],
+      "traceabilityScore": 100,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 37.9,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 24.2
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 95.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (24/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Build a new growth engine. Across rentals, titles and customers, rental revenue has held broadly flat over the period. Amount moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "",
+          ""
+        ]
+      },
+      "expectedOutcome": "Amount growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "12–24 months",
+      "outcomeScenarios": {
+        "best": "Amount growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Amount growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement — Amount remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat — Amount does not grow.",
+        "No durable growth engine forms."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Build a new growth engine. Across rentals, titles and customers, rental revenue has held broadly flat over the period. Amount moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+        "whatIfWeWait": "If we wait: The business remains flat — Amount does not grow. No durable growth engine forms.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Amount growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a growth-engine validation experiment",
+        "owner": "Marketing",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a growth-engine validation experiment",
+            "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+            "priority": "high",
+            "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+            "owner": "Marketing",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Amount decline concentrated in True"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Amount decline concentrated in True"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Amount decline concentrated in True"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New customer acquisition"
+          ],
+          "lagging": [
+            "Amount growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 2,
+    "diagnostic": 2,
+    "predictive": 0,
+    "prescriptive": 2,
+    "quality_score": 0.667,
+    "valid_slides": 4,
+    "total_slides": 6,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "amount",
+      "metric": "Amount",
+      "value": 61312.04,
+      "delta_pct": -98.2,
+      "forecast_value": -18822.89,
+      "forecast_growth": -3760.8,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 14596.0,
+      "delta_pct": -97.3,
+      "forecast_value": -4341.9,
+      "forecast_growth": -2485.7,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "amount",
+      "metric": "Amount",
+      "value": 61312.04,
+      "delta_pct": -98.2,
+      "forecast_value": -18822.89,
+      "forecast_growth": -3760.8,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "da82877288ca",
+  "datasetId": "postgresql:dvdrental",
+  "entityRootCause": {
+    "metric": "Amount",
+    "headline": "Amount: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Amount change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Amount; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Rental Revenue Has Plateaued",
+    "executivePosition": "Across rentals, titles and customers, rental revenue has held broadly flat over the period. Amount moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Amount: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Build a new growth engine",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Build a new growth engine",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": []
+  },
+  "headline": "Rental Revenue Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 1,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.556,
+    "signalDensity": 0.667,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "The Situation",
+      "The Complication",
+      "Key Business Insights",
+      "The Resolution"
+    ],
+    "removedCharts": [],
+    "keptKpis": [],
+    "finalSlideCount": 6
+  },
+  "decisionIntelligence": {
+    "metric": "Amount",
+    "sufficient": true,
+    "recommendedAction": "Build a new growth engine",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Amount",
+      "expectedErosion": "",
+      "forecastSupport": "",
+      "riskSupport": "",
+      "severity": "critical",
+      "summary": ""
+    },
+    "decisionConfidence": {
+      "score": 37.9,
+      "label": "Low",
+      "forecastConfidence": 24.2,
+      "entityConfidence": 35.0,
+      "riskCertainty": 95.0,
+      "opportunityQuality": 30.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (24/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 10.0,
+      "confidence": 3.79,
+      "urgency": 7.5,
+      "reversibility": 4.0,
+      "executionDifficulty": 4.0,
+      "strategicAlignment": 10.0,
+      "overall": 7.18
+    },
+    "expectedOutcome": "Reduces the exposure of projected Amount performance to a single point of failure, narrowing downside risk.",
+    "supportingEvidence": [
+      "",
+      ""
+    ],
+    "recommendedOption": {
+      "title": "Build a new growth engine",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Amount performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.38,
+      "urgency": "high",
+      "supportingEvidence": [
+        "",
+        ""
+      ],
+      "score": 7.18,
+      "rationale": "Across rentals, titles and customers, rental revenue has held broadly flat over the period. Amount moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: build a new growth engine.",
+      "confidence": 0.18,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [],
+    "archetype": "strategic_stagnation",
+    "headline": "Rental Revenue Has Plateaued",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Rental Revenue Has Plateaued",
+          "confidence": 0.38,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Build a new growth engine",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.38,
+          "source": "decision_package"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "risk_0",
+          "type": "risk",
+          "title": "Amount decline concentrated in True",
+          "description": "",
+          "confidence": 0.95,
+          "source": "risk_engine"
+        },
+        {
+          "id": "risk_1",
+          "type": "risk",
+          "title": "Amount outlook rests on weak evidence",
+          "description": "Decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history.",
+          "confidence": 0.7,
+          "source": "risk_engine"
+        },
+        {
+          "id": "risk_2",
+          "type": "risk",
+          "title": "Amount is volatile across periods",
+          "description": "High period-to-period variation makes the Amount projection fragile — actuals could diverge sharply from plan over the next 12 months.",
+          "confidence": 0.55,
+          "source": "risk_engine"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 38/100 (Low)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is available (24/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.38,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 24/100",
+          "description": "",
+          "confidence": 0.24,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 95/100",
+          "description": "",
+          "confidence": 0.95,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "forecast",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_0",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_1",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_2",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": "forecast",
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "risk_inaction",
+          "forecast",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 5,
+      "traceabilityScore": 100
+    },
+    "traceability": {
+      "overall": 100,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": 1.0,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 1.0,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 1.0,
+        "decision": 1.0,
+        "forecast": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Build a new growth engine. Across rentals, titles and customers, rental revenue has held broadly flat over the period. Amount moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": [
+        "",
+        ""
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 37.9,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 24.2
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 95.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (24/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Cost of inaction",
+      "Amount decline concentrated in True",
+      "Amount outlook rests on weak evidence",
+      "Amount is volatile across periods"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": "forecast",
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "risk_inaction",
+        "forecast",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Amount",
+    "scenario": {
+      "name": "Build a new growth engine",
+      "description": "Rental Revenue Has Plateaued",
+      "expectedOutcome": "Amount growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Amount growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+      "baseCase": "Amount growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement — Amount remains flat.",
+      "confidence": "Low",
+      "timeHorizon": "12–24 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Amount growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Amount growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "base",
+        "narrative": "Amount growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Amount growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement — Amount remains flat.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Amount growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Build a new growth engine",
+      "expectedBenefit": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+      "costOfInaction": "",
+      "expectedTimeToEffect": "12–24 months",
+      "confidence": "Low",
+      "evidenceLinks": [
+        "",
+        "Cost of inaction",
+        "Amount decline concentrated in True",
+        "Amount outlook rests on weak evidence",
+        "Amount is volatile across periods"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat — Amount does not grow.",
+      "No durable growth engine forms."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Build a new growth engine. Across rentals, titles and customers, rental revenue has held broadly flat over the period. Amount moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+      "whatIfWeWait": "If we wait: The business remains flat — Amount does not grow. No durable growth engine forms.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Amount growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months)."
+    },
+    "uncertain": true,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Build a new growth engine",
+      "expectedOutcome": "Amount growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Low",
+      "timeHorizon": "12–24 months",
+      "uncertain": true,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Build a new growth engine",
+    "objective": "Build a new growth engine — Amount growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Marketing",
+    "timeHorizon": "12–24 months",
+    "actions": [
+      {
+        "title": "Launch a growth-engine validation experiment",
+        "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+        "priority": "high",
+        "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+        "owner": "Marketing",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Amount decline concentrated in True"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Amount decline concentrated in True"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Amount decline concentrated in True"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch a growth-engine validation experiment",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "New customer acquisition"
+      ],
+      "lagging": [
+        "Amount growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Build a new growth engine",
+      "nextStep": "Launch a growth-engine validation experiment",
+      "owner": "Marketing",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "storyPlan": {
+    "subject": "Amount",
+    "thesisHeadline": "Rental Revenue Has Plateaued",
+    "archetype": "strategic_stagnation",
+    "beatCount": 6,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Rental Revenue Has Plateaued",
+        "support": [
+          "Amount is growing, with clear contributing drivers."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "complication",
+        "archetype": "risk",
+        "renderType": "risk",
+        "headline": "Amount decline concentrated in True",
+        "support": [
+          "Amount decline concentrated in True"
+        ],
+        "nodeIds": [
+          "risk_0"
+        ],
+        "priority": 0.85,
+        "focus": "high",
+        "weight": 2
+      },
+      {
+        "role": "evidence",
+        "archetype": "comparison",
+        "renderType": "comparison",
+        "headline": "True — Amount decline driver",
+        "support": [],
+        "nodeIds": [
+          "driver_0"
+        ],
+        "priority": 0.78,
+        "focus": "100%",
+        "weight": 2
+      },
+      {
+        "role": "decision",
+        "archetype": "decision",
+        "renderType": "decision",
+        "headline": "Diversify Amount beyond True",
+        "support": [
+          ""
+        ],
+        "nodeIds": [],
+        "priority": 0.92,
+        "focus": null,
+        "weight": 3
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "situation",
+    "complication",
+    "evidence",
+    "decision",
+    "appendix"
+  ],
+  "canonicalConfidence": {
+    "score": 37.9,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 4,
+    "supported": 4,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 100,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "pruned 1 vanity KPI tile(s)",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Rental Revenue Has Plateaued",
+    "situation": {
+      "currentState": "Amount is growing, with clear contributing drivers.",
+      "trendState": "stable",
+      "confidence": 0.773
+    },
+    "supportingPoints": [
+      "Amount is projected to decline 3761% over the next 12 months."
+    ],
+    "businessConsequence": "Amount is projected to decline 3761% over the next 12 months.",
+    "confidence": 0.95,
+    "whatIsHappening": "Amount is growing, with clear contributing drivers.",
+    "whyItMatters": "Amount is projected to decline 3761% over the next 12 months.",
+    "whatToDo": "Diversify Amount beyond True.",
+    "lead": "whatToDo"
+  }
+}

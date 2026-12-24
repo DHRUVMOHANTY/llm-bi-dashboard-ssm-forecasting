@@ -1,0 +1,25 @@
+{
+  "domain": "hpcl_terminal",
+  "relationships": [
+    { "from": "truck_count", "to": "gate_utilization", "type": "drives",
+      "description": "More movements against fixed capacity raise gate utilisation." },
+    { "from": "gate_utilization", "to": "congestion_index", "type": "drives",
+      "description": "High utilisation tips a gate into congestion." },
+    { "from": "congestion_index", "to": "driver_wait", "type": "drives",
+      "description": "Congestion lengthens queues and driver waiting time." },
+    { "from": "congestion_index", "to": "dwell_time", "type": "drives",
+      "description": "Congestion increases time spent inside the terminal." },
+    { "from": "driver_wait", "to": "demurrage_cost", "type": "drives",
+      "description": "Waiting beyond free time accrues demurrage / detention charges." },
+    { "from": "turnaround_time", "to": "sla_breach", "type": "affects",
+      "description": "Turnaround exceeding the SLA threshold produces a breach." },
+    { "from": "load_efficiency", "to": "tonnage", "type": "drives",
+      "description": "Higher tonnes-per-truck lifts total dispatched tonnage for the same movements." },
+    { "from": "commodity", "to": "dwell_time", "type": "affects",
+      "description": "Different commodities require different handling, changing dwell." },
+    { "from": "gate_capacity", "to": "gate_utilization", "type": "affects",
+      "description": "Rated capacity is the denominator utilisation is measured against." },
+    { "from": "demurrage_cost", "to": "cost", "type": "feeds",
+      "description": "Demurrage charges roll up into overall operating cost." }
+  ]
+}

@@ -1,0 +1,12 @@
+# torch pre-installed in pytorch/pytorch base image (2.4.1+cu124)
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+transformers==4.44.0
+accelerate>=0.34.0
+# Pin 0.43.3: last stable release before the .to() regression on T5 models in 0.44+
+bitsandbytes==0.43.3
+sentencepiece==0.1.99
+protobuf>=3.20.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-dotenv==1.0.1

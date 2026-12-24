@@ -1,0 +1,1259 @@
+{
+    "dashboardId": "sem-telco_churn-detailed",
+    "title": "telco_churn Analytics",
+    "description": "Semantic dashboard generated from 1 business entities via the analytical runtime.",
+    "industry": "Business",
+    "datasetId": "csv:/app/data/audit/telco_churn.csv",
+    "source": {
+        "semantic": true,
+        "entities": [
+            "Churn"
+        ]
+    },
+    "theme": {
+        "themeId": "customer"
+    },
+    "verbosity": "detailed",
+    "density": "compact",
+    "gridRowHeight": 72,
+    "gridMargin": 10,
+    "filters": [
+        {
+            "id": "flt_payment_method",
+            "field": "Payment Method",
+            "label": "Payment Method",
+            "type": "multiselect",
+            "options": [
+                "Electronic check",
+                "Mailed check",
+                "Bank transfer (automatic)",
+                "Credit card (automatic)"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "matches requested theme",
+                "ideal cardinality"
+            ],
+            "score": 0.72,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_churn",
+            "field": "Churn",
+            "label": "Churn",
+            "type": "multiselect",
+            "options": [
+                "No",
+                "Yes"
+            ],
+            "reasons": [
+                "matches requested theme",
+                "ideal cardinality"
+            ],
+            "score": 0.66,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_contract",
+            "field": "Contract",
+            "label": "Contract",
+            "type": "multiselect",
+            "options": [
+                "Month-to-month",
+                "Two year",
+                "One year"
+            ],
+            "reasons": [
+                "matches requested theme",
+                "ideal cardinality"
+            ],
+            "score": 0.66,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_dependents",
+            "field": "Dependents",
+            "label": "Dependents",
+            "type": "multiselect",
+            "options": [
+                "No",
+                "Yes"
+            ],
+            "reasons": [
+                "matches requested theme",
+                "ideal cardinality"
+            ],
+            "score": 0.66,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_device_protection",
+            "field": "Device Protection",
+            "label": "Device Protection",
+            "type": "multiselect",
+            "options": [
+                "No",
+                "Yes",
+                "No internet service"
+            ],
+            "reasons": [
+                "matches requested theme",
+                "ideal cardinality"
+            ],
+            "score": 0.66,
+            "tier": "primary"
+        }
+    ],
+    "filterSet": {
+        "primary": [
+            {
+                "id": "flt_payment_method",
+                "field": "Payment Method",
+                "label": "Payment Method",
+                "type": "multiselect",
+                "options": [
+                    "Electronic check",
+                    "Mailed check",
+                    "Bank transfer (automatic)",
+                    "Credit card (automatic)"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.72,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_churn",
+                "field": "Churn",
+                "label": "Churn",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes"
+                ],
+                "reasons": [
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_contract",
+                "field": "Contract",
+                "label": "Contract",
+                "type": "multiselect",
+                "options": [
+                    "Month-to-month",
+                    "Two year",
+                    "One year"
+                ],
+                "reasons": [
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_dependents",
+                "field": "Dependents",
+                "label": "Dependents",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes"
+                ],
+                "reasons": [
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_device_protection",
+                "field": "Device Protection",
+                "label": "Device Protection",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes",
+                    "No internet service"
+                ],
+                "reasons": [
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "primary"
+            }
+        ],
+        "secondary": [
+            {
+                "id": "flt_gender",
+                "field": "Gender",
+                "label": "Gender",
+                "type": "multiselect",
+                "options": [
+                    "Male",
+                    "Female"
+                ],
+                "reasons": [
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_internet_service",
+                "field": "Internet Service",
+                "label": "Internet Service",
+                "type": "multiselect",
+                "options": [
+                    "Fiber optic",
+                    "DSL",
+                    "No"
+                ],
+                "reasons": [
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_multiple_lines",
+                "field": "Multiple Lines",
+                "label": "Multiple Lines",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes",
+                    "No phone service"
+                ],
+                "reasons": [
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_online_backup",
+                "field": "Online Backup",
+                "label": "Online Backup",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes",
+                    "No internet service"
+                ],
+                "reasons": [
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_online_security",
+                "field": "Online Security",
+                "label": "Online Security",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes",
+                    "No internet service"
+                ],
+                "reasons": [
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_paperless_billing",
+                "field": "Paperless Billing",
+                "label": "Paperless Billing",
+                "type": "multiselect",
+                "options": [
+                    "Yes",
+                    "No"
+                ],
+                "reasons": [
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_partner",
+                "field": "Partner",
+                "label": "Partner",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes"
+                ],
+                "reasons": [
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_streaming_movies",
+                "field": "Streaming Movies",
+                "label": "Streaming Movies",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes",
+                    "No internet service"
+                ],
+                "reasons": [
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_streaming_tv",
+                "field": "Streaming Tv",
+                "label": "Streaming Tv",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes",
+                    "No internet service"
+                ],
+                "reasons": [
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_tech_support",
+                "field": "Tech Support",
+                "label": "Tech Support",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes",
+                    "No internet service"
+                ],
+                "reasons": [
+                    "matches requested theme",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "secondary"
+            }
+        ]
+    },
+    "sections": [
+        {
+            "id": "kpi_overview",
+            "title": "Key Metrics",
+            "description": "Strategic top-line metrics"
+        },
+        {
+            "id": "executive_summary",
+            "title": "Executive Summary",
+            "description": "At-a-glance briefing"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "exec_summary",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Executive Summary",
+            "text": "No accounts for 73% of Record Count (5,174 of 7,043); lowest is Yes (1,869). Overall, the business is in a growth posture.",
+            "severity": "positive",
+            "tags": []
+        },
+        {
+            "id": "exec_insight_0",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Record Count led by No (73%)",
+            "text": "No accounts for 73% of Record Count (5,174 of 7,043); lowest is Yes (1,869).",
+            "severity": "positive",
+            "tags": [
+                "Record Count",
+                "Churn"
+            ]
+        },
+        {
+            "id": "exec_insight_1",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Senior Citizen varies across Payment Method",
+            "text": "Senior Citizen ranges from 25.1% in Electronic check to 5.8% in Mailed check \u2014 a 77% spread worth investigating.",
+            "severity": "warning",
+            "tags": [
+                "Senior Citizen",
+                "Payment Method"
+            ]
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_kpi_overview",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_record_count",
+            "x": 0,
+            "y": 1,
+            "w": 12,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "exec_summary",
+            "x": 0,
+            "y": 5,
+            "w": 12,
+            "h": 3,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "exec_insight_0",
+            "x": 0,
+            "y": 8,
+            "w": 6,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_1",
+            "x": 6,
+            "y": 8,
+            "w": 6,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        }
+    ],
+    "archetype": "steady_state",
+    "intent": {
+        "themes": [
+            "revenue",
+            "customer"
+        ],
+        "focus": [
+            "revenue",
+            "churn"
+        ],
+        "promptDriven": true,
+        "confidence": 0.22,
+        "matched": {
+            "revenue": "revenue",
+            "customer": "churn"
+        },
+        "prompt": "build a full package \u2014 dashboard, presentation and memo \u2014 on subscription revenue and churn"
+    },
+    "sectionPlan": {
+        "sections": [
+            {
+                "id": "kpi_overview",
+                "title": "KPI Overview",
+                "description": "Strategic top-line metrics",
+                "theme": "revenue",
+                "intentPriority": 1.0,
+                "modelSupport": 0.0,
+                "score": 0.0,
+                "supported": false,
+                "matchedToken": "revenue"
+            },
+            {
+                "id": "customer_analysis",
+                "title": "Customer Analysis",
+                "description": "Contribution and segments",
+                "theme": "customer",
+                "intentPriority": 0.82,
+                "modelSupport": 1.0,
+                "score": 0.82,
+                "supported": true,
+                "matchedToken": "churn"
+            }
+        ],
+        "requestedThemes": [
+            "revenue",
+            "customer"
+        ],
+        "coveredThemes": [
+            "customer"
+        ],
+        "promptCoverage": 0.5
+    },
+    "drillPaths": [],
+    "validation": {
+        "accepted": [],
+        "repaired": [],
+        "rejected": []
+    },
+    "sectionWidgets": [
+        {
+            "section": "customer_analysis",
+            "support_score": 0.82,
+            "selected_widgets": [],
+            "rejected_widgets": [
+                {
+                    "label": "Customer Contribution",
+                    "reason": "no customer dimension reachable"
+                },
+                {
+                    "label": "Customer Growth",
+                    "reason": "no customer count measure"
+                }
+            ],
+            "reason": "no supportable customer widgets"
+        }
+    ],
+    "forecast": [],
+    "executiveSummary": {
+        "summary": "Record Count is distributed across segments; no statistically reliable root cause dominates the structure \u2014 the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause. No accounts for 73% of Record Count (5,174 of 7,043); lowest is Yes (1,869). Overall, the business is in a growth posture.",
+        "summaryReason": "summary from driver, posture; polarity=positive",
+        "selectedFindings": [
+            {
+                "category": "growth",
+                "title": "Record Count led by No (73%)",
+                "detail": "No accounts for 73% of Record Count (5,174 of 7,043); lowest is Yes (1,869).",
+                "severity": "positive",
+                "score": 84.64140000000002,
+                "column": "Record Count",
+                "dimension": "Churn"
+            },
+            {
+                "category": "risk",
+                "title": "Senior Citizen varies across Payment Method",
+                "detail": "Senior Citizen ranges from 25.1% in Electronic check to 5.8% in Mailed check \u2014 a 77% spread worth investigating.",
+                "severity": "warning",
+                "score": 52.7592,
+                "column": "Senior Citizen",
+                "dimension": "Payment Method"
+            }
+        ],
+        "excludedFindings": [
+            {
+                "category": "growth",
+                "title": "Record Count led by Month-to-month (55%)",
+                "detail": "Month-to-month accounts for 55% of Record Count (3,875 of 7,043); lowest is One year (1,473).",
+                "severity": "positive",
+                "score": 73.76180000000001,
+                "column": "Record Count",
+                "dimension": "Contract"
+            },
+            {
+                "category": "growth",
+                "title": "Record Count led by Electronic check (34%)",
+                "detail": "Electronic check accounts for 34% of Record Count (2,365 of 7,043); lowest is Credit card (automatic) (1,522).",
+                "severity": "info",
+                "score": 61.11220000000001,
+                "column": "Record Count",
+                "dimension": "Payment Method"
+            },
+            {
+                "category": "risk",
+                "title": "Senior Citizen varies across Contract",
+                "detail": "Senior Citizen ranges from 20.8% in Month-to-month to 8.6% in Two year \u2014 a 59% spread worth investigating.",
+                "severity": "warning",
+                "score": 45.793800000000005,
+                "column": "Senior Citizen",
+                "dimension": "Contract"
+            },
+            {
+                "category": "risk",
+                "title": "Senior Citizen varies across Churn",
+                "detail": "Senior Citizen ranges from 25.5% in Yes to 12.9% in No \u2014 a 49% spread worth investigating.",
+                "severity": "warning",
+                "score": 42.1044,
+                "column": "Senior Citizen",
+                "dimension": "Churn"
+            }
+        ],
+        "diversityScore": 1.0,
+        "polarity": "positive",
+        "headline": "this is a cross-sectional snapshot"
+    },
+    "quality": {
+        "overall_score": 0.767,
+        "component_scores": {
+            "prompt_coverage": 0.5,
+            "metric_quality": 0.91,
+            "insight_diversity": 1.0,
+            "filter_coverage": 0.836,
+            "layout_quality": 0.75
+        },
+        "strengths": [
+            "metric_quality",
+            "insight_diversity",
+            "filter_coverage",
+            "layout_quality"
+        ],
+        "weaknesses": [],
+        "recommendations": [],
+        "renderable": true,
+        "repairs_applied": []
+    },
+    "executiveInsights": [
+        {
+            "metric": "Record Count",
+            "observation": "A reliable across segments change could not be established for Record Count in this dataset \u2014 the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.846,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "growth_story",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+        },
+        {
+            "metric": "Senior Citizen",
+            "observation": "A reliable across segments change could not be established for Senior Citizen in this dataset \u2014 the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Senior Citizen as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "medium",
+            "confidence": 0.528,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "risk_alert",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+        }
+    ],
+    "forecastNarrative": {
+        "metric": "Record Count",
+        "headline": "Record Count outlook data is insufficient for a reliable projection.",
+        "baseCase": "Insufficient historical data to generate a reliable base-case projection.",
+        "bestCase": "Best-case scenario unavailable \u2014 data quality is below the projection threshold.",
+        "worstCase": "Worst-case scenario unavailable \u2014 data quality is below the projection threshold.",
+        "confidence": "outlook confidence is low \u2014 this projection should not drive planning decisions."
+    },
+    "renderedFigures": [
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 7043.0,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": 12,
+            "role": "value"
+        },
+        {
+            "figure_id": "senior_citizen",
+            "metric": "Senior Citizen",
+            "value": 0.1621468124378816,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null,
+            "role": "value"
+        },
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 7043.0,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": 12,
+            "role": "forecast"
+        }
+    ],
+    "recommendations": [
+        {
+            "metric": "Record Count",
+            "action": "Monitor Record Count for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+            "rationale": "",
+            "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Record Count.",
+            "urgency": "high",
+            "confidence": 0.65,
+            "confidence_label": "moderate",
+            "category": "stable",
+            "polarity": "neutral"
+        },
+        {
+            "metric": "Senior Citizen",
+            "action": "Monitor Senior Citizen for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+            "rationale": "",
+            "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Senior Citizen.",
+            "urgency": "medium",
+            "confidence": 0.53,
+            "confidence_label": "moderate",
+            "category": "stable",
+            "polarity": "neutral"
+        }
+    ],
+    "analysis": {
+        "objective": "Monitor downside risk performance and flag what leadership must act on.",
+        "mode": "monitor",
+        "briefing": {
+            "headline": "Record Count is the period's defining movement \u2014 the movement leadership should focus on first.",
+            "situation": "Performance is broadly steady. 1 strategic metric is distributed materially in this dataset.",
+            "complication": "With no acute downside, the key watch-item is Senior Citizen \u2014 monitor it for any reversal of the current patterns.",
+            "outlook": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Record Count.",
+            "priorities": [
+                "Monitor Record Count for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+                "Monitor Senior Citizen for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on."
+            ],
+            "autonomous": false
+        },
+        "autonomous": false
+    },
+    "unavailable": [],
+    "decisionLayer": {
+        "briefing": {
+            "summary": "Decisions anchored to the Record Count outlook carry elevated risk \u2014 the projection is not well-supported by the available history. Recommended: Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count outlook.",
+            "keyTakeaways": [
+                "Decisions anchored to the Record Count outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+                "Recommended: Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count outlook."
+            ],
+            "confidence": 0.6
+        },
+        "drivers": [],
+        "risks": [
+            {
+                "title": "Record Count outlook rests on weak evidence",
+                "type": "confidence",
+                "severity": 0.35,
+                "severityLabel": "low",
+                "confidence": 0.6,
+                "impact": "Decisions anchored to the Record Count outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+                "timeframe": "over the next 12 months",
+                "evidence": [
+                    "outlook confidence for Record Count is low (1.00)."
+                ],
+                "metric": "Record Count"
+            }
+        ],
+        "recommendations": [
+            {
+                "title": "Stabilize the Record Count outlook",
+                "type": "stabilization",
+                "action": "Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count outlook.",
+                "rationale": "Decisions anchored to the Record Count outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+                "expectedImpact": "Narrows the gap between the best- and worst-case Record Count scenarios, making plans more robust to surprise.",
+                "urgency": "moderate",
+                "confidence": 0.6,
+                "metric": "Record Count",
+                "supportingDrivers": [],
+                "supportingRisks": [
+                    "Record Count outlook rests on weak evidence"
+                ],
+                "supportingForecasts": []
+            }
+        ],
+        "forecastOutlook": null,
+        "fallback": null,
+        "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "outlook"
+        ],
+        "leadershipDecision": {
+            "recommendedAction": "Insufficient evidence for a forward-looking recommendation \u2014 review the current business structure",
+            "why": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+            "expectedImpact": "Narrows the gap between the best- and worst-case Record Count scenarios, making plans more robust to surprise.",
+            "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+            "costOfInaction": "If no action is taken, decisions anchored to the Record Count outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+            "confidence": 32.2,
+            "confidenceLabel": "Low",
+            "impact": "Low",
+            "urgency": "moderate",
+            "supportingEvidence": [
+                "Decisions anchored to the Record Count outlook carry elevated risk \u2014 the projection is not well-supported by the available history."
+            ],
+            "alternativeAction": "Continue optimising the existing base",
+            "sufficient": false,
+            "score": 4.49,
+            "opportunities": [],
+            "evidenceCount": 1,
+            "evidenceChain": [
+                "Cost of inaction",
+                "Leadership Decision"
+            ],
+            "evidenceItems": [
+                "Cost of inaction"
+            ],
+            "traceabilityScore": 80,
+            "confidenceTraceability": {
+                "available": true,
+                "score": 32.2,
+                "label": "Low",
+                "sources": [
+                    {
+                        "source": "outlook Confidence",
+                        "value": 0.0
+                    },
+                    {
+                        "source": "Entity Confidence",
+                        "value": 35.0
+                    },
+                    {
+                        "source": "Risk Confidence",
+                        "value": 60.0
+                    },
+                    {
+                        "source": "Opportunity Confidence",
+                        "value": 30.0
+                    }
+                ],
+                "reasons": [
+                    "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                    "outlook confidence is available (0/100), used only to corroborate.",
+                    "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                    "Confidence label held at the diagnosis: no reliable cause caps it below High."
+                ]
+            },
+            "challenge": {
+                "whyThis": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+                "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+                "whatWouldChange": [
+                    "A sustained decline (rather than a flat structure) would shift the priority to defending the base.",
+                    "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+                ],
+                "evidence": [
+                    "Decisions anchored to the Record Count outlook carry elevated risk \u2014 the projection is not well-supported by the available history."
+                ]
+            },
+            "expectedOutcome": "Record Count growth resumes slowly; the flat structure begins to lift.",
+            "timeHorizon": "12\u201324 months",
+            "outcomeScenarios": {
+                "best": "Record Count current contribution is restored as new channels take hold. (uncertain on current evidence)",
+                "base": "Record Count growth resumes slowly; the flat structure begins to lift.",
+                "worst": "No measurable improvement \u2014 Record Count remains flat.",
+                "uncertain": true
+            },
+            "inactionExpansion": [
+                "The business remains flat \u2014 Record Count does not grow."
+            ],
+            "executiveQuestions": {
+                "whyThis": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+                "whyNow": "Now, because acting while the business is stable is cheaper than acting once the structure has already turned.",
+                "whatIfWeWait": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+                "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+                "whatToExpect": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure."
+            },
+            "actionPlan": {
+                "nextStep": "Launch a growth-engine validation experiment",
+                "owner": "Marketing",
+                "review": "30-day",
+                "validationFirst": true,
+                "actions": [
+                    {
+                        "title": "Launch a growth-engine validation experiment",
+                        "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+                        "priority": "high",
+                        "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+                        "owner": "Marketing",
+                        "phase": "0\u201330",
+                        "linkedEvidence": [
+                            "Cost of inaction"
+                        ]
+                    },
+                    {
+                        "title": "Run a pilot and instrument leading indicators",
+                        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+                        "priority": "high",
+                        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+                        "owner": "Strategy",
+                        "phase": "30\u201360",
+                        "linkedEvidence": [
+                            "Cost of inaction"
+                        ]
+                    },
+                    {
+                        "title": "Define leading and lagging success metrics",
+                        "description": "Agree the KPIs the pilot will be judged on.",
+                        "priority": "medium",
+                        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                        "owner": "Operations",
+                        "phase": "0\u201330",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Review pilot results before committing further investment",
+                        "description": "Make an evidence-based go / no-go call after the pilot.",
+                        "priority": "medium",
+                        "rationale": "Investing ahead of evidence risks misallocating capital.",
+                        "owner": "Leadership",
+                        "phase": "60\u201390",
+                        "linkedEvidence": [
+                            "Cost of inaction"
+                        ]
+                    }
+                ],
+                "successMetrics": {
+                    "leading": [
+                        "New customer acquisition"
+                    ],
+                    "lagging": [
+                        "Record Count growth"
+                    ],
+                    "note": ""
+                }
+            }
+        }
+    },
+    "bundleId": "da362400599f",
+    "consistency": {
+        "alignedToBundle": true,
+        "archetype": "risk_alert",
+        "insightMetrics": [
+            "Record Count",
+            "Senior Citizen"
+        ],
+        "recommendationMetrics": [
+            "Record Count",
+            "Senior Citizen"
+        ],
+        "forecast": {
+            "metric": "Record Count",
+            "growthPct": null,
+            "horizon": 12
+        },
+        "narrative": "Risk Briefing"
+    },
+    "analyticsConsistency": {
+        "metrics_analyzed": [
+            "Record Count"
+        ],
+        "forecast_source": "ForecastOrchestrator (single, cached)",
+        "artifact_ids": {
+            "Record Count": "artifact-record_count"
+        },
+        "surfaces_checked": [
+            "dashboard",
+            "memo",
+            "presentation"
+        ],
+        "checks": 0,
+        "mismatches": [],
+        "passed": true,
+        "consistency_score": 1.0
+    },
+    "crossDatasetAudit": {
+        "consistent": true,
+        "datasets": [
+            "csv:/app/data/audit/telco_churn.csv"
+        ],
+        "bundles": [
+            "da362400599f"
+        ],
+        "artifacts": [
+            {
+                "artifact_id": "sem-telco_churn-detailed",
+                "kind": "dashboard",
+                "datasetId": "csv:/app/data/audit/telco_churn.csv",
+                "bundleId": "da362400599f"
+            },
+            {
+                "artifact_id": "pres-telco-churn-6433fb-detailed",
+                "kind": "presentation",
+                "datasetId": "csv:/app/data/audit/telco_churn.csv",
+                "bundleId": "da362400599f"
+            },
+            {
+                "artifact_id": "memo-telco-churn-6433fb-detailed",
+                "kind": "memo",
+                "datasetId": "csv:/app/data/audit/telco_churn.csv",
+                "bundleId": "da362400599f"
+            }
+        ]
+    },
+    "narrativeAuthority": {
+        "archetype": "strategic_stagnation",
+        "legacyArchetype": "steady_state",
+        "headline": "Current Business Structure",
+        "executivePosition": "Record Count is distributed across segments; no statistically reliable root cause dominates the structure \u2014 the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause.",
+        "rootCauseSummary": "Record Count: insufficient dimensional data for an entity-level explanation.",
+        "decision": {
+            "optionA": "Insufficient evidence for a forward-looking recommendation \u2014 review the current business structure",
+            "optionB": "Continue optimising the existing base",
+            "chosen": "A",
+            "reason": "No organic growth signal exists in the current portfolio.",
+            "supporting": []
+        },
+        "confidence": 0.6,
+        "rationale": [
+            "Movement below noise \u2192 strategic_stagnation (broadly unchanged)."
+        ]
+    },
+    "canonicalDecision": {
+        "recommendedAction": "Insufficient evidence for a forward-looking recommendation \u2014 review the current business structure",
+        "chosen": null,
+        "reason": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+        "sufficient": false,
+        "confidence": 32.2,
+        "confidenceLabel": "Low"
+    },
+    "headline": "Current Business Structure",
+    "narrativeConsistency": {
+        "archetype_consistent": true,
+        "headline_consistent": true,
+        "decision_consistent": true,
+        "root_cause_consistent": true,
+        "narrative_consistency_score": 100,
+        "surfaces": 3,
+        "passed": true,
+        "detail": []
+    },
+    "executiveRelevance": {
+        "executiveRelevanceScore": 0.512,
+        "signalDensity": 0.5,
+        "removedMetrics": [
+            "Record Count"
+        ],
+        "removedSlides": [
+            "What This Means",
+            "The Context",
+            "The Risk",
+            "Key Business Insights",
+            "The Path Forward"
+        ],
+        "removedCharts": [
+            "Record Count Analysis"
+        ],
+        "keptKpis": [],
+        "finalSlideCount": 8
+    },
+    "decisionIntelligence": null,
+    "leadershipDecision": {
+        "recommendedAction": "Insufficient evidence for a forward-looking recommendation \u2014 review the current business structure",
+        "why": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+        "expectedImpact": "Narrows the gap between the best- and worst-case Record Count scenarios, making plans more robust to surprise.",
+        "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "If no action is taken, decisions anchored to the Record Count outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+        "confidence": 32.2,
+        "confidenceLabel": "Low",
+        "impact": "Low",
+        "urgency": "moderate",
+        "supportingEvidence": [
+            "Decisions anchored to the Record Count outlook carry elevated risk \u2014 the projection is not well-supported by the available history."
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": false,
+        "score": 4.49,
+        "opportunities": [],
+        "evidenceCount": 1,
+        "evidenceChain": [
+            "Cost of inaction",
+            "Leadership Decision"
+        ],
+        "evidenceItems": [
+            "Cost of inaction"
+        ],
+        "traceabilityScore": 80,
+        "confidenceTraceability": {
+            "available": true,
+            "score": 32.2,
+            "label": "Low",
+            "sources": [
+                {
+                    "source": "outlook Confidence",
+                    "value": 0.0
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 35.0
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 60.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 30.0
+                }
+            ],
+            "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "outlook confidence is available (0/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ]
+        },
+        "challenge": {
+            "whyThis": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+            "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+            "whatWouldChange": [
+                "A sustained decline (rather than a flat structure) would shift the priority to defending the base.",
+                "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+            ],
+            "evidence": [
+                "Decisions anchored to the Record Count outlook carry elevated risk \u2014 the projection is not well-supported by the available history."
+            ]
+        },
+        "expectedOutcome": "Record Count growth resumes slowly; the flat structure begins to lift.",
+        "timeHorizon": "12\u201324 months",
+        "outcomeScenarios": {
+            "best": "Record Count current contribution is restored as new channels take hold. (uncertain on current evidence)",
+            "base": "Record Count growth resumes slowly; the flat structure begins to lift.",
+            "worst": "No measurable improvement \u2014 Record Count remains flat.",
+            "uncertain": true
+        },
+        "inactionExpansion": [
+            "The business remains flat \u2014 Record Count does not grow."
+        ],
+        "executiveQuestions": {
+            "whyThis": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+            "whyNow": "Now, because acting while the business is stable is cheaper than acting once the structure has already turned.",
+            "whatIfWeWait": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure.",
+            "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+            "whatToExpect": "With no time dimension, patterns-, growth-, and outlook-based conclusions are not supported; review the current business structure."
+        },
+        "actionPlan": {
+            "nextStep": "Launch a growth-engine validation experiment",
+            "owner": "Marketing",
+            "review": "30-day",
+            "validationFirst": true,
+            "actions": [
+                {
+                    "title": "Launch a growth-engine validation experiment",
+                    "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+                    "priority": "high",
+                    "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+                    "owner": "Marketing",
+                    "phase": "0\u201330",
+                    "linkedEvidence": [
+                        "Cost of inaction"
+                    ]
+                },
+                {
+                    "title": "Run a pilot and instrument leading indicators",
+                    "description": "Stand up the pilot and put leading-indicator tracking in place.",
+                    "priority": "high",
+                    "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+                    "owner": "Strategy",
+                    "phase": "30\u201360",
+                    "linkedEvidence": [
+                        "Cost of inaction"
+                    ]
+                },
+                {
+                    "title": "Define leading and lagging success metrics",
+                    "description": "Agree the KPIs the pilot will be judged on.",
+                    "priority": "medium",
+                    "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                    "owner": "Operations",
+                    "phase": "0\u201330",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Review pilot results before committing further investment",
+                    "description": "Make an evidence-based go / no-go call after the pilot.",
+                    "priority": "medium",
+                    "rationale": "Investing ahead of evidence risks misallocating capital.",
+                    "owner": "Leadership",
+                    "phase": "60\u201390",
+                    "linkedEvidence": [
+                        "Cost of inaction"
+                    ]
+                }
+            ],
+            "successMetrics": {
+                "leading": [
+                    "New customer acquisition"
+                ],
+                "lagging": [
+                    "Record Count growth"
+                ],
+                "note": ""
+            }
+        }
+    },
+    "evidenceGraph": null,
+    "outcomeModel": null,
+    "expectedOutcome": null,
+    "executionPlan": null,
+    "actionPlan": null,
+    "trendAnalysisUnavailable": "Trend analysis is unavailable \u2014 this dataset has no reliable time dimension, so findings describe the current cross-sectional structure, not a trajectory.",
+    "canonicalConfidence": {
+        "score": 32.2,
+        "label": "Low"
+    },
+    "traceabilityReport": {
+        "checked": 3,
+        "supported": 3,
+        "suppressed": 0,
+        "traceabilityScore": 100
+    },
+    "governanceVerdict": {
+        "direction": "none",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 99,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+            "dashboard": [
+                "reframed to cross-sectional (no time dimension)",
+                "nulled empty elaboration blocks",
+                "neutralised contradictory/banned legacy prose"
+            ],
+            "presentation": [
+                "reframed to cross-sectional (no time dimension)",
+                "recommendations reconciled to decision",
+                "collapsed 2 empty scaffold slide(s)",
+                "neutralised contradictory/banned legacy prose",
+                "removed manufactured 'Number to Watch' stat slide",
+                "reconciled hero subtitle/description to the headline"
+            ],
+            "memo": [
+                "reframed to cross-sectional (no time dimension)",
+                "nulled empty elaboration blocks",
+                "neutralised contradictory/banned legacy prose"
+            ]
+        }
+    }
+}

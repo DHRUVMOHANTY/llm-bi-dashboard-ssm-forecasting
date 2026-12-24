@@ -1,0 +1,1123 @@
+{
+  "presentationId": "pres-dvdrental-25dda5-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Amount Has Plateaued",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "steady_state",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 8,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Amount Has Plateaued.",
+      "description": "This Business review centres on amount, with supporting indicators across 0 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "August 02, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "cautious",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Amount Has Plateaued",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Tracking 2 key performance indicators.",
+      "kpis": [
+        {
+          "label": "Amount",
+          "value": "$0.00",
+          "trend": "neutral",
+          "unit": "USD"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.47,
+        "mood": "cautious",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Tracking 2 key performance indicators",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Tracking 2 key performance indicators"
+        ]
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_risk",
+      "type": "risk",
+      "title": "What could break this",
+      "subtitle": "The tension to confront.",
+      "risks": [
+        {
+          "title": "Amount outlook rests on weak evidence",
+          "detail": "Decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history.",
+          "severity": "low",
+          "timeframe": "over the next 12 months"
+        }
+      ],
+      "storyRole": "complication"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "rootCause",
+      "title": "No Reliable Root Cause",
+      "case": "below_noise",
+      "statements": [
+        "No statistically reliable root cause identified.",
+        "Recent Amount movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "rootCause": {
+        "metric": "Amount",
+        "headline": "Amount: insufficient dimensional data for an entity-level explanation.",
+        "stasis": null,
+        "attributions": [],
+        "chain": {
+          "observation": "Amount change is not attributable to a single entity.",
+          "causes": [],
+          "business_impact": "No dimensional attribution available.",
+          "confidence": 0.3,
+          "evidence_sufficient": false
+        },
+        "opportunities": [],
+        "recommendations": [
+          "Evidence does not support a single entity-level intervention for Amount; the movement is broad-based churn (no dominant members). Monitor before acting."
+        ]
+      },
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Amount movement falls within normal period-to-period variation.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Amount movement falls within normal period-to-period variation. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Amount movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "Holding Steady",
+      "text": "Performance is stable. Business performance tells a clear story. Amount has a clean time spine (Payment Date) — projectable with the SSM forecaster.",
+      "highlights": [
+        "Amount"
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.35,
+        "mood": "cautious",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "text_to_aside",
+        "cinematicLevel": 0.39
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Holding Steady tells us",
+        "evidence": "Performance is stable. Business performance tells a clear story. Amount has a clean time spine (Payment Date) — projectable with the SSM forecaster.",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Performance is stable. Business performance tells a clear story. Amount has a clean time spine (Payment Date) — projectable with the SSM forecaster."
+        ]
+      },
+      "transitionSubtitle": "What This Means",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Insufficient evidence for a high-confidence recommendation.",
+      "leadershipDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "expectedImpact": "Gather more data before committing capital.",
+        "expectedDownside": "Acting without evidence risks misallocating resources.",
+        "costOfInaction": "If no action is taken, decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history.",
+        "confidence": 33.9,
+        "confidenceLabel": "Low",
+        "confidenceExplanation": {
+          "score": 33.9,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (0/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "No driver-engine confidence available for this metric — driver reliability held neutral.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 0.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 60.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Extend the historical time series — a longer, more regular history sharpens the forecast.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "impact": "Low",
+        "urgency": "low",
+        "supportingEvidence": [],
+        "alternativeAction": "Commission additional data before deciding",
+        "sufficient": false,
+        "score": 4.08,
+        "opportunities": [],
+        "explainabilityCard": {
+          "whatHappened": "Amount Has Plateaued",
+          "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+          "evidence": [],
+          "confidence": {
+            "score": 33.9,
+            "label": "Low",
+            "reasons": [
+              "No statistically reliable entity-level cause — directional confidence is limited.",
+              "Forecast confidence is available (0/100), used only to corroborate.",
+              "Limited opportunity sample — no material growth signal to corroborate the action.",
+              "No driver-engine confidence available for this metric — driver reliability held neutral.",
+              "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ],
+            "evidenceStrength": [
+              {
+                "factor": "Causal evidence",
+                "score": 35.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Forecast evidence",
+                "score": 0.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Risk evidence",
+                "score": 60.0,
+                "level": "Moderate"
+              },
+              {
+                "factor": "Opportunity evidence",
+                "score": 30.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Driver reliability",
+                "score": 50.0,
+                "level": "Moderate"
+              },
+              {
+                "factor": "Business traceability",
+                "score": 40.0,
+                "level": "Weak"
+              }
+            ],
+            "howToImprove": [
+              "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+              "Extend the historical time series — a longer, more regular history sharpens the forecast.",
+              "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+              "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+            ]
+          },
+          "businessImpact": "Gather more data before committing capital.",
+          "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+          "expectedOutcome": "No high-confidence outcome can be projected from current evidence.",
+          "risk": "Acting without evidence risks misallocating resources.",
+          "dataLimitations": "Insufficient evidence for a high-confidence recommendation.",
+          "missingEvidence": [
+            "Causal evidence is weak (35.0/100).",
+            "Forecast evidence is weak (0.0/100).",
+            "Opportunity evidence is weak (30.0/100).",
+            "Business traceability is weak (40.0/100).",
+            "Insufficient evidence for a high-confidence recommendation."
+          ]
+        },
+        "evidenceCount": 0,
+        "evidenceChain": [
+          "Leadership Decision"
+        ],
+        "evidenceItems": [],
+        "traceabilityScore": 0,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 33.9,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 0.0
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 60.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (0/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "No driver-engine confidence available for this metric — driver reliability held neutral.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Insufficient evidence available.",
+          "whyNotAlternative": "No evidence supports preferring either path.",
+          "whatWouldChange": [
+            "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+          ],
+          "evidence": []
+        },
+        "expectedOutcome": "Outcome uncertain — insufficient evidence to estimate impact.",
+        "timeHorizon": "Unknown",
+        "outcomeScenarios": {
+          "best": "Outcome uncertain — insufficient evidence to estimate impact.",
+          "base": "Outcome uncertain — insufficient evidence to estimate impact.",
+          "worst": "Outcome uncertain — insufficient evidence to estimate impact.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "Outcome uncertain — the cost of inaction cannot be estimated on current evidence."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Insufficient evidence available to answer with confidence.",
+          "whyNow": "Insufficient evidence available to answer with confidence.",
+          "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+          "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+          "whatToExpect": "Insufficient evidence available to answer with confidence."
+        },
+        "actionPlan": {
+          "nextStep": "Gather more evidence before committing to a strategic action",
+          "owner": "Strategy",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Gather more evidence before committing to a strategic action",
+              "description": "Collect more history or a clearer signal before allocating capital.",
+              "priority": "high",
+              "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+              "owner": "Strategy",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Re-run the analysis once a clearer signal is available",
+              "description": "Repeat the decision analysis when more data exists.",
+              "priority": "medium",
+              "rationale": "Avoids acting on noise.",
+              "owner": "Leadership",
+              "phase": "30–60",
+              "linkedEvidence": []
+            }
+          ],
+          "successMetrics": {
+            "leading": [],
+            "lagging": [],
+            "note": "No reliable KPI identified — validate the signal before setting targets."
+          }
+        }
+      },
+      "speakerNotes": "If no action is taken, decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history.",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_recommendations",
+      "type": "recommendation",
+      "title": "Strategic Recommendations",
+      "recommendations": [
+        {
+          "title": "Gather evidence before acting",
+          "description": "Collect more data and validate the signal before committing capital.",
+          "detail": "Collect more data and validate the signal before committing capital."
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.39,
+        "mood": "cautious",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "list_flow",
+        "cinematicLevel": 0.34
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "What Strategic Recommendations tells us",
+        "evidence": "Investigate Amount Anomaly",
+        "implication": "Conduct root-cause analysis on the Amount anomaly and implement controls to prevent recurrence.",
+        "action": "Investigate Amount Anomaly",
+        "confidence": null,
+        "evidenceList": [
+          "Investigate Amount Anomaly"
+        ]
+      },
+      "transitionSubtitle": "The Horizon",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_summary",
+      "type": "summary",
+      "title": "Key Takeaways",
+      "points": [
+        "Amount"
+      ],
+      "conclusion": "Amount has a clean time spine (Payment Date) — projectable with the SSM forecaster.",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.54,
+        "mood": "cautious",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "close",
+        "layoutStyle": "editorial",
+        "attentionFlow": "list_centered",
+        "cinematicLevel": 0.62
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "What Key Takeaways tells us",
+        "evidence": "Amount",
+        "implication": "Amount has a clean time spine (Payment Date) — projectable with the SSM forecaster.",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Amount"
+        ]
+      },
+      "storyRole": "close"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "steady_state",
+    "title": "Performance Review",
+    "total_insights": 1,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Current State",
+        "headline": "Performance is stable — the baseline is holding.",
+        "insights": [],
+        "narrative_hook": "The question is: what comes next?"
+      },
+      {
+        "act_id": "complication",
+        "label": "The Horizon",
+        "headline": "Forecast and emerging signals that will shape the next period.",
+        "insights": [
+          {
+            "metric": "Amount",
+            "observation": "Amount is forecast over the next 12 months with low confidence.",
+            "driver": "The Mamba SSM model identifies sustained historical trend momentum as the primary projection driver — no exogenous shock is modelled.",
+            "impact": "If this projection materializes, the business faces a planning shortfall that warrants scenario preparation and contingency alignment.",
+            "risk": "Forecast confidence is low — this projection carries significant uncertainty and should be treated as directional only. Build wide scenario bounds.",
+            "opportunity": "Proactive intervention aligned with the forecast trajectory can limit downside and preserve strategic optionality for the next period.",
+            "recommendation": "Use this projection as the baseline planning scenario. Prepare contingency plans and establish tracking checkpoints at each forecast period.",
+            "severity": "medium",
+            "confidence": 0.0,
+            "polarity": "neutral",
+            "category": "forecast",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story",
+              "risk_alert"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "forecast"
+          }
+        ],
+        "narrative_hook": "Stability creates the window to act."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Opportunity",
+        "headline": "With the baseline secure, here is where to invest for growth.",
+        "insights": [],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Amount",
+      "observation": "Amount is forecast over the next 12 months with low confidence.",
+      "driver": "The Mamba SSM model identifies sustained historical trend momentum as the primary projection driver — no exogenous shock is modelled.",
+      "impact": "If this projection materializes, the business faces a planning shortfall that warrants scenario preparation and contingency alignment.",
+      "risk": "Forecast confidence is low — this projection carries significant uncertainty and should be treated as directional only. Build wide scenario bounds.",
+      "opportunity": "Proactive intervention aligned with the forecast trajectory can limit downside and preserve strategic optionality for the next period.",
+      "recommendation": "Use this projection as the baseline planning scenario. Prepare contingency plans and establish tracking checkpoints at each forecast period.",
+      "severity": "medium",
+      "confidence": 0.0,
+      "polarity": "neutral",
+      "category": "forecast",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story",
+        "risk_alert"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "forecast"
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "The business is broadly stable. Decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history.",
+      "keyTakeaways": [
+        "The business is broadly stable.",
+        "Decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history."
+      ],
+      "confidence": 0.6
+    },
+    "drivers": [],
+    "risks": [
+      {
+        "title": "Amount outlook rests on weak evidence",
+        "type": "confidence",
+        "severity": 0.35,
+        "severityLabel": "low",
+        "confidence": 0.6,
+        "impact": "Decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Forecast confidence for Amount is low (1.00)."
+        ],
+        "metric": "Amount"
+      }
+    ],
+    "recommendations": [],
+    "forecastOutlook": null,
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+      "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+      "expectedImpact": "Gather more data before committing capital.",
+      "expectedDownside": "Acting without evidence risks misallocating resources.",
+      "costOfInaction": "If no action is taken, decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history.",
+      "confidence": 33.9,
+      "confidenceLabel": "Low",
+      "confidenceExplanation": {
+        "score": 33.9,
+        "label": "Low",
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (0/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "No driver-engine confidence available for this metric — driver reliability held neutral.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ],
+        "evidenceStrength": [
+          {
+            "factor": "Causal evidence",
+            "score": 35.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Forecast evidence",
+            "score": 0.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Risk evidence",
+            "score": 60.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Opportunity evidence",
+            "score": 30.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Driver reliability",
+            "score": 50.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Business traceability",
+            "score": 40.0,
+            "level": "Weak"
+          }
+        ],
+        "howToImprove": [
+          "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+          "Extend the historical time series — a longer, more regular history sharpens the forecast.",
+          "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+          "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+        ]
+      },
+      "impact": "Low",
+      "urgency": "low",
+      "supportingEvidence": [],
+      "alternativeAction": "Commission additional data before deciding",
+      "sufficient": false,
+      "score": 4.08,
+      "opportunities": [],
+      "explainabilityCard": {
+        "whatHappened": "Amount Has Plateaued",
+        "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "evidence": [],
+        "confidence": {
+          "score": 33.9,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (0/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "No driver-engine confidence available for this metric — driver reliability held neutral.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 0.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 60.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Extend the historical time series — a longer, more regular history sharpens the forecast.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "businessImpact": "Gather more data before committing capital.",
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "expectedOutcome": "No high-confidence outcome can be projected from current evidence.",
+        "risk": "Acting without evidence risks misallocating resources.",
+        "dataLimitations": "Insufficient evidence for a high-confidence recommendation.",
+        "missingEvidence": [
+          "Causal evidence is weak (35.0/100).",
+          "Forecast evidence is weak (0.0/100).",
+          "Opportunity evidence is weak (30.0/100).",
+          "Business traceability is weak (40.0/100).",
+          "Insufficient evidence for a high-confidence recommendation."
+        ]
+      },
+      "evidenceCount": 0,
+      "evidenceChain": [
+        "Leadership Decision"
+      ],
+      "evidenceItems": [],
+      "traceabilityScore": 0,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 33.9,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 0.0
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 60.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (0/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "No driver-engine confidence available for this metric — driver reliability held neutral.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Insufficient evidence available.",
+        "whyNotAlternative": "No evidence supports preferring either path.",
+        "whatWouldChange": [
+          "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+        ],
+        "evidence": []
+      },
+      "expectedOutcome": "Outcome uncertain — insufficient evidence to estimate impact.",
+      "timeHorizon": "Unknown",
+      "outcomeScenarios": {
+        "best": "Outcome uncertain — insufficient evidence to estimate impact.",
+        "base": "Outcome uncertain — insufficient evidence to estimate impact.",
+        "worst": "Outcome uncertain — insufficient evidence to estimate impact.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "Outcome uncertain — the cost of inaction cannot be estimated on current evidence."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Insufficient evidence available to answer with confidence.",
+        "whyNow": "Insufficient evidence available to answer with confidence.",
+        "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+        "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+        "whatToExpect": "Insufficient evidence available to answer with confidence."
+      },
+      "actionPlan": {
+        "nextStep": "Gather more evidence before committing to a strategic action",
+        "owner": "Strategy",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Gather more evidence before committing to a strategic action",
+            "description": "Collect more history or a clearer signal before allocating capital.",
+            "priority": "high",
+            "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+            "owner": "Strategy",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Re-run the analysis once a clearer signal is available",
+            "description": "Repeat the decision analysis when more data exists.",
+            "priority": "medium",
+            "rationale": "Avoids acting on noise.",
+            "owner": "Leadership",
+            "phase": "30–60",
+            "linkedEvidence": []
+          }
+        ],
+        "successMetrics": {
+          "leading": [],
+          "lagging": [],
+          "note": "No reliable KPI identified — validate the signal before setting targets."
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 2,
+    "diagnostic": 0,
+    "predictive": 3,
+    "prescriptive": 1,
+    "quality_score": 0.667,
+    "valid_slides": 4,
+    "total_slides": 6,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "predictive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "predictive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "predictive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "amount",
+      "metric": "Amount",
+      "value": null,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "e11709286909",
+  "datasetId": "postgresql:dvdrental",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Amount"
+    ],
+    "recommendationMetrics": [],
+    "forecast": {
+      "metric": "Amount",
+      "growthPct": null,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "entityRootCause": {
+    "metric": "Amount",
+    "headline": "Amount: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Amount change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Amount; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Amount Has Plateaued",
+    "executivePosition": "Across rentals, titles and customers, rental revenue has held broadly flat over the period. Amount moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Amount: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Launch a Targeted Improvement Initiative for Amount",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+    "chosen": null,
+    "reason": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+    "sufficient": false,
+    "confidence": 33.9,
+    "confidenceLabel": "Low"
+  },
+  "headline": "Amount Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.563,
+    "signalDensity": 0.556,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "The Current State",
+      "The Horizon",
+      "Key Business Insights",
+      "The Opportunity"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Amount",
+      "Customer Count",
+      "Rental Count"
+    ],
+    "finalSlideCount": 6
+  },
+  "decisionIntelligence": null,
+  "evidenceGraph": null,
+  "outcomeModel": null,
+  "executionPlan": null,
+  "storyPlan": {
+    "subject": "Amount",
+    "thesisHeadline": "Amount Has Plateaued",
+    "archetype": "strategic_stagnation",
+    "beatCount": 4,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Amount Has Plateaued",
+        "support": [
+          "The business is broadly stable."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "complication",
+        "archetype": "risk",
+        "renderType": "risk",
+        "headline": "Amount outlook rests on weak evidence",
+        "support": [
+          "Decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history."
+        ],
+        "nodeIds": [
+          "risk_0"
+        ],
+        "priority": 0.85,
+        "focus": "low",
+        "weight": 2
+      },
+      {
+        "role": "evidence",
+        "archetype": "evidence",
+        "renderType": "insight",
+        "headline": "The evidence behind the call",
+        "support": [
+          "Forecast confidence for Amount is low (1.00)."
+        ],
+        "nodeIds": [
+          "ev_r0_0"
+        ],
+        "priority": 0.7,
+        "focus": null,
+        "weight": 1
+      },
+      {
+        "role": "decision",
+        "archetype": "decision",
+        "renderType": "decision",
+        "headline": "Confront: Amount outlook rests on weak evidence",
+        "support": [],
+        "nodeIds": [],
+        "priority": 0.9,
+        "focus": null,
+        "weight": 3
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "complication",
+    "evidence",
+    "decision"
+  ],
+  "canonicalConfidence": {
+    "score": 33.9,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 1,
+    "supported": 1,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "none",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 95,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "dashboard": [
+        "decision: canonicalDecision realigned to 'insufficient evidence'",
+        "removed 3 non-renderable forecast block(s)"
+      ],
+      "presentation": [
+        "decision: canonicalDecision realigned to 'insufficient evidence'",
+        "recommendations reconciled to decision",
+        "collapsed 3 empty scaffold slide(s)",
+        "pruned 1 vanity KPI tile(s)",
+        "reconciled hero subtitle/description to the headline"
+      ],
+      "memo": [
+        "decision: canonicalDecision realigned to 'insufficient evidence'",
+        "recommendations reconciled to decision",
+        "nulled empty elaboration blocks"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Amount Has Plateaued",
+    "situation": {
+      "currentState": "The business is broadly stable.",
+      "trendState": "stable",
+      "confidence": 0.6
+    },
+    "supportingPoints": [
+      "Decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history."
+    ],
+    "businessConsequence": "Decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history.",
+    "confidence": 0.6,
+    "whatIsHappening": "The business is broadly stable.",
+    "whyItMatters": "Decisions anchored to the Amount forecast carry elevated risk — the projection is not well-supported by the available history.",
+    "whatToDo": "Confront: Amount outlook rests on weak evidence.",
+    "lead": "whatToDo"
+  }
+}

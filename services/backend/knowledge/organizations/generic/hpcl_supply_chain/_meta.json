@@ -1,0 +1,22 @@
+{
+  "pack_id": "generic/hpcl_supply_chain",
+  "version": "1.0.0",
+  "compatibility_version": "ekl-1",
+  "status": "approved",
+  "owner": "downstream-supply-chain-knowledge",
+  "reviewer": "domain-review-board",
+  "approved_by": "domain-review-board",
+  "created_at": "2026-07-03T00:00:00Z",
+  "updated_at": "2026-07-03T00:00:00Z",
+  "last_review": null,
+  "next_review_due": "2027-07-03T00:00:00Z",
+  "change_note": "Phase 53G: HPCL Supply Chain & Distribution pack (inventory/warehousing/fulfilment/OTIF/fleet/dispatch/demand-supply planning). Inherits core only; reuses core/people customer, core/products product, core/assets facility, core/finance revenue+cost. Domain-isolated from the logistics pack: cedes carrier/route/transit/throughput to logistics and adds only the distribution/inventory/fulfilment/planning layer.",
+  "embedding_model": null,
+  "checksum": null,
+  "vectors_checksum": null,
+  "deprecation_status": {
+    "deprecated": false,
+    "superseded_by": null,
+    "sunset_date": null
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "id": "investor_pitch",
+    "label": "Investor Pitch",
+    "description": "Clean white with deep blue — VC and investor-grade decks",
+    "isDark": false,
+    "version": "1.0.0",
+    "category": "presentation"
+  },
+  "color": {
+    "background": "#ffffff",
+    "foreground": "#1a1a2e",
+    "card": "#f7f8fc",
+    "cardForeground": "#1a1a2e",
+    "primary": "#003580",
+    "primaryForeground": "#ffffff",
+    "secondary": "#eaecf4",
+    "secondaryForeground": "#1a1a2e",
+    "muted": "#f0f2f8",
+    "mutedForeground": "#4b5563",
+    "accent": "#003580",
+    "accentForeground": "#ffffff",
+    "border": "#d0d5e8",
+    "input": "#eaecf4",
+    "ring": "#003580",
+    "destructive": "#dc2626",
+    "success": "#16a34a",
+    "warning": "#d97706"
+  },
+  "gradient": {
+    "hero": "radial-gradient(ellipse at 80% 20%, rgba(0, 53, 128, 0.05) 0%, transparent 60%)",
+    "card": "linear-gradient(135deg, rgba(0, 53, 128, 0.02) 0%, transparent 100%)",
+    "primary": "linear-gradient(135deg, #003580 0%, #001d4a 100%)",
+    "sidebar": "linear-gradient(180deg, #ffffff 0%, #f7f8fc 100%)",
+    "chartArea": "linear-gradient(180deg, rgba(0, 53, 128, 0.03) 0%, transparent 100%)"
+  },
+  "glass": {
+    "bg": "rgba(255, 255, 255, 0.75)",
+    "bgHover": "rgba(255, 255, 255, 0.9)",
+    "border": "rgba(0, 53, 128, 0.1)",
+    "blur": "10px",
+    "shadow": "0 4px 20px rgba(0, 0, 0, 0.07), 0 0 0 1px rgba(0, 53, 128, 0.05)",
+    "saturate": "140%"
+  },
+  "typography": {
+    "fontSans": "Inter",
+    "fontMono": "JetBrains Mono",
+    "fontDisplay": "Georgia",
+    "fontHeading": "Georgia",
+    "fontBody": "Inter",
+    "radius": "0.375rem"
+  },
+  "chart": {
+    "palette": ["#003580", "#c0392b", "#f39c12", "#27ae60", "#8e44ad", "#2980b9", "#e67e22", "#16a085"],
+    "grid": "rgba(0, 0, 0, 0.05)",
+    "axis": "#6b7280",
+    "tooltipBg": "rgba(255, 255, 255, 0.97)",
+    "tooltipBorder": "rgba(0, 53, 128, 0.15)"
+  },
+  "ppt": {
+    "background": "#ffffff",
+    "text": "#1a1a2e",
+    "accent": "#003580",
+    "accentSecondary": "#c0392b",
+    "fontHeading": "Georgia",
+    "fontBody": "Calibri"
+  }
+}

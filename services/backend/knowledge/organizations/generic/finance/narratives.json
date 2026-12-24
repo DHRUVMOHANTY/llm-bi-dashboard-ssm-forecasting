@@ -1,0 +1,9 @@
+{
+  "domain": "finance",
+  "executive_objectives": [
+    { "id": "improve_profitability", "name": "Improve Profitability", "primary_kpis": ["gross_profit"] },
+    { "id": "improve_liquidity", "name": "Improve Liquidity", "primary_kpis": ["account_balance"] },
+    { "id": "reduce_cost", "name": "Reduce Cost", "primary_kpis": ["cost", "budget_variance"] },
+    { "id": "protect_margin", "name": "Protect Margin", "primary_kpis": ["gross_margin"] }
+  ]
+}

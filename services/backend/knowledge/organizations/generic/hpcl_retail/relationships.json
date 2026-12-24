@@ -1,0 +1,25 @@
+{
+  "domain": "hpcl_retail",
+  "relationships": [
+    { "from": "customers_served", "to": "sales_volume_liters", "type": "drives",
+      "description": "Footfall converts into litres dispensed." },
+    { "from": "sales_volume_liters", "to": "revenue", "type": "drives",
+      "description": "Volume is the primary driver of top-line in price-regulated fuel retail." },
+    { "from": "realisation_per_litre", "to": "revenue", "type": "affects",
+      "description": "Effective price per litre scales revenue for a given volume." },
+    { "from": "marketing_spend", "to": "customers_served", "type": "drives",
+      "description": "Promotional spend generates incremental footfall." },
+    { "from": "fuel_type", "to": "gross_margin", "type": "affects",
+      "description": "Product mix (Petrol vs Diesel vs Premium) shifts blended margin." },
+    { "from": "station_downtime", "to": "station_uptime", "type": "reduces",
+      "description": "Outage minutes reduce availability." },
+    { "from": "station_uptime", "to": "sales_volume_liters", "type": "drives",
+      "description": "Availability enables dispensing; downtime is lost-sales exposure." },
+    { "from": "loyalty_member", "to": "customers_served", "type": "drives",
+      "description": "Enrolled members return more often, lifting repeat footfall." },
+    { "from": "anomaly_flag", "to": "gross_margin", "type": "affects",
+      "description": "Reconciliation anomalies (leakage) erode realised margin." },
+    { "from": "revenue", "to": "gross_profit", "type": "feeds",
+      "description": "Revenue net of product cost feeds gross profit." }
+  ]
+}

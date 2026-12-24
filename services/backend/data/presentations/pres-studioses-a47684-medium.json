@@ -1,0 +1,2129 @@
+{
+  "presentationId": "pres-studioses-a47684-medium",
+  "title": "Business Analytics Report",
+  "subtitle": "Profit Has Plateaued",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "steady_state",
+  "verbosity": "medium",
+  "density": "standard",
+  "slideCount": 11,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Profit Has Plateaued.",
+      "description": "",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 21, 2026",
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Profit Has Plateaued",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Revenue +13.7%.",
+      "kpis": [
+        {
+          "label": "Revenue",
+          "value": "$6.9K",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 13.7,
+          "timeframe": "YoY",
+          "figureId": "revenue"
+        },
+        {
+          "label": "Profit",
+          "value": "$2.6K",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 12.8,
+          "timeframe": "YoY",
+          "figureId": "profit"
+        },
+        {
+          "label": "Cost",
+          "value": "$4.3K",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 14.3,
+          "timeframe": "YoY",
+          "figureId": "cost"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.57,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.56
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Revenue +13.7%",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Revenue +13.7%"
+        ]
+      },
+      "transitionSubtitle": "What This Means",
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_risk",
+      "type": "risk",
+      "title": "What could break this",
+      "subtitle": "The tension to confront.",
+      "risks": [
+        {
+          "title": "Profit outlook depends on North",
+          "detail": "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+          "severity": "high",
+          "timeframe": "over the next 12 months"
+        }
+      ],
+      "storyRole": "complication"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "rootCause",
+      "title": "No Reliable Root Cause",
+      "case": "below_noise",
+      "statements": [
+        "No statistically reliable root cause identified.",
+        "Recent Profit movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "rootCause": {
+        "metric": "Profit",
+        "headline": "Profit: insufficient dimensional data for an entity-level explanation.",
+        "stasis": null,
+        "attributions": [],
+        "chain": {
+          "observation": "Profit change is not attributable to a single entity.",
+          "causes": [],
+          "business_impact": "No dimensional attribution available.",
+          "confidence": 0.3,
+          "evidence_sufficient": false
+        },
+        "opportunities": [],
+        "recommendations": [
+          "Evidence does not support a single entity-level intervention for Profit; the movement is broad-based churn (no dominant members). Monitor before acting."
+        ]
+      },
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Profit movement falls within normal period-to-period variation.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Profit movement falls within normal period-to-period variation. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Profit movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Revenue Analysis",
+      "chartType": "line",
+      "summary": "Revenue trend over time",
+      "computedData": {
+        "categories": [
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08"
+        ],
+        "series": [
+          {
+            "name": "Revenue",
+            "data": [
+              230.0,
+              410.0,
+              590.0,
+              770.0,
+              950.0,
+              1130.0,
+              1310.0,
+              1490.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Revenue is growing steadily",
+        "evidence": "Revenue trend over time",
+        "implication": "Revenue is holding steady; the story here is one of stability rather than change.",
+        "action": "",
+        "confidence": 0.5,
+        "evidenceList": [
+          "Revenue trend over time",
+          "Revenue is growing steadily."
+        ]
+      },
+      "transitionSubtitle": "What Is Failing",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_comparison",
+      "type": "comparison",
+      "title": "The picture cuts both ways",
+      "left": {
+        "label": "Strength",
+        "points": [],
+        "tone": "positive"
+      },
+      "right": {
+        "label": "Pressure",
+        "points": [
+          "Profit is mixed — strength and weakness coexist.",
+          "Profit growth is concentrated — North alone drove 167% of the change MoM.",
+          "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months."
+        ],
+        "tone": "negative"
+      },
+      "verdict": "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Profit Analysis",
+      "chartType": "bar",
+      "summary": "Profit comparison by Region",
+      "computedData": {
+        "categories": [
+          "North",
+          "South"
+        ],
+        "series": [
+          {
+            "name": "Profit",
+            "data": [
+              3600.0,
+              -1040.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "North accounts for 141% of Profit ($3,600 of $2,560); lowest is South ($-1,040).",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.61,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.56
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Profit Has Plateaued",
+        "evidence": "Profit comparison by Region",
+        "implication": "The business relies heavily on North to drive Profit, but that driver is now weakening.",
+        "action": "Build secondary Profit drivers so the outlook does not rest on North.",
+        "confidence": 0.615,
+        "evidenceList": [
+          "Profit comparison by Region",
+          "",
+          "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months."
+        ]
+      },
+      "transitionSubtitle": "Key Business Insights",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Launch a Targeted Improvement Initiative for Profit.",
+      "leadershipDecision": {
+        "recommendedAction": "Launch a Targeted Improvement Initiative for Profit",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "expectedImpact": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+        "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "If no action is taken, the projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+        "confidence": 41.4,
+        "confidenceLabel": "Low",
+        "confidenceExplanation": {
+          "score": 41.4,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (62/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (91/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 61.5,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 61.5,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 91.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "impact": "High",
+        "urgency": "high",
+        "supportingEvidence": [
+          "",
+          "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months."
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": true,
+        "score": 7.55,
+        "opportunities": [],
+        "explainabilityCard": {
+          "whatHappened": "Profit Has Plateaued",
+          "why": "No organic growth signal exists in the current portfolio.",
+          "evidence": [
+            "",
+            "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months."
+          ],
+          "confidence": {
+            "score": 41.4,
+            "label": "Low",
+            "reasons": [
+              "No statistically reliable entity-level cause — directional confidence is limited.",
+              "Forecast confidence is available (62/100), used only to corroborate.",
+              "Limited opportunity sample — no material growth signal to corroborate the action.",
+              "Driver reliability from the driver engine's own confidence (91/100).",
+              "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ],
+            "evidenceStrength": [
+              {
+                "factor": "Causal evidence",
+                "score": 35.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Forecast evidence",
+                "score": 61.5,
+                "level": "Moderate"
+              },
+              {
+                "factor": "Risk evidence",
+                "score": 61.5,
+                "level": "Moderate"
+              },
+              {
+                "factor": "Opportunity evidence",
+                "score": 30.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Driver reliability",
+                "score": 91.0,
+                "level": "Strong"
+              },
+              {
+                "factor": "Business traceability",
+                "score": 40.0,
+                "level": "Weak"
+              }
+            ],
+            "howToImprove": [
+              "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+              "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+              "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+            ]
+          },
+          "businessImpact": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+          "recommendedAction": "Launch a Targeted Improvement Initiative for Profit",
+          "expectedOutcome": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+          "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+          "dataLimitations": "No material data limitations identified for this decision.",
+          "missingEvidence": [
+            "Causal evidence is weak (35.0/100).",
+            "Opportunity evidence is weak (30.0/100).",
+            "Business traceability is weak (40.0/100)."
+          ]
+        },
+        "evidenceCount": 3,
+        "evidenceChain": [
+          "Cost of inaction",
+          "",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Cost of inaction",
+          "Profit outlook depends on North"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 41.4,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 61.5
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 61.5
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (62/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (91/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Profit. Across customers, orders and products, sales has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatWouldChange": [
+            "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+            "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+          ],
+          "evidence": [
+            "",
+            "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months."
+          ]
+        },
+        "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+        "timeHorizon": "6–18 months",
+        "outcomeScenarios": {
+          "best": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "base": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+          "worst": "No measurable improvement — Profit remains flat.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "The business remains flat — Profit does not grow.",
+          "No durable growth engine forms."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Profit. Across customers, orders and products, sales has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+          "whatIfWeWait": "If we wait: The business remains flat — Profit does not grow. No durable growth engine forms.",
+          "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatToExpect": "Realistically: Profit growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Launch a Targeted Improvement Initiative for Profit",
+          "owner": "Finance",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Launch a Targeted Improvement Initiative for Profit",
+              "description": "Run a time-boxed pilot before committing further investment in Profit.",
+              "priority": "high",
+              "rationale": "No single emerging segment identified — validate profit improvement directly.",
+              "owner": "Finance",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Profit outlook depends on North"
+              ]
+            },
+            {
+              "title": "Run a pilot and instrument leading indicators",
+              "description": "Stand up the pilot and put leading-indicator tracking in place.",
+              "priority": "high",
+              "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+              "owner": "Strategy",
+              "phase": "30–60",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Profit outlook depends on North"
+              ]
+            },
+            {
+              "title": "Define leading and lagging success metrics",
+              "description": "Agree the KPIs the pilot will be judged on.",
+              "priority": "medium",
+              "rationale": "A plan without measurable success criteria cannot be reviewed.",
+              "owner": "Operations",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Review pilot results before committing further investment",
+              "description": "Make an evidence-based go / no-go call after the pilot.",
+              "priority": "medium",
+              "rationale": "Investing ahead of evidence risks misallocating capital.",
+              "owner": "Leadership",
+              "phase": "60–90",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Profit outlook depends on North"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "New initiative activity"
+            ],
+            "lagging": [
+              "Profit growth"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "If no action is taken, the projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Launch a Targeted Improvement Initiative for Profit · Low confidence · 6–18 months.",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Profit growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "base",
+          "narrative": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Profit growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "worst",
+          "narrative": "No measurable improvement — Profit remains flat.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Profit growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        }
+      ],
+      "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "inactionExpansion": [
+        "The business remains flat — Profit does not grow.",
+        "No durable growth engine forms."
+      ],
+      "uncertain": true,
+      "insufficient": false,
+      "speakerNotes": "Realistically: Profit growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months).",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap — The First 90 Days",
+      "subtitle": "Launch a Targeted Improvement Initiative for Profit · Owner: Finance · 6–18 months.",
+      "objective": "Launch a Targeted Improvement Initiative for Profit — Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "owner": "Finance",
+      "validationFirst": true,
+      "milestones": [
+        {
+          "window": "Days 0–30",
+          "focus": "Validate the opportunity",
+          "actions": [
+            "Launch a Targeted Improvement Initiative for Profit",
+            "Define leading and lagging success metrics"
+          ],
+          "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+        },
+        {
+          "window": "Days 30–60",
+          "focus": "Launch a pilot",
+          "actions": [
+            "Run a pilot and instrument leading indicators"
+          ],
+          "exitCriteria": "Pilot is live with leading indicators instrumented."
+        },
+        {
+          "window": "Days 60–90",
+          "focus": "Measure results",
+          "actions": [
+            "Review pilot results before committing further investment"
+          ],
+          "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "New initiative activity"
+        ],
+        "lagging": [
+          "Profit growth"
+        ],
+        "note": ""
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Launch a Targeted Improvement Initiative for Profit — Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Profit Forecast",
+      "model": "Mamba SSM",
+      "metric": "Profit",
+      "forecastDays": 360,
+      "confidenceInterval": true,
+      "artifactId": "artifact-profit",
+      "forecastMeta": {
+        "model": "Mamba SSM",
+        "model_id": "damped_trend_fallback",
+        "horizon_steps": 12,
+        "grain": "month",
+        "horizon_days": 360,
+        "horizon_label": "360 Days",
+        "confidence": 0.615,
+        "confidence_pct": 62,
+        "confidence_label": "moderate",
+        "interval_pct": 95
+      },
+      "summary": "Mamba SSM projects Profit to grow 55.4% over the next 12 months.",
+      "computedData": {
+        "historical": [
+          110.0,
+          170.0,
+          230.0,
+          290.0,
+          350.0,
+          410.0,
+          470.0,
+          530.0
+        ],
+        "forecast": [
+          556.802964626627,
+          595.6602576562725,
+          630.6318213829534,
+          662.1062287369662,
+          690.4331953555777,
+          715.9274653123281,
+          738.8723082734034,
+          759.5226669383712,
+          778.1079897368422,
+          794.8347802554662,
+          809.8888917222278,
+          823.4375920423131
+        ],
+        "lower": [
+          419.32569377795187,
+          458.18298680759733,
+          493.1545505342782,
+          524.628957888291,
+          552.9559245069025,
+          578.4501944636529,
+          601.3950374247282,
+          622.045396089696,
+          640.630718888167,
+          657.357509406791,
+          672.4116208735526,
+          685.9603211936379
+        ],
+        "upper": [
+          694.2802354753022,
+          733.1375285049477,
+          768.1090922316286,
+          799.5834995856413,
+          827.9104662042529,
+          853.4047361610033,
+          876.3495791220786,
+          896.9999377870464,
+          915.5852605855174,
+          932.3120511041413,
+          947.3661625709029,
+          960.9148628909883
+        ],
+        "labels": [
+          "2024-01-01",
+          "2024-02-01",
+          "2024-03-01",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-06-01",
+          "2024-07-01",
+          "2024-08-01",
+          "2024-09-01",
+          "2024-10-01",
+          "2024-11-01",
+          "2024-12-01",
+          "2025-01-01",
+          "2025-02-01",
+          "2025-03-01",
+          "2025-04-01",
+          "2025-05-01",
+          "2025-06-01",
+          "2025-07-01",
+          "2025-08-01"
+        ]
+      },
+      "speakerNotes": "",
+      "figureId": "profit",
+      "scenarioBest": 960.91,
+      "scenarioWorst": 685.96,
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "calm",
+        "hierarchy": "supporting",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "Profit Has Plateaued",
+        "evidence": "Mamba SSM projects Profit to grow 55.4% over the next 12 months.",
+        "implication": "The business relies heavily on North to drive Profit, but that driver is now weakening.",
+        "action": "Build secondary Profit drivers so the outlook does not rest on North.",
+        "confidence": 0.615,
+        "evidenceList": [
+          "Mamba SSM projects Profit to grow 55.4% over the next 12 months.",
+          "",
+          "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+          ""
+        ]
+      },
+      "transitionSubtitle": "The Recovery Path",
+      "storyRole": "appendix"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": false,
+  "narrativeArc": {
+    "archetype_id": "turnaround",
+    "title": "Performance Review",
+    "total_insights": 4,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "What Is Working",
+        "headline": "Not everything is in decline — this is the base to build on.",
+        "insights": [],
+        "narrative_hook": "But the full picture is more complicated."
+      },
+      {
+        "act_id": "complication",
+        "label": "What Is Failing",
+        "headline": "These metrics are dragging performance and need priority attention.",
+        "insights": [],
+        "narrative_hook": "A clear recovery path exists."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Recovery Path",
+        "headline": "Forecast and the actions that convert this situation into a turnaround.",
+        "insights": [
+          {
+            "metric": "Margin %",
+            "observation": "Margin % held broadly flat year-over-year (-0.9%), essentially level with the prior period.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Margin % as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.883,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": -0.9,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Margin %",
+      "observation": "Margin % held broadly flat year-over-year (-0.9%), essentially level with the prior period.",
+      "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Margin % as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "high",
+      "confidence": 0.883,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": -0.9,
+      "source_kind": "signal"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Profit; the movement is broad-based churn (no dominant members). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Profit is mixed — strength and weakness coexist. Profit growth is concentrated — North alone drove 167% of the change MoM. The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+      "keyTakeaways": [
+        "Profit is mixed — strength and weakness coexist.",
+        "Profit growth is concentrated — North alone drove 167% of the change MoM.",
+        "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+        "Recommended: Increase investment in North to compound its contribution to Profit growth. Pair the investment with diversification so the 55% projection does not depend on North alone.",
+        ""
+      ],
+      "confidence": 0.74
+    },
+    "drivers": [
+      {
+        "title": "North — Profit growth driver",
+        "type": "concentration",
+        "contributionPct": 166.7,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Profit growth is concentrated — North alone drove 167% of the change MoM.",
+        "metric": "Profit",
+        "dimensionValue": "North"
+      },
+      {
+        "title": "North — Profit growth driver",
+        "type": "growth",
+        "contributionPct": 166.7,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Profit growth was primarily driven by North, which contributed 167% of total Profit growth MoM.",
+        "metric": "Profit",
+        "dimensionValue": "North"
+      },
+      {
+        "title": "South — Profit decline driver",
+        "type": "decline",
+        "contributionPct": -66.7,
+        "direction": "negative",
+        "confidence": 0.83,
+        "evidence": "South moved against the trend, offsetting 67% of Profit growth MoM.",
+        "metric": "Profit",
+        "dimensionValue": "South"
+      }
+    ],
+    "risks": [
+      {
+        "title": "Profit outlook depends on North",
+        "type": "forecast",
+        "severity": 0.95,
+        "severityLabel": "high",
+        "confidence": 0.615,
+        "impact": "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Profit growth is concentrated — North alone drove 167% of the change MoM.",
+          "North contributed 167% of Profit growth MoM.",
+          "The projected 55% Profit growth assumes North keeps contributing."
+        ],
+        "metric": "Profit"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Diversify Profit beyond North",
+        "type": "diversification",
+        "action": "Build secondary Profit drivers so the outlook does not rest on North.",
+        "rationale": "Restates the same evidence already covered under \"Profit outlook depends on North\" — see that section for detail.",
+        "expectedImpact": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.615,
+        "metric": "Profit",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Profit outlook depends on North"
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Profit",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": 55.4,
+      "horizon": 12,
+      "confidence": 0.615,
+      "confidenceLabel": "moderate",
+      "scenarioRange": {
+        "best": 960.91,
+        "worst": 685.96,
+        "text": "Best case 961, worst case 686."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Profit",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "If no action is taken, the projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+      "confidence": 41.4,
+      "confidenceLabel": "Low",
+      "confidenceExplanation": {
+        "score": 41.4,
+        "label": "Low",
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (62/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Driver reliability from the driver engine's own confidence (91/100).",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ],
+        "evidenceStrength": [
+          {
+            "factor": "Causal evidence",
+            "score": 35.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Forecast evidence",
+            "score": 61.5,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Risk evidence",
+            "score": 61.5,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Opportunity evidence",
+            "score": 30.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Driver reliability",
+            "score": 91.0,
+            "level": "Strong"
+          },
+          {
+            "factor": "Business traceability",
+            "score": 40.0,
+            "level": "Weak"
+          }
+        ],
+        "howToImprove": [
+          "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+          "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+          "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+        ]
+      },
+      "impact": "High",
+      "urgency": "high",
+      "supportingEvidence": [
+        "",
+        "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months."
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 7.55,
+      "opportunities": [],
+      "explainabilityCard": {
+        "whatHappened": "Profit Has Plateaued",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "evidence": [
+          "",
+          "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months."
+        ],
+        "confidence": {
+          "score": 41.4,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (62/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (91/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 61.5,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 61.5,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 91.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "businessImpact": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+        "recommendedAction": "Launch a Targeted Improvement Initiative for Profit",
+        "expectedOutcome": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+        "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "dataLimitations": "No material data limitations identified for this decision.",
+        "missingEvidence": [
+          "Causal evidence is weak (35.0/100).",
+          "Opportunity evidence is weak (30.0/100).",
+          "Business traceability is weak (40.0/100)."
+        ]
+      },
+      "evidenceCount": 3,
+      "evidenceChain": [
+        "Cost of inaction",
+        "",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction",
+        "Profit outlook depends on North"
+      ],
+      "traceabilityScore": 100,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 41.4,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 61.5
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 61.5
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (62/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Driver reliability from the driver engine's own confidence (91/100).",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Profit. Across customers, orders and products, sales has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "",
+          "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months."
+        ]
+      },
+      "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "6–18 months",
+      "outcomeScenarios": {
+        "best": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement — Profit remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat — Profit does not grow.",
+        "No durable growth engine forms."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Profit. Across customers, orders and products, sales has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+        "whatIfWeWait": "If we wait: The business remains flat — Profit does not grow. No durable growth engine forms.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Profit growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a Targeted Improvement Initiative for Profit",
+        "owner": "Finance",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a Targeted Improvement Initiative for Profit",
+            "description": "Run a time-boxed pilot before committing further investment in Profit.",
+            "priority": "high",
+            "rationale": "No single emerging segment identified — validate profit improvement directly.",
+            "owner": "Finance",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Profit outlook depends on North"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Profit outlook depends on North"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Profit outlook depends on North"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New initiative activity"
+          ],
+          "lagging": [
+            "Profit growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 1,
+    "diagnostic": 2,
+    "predictive": 0,
+    "prescriptive": 3,
+    "quality_score": 0.833,
+    "valid_slides": 5,
+    "total_slides": 6,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "cost",
+      "metric": "Cost",
+      "value": 4320.0,
+      "delta_pct": 14.3,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "profit",
+      "metric": "Profit",
+      "value": 2560.0,
+      "delta_pct": 12.8,
+      "forecast_value": 823.44,
+      "forecast_growth": 55.4,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 24.0,
+      "delta_pct": null,
+      "forecast_value": 3.0,
+      "forecast_growth": 0.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 6880.0,
+      "delta_pct": 13.7,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "profit",
+      "metric": "Profit",
+      "value": 2560.0,
+      "delta_pct": 12.8,
+      "forecast_value": 823.44,
+      "forecast_growth": 55.4,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "01373886dbe2",
+  "datasetId": "sqlite:/tmp/pytest-of-root/pytest-491/test_first_message_on_create0/studio_ses.db",
+  "entityRootCause": {
+    "metric": "Profit",
+    "headline": "Profit: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Profit change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Profit; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Profit Has Plateaued",
+    "executivePosition": "Across customers, orders and products, sales has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Profit: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Launch a Targeted Improvement Initiative for Profit",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Launch a Targeted Improvement Initiative for Profit",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": []
+  },
+  "headline": "Profit Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 1,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.632,
+    "signalDensity": 0.833,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "What Is Working",
+      "What Is Failing",
+      "Key Business Insights",
+      "The Recovery Path"
+    ],
+    "removedCharts": [],
+    "keptKpis": [],
+    "finalSlideCount": 6
+  },
+  "decisionIntelligence": {
+    "metric": "Profit",
+    "sufficient": true,
+    "recommendedAction": "Launch a Targeted Improvement Initiative for Profit",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Profit",
+      "expectedErosion": "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+      "forecastSupport": "",
+      "riskSupport": "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+      "severity": "high",
+      "summary": "If no action is taken, the projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months."
+    },
+    "decisionConfidence": {
+      "score": 41.4,
+      "label": "Low",
+      "forecastConfidence": 61.5,
+      "entityConfidence": 35.0,
+      "riskCertainty": 61.5,
+      "opportunityQuality": 30.0,
+      "driverReliability": 91.0,
+      "traceability": 40.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (62/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Driver reliability from the driver engine's own confidence (91/100).",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 10.0,
+      "confidence": 4.14,
+      "urgency": 7.5,
+      "reversibility": 5.5,
+      "executionDifficulty": 5.5,
+      "strategicAlignment": 10.0,
+      "overall": 7.55
+    },
+    "expectedOutcome": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+    "supportingEvidence": [
+      "",
+      "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months."
+    ],
+    "recommendedOption": {
+      "title": "Launch a Targeted Improvement Initiative for Profit",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.41,
+      "urgency": "high",
+      "supportingEvidence": [
+        "",
+        "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months."
+      ],
+      "score": 7.55,
+      "rationale": "Across customers, orders and products, sales has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: launch a targeted improvement initiative for profit.",
+      "confidence": 0.21,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [],
+    "archetype": "strategic_stagnation",
+    "headline": "Profit Has Plateaued",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Profit Has Plateaued",
+          "confidence": 0.41,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Launch a Targeted Improvement Initiative for Profit",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.41,
+          "source": "decision_package"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "If no action is taken, the projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "risk_0",
+          "type": "risk",
+          "title": "Profit outlook depends on North",
+          "description": "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+          "confidence": 0.61,
+          "source": "risk_engine"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 41/100 (Low)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is available (62/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.; Driver reliability from the driver engine's own confidence (91/100).; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.41,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 62/100",
+          "description": "",
+          "confidence": 0.61,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 62/100",
+          "description": "",
+          "confidence": 0.61,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "forecast",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_0",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": "forecast",
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "risk_inaction",
+          "forecast",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 3,
+      "traceabilityScore": 100
+    },
+    "traceability": {
+      "overall": 100,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": 1.0,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 1.0,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 1.0,
+        "decision": 1.0,
+        "forecast": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Profit. Across customers, orders and products, sales has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": [
+        "",
+        "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months."
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 41.4,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 61.5
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 61.5
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (62/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Driver reliability from the driver engine's own confidence (91/100).",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Cost of inaction",
+      "Profit outlook depends on North"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": "forecast",
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "risk_inaction",
+        "forecast",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Profit",
+    "scenario": {
+      "name": "Launch a Targeted Improvement Initiative for Profit",
+      "description": "Profit Has Plateaued",
+      "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+      "baseCase": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement — Profit remains flat.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Profit growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "base",
+        "narrative": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Profit growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement — Profit remains flat.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Profit growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Profit",
+      "expectedBenefit": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+      "costOfInaction": "If no action is taken, the projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+      "expectedTimeToEffect": "6–18 months",
+      "confidence": "Low",
+      "evidenceLinks": [
+        "",
+        "Cost of inaction",
+        "Profit outlook depends on North"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat — Profit does not grow.",
+      "No durable growth engine forms."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Profit. Across customers, orders and products, sales has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+      "whatIfWeWait": "If we wait: The business remains flat — Profit does not grow. No durable growth engine forms.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Profit growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+    },
+    "uncertain": true,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Profit",
+      "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months",
+      "uncertain": true,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Launch a Targeted Improvement Initiative for Profit",
+    "objective": "Launch a Targeted Improvement Initiative for Profit — Profit growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Finance",
+    "timeHorizon": "6–18 months",
+    "actions": [
+      {
+        "title": "Launch a Targeted Improvement Initiative for Profit",
+        "description": "Run a time-boxed pilot before committing further investment in Profit.",
+        "priority": "high",
+        "rationale": "No single emerging segment identified — validate profit improvement directly.",
+        "owner": "Finance",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Profit outlook depends on North"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Profit outlook depends on North"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Profit outlook depends on North"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch a Targeted Improvement Initiative for Profit",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "New initiative activity"
+      ],
+      "lagging": [
+        "Profit growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Profit",
+      "nextStep": "Launch a Targeted Improvement Initiative for Profit",
+      "owner": "Finance",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "storyPlan": {
+    "subject": "Profit",
+    "thesisHeadline": "Profit Has Plateaued",
+    "archetype": "strategic_stagnation",
+    "beatCount": 6,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Profit Has Plateaued",
+        "support": [
+          "Profit is mixed — strength and weakness coexist."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "situation",
+        "archetype": "big_number",
+        "renderType": "stat",
+        "headline": "Profit growth is concentrated — North alone drove 167% of the change MoM.",
+        "support": [],
+        "nodeIds": [
+          "fact_1"
+        ],
+        "priority": 0.95,
+        "focus": "167%",
+        "weight": 3
+      },
+      {
+        "role": "complication",
+        "archetype": "risk",
+        "renderType": "risk",
+        "headline": "Profit outlook depends on North",
+        "support": [
+          "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months."
+        ],
+        "nodeIds": [
+          "risk_0"
+        ],
+        "priority": 0.85,
+        "focus": "high",
+        "weight": 2
+      },
+      {
+        "role": "evidence",
+        "archetype": "comparison",
+        "renderType": "comparison",
+        "headline": "Profit growth is concentrated — North alone drove 167% of the change MoM.",
+        "support": [],
+        "nodeIds": [
+          "driver_0",
+          "ev_d0"
+        ],
+        "priority": 0.78,
+        "focus": "167% contribution",
+        "weight": 2
+      },
+      {
+        "role": "decision",
+        "archetype": "decision",
+        "renderType": "decision",
+        "headline": "Increase investment in North to compound its contribution to Profit growth. Pair the investment with diversification so the 55% projection does not depend on North alone.",
+        "support": [
+          ""
+        ],
+        "nodeIds": [],
+        "priority": 0.92,
+        "focus": null,
+        "weight": 3
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "situation",
+    "complication",
+    "evidence",
+    "decision",
+    "appendix"
+  ],
+  "canonicalConfidence": {
+    "score": 41.4,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 2,
+    "supported": 2,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 95,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "pruned 1 vanity KPI tile(s)",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Profit Has Plateaued",
+    "situation": {
+      "currentState": "Profit is mixed — strength and weakness coexist.",
+      "trendState": "stable",
+      "confidence": 0.74
+    },
+    "supportingPoints": [
+      "Profit growth is concentrated — North alone drove 167% of the change MoM.",
+      "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+      "Profit is projected to grow 55% over the next 12 months."
+    ],
+    "businessConsequence": "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+    "confidence": 0.782,
+    "whatIsHappening": "Profit is mixed — strength and weakness coexist.",
+    "whyItMatters": "The projected 55% Profit growth rests on continued strength in North. A slowdown there would materially reduce projected Profit over the next 12 months.",
+    "whatToDo": "Increase investment in North to compound its contribution to Profit growth. Pair the investment with diversification so the 55% projection does not depend on North alone.",
+    "lead": "whatToDo"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "domain": "manufacturing",
+  "terms": [
+    {
+      "term": "OEE (Overall Equipment Effectiveness)",
+      "concept": "oee",
+      "definition": "A composite efficiency measure equal to Availability × Performance × Quality. OEE of 85% is considered world class for discrete manufacturing. It is the universal manufacturing efficiency language, applicable to any machine, line or plant regardless of industry."
+    },
+    {
+      "term": "Availability",
+      "concept": "machine_availability",
+      "definition": "The Availability component of OEE. Available time / Scheduled time, where scheduled time excludes planned maintenance. Unplanned breakdowns, changeover overruns and material-wait stoppages all reduce availability."
+    },
+    {
+      "term": "Performance Rate",
+      "concept": "machine_performance",
+      "definition": "The Performance component of OEE. Measures speed losses — actual output rate relative to the ideal or nameplate rate. Micro-stoppages (stoppages shorter than the threshold for downtime recording) are captured here rather than in availability."
+    },
+    {
+      "term": "Quality Rate",
+      "concept": "quality_rate",
+      "definition": "The Quality component of OEE. Good units / Total units produced (including defects and rework). A unit that requires rework before dispatch is not a good unit for OEE quality purposes, even if it ultimately ships."
+    },
+    {
+      "term": "First Pass Yield (FPY)",
+      "concept": "first_pass_yield",
+      "definition": "The share of units that pass all quality inspection gates on the first attempt, without rework or repair. FPY is stricter than quality rate because quality rate credits reworked units that subsequently pass; FPY does not."
+    },
+    {
+      "term": "Scrap Rate",
+      "concept": "scrap_rate",
+      "definition": "Share of total produced units that are irreparably rejected and must be written off. Scrap represents full material, machine-time and labour cost with zero revenue return. It differs from rework in that no recovery is possible."
+    },
+    {
+      "term": "Rework Rate",
+      "concept": "rework_rate",
+      "definition": "Share of units that require additional manufacturing operations (rework, repair, re-inspection) to meet specification before dispatch. Rework hides capacity loss — the rework station consumes the same resource time as a new unit but does not add to the production count."
+    },
+    {
+      "term": "Cycle Time",
+      "concept": "production_cycle_time",
+      "definition": "Average elapsed time to produce one unit from start to completion at a given operation or line. Not to be confused with takt time (the rate at which customers demand units) or lead time (total elapsed time from order to delivery). A cycle time longer than takt time means the line cannot meet demand."
+    },
+    {
+      "term": "Takt Time",
+      "concept": "production_cycle_time",
+      "definition": "The rate at which a product must be completed to match customer demand — calculated as available production time / customer demand rate. Takt time is the pacemaker of a production system; cycle time must be at or below takt time for the line to fulfil demand."
+    },
+    {
+      "term": "Unplanned Downtime",
+      "concept": "unplanned_downtime",
+      "definition": "Production time lost to unexpected machine stoppages — breakdowns, tooling failures, utility outages, quality-related stops. Distinguished from planned downtime (scheduled preventive maintenance, planned changeovers) which is excluded from OEE availability calculations."
+    },
+    {
+      "term": "MTBF (Mean Time Between Failures)",
+      "concept": "machine_mtbf",
+      "definition": "Average operating time between consecutive unplanned failures for a machine. MTBF is the headline reliability measure — how long a machine runs before breaking down. A rising MTBF indicates improving reliability and fewer unplanned production interruptions."
+    },
+    {
+      "term": "MTTR (Mean Time To Repair)",
+      "concept": "machine_mttr",
+      "definition": "Average time to restore a failed machine to operational status. MTTR includes fault diagnosis, parts sourcing, repair execution and post-repair verification. MTTR × Failure frequency = Total unplanned downtime. Reducing MTTR is the maintenance-response lever."
+    },
+    {
+      "term": "Capacity Utilization",
+      "concept": "capacity_utilization",
+      "definition": "Actual production output as a share of total rated (installed) capacity across the plant. Rated capacity assumes the plant runs all scheduled shifts with only planned maintenance stops. Capacity utilization above 85% typically signals near-capacity and may require investment."
+    },
+    {
+      "term": "Production Attainment",
+      "concept": "production_attainment",
+      "definition": "Actual production volume as a percentage of the planned production target for the same period, line and product. Attainment is the primary operational accountability metric in daily production reviews — it directly flags plan risk to the supply chain and customer."
+    },
+    {
+      "term": "Schedule Adherence",
+      "concept": "production_schedule_adherence",
+      "definition": "Share of production work orders or production runs completed within the planned time window. Distinct from attainment: a work order completed on time but short on quantity affects attainment; one completed in full but late affects schedule adherence."
+    },
+    {
+      "term": "SMED",
+      "concept": "changeover_time",
+      "definition": "Single-Minute Exchange of Die — a lean methodology targeting changeover times below 10 minutes. SMED distinguishes internal setup (performed with the machine stopped) from external setup (performed while the machine runs) and converts internal steps to external wherever possible."
+    },
+    {
+      "term": "WIP (Work In Progress)",
+      "concept": "wip_inventory_turns",
+      "definition": "Materials and partially-completed units sitting between production stages. High WIP is a symptom of imbalanced flow, long cycle times or large batch policies. Lean manufacturing targets minimal WIP by matching cycle time to takt time and reducing changeover times."
+    },
+    {
+      "term": "Defect Rate (DPU / PPM)",
+      "concept": "defect_rate",
+      "definition": "Defects per unit (DPU) or parts per million defective (PPM) — the granular quality signal that shows not just whether a unit passed or failed but how many defects it carried. DPU can exceed 1 if a unit has multiple defects; PPM is DPU × 10⁶."
+    },
+    {
+      "term": "Production Yield",
+      "concept": "production_yield",
+      "definition": "The ratio of good output to total input across a production stage — the material conversion efficiency measure. Most relevant in process manufacturing (chemicals, food, pharma, metals) where input and output quantities are measured by weight, volume or energy rather than unit count."
+    },
+    {
+      "term": "Line Balancing",
+      "concept": "line_utilization",
+      "definition": "The process of distributing work content equally across all work stations on a line so that no single station creates a bottleneck. A perfectly balanced line has every station operating at takt time; the bottleneck station is the one closest to (or over) takt time and limits total line throughput."
+    }
+  ]
+}

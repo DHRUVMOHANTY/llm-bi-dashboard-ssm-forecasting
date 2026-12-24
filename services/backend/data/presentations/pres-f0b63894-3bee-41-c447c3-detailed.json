@@ -1,0 +1,2190 @@
+{
+  "presentationId": "pres-f0b63894-3bee-41-c447c3-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Marketing Efficiency And Commercial Growth Has Plateaued",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "steady_state",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 13,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Marketing Efficiency And Commercial Growth Has Plateaued.",
+      "description": "This Business review spanning 11 months of monthly data centres on margin % (+87%), with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 10, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "cautious",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Marketing Efficiency And Commercial Growth Has Plateaued",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Ad Spend +4.6% · Ad Impressions -12.5%.",
+      "kpis": [
+        {
+          "label": "Ad Spend",
+          "value": "$121.8M",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 4.6,
+          "timeframe": "YoY",
+          "figureId": "ad_spend"
+        },
+        {
+          "label": "Ad Impressions",
+          "value": "297.76M",
+          "trend": "negative",
+          "changePercent": -12.5,
+          "timeframe": "YoY",
+          "sparkline": [
+            32168704.0,
+            28608512.0,
+            29554458.0,
+            26339686.0,
+            23949536.0,
+            21382785.0,
+            23342090.0,
+            22618338.0,
+            22824056.0,
+            24262556.0,
+            22695485.0,
+            20011239.0
+          ]
+        },
+        {
+          "label": "Ad Clicks",
+          "value": "13.34M",
+          "trend": "negative",
+          "changePercent": -11.0,
+          "timeframe": "YoY",
+          "sparkline": [
+            1377167.0,
+            1235445.0,
+            1280579.0,
+            1207433.0,
+            1128524.0,
+            982330.0,
+            1122259.0,
+            1001812.0,
+            1049536.0,
+            1098040.0,
+            1016480.0,
+            836999.0
+          ]
+        },
+        {
+          "label": "Customer Acquisition Cost",
+          "value": "$501.0K",
+          "trend": "negative",
+          "unit": "USD",
+          "changePercent": -12.6,
+          "timeframe": "YoY",
+          "sparkline": [
+            53913.6,
+            44611.47,
+            51053.18,
+            47098.39,
+            38606.82,
+            40787.04,
+            37534.45,
+            37101.48,
+            42506.87,
+            36927.42,
+            33158.36,
+            37706.79
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.53,
+        "mood": "cautious",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Ad Spend +4.6% · Ad Impressions -12.5%",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Ad Spend +4.6% · Ad Impressions -12.5%"
+        ]
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_risk",
+      "type": "risk",
+      "title": "What could break this",
+      "subtitle": "The tension to confront.",
+      "risks": [
+        {
+          "title": "Profit decline concentrated in Email",
+          "detail": "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline.",
+          "severity": "high",
+          "timeframe": "over the next 12 months"
+        },
+        {
+          "title": "Profit change depends almost entirely on rate",
+          "detail": "Profit movement relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Profit over the next 12 months with no second lever to absorb it.",
+          "severity": "high",
+          "timeframe": "over the next 12 months"
+        },
+        {
+          "title": "Profit is volatile across periods",
+          "detail": "High period-to-period variation makes the Profit projection fragile — actuals could diverge sharply from plan over the next 12 months.",
+          "severity": "moderate",
+          "timeframe": "over the next 12 months"
+        }
+      ],
+      "storyRole": "complication"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "rootCause",
+      "title": "No Reliable Root Cause",
+      "case": "below_noise",
+      "statements": [
+        "No statistically reliable root cause identified.",
+        "Recent Profit movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "rootCause": {
+        "metric": "Profit",
+        "headline": "Profit: insufficient dimensional data for an entity-level explanation.",
+        "stasis": null,
+        "attributions": [],
+        "chain": {
+          "observation": "Profit change is not attributable to a single entity.",
+          "causes": [],
+          "business_impact": "No dimensional attribution available.",
+          "confidence": 0.3,
+          "evidence_sufficient": false
+        },
+        "opportunities": [],
+        "recommendations": [
+          "Evidence does not support a single entity-level intervention for Profit; the movement is broad-based churn (no dominant members). Monitor before acting."
+        ]
+      },
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Profit movement falls within normal period-to-period variation.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Profit movement falls within normal period-to-period variation. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Profit movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "Holding Steady",
+      "text": "Performance is stable. Business performance covering 11 months of data tells a clear story. Margin % ranges from -298.7% in TV to -5.6% in Email — a 87% spread worth investigating. Profit decreased 54.0% MoM.",
+      "highlights": [
+        "Margin % (+87%)",
+        "Profit (-54%)",
+        "Ad Spend (+17%)"
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.39,
+        "mood": "cautious",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "text_to_aside",
+        "cinematicLevel": 0.39
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Holding Steady tells us",
+        "evidence": "Performance is stable. Business performance covering 11 months of data tells a clear story. Margin % ranges from -298.7% in TV to -5.6% in Email — a 87% spread worth investigating. Profit decreased 54.0% MoM.",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Performance is stable. Business performance covering 11 months of data tells a clear story. Margin % ranges from -298.7% in TV to -5.6% in Email — a 87% spread worth investigating. Profit decreased 54.0% MoM."
+        ]
+      },
+      "transitionSubtitle": "What This Means",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Ad Spend Analysis",
+      "chartType": "line",
+      "summary": "Ad Spend trend over time",
+      "computedData": {
+        "categories": [
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "series": [
+          {
+            "name": "Ad Spend",
+            "data": [
+              12791961.0,
+              11506301.0,
+              12974923.0,
+              10330716.0,
+              9505775.0,
+              8061828.0,
+              9566341.0,
+              10183710.0,
+              9277373.0,
+              9515769.0,
+              8850838.0,
+              9257192.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Product Launch accounts for 17% of Ad Spend ($21,265,901 of $121,822,727); lowest is Loyalty Rewards ($19,035,387).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Ad Spend is growing steadily",
+        "evidence": "Ad Spend trend over time",
+        "implication": "Ad Spend is holding steady; the story here is one of stability rather than change.",
+        "action": "",
+        "confidence": 0.5,
+        "evidenceList": [
+          "Ad Spend trend over time",
+          "Ad Spend is growing steadily."
+        ]
+      },
+      "transitionSubtitle": "The Horizon",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_comparison",
+      "type": "comparison",
+      "title": "The picture cuts both ways",
+      "left": {
+        "label": "Strength",
+        "points": [],
+        "tone": "positive"
+      },
+      "right": {
+        "label": "Pressure",
+        "points": [
+          "Profit decline is concentrated — Email alone drove 104% of the change MoM.",
+          "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline."
+        ],
+        "tone": "negative"
+      },
+      "verdict": null,
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Ad Impressions Analysis",
+      "chartType": "bar",
+      "summary": "Ad Impressions comparison by Marketing Channel",
+      "computedData": {
+        "categories": [
+          "Search",
+          "TV",
+          "Digital",
+          "SMS",
+          "Social Media",
+          "Email",
+          "Display",
+          "Print"
+        ],
+        "series": [
+          {
+            "name": "Ad Impressions",
+            "data": [
+              42430745.0,
+              41744271.0,
+              37832140.0,
+              36529379.0,
+              36209719.0,
+              36167922.0,
+              33675432.0,
+              33167837.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.51,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "What Ad Impressions Analysis tells us",
+        "evidence": "Ad Impressions comparison by Marketing Channel",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Ad Impressions comparison by Marketing Channel"
+        ]
+      },
+      "transitionSubtitle": "Key Business Insights",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Build a new growth engine.",
+      "leadershipDecision": {
+        "recommendedAction": "Build a new growth engine",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "expectedImpact": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+        "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "If no action is taken, profit movement relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Profit over the next 12 months with no second lever to absorb it.",
+        "confidence": 41.6,
+        "confidenceLabel": "Low",
+        "impact": "High",
+        "urgency": "high",
+        "supportingEvidence": [
+          "",
+          "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline."
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": true,
+        "score": 7.26,
+        "opportunities": [],
+        "evidenceCount": 5,
+        "evidenceChain": [
+          "Cost of inaction",
+          "",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Cost of inaction",
+          "Profit decline concentrated in Email",
+          "Profit change depends almost entirely on rate",
+          "Profit is volatile across periods"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 41.6,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 54.0
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 95.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (54/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Build a new growth engine. Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatWouldChange": [
+            "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+            "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+          ],
+          "evidence": [
+            "",
+            "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline."
+          ]
+        },
+        "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+        "timeHorizon": "12–24 months",
+        "outcomeScenarios": {
+          "best": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "base": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+          "worst": "No measurable improvement — Profit remains flat.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "The business remains flat — Profit does not grow.",
+          "No durable growth engine forms."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Build a new growth engine. Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+          "whatIfWeWait": "If we wait: The business remains flat — Profit does not grow. No durable growth engine forms.",
+          "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatToExpect": "Realistically: Profit growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Launch a growth-engine validation experiment",
+          "owner": "Marketing",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Launch a growth-engine validation experiment",
+              "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+              "priority": "high",
+              "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+              "owner": "Marketing",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Profit decline concentrated in Email"
+              ]
+            },
+            {
+              "title": "Run a pilot and instrument leading indicators",
+              "description": "Stand up the pilot and put leading-indicator tracking in place.",
+              "priority": "high",
+              "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+              "owner": "Strategy",
+              "phase": "30–60",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Profit decline concentrated in Email"
+              ]
+            },
+            {
+              "title": "Define leading and lagging success metrics",
+              "description": "Agree the KPIs the pilot will be judged on.",
+              "priority": "medium",
+              "rationale": "A plan without measurable success criteria cannot be reviewed.",
+              "owner": "Operations",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Review pilot results before committing further investment",
+              "description": "Make an evidence-based go / no-go call after the pilot.",
+              "priority": "medium",
+              "rationale": "Investing ahead of evidence risks misallocating capital.",
+              "owner": "Leadership",
+              "phase": "60–90",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Profit decline concentrated in Email"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "New customer acquisition"
+            ],
+            "lagging": [
+              "Profit growth"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "If no action is taken, profit movement relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Profit over the next 12 months with no second lever to absorb it.",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_recommendations",
+      "type": "recommendation",
+      "title": "Strategic Recommendations",
+      "recommendations": [],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.44,
+        "mood": "cautious",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "list_flow",
+        "cinematicLevel": 0.34
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "What Strategic Recommendations tells us",
+        "evidence": "",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          ""
+        ]
+      },
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Build a new growth engine · Low confidence · 12–24 months.",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Profit growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "base",
+          "narrative": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Profit growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "worst",
+          "narrative": "No measurable improvement — Profit remains flat.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Profit growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        }
+      ],
+      "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "inactionExpansion": [
+        "The business remains flat — Profit does not grow.",
+        "No durable growth engine forms."
+      ],
+      "uncertain": true,
+      "insufficient": false,
+      "speakerNotes": "Realistically: Profit growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months).",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap — The First 90 Days",
+      "subtitle": "Build a new growth engine · Owner: Marketing · 12–24 months.",
+      "objective": "Build a new growth engine — Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "owner": "Marketing",
+      "validationFirst": true,
+      "milestones": [
+        {
+          "window": "Days 0–30",
+          "focus": "Validate the opportunity",
+          "actions": [
+            "Launch a growth-engine validation experiment",
+            "Define leading and lagging success metrics"
+          ],
+          "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+        },
+        {
+          "window": "Days 30–60",
+          "focus": "Launch a pilot",
+          "actions": [
+            "Run a pilot and instrument leading indicators"
+          ],
+          "exitCriteria": "Pilot is live with leading indicators instrumented."
+        },
+        {
+          "window": "Days 60–90",
+          "focus": "Measure results",
+          "actions": [
+            "Review pilot results before committing further investment"
+          ],
+          "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "New customer acquisition"
+        ],
+        "lagging": [
+          "Profit growth"
+        ],
+        "note": ""
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Build a new growth engine — Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Profit Forecast",
+      "model": "Mamba SSM",
+      "metric": "Profit",
+      "forecastDays": 360,
+      "confidenceInterval": true,
+      "artifactId": "artifact-profit",
+      "forecastMeta": {
+        "model": "Mamba SSM",
+        "model_id": "exponential_smoothing_fallback",
+        "horizon_steps": 12,
+        "grain": "month",
+        "horizon_days": 360,
+        "horizon_label": "360 Days",
+        "confidence": 0.54,
+        "confidence_pct": 54,
+        "confidence_label": "moderate",
+        "interval_pct": 95
+      },
+      "summary": "Mamba SSM projects Profit to grow 40.1% over the next 12 months.",
+      "computedData": {
+        "historical": [
+          -2396.233,
+          -2245.328,
+          -4033.866,
+          -1366.107,
+          -1506.586,
+          -1586.4850000000001,
+          -2033.3619999999999,
+          -1584.558,
+          -1444.164,
+          -1814.5529999999999,
+          -1223.817,
+          -1884.66
+        ],
+        "forecast": [
+          -1639.9823826195145,
+          -1593.475746255878,
+          -1546.9691098922417,
+          -1500.4624735286052,
+          -1453.955837164969,
+          -1407.4492008013326,
+          -1360.942564437696,
+          -1314.4359280740598,
+          -1267.9292917104235,
+          -1221.422655346787,
+          -1174.9160189831507,
+          -1128.4093826195144
+        ],
+        "lower": [
+          -2360.9948552840683,
+          -2314.488218920432,
+          -2267.9815825567957,
+          -2221.474946193159,
+          -2174.9683098295227,
+          -2128.4616734658866,
+          -2081.95503710225,
+          -2035.4484007386136,
+          -1988.9417643749775,
+          -1942.435128011341,
+          -1895.9284916477045,
+          -1849.4218552840684
+        ],
+        "upper": [
+          -918.9699099549606,
+          -872.4632735913241,
+          -825.9566372276878,
+          -779.4500008640513,
+          -732.943364500415,
+          -686.4367281367787,
+          -639.9300917731422,
+          -593.4234554095059,
+          -546.9168190458696,
+          -500.4101826822331,
+          -453.9035463185968,
+          -407.3969099549605
+        ],
+        "labels": [
+          "2023-01-01",
+          "2023-02-01",
+          "2023-03-01",
+          "2023-04-01",
+          "2023-05-01",
+          "2023-06-01",
+          "2023-07-01",
+          "2023-08-01",
+          "2023-09-01",
+          "2023-10-01",
+          "2023-11-01",
+          "2023-12-01",
+          "2024-01-01",
+          "2024-02-01",
+          "2024-03-01",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-06-01",
+          "2024-07-01",
+          "2024-08-01",
+          "2024-09-01",
+          "2024-10-01",
+          "2024-11-01",
+          "2024-12-01"
+        ]
+      },
+      "speakerNotes": "",
+      "figureId": "profit",
+      "scenarioBest": -407.4,
+      "scenarioWorst": -1849.42,
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "calm",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "Marketing Efficiency And Commercial Growth Has Plateaued",
+        "evidence": "Mamba SSM projects Profit to grow 40.1% over the next 12 months.",
+        "implication": "Profit movement relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Profit over the next 12 months with no second lever to absorb it.",
+        "action": "",
+        "confidence": 0.9,
+        "evidenceList": [
+          "Mamba SSM projects Profit to grow 40.1% over the next 12 months.",
+          "",
+          "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline.",
+          ""
+        ]
+      },
+      "transitionSubtitle": "The Opportunity",
+      "storyRole": "appendix"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "steady_state",
+    "title": "Performance Review",
+    "total_insights": 4,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Current State",
+        "headline": "Performance is stable — the baseline is holding.",
+        "insights": [
+          {
+            "metric": "Revenue",
+            "observation": "Revenue held broadly flat year-over-year (-0.8%), essentially level with the prior period.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Revenue as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.691,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": -0.8,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": "The question is: what comes next?"
+      },
+      {
+        "act_id": "complication",
+        "label": "The Horizon",
+        "headline": "Forecast and emerging signals that will shape the next period.",
+        "insights": [],
+        "narrative_hook": "Stability creates the window to act."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Opportunity",
+        "headline": "With the baseline secure, here is where to invest for growth.",
+        "insights": [],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Revenue",
+      "observation": "Revenue held broadly flat year-over-year (-0.8%), essentially level with the prior period.",
+      "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Revenue as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "high",
+      "confidence": 0.691,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": -0.8,
+      "source_kind": "signal"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Profit; the movement is broad-based churn (no dominant members). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Profit is broadly stable. Profit decline is concentrated — Email alone drove 104% of the change MoM. A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline.",
+      "keyTakeaways": [
+        "Profit is broadly stable.",
+        "Profit decline is concentrated — Email alone drove 104% of the change MoM.",
+        "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline.",
+        "",
+        ""
+      ],
+      "confidence": 0.847
+    },
+    "drivers": [
+      {
+        "title": "Email — Profit decline driver",
+        "type": "concentration",
+        "contributionPct": 103.9,
+        "direction": "negative",
+        "confidence": 0.95,
+        "evidence": "Profit decline is concentrated — Email alone drove 104% of the change MoM.",
+        "metric": "Profit",
+        "dimensionValue": "Email"
+      },
+      {
+        "title": "Profit decline driven by rate",
+        "type": "rate",
+        "contributionPct": 121.9,
+        "direction": "negative",
+        "confidence": 0.9,
+        "evidence": "Profit decline was driven primarily by rate (price/value per unit), which accounts for 122% of the change MoM.",
+        "metric": "Profit",
+        "dimensionValue": null
+      },
+      {
+        "title": "Email — Profit decline driver",
+        "type": "decline",
+        "contributionPct": 103.9,
+        "direction": "negative",
+        "confidence": 0.95,
+        "evidence": "Profit decline was primarily driven by Email, which contributed 104% of total Profit decline MoM.",
+        "metric": "Profit",
+        "dimensionValue": "Email"
+      },
+      {
+        "title": "Print — Profit growth driver",
+        "type": "growth",
+        "contributionPct": -28.4,
+        "direction": "positive",
+        "confidence": 0.64,
+        "evidence": "",
+        "metric": "Profit",
+        "dimensionValue": "Print"
+      },
+      {
+        "title": "Digital — Profit decline driver",
+        "type": "decline",
+        "contributionPct": 25.5,
+        "direction": "negative",
+        "confidence": 0.63,
+        "evidence": "Profit decline was also driven by Digital, which contributed 25% of total Profit decline MoM.",
+        "metric": "Profit",
+        "dimensionValue": "Digital"
+      }
+    ],
+    "risks": [
+      {
+        "title": "Profit decline concentrated in Email",
+        "type": "concentration",
+        "severity": 0.889,
+        "severityLabel": "high",
+        "confidence": 0.95,
+        "impact": "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Profit decline is concentrated — Email alone drove 104% of the change MoM.",
+          "Email contributed 104% of Profit decline MoM."
+        ],
+        "metric": "Profit"
+      },
+      {
+        "title": "Profit change depends almost entirely on rate",
+        "type": "dependency",
+        "severity": 0.909,
+        "severityLabel": "high",
+        "confidence": 0.9,
+        "impact": "Profit movement relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Profit over the next 12 months with no second lever to absorb it.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Profit decline was driven primarily by rate (price/value per unit), which accounts for 122% of the change MoM.",
+          "rate (price per unit) accounts for 122% of the Profit change."
+        ],
+        "metric": "Profit"
+      },
+      {
+        "title": "Profit is volatile across periods",
+        "type": "volatility",
+        "severity": 0.487,
+        "severityLabel": "moderate",
+        "confidence": 0.75,
+        "impact": "High period-to-period variation makes the Profit projection fragile — actuals could diverge sharply from plan over the next 12 months.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Profit varies 37% period-to-period (coefficient of variation).",
+          "Forecast reliability is moderate as a result."
+        ],
+        "metric": "Profit"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Diversify Profit beyond Email",
+        "type": "diversification",
+        "action": "",
+        "rationale": "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline.",
+        "expectedImpact": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.95,
+        "metric": "Profit",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Profit decline concentrated in Email"
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      },
+      {
+        "title": "Stabilize the Profit outlook",
+        "type": "stabilization",
+        "action": "",
+        "rationale": "High period-to-period variation makes the Profit projection fragile — actuals could diverge sharply from plan over the next 12 months.",
+        "expectedImpact": "Narrows the gap between the best- and worst-case Profit scenarios, making plans more robust to surprise.",
+        "urgency": "moderate",
+        "confidence": 0.75,
+        "metric": "Profit",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Profit is volatile across periods"
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Profit",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": 40.1,
+      "horizon": 12,
+      "confidence": 0.54,
+      "confidenceLabel": "moderate",
+      "scenarioRange": {
+        "best": -407.4,
+        "worst": -1849.42,
+        "text": "Best case -407, worst case -1,849."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Build a new growth engine",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "If no action is taken, profit movement relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Profit over the next 12 months with no second lever to absorb it.",
+      "confidence": 41.6,
+      "confidenceLabel": "Low",
+      "impact": "High",
+      "urgency": "high",
+      "supportingEvidence": [
+        "",
+        "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline."
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 7.26,
+      "opportunities": [],
+      "evidenceCount": 5,
+      "evidenceChain": [
+        "Cost of inaction",
+        "",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction",
+        "Profit decline concentrated in Email",
+        "Profit change depends almost entirely on rate",
+        "Profit is volatile across periods"
+      ],
+      "traceabilityScore": 100,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 41.6,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 54.0
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 95.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (54/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Build a new growth engine. Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "",
+          "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline."
+        ]
+      },
+      "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "12–24 months",
+      "outcomeScenarios": {
+        "best": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement — Profit remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat — Profit does not grow.",
+        "No durable growth engine forms."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Build a new growth engine. Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+        "whatIfWeWait": "If we wait: The business remains flat — Profit does not grow. No durable growth engine forms.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Profit growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a growth-engine validation experiment",
+        "owner": "Marketing",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a growth-engine validation experiment",
+            "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+            "priority": "high",
+            "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+            "owner": "Marketing",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Profit decline concentrated in Email"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Profit decline concentrated in Email"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Profit decline concentrated in Email"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New customer acquisition"
+          ],
+          "lagging": [
+            "Profit growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 3,
+    "diagnostic": 3,
+    "predictive": 0,
+    "prescriptive": 3,
+    "quality_score": 0.667,
+    "valid_slides": 6,
+    "total_slides": 9,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "ad_spend",
+      "metric": "Ad Spend",
+      "value": 121822727.0,
+      "delta_pct": 4.6,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "profit",
+      "metric": "Profit",
+      "value": -23119.719000000005,
+      "delta_pct": -54.0,
+      "forecast_value": -1128.41,
+      "forecast_growth": 40.1,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "profit",
+      "metric": "Profit",
+      "value": -23119.719000000005,
+      "delta_pct": -54.0,
+      "forecast_value": -1128.41,
+      "forecast_growth": 40.1,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "cb9084b0e23b",
+  "datasetId": "csv:/app/uploads/f0b63894-3bee-4138-abd3-375b3609a40a_marketing_data.csv",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Profit",
+      "Margin %",
+      "Revenue"
+    ],
+    "recommendationMetrics": [
+      "Profit",
+      "Margin %",
+      "Revenue"
+    ],
+    "forecast": {
+      "metric": "Profit",
+      "growthPct": 40.1,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "entityRootCause": {
+    "metric": "Profit",
+    "headline": "Profit: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Profit change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Profit; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Marketing Efficiency And Commercial Growth Has Plateaued",
+    "executivePosition": "Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Profit: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Build a new growth engine",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Build a new growth engine",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": []
+  },
+  "headline": "Marketing Efficiency And Commercial Growth Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.672,
+    "signalDensity": 0.786,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "The Current State",
+      "The Horizon",
+      "Key Business Insights",
+      "The Opportunity",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Profit",
+      "Revenue",
+      "Customer Acquisition Cost",
+      "Ad Spend",
+      "Return On Ad Spend",
+      "Cost"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Profit",
+    "sufficient": true,
+    "recommendedAction": "Build a new growth engine",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Profit",
+      "expectedErosion": "Profit movement relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Profit over the next 12 months with no second lever to absorb it.",
+      "forecastSupport": "",
+      "riskSupport": "Profit movement relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Profit over the next 12 months with no second lever to absorb it.",
+      "severity": "high",
+      "summary": "If no action is taken, profit movement relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Profit over the next 12 months with no second lever to absorb it."
+    },
+    "decisionConfidence": {
+      "score": 41.6,
+      "label": "Low",
+      "forecastConfidence": 54.0,
+      "entityConfidence": 35.0,
+      "riskCertainty": 95.0,
+      "opportunityQuality": 30.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (54/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 10.0,
+      "confidence": 4.16,
+      "urgency": 7.5,
+      "reversibility": 4.0,
+      "executionDifficulty": 4.0,
+      "strategicAlignment": 10.0,
+      "overall": 7.26
+    },
+    "expectedOutcome": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+    "supportingEvidence": [
+      "",
+      "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline."
+    ],
+    "recommendedOption": {
+      "title": "Build a new growth engine",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.42,
+      "urgency": "high",
+      "supportingEvidence": [
+        "",
+        "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline."
+      ],
+      "score": 7.26,
+      "rationale": "Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: build a new growth engine.",
+      "confidence": 0.22,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [],
+    "archetype": "strategic_stagnation",
+    "headline": "Marketing Efficiency And Commercial Growth Has Plateaued",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Marketing Efficiency And Commercial Growth Has Plateaued",
+          "confidence": 0.42,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Build a new growth engine",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.42,
+          "source": "decision_package"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "If no action is taken, profit movement relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Profit over the next 12 months with no second lever to absorb it.",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "risk_0",
+          "type": "risk",
+          "title": "Profit decline concentrated in Email",
+          "description": "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline.",
+          "confidence": 0.95,
+          "source": "risk_engine"
+        },
+        {
+          "id": "risk_1",
+          "type": "risk",
+          "title": "Profit change depends almost entirely on rate",
+          "description": "Profit movement relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Profit over the next 12 months with no second lever to absorb it.",
+          "confidence": 0.9,
+          "source": "risk_engine"
+        },
+        {
+          "id": "risk_2",
+          "type": "risk",
+          "title": "Profit is volatile across periods",
+          "description": "High period-to-period variation makes the Profit projection fragile — actuals could diverge sharply from plan over the next 12 months.",
+          "confidence": 0.75,
+          "source": "risk_engine"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 42/100 (Low)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is available (54/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.42,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 54/100",
+          "description": "",
+          "confidence": 0.54,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 95/100",
+          "description": "",
+          "confidence": 0.95,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "forecast",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_0",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_1",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_2",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": "forecast",
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "risk_inaction",
+          "forecast",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 5,
+      "traceabilityScore": 100
+    },
+    "traceability": {
+      "overall": 100,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": 1.0,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 1.0,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 1.0,
+        "decision": 1.0,
+        "forecast": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Build a new growth engine. Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": [
+        "",
+        "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline."
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 41.6,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 54.0
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 95.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (54/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Cost of inaction",
+      "Profit decline concentrated in Email",
+      "Profit change depends almost entirely on rate",
+      "Profit is volatile across periods"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": "forecast",
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "risk_inaction",
+        "forecast",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Profit",
+    "scenario": {
+      "name": "Build a new growth engine",
+      "description": "Marketing Efficiency And Commercial Growth Has Plateaued",
+      "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+      "baseCase": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement — Profit remains flat.",
+      "confidence": "Low",
+      "timeHorizon": "12–24 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Profit growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "base",
+        "narrative": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Profit growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement — Profit remains flat.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Profit growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Build a new growth engine",
+      "expectedBenefit": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+      "costOfInaction": "If no action is taken, profit movement relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Profit over the next 12 months with no second lever to absorb it.",
+      "expectedTimeToEffect": "12–24 months",
+      "confidence": "Low",
+      "evidenceLinks": [
+        "",
+        "Cost of inaction",
+        "Profit decline concentrated in Email",
+        "Profit change depends almost entirely on rate",
+        "Profit is volatile across periods"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat — Profit does not grow.",
+      "No durable growth engine forms."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Build a new growth engine. Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+      "whatIfWeWait": "If we wait: The business remains flat — Profit does not grow. No durable growth engine forms.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Profit growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months)."
+    },
+    "uncertain": true,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Build a new growth engine",
+      "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Low",
+      "timeHorizon": "12–24 months",
+      "uncertain": true,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Build a new growth engine",
+    "objective": "Build a new growth engine — Profit growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Marketing",
+    "timeHorizon": "12–24 months",
+    "actions": [
+      {
+        "title": "Launch a growth-engine validation experiment",
+        "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+        "priority": "high",
+        "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+        "owner": "Marketing",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Profit decline concentrated in Email"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Profit decline concentrated in Email"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Profit decline concentrated in Email"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch a growth-engine validation experiment",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "New customer acquisition"
+      ],
+      "lagging": [
+        "Profit growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Build a new growth engine",
+      "nextStep": "Launch a growth-engine validation experiment",
+      "owner": "Marketing",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "storyPlan": {
+    "subject": "Profit",
+    "thesisHeadline": "Marketing Efficiency And Commercial Growth Has Plateaued",
+    "archetype": "strategic_stagnation",
+    "beatCount": 6,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Marketing Efficiency And Commercial Growth Has Plateaued",
+        "support": [
+          "Profit is broadly stable."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "situation",
+        "archetype": "big_number",
+        "renderType": "stat",
+        "headline": "Profit decline is concentrated — Email alone drove 104% of the change MoM.",
+        "support": [],
+        "nodeIds": [
+          "fact_1"
+        ],
+        "priority": 0.95,
+        "focus": "104%",
+        "weight": 3
+      },
+      {
+        "role": "complication",
+        "archetype": "risk",
+        "renderType": "risk",
+        "headline": "Profit decline concentrated in Email",
+        "support": [
+          "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline."
+        ],
+        "nodeIds": [
+          "risk_0"
+        ],
+        "priority": 0.85,
+        "focus": "high",
+        "weight": 2
+      },
+      {
+        "role": "evidence",
+        "archetype": "comparison",
+        "renderType": "comparison",
+        "headline": "Profit decline is concentrated — Email alone drove 104% of the change MoM.",
+        "support": [],
+        "nodeIds": [
+          "driver_0",
+          "ev_d0"
+        ],
+        "priority": 0.78,
+        "focus": "104%",
+        "weight": 2
+      },
+      {
+        "role": "decision",
+        "archetype": "decision",
+        "renderType": "decision",
+        "headline": "Diversify Profit beyond Email",
+        "support": [
+          "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline."
+        ],
+        "nodeIds": [],
+        "priority": 0.92,
+        "focus": null,
+        "weight": 3
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "situation",
+    "complication",
+    "evidence",
+    "decision",
+    "appendix"
+  ],
+  "canonicalConfidence": {
+    "score": 41.6,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 4,
+    "supported": 3,
+    "suppressed": 1,
+    "traceabilityScore": 75
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 99,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "memo": [
+        "forecast confidence capped to decision (Low)",
+        "neutralised contradictory/banned legacy prose",
+        "factGate: 2 rewrite(s)"
+      ],
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline",
+        "traceability: -1 unsupported rec(s)",
+        "factGate: 2 rewrite(s)"
+      ],
+      "dashboard": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -2 unsupported rec(s)",
+        "factGate: 2 rewrite(s)"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Marketing Efficiency And Commercial Growth Has Plateaued",
+    "situation": {
+      "currentState": "Profit is broadly stable.",
+      "trendState": "stable",
+      "confidence": 0.847
+    },
+    "supportingPoints": [
+      "Profit decline is concentrated — Email alone drove 104% of the change MoM.",
+      "A slowdown in Email would materially reduce Profit over the next 12 months, since it accounts for 104% of the decline.",
+      "Profit is projected to grow 40% over the next 12 months."
+    ],
+    "businessConsequence": "Profit decline is concentrated — Email alone drove 104% of the change MoM.",
+    "confidence": 0.95,
+    "whatIsHappening": "Profit is broadly stable.",
+    "whyItMatters": "Profit decline is concentrated — Email alone drove 104% of the change MoM.",
+    "whatToDo": "Diversify Profit beyond Email.",
+    "lead": "whatToDo"
+  }
+}

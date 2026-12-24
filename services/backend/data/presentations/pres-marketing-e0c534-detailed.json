@@ -1,0 +1,2079 @@
+{
+  "presentationId": "pres-marketing-e0c534-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Ad Spend Has Plateaued",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "steady_state",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 10,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Ad Spend Has Plateaued.",
+      "description": "This Business review spanning 11 months of monthly data centres on ad spend (+17%), with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 20, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Ad Spend Has Plateaued",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Ad Spend +4.6% · Ad Impressions -12.5%.",
+      "kpis": [
+        {
+          "label": "Ad Spend",
+          "value": "$121.8M",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 4.6,
+          "timeframe": "YoY",
+          "figureId": "ad_spend"
+        },
+        {
+          "label": "Ad Impressions",
+          "value": "297.76M",
+          "trend": "negative",
+          "changePercent": -12.5,
+          "timeframe": "YoY",
+          "sparkline": [
+            32168704.0,
+            28608512.0,
+            29554458.0,
+            26339686.0,
+            23949536.0,
+            21382785.0,
+            23342090.0,
+            22618338.0,
+            22824056.0,
+            24262556.0,
+            22695485.0,
+            20011239.0
+          ]
+        },
+        {
+          "label": "Ad Clicks",
+          "value": "13.34M",
+          "trend": "negative",
+          "changePercent": -11.0,
+          "timeframe": "YoY",
+          "sparkline": [
+            1377167.0,
+            1235445.0,
+            1280579.0,
+            1207433.0,
+            1128524.0,
+            982330.0,
+            1122259.0,
+            1001812.0,
+            1049536.0,
+            1098040.0,
+            1016480.0,
+            836999.0
+          ]
+        },
+        {
+          "label": "Return On Ad Spend",
+          "value": "$6.0K",
+          "trend": "negative",
+          "unit": "USD",
+          "changePercent": -4.6,
+          "timeframe": "YoY",
+          "figureId": "return_on_ad_spend"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.48,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Ad Spend +4.6% · Ad Impressions -12.5%",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Ad Spend +4.6% · Ad Impressions -12.5%"
+        ]
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_risk",
+      "type": "risk",
+      "title": "What could break this",
+      "subtitle": "The tension to confront.",
+      "risks": [
+        {
+          "title": "Ad Spend change depends almost entirely on rate",
+          "detail": "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it.",
+          "severity": "high",
+          "timeframe": "over the next 12 months"
+        }
+      ],
+      "storyRole": "complication"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "rootCause",
+      "title": "No Reliable Root Cause",
+      "case": "below_noise",
+      "statements": [
+        "No statistically reliable root cause identified.",
+        "Recent Ad Spend movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "rootCause": {
+        "metric": "Ad Spend",
+        "headline": "Ad Spend: insufficient dimensional data for an entity-level explanation.",
+        "stasis": null,
+        "attributions": [],
+        "chain": {
+          "observation": "Ad Spend change is not attributable to a single entity.",
+          "causes": [],
+          "business_impact": "No dimensional attribution available.",
+          "confidence": 0.3,
+          "evidence_sufficient": false
+        },
+        "opportunities": [],
+        "recommendations": [
+          "Evidence does not support a single entity-level intervention for Ad Spend; the movement is broad-based churn (no dominant members). Monitor before acting."
+        ]
+      },
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Ad Spend movement falls within normal period-to-period variation.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Ad Spend movement falls within normal period-to-period variation. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Ad Spend movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Ad Spend Analysis",
+      "chartType": "line",
+      "summary": "Ad Spend trend over time",
+      "computedData": {
+        "categories": [
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "series": [
+          {
+            "name": "Ad Spend",
+            "data": [
+              12791961.0,
+              11506301.0,
+              12974923.0,
+              10330716.0,
+              9505775.0,
+              8061828.0,
+              9566341.0,
+              10183710.0,
+              9277373.0,
+              9515769.0,
+              8850838.0,
+              9257192.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Product Launch accounts for 17% of Ad Spend ($21,265,901 of $121,822,727); lowest is Loyalty Rewards ($19,035,387).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Ad Spend Has Plateaued",
+        "evidence": "Ad Spend trend over time",
+        "implication": "The business relies heavily on rate to drive Ad Spend, but that driver is now weakening.",
+        "action": "Build secondary Ad Spend drivers so the outlook does not rest on rate.",
+        "confidence": 0.7,
+        "evidenceList": [
+          "Ad Spend trend over time",
+          "",
+          "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it."
+        ]
+      },
+      "transitionSubtitle": "The Complication",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_comparison",
+      "type": "comparison",
+      "title": "The picture cuts both ways",
+      "left": {
+        "label": "Strength",
+        "points": [
+          "Ad Spend is growing, with clear contributing drivers.",
+          "Ad Spend growth was driven primarily by rate (price/value per unit), which accounts for 358% of the change MoM."
+        ],
+        "tone": "positive"
+      },
+      "right": {
+        "label": "Pressure",
+        "points": [
+          "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it."
+        ],
+        "tone": "negative"
+      },
+      "verdict": "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it.",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Ad Impressions Analysis",
+      "chartType": "bar",
+      "summary": "Ad Impressions comparison by Marketing Channel",
+      "computedData": {
+        "categories": [
+          "Search",
+          "TV",
+          "Digital",
+          "SMS",
+          "Social Media",
+          "Email",
+          "Display",
+          "Print"
+        ],
+        "series": [
+          {
+            "name": "Ad Impressions",
+            "data": [
+              42430745.0,
+              41744271.0,
+              37832140.0,
+              36529379.0,
+              36209719.0,
+              36167922.0,
+              33675432.0,
+              33167837.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.51,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "What Ad Impressions Analysis tells us",
+        "evidence": "Ad Impressions comparison by Marketing Channel",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Ad Impressions comparison by Marketing Channel"
+        ]
+      },
+      "transitionSubtitle": "Key Business Insights",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Launch a New Campaign Strategy.",
+      "leadershipDecision": {
+        "recommendedAction": "Launch a New Campaign Strategy",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "expectedImpact": "Reduces the exposure of projected Ad Spend performance to a single point of failure, narrowing downside risk.",
+        "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "",
+        "confidence": 43.8,
+        "confidenceLabel": "Low",
+        "confidenceExplanation": {
+          "score": 43.8,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (72/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (93/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 71.6,
+              "level": "Strong"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 90.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 93.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "impact": "High",
+        "urgency": "high",
+        "supportingEvidence": [
+          "",
+          "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it."
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": true,
+        "score": 7.6,
+        "opportunities": [],
+        "explainabilityCard": {
+          "whatHappened": "Ad Spend Has Plateaued",
+          "why": "No organic growth signal exists in the current portfolio.",
+          "evidence": [
+            "",
+            "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it."
+          ],
+          "confidence": {
+            "score": 43.8,
+            "label": "Low",
+            "reasons": [
+              "No statistically reliable entity-level cause — directional confidence is limited.",
+              "Forecast confidence is available (72/100), used only to corroborate.",
+              "Limited opportunity sample — no material growth signal to corroborate the action.",
+              "Driver reliability from the driver engine's own confidence (93/100).",
+              "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ],
+            "evidenceStrength": [
+              {
+                "factor": "Causal evidence",
+                "score": 35.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Forecast evidence",
+                "score": 71.6,
+                "level": "Strong"
+              },
+              {
+                "factor": "Risk evidence",
+                "score": 90.0,
+                "level": "Strong"
+              },
+              {
+                "factor": "Opportunity evidence",
+                "score": 30.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Driver reliability",
+                "score": 93.0,
+                "level": "Strong"
+              },
+              {
+                "factor": "Business traceability",
+                "score": 40.0,
+                "level": "Weak"
+              }
+            ],
+            "howToImprove": [
+              "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+              "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+              "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+            ]
+          },
+          "businessImpact": "Reduces the exposure of projected Ad Spend performance to a single point of failure, narrowing downside risk.",
+          "recommendedAction": "Launch a New Campaign Strategy",
+          "expectedOutcome": "Reduces the exposure of projected Ad Spend performance to a single point of failure, narrowing downside risk.",
+          "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+          "dataLimitations": "No material data limitations identified for this decision.",
+          "missingEvidence": [
+            "Causal evidence is weak (35.0/100).",
+            "Opportunity evidence is weak (30.0/100).",
+            "Business traceability is weak (40.0/100)."
+          ]
+        },
+        "evidenceCount": 3,
+        "evidenceChain": [
+          "Cost of inaction",
+          "",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Cost of inaction",
+          "Ad Spend change depends almost entirely on rate"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 43.8,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 71.6
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 90.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (72/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (93/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Launch a New Campaign Strategy. Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Ad Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatWouldChange": [
+            "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+            "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+          ],
+          "evidence": [
+            "",
+            "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it."
+          ]
+        },
+        "expectedOutcome": "Ad Spend growth resumes slowly; the flat trajectory begins to lift.",
+        "timeHorizon": "6–18 months",
+        "outcomeScenarios": {
+          "best": "Ad Spend growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "base": "Ad Spend growth resumes slowly; the flat trajectory begins to lift.",
+          "worst": "No measurable improvement — Ad Spend remains flat.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "The business remains flat — Ad Spend does not grow.",
+          "No durable growth engine forms."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Launch a New Campaign Strategy. Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Ad Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+          "whatIfWeWait": "If we wait: The business remains flat — Ad Spend does not grow. No durable growth engine forms.",
+          "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatToExpect": "Realistically: Ad Spend growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Launch a New Campaign Strategy",
+          "owner": "Marketing",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Launch a New Campaign Strategy",
+              "description": "Run a time-boxed pilot before committing further investment in Ad Spend.",
+              "priority": "high",
+              "rationale": "No single emerging segment identified — validate ad spend improvement directly.",
+              "owner": "Marketing",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Ad Spend change depends almost entirely on rate"
+              ]
+            },
+            {
+              "title": "Run a pilot and instrument leading indicators",
+              "description": "Stand up the pilot and put leading-indicator tracking in place.",
+              "priority": "high",
+              "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+              "owner": "Strategy",
+              "phase": "30–60",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Ad Spend change depends almost entirely on rate"
+              ]
+            },
+            {
+              "title": "Define leading and lagging success metrics",
+              "description": "Agree the KPIs the pilot will be judged on.",
+              "priority": "medium",
+              "rationale": "A plan without measurable success criteria cannot be reviewed.",
+              "owner": "Operations",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Review pilot results before committing further investment",
+              "description": "Make an evidence-based go / no-go call after the pilot.",
+              "priority": "medium",
+              "rationale": "Investing ahead of evidence risks misallocating capital.",
+              "owner": "Leadership",
+              "phase": "60–90",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Ad Spend change depends almost entirely on rate"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "New customer acquisition"
+            ],
+            "lagging": [
+              "Ad Spend growth"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Launch a New Campaign Strategy · Low confidence · 6–18 months.",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Ad Spend growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Ad Spend growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "base",
+          "narrative": "Ad Spend growth resumes slowly; the flat trajectory begins to lift.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Ad Spend growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "worst",
+          "narrative": "No measurable improvement — Ad Spend remains flat.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Ad Spend growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        }
+      ],
+      "expectedOutcome": "Ad Spend growth resumes slowly; the flat trajectory begins to lift.",
+      "inactionExpansion": [
+        "The business remains flat — Ad Spend does not grow.",
+        "No durable growth engine forms."
+      ],
+      "uncertain": true,
+      "insufficient": false,
+      "speakerNotes": "Realistically: Ad Spend growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months).",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap — The First 90 Days",
+      "subtitle": "Launch a New Campaign Strategy · Owner: Marketing · 6–18 months.",
+      "objective": "Launch a New Campaign Strategy — Ad Spend growth resumes slowly; the flat trajectory begins to lift.",
+      "owner": "Marketing",
+      "validationFirst": true,
+      "milestones": [
+        {
+          "window": "Days 0–30",
+          "focus": "Validate the opportunity",
+          "actions": [
+            "Launch a New Campaign Strategy",
+            "Define leading and lagging success metrics"
+          ],
+          "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+        },
+        {
+          "window": "Days 30–60",
+          "focus": "Launch a pilot",
+          "actions": [
+            "Run a pilot and instrument leading indicators"
+          ],
+          "exitCriteria": "Pilot is live with leading indicators instrumented."
+        },
+        {
+          "window": "Days 60–90",
+          "focus": "Measure results",
+          "actions": [
+            "Review pilot results before committing further investment"
+          ],
+          "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "New customer acquisition"
+        ],
+        "lagging": [
+          "Ad Spend growth"
+        ],
+        "note": ""
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Launch a New Campaign Strategy — Ad Spend growth resumes slowly; the flat trajectory begins to lift.",
+      "storyRole": "action"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "growth_story",
+    "title": "Performance Review",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Situation",
+        "headline": "Performance is up — here is what is driving it.",
+        "insights": [],
+        "narrative_hook": "But every growth story has a complication."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Complication",
+        "headline": "What could erode this momentum — and what to watch.",
+        "insights": [],
+        "narrative_hook": "The data points to a clear path forward."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Resolution",
+        "headline": "Where this trajectory leads and what to do to sustain it.",
+        "insights": [],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Ad Spend; the movement is broad-based churn (no dominant members). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Ad Spend is growing, with clear contributing drivers. Ad Spend growth was driven primarily by rate (price/value per unit), which accounts for 358% of the change MoM. Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it.",
+      "keyTakeaways": [
+        "Ad Spend is growing, with clear contributing drivers.",
+        "Ad Spend growth was driven primarily by rate (price/value per unit), which accounts for 358% of the change MoM.",
+        "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it.",
+        "",
+        ""
+      ],
+      "confidence": 0.854
+    },
+    "drivers": [
+      {
+        "title": "Ad Spend growth driven by rate",
+        "type": "rate",
+        "contributionPct": 357.6,
+        "direction": "positive",
+        "confidence": 0.9,
+        "evidence": "Ad Spend growth was driven primarily by rate (price/value per unit), which accounts for 358% of the change MoM.",
+        "metric": "Ad Spend",
+        "dimensionValue": null
+      },
+      {
+        "title": "Brand Awareness Q1 — Ad Spend decline driver",
+        "type": "decline",
+        "contributionPct": -200.5,
+        "direction": "negative",
+        "confidence": 0.95,
+        "evidence": "Brand Awareness Q1 moved against the trend, offsetting 201% of Ad Spend growth MoM.",
+        "metric": "Ad Spend",
+        "dimensionValue": "Brand Awareness Q1"
+      },
+      {
+        "title": "Digital Drive — Ad Spend growth driver",
+        "type": "growth",
+        "contributionPct": 122.7,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Ad Spend growth was also driven by Digital Drive, which contributed 123% of total Ad Spend growth MoM.",
+        "metric": "Ad Spend",
+        "dimensionValue": "Digital Drive"
+      },
+      {
+        "title": "B2B Outreach — Ad Spend growth driver",
+        "type": "growth",
+        "contributionPct": 83.6,
+        "direction": "positive",
+        "confidence": 0.92,
+        "evidence": "Restates the same evidence already covered under \"Digital Drive — Ad Spend growth driver\" — see that section for detail.",
+        "metric": "Ad Spend",
+        "dimensionValue": "B2B Outreach"
+      }
+    ],
+    "risks": [
+      {
+        "title": "Ad Spend change depends almost entirely on rate",
+        "type": "dependency",
+        "severity": 0.92,
+        "severityLabel": "high",
+        "confidence": 0.9,
+        "impact": "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Ad Spend growth was driven primarily by rate (price/value per unit), which accounts for 358% of the change MoM.",
+          "rate (price per unit) accounts for 358% of the Ad Spend change."
+        ],
+        "metric": "Ad Spend"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Diversify Ad Spend beyond rate",
+        "type": "diversification",
+        "action": "Build secondary Ad Spend drivers so the outlook does not rest on rate.",
+        "rationale": "Restates the same evidence already covered under \"Ad Spend change depends almost entirely on rate\" — see that section for detail.",
+        "expectedImpact": "Reduces the exposure of projected Ad Spend performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.9,
+        "metric": "Ad Spend",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Ad Spend change depends almost entirely on rate"
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      },
+      {
+        "title": "Mitigate fading Ad Spend momentum",
+        "type": "mitigation",
+        "action": "Investigate what powered recent Ad Spend performance and reinforce the repeatable drivers before the trajectory cools further.",
+        "rationale": "",
+        "expectedImpact": "Moves Ad Spend toward the best case (~7,015,180) and away from the worst (~4,094,093).",
+        "urgency": "high",
+        "confidence": 0.6,
+        "metric": "Ad Spend",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          ""
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Ad Spend",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": -40.0,
+      "horizon": 12,
+      "confidence": 0.716,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 7015179.93,
+        "worst": 4094092.64,
+        "text": "Best case 7,015,180, worst case 4,094,093."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Launch a New Campaign Strategy",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Ad Spend performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "",
+      "confidence": 43.8,
+      "confidenceLabel": "Low",
+      "confidenceExplanation": {
+        "score": 43.8,
+        "label": "Low",
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (72/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Driver reliability from the driver engine's own confidence (93/100).",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ],
+        "evidenceStrength": [
+          {
+            "factor": "Causal evidence",
+            "score": 35.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Forecast evidence",
+            "score": 71.6,
+            "level": "Strong"
+          },
+          {
+            "factor": "Risk evidence",
+            "score": 90.0,
+            "level": "Strong"
+          },
+          {
+            "factor": "Opportunity evidence",
+            "score": 30.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Driver reliability",
+            "score": 93.0,
+            "level": "Strong"
+          },
+          {
+            "factor": "Business traceability",
+            "score": 40.0,
+            "level": "Weak"
+          }
+        ],
+        "howToImprove": [
+          "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+          "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+          "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+        ]
+      },
+      "impact": "High",
+      "urgency": "high",
+      "supportingEvidence": [
+        "",
+        "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it."
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 7.6,
+      "opportunities": [],
+      "explainabilityCard": {
+        "whatHappened": "Ad Spend Has Plateaued",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "evidence": [
+          "",
+          "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it."
+        ],
+        "confidence": {
+          "score": 43.8,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (72/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (93/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 71.6,
+              "level": "Strong"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 90.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 93.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "businessImpact": "Reduces the exposure of projected Ad Spend performance to a single point of failure, narrowing downside risk.",
+        "recommendedAction": "Launch a New Campaign Strategy",
+        "expectedOutcome": "Reduces the exposure of projected Ad Spend performance to a single point of failure, narrowing downside risk.",
+        "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "dataLimitations": "No material data limitations identified for this decision.",
+        "missingEvidence": [
+          "Causal evidence is weak (35.0/100).",
+          "Opportunity evidence is weak (30.0/100).",
+          "Business traceability is weak (40.0/100)."
+        ]
+      },
+      "evidenceCount": 3,
+      "evidenceChain": [
+        "Cost of inaction",
+        "",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction",
+        "Ad Spend change depends almost entirely on rate"
+      ],
+      "traceabilityScore": 100,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 43.8,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 71.6
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 90.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (72/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Driver reliability from the driver engine's own confidence (93/100).",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Launch a New Campaign Strategy. Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Ad Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "",
+          "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it."
+        ]
+      },
+      "expectedOutcome": "Ad Spend growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "6–18 months",
+      "outcomeScenarios": {
+        "best": "Ad Spend growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Ad Spend growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement — Ad Spend remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat — Ad Spend does not grow.",
+        "No durable growth engine forms."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Launch a New Campaign Strategy. Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Ad Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+        "whatIfWeWait": "If we wait: The business remains flat — Ad Spend does not grow. No durable growth engine forms.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Ad Spend growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a New Campaign Strategy",
+        "owner": "Marketing",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a New Campaign Strategy",
+            "description": "Run a time-boxed pilot before committing further investment in Ad Spend.",
+            "priority": "high",
+            "rationale": "No single emerging segment identified — validate ad spend improvement directly.",
+            "owner": "Marketing",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Ad Spend change depends almost entirely on rate"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Ad Spend change depends almost entirely on rate"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Ad Spend change depends almost entirely on rate"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New customer acquisition"
+          ],
+          "lagging": [
+            "Ad Spend growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 4,
+    "diagnostic": 2,
+    "predictive": 0,
+    "prescriptive": 4,
+    "quality_score": 0.6,
+    "valid_slides": 6,
+    "total_slides": 10,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "ad_spend",
+      "metric": "Ad Spend",
+      "value": 121822727.0,
+      "delta_pct": 4.6,
+      "forecast_value": 5554636.29,
+      "forecast_growth": -40.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "return_on_ad_spend",
+      "metric": "Return On Ad Spend",
+      "value": 5957.76,
+      "delta_pct": -4.6,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "ad_spend",
+      "metric": "Ad Spend",
+      "value": 121822727.0,
+      "delta_pct": 4.6,
+      "forecast_value": 5554636.29,
+      "forecast_growth": -40.0,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "2c262ee96916",
+  "datasetId": "csv:/app/data/marketing_data.csv",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Ad Spend",
+      "Return On Ad Spend",
+      "Customer Acquisition Cost"
+    ],
+    "recommendationMetrics": [
+      "Ad Spend",
+      "Return On Ad Spend",
+      "Customer Acquisition Cost"
+    ],
+    "forecast": {
+      "metric": "Ad Spend",
+      "growthPct": -40.0,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "entityRootCause": {
+    "metric": "Ad Spend",
+    "headline": "Ad Spend: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Ad Spend change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Ad Spend; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Ad Spend Has Plateaued",
+    "executivePosition": "Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Ad Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Ad Spend: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Launch a New Campaign Strategy",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Launch a New Campaign Strategy",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": []
+  },
+  "headline": "Ad Spend Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.644,
+    "signalDensity": 0.846,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "The Situation",
+      "The Complication",
+      "Key Business Insights",
+      "The Resolution",
+      "Strategic Recommendations",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Ad Spend",
+      "Return On Ad Spend",
+      "Customer Acquisition Cost",
+      "Ad Clicks",
+      "Ad Impressions"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Ad Spend",
+    "sufficient": true,
+    "recommendedAction": "Launch a New Campaign Strategy",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Ad Spend",
+      "expectedErosion": "",
+      "forecastSupport": "",
+      "riskSupport": "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it.",
+      "severity": "critical",
+      "summary": ""
+    },
+    "decisionConfidence": {
+      "score": 43.8,
+      "label": "Low",
+      "forecastConfidence": 71.6,
+      "entityConfidence": 35.0,
+      "riskCertainty": 90.0,
+      "opportunityQuality": 30.0,
+      "driverReliability": 93.0,
+      "traceability": 40.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (72/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Driver reliability from the driver engine's own confidence (93/100).",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 10.0,
+      "confidence": 4.38,
+      "urgency": 7.5,
+      "reversibility": 5.5,
+      "executionDifficulty": 5.5,
+      "strategicAlignment": 10.0,
+      "overall": 7.6
+    },
+    "expectedOutcome": "Reduces the exposure of projected Ad Spend performance to a single point of failure, narrowing downside risk.",
+    "supportingEvidence": [
+      "",
+      "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it."
+    ],
+    "recommendedOption": {
+      "title": "Launch a New Campaign Strategy",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Ad Spend performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.44,
+      "urgency": "high",
+      "supportingEvidence": [
+        "",
+        "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it."
+      ],
+      "score": 7.6,
+      "rationale": "Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Ad Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: launch a new campaign strategy.",
+      "confidence": 0.24,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [],
+    "archetype": "strategic_stagnation",
+    "headline": "Ad Spend Has Plateaued",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Ad Spend Has Plateaued",
+          "confidence": 0.44,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Launch a New Campaign Strategy",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.44,
+          "source": "decision_package"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "risk_0",
+          "type": "risk",
+          "title": "Ad Spend change depends almost entirely on rate",
+          "description": "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it.",
+          "confidence": 0.9,
+          "source": "risk_engine"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 44/100 (Low)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is available (72/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.; Driver reliability from the driver engine's own confidence (93/100).; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.44,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 72/100",
+          "description": "",
+          "confidence": 0.72,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 90/100",
+          "description": "",
+          "confidence": 0.9,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "forecast",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_0",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": "forecast",
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "risk_inaction",
+          "forecast",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 3,
+      "traceabilityScore": 100
+    },
+    "traceability": {
+      "overall": 100,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": 1.0,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 1.0,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 1.0,
+        "decision": 1.0,
+        "forecast": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Launch a New Campaign Strategy. Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Ad Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": [
+        "",
+        "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it."
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 43.8,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 71.6
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 90.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (72/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Driver reliability from the driver engine's own confidence (93/100).",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Cost of inaction",
+      "Ad Spend change depends almost entirely on rate"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": "forecast",
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "risk_inaction",
+        "forecast",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Ad Spend",
+    "scenario": {
+      "name": "Launch a New Campaign Strategy",
+      "description": "Ad Spend Has Plateaued",
+      "expectedOutcome": "Ad Spend growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Ad Spend growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+      "baseCase": "Ad Spend growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement — Ad Spend remains flat.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Ad Spend growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Ad Spend growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "base",
+        "narrative": "Ad Spend growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Ad Spend growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement — Ad Spend remains flat.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Ad Spend growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Launch a New Campaign Strategy",
+      "expectedBenefit": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+      "costOfInaction": "",
+      "expectedTimeToEffect": "6–18 months",
+      "confidence": "Low",
+      "evidenceLinks": [
+        "",
+        "Cost of inaction",
+        "Ad Spend change depends almost entirely on rate"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat — Ad Spend does not grow.",
+      "No durable growth engine forms."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Launch a New Campaign Strategy. Across campaigns, marketing channels and audience segments, marketing efficiency and commercial growth has held broadly flat over the period. Ad Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+      "whatIfWeWait": "If we wait: The business remains flat — Ad Spend does not grow. No durable growth engine forms.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Ad Spend growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+    },
+    "uncertain": true,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Launch a New Campaign Strategy",
+      "expectedOutcome": "Ad Spend growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months",
+      "uncertain": true,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Launch a New Campaign Strategy",
+    "objective": "Launch a New Campaign Strategy — Ad Spend growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Marketing",
+    "timeHorizon": "6–18 months",
+    "actions": [
+      {
+        "title": "Launch a New Campaign Strategy",
+        "description": "Run a time-boxed pilot before committing further investment in Ad Spend.",
+        "priority": "high",
+        "rationale": "No single emerging segment identified — validate ad spend improvement directly.",
+        "owner": "Marketing",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Ad Spend change depends almost entirely on rate"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Ad Spend change depends almost entirely on rate"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Ad Spend change depends almost entirely on rate"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch a New Campaign Strategy",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "New customer acquisition"
+      ],
+      "lagging": [
+        "Ad Spend growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Launch a New Campaign Strategy",
+      "nextStep": "Launch a New Campaign Strategy",
+      "owner": "Marketing",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "storyPlan": {
+    "subject": "Ad Spend",
+    "thesisHeadline": "Ad Spend Has Plateaued",
+    "archetype": "strategic_stagnation",
+    "beatCount": 6,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Ad Spend Has Plateaued",
+        "support": [
+          "Ad Spend is growing, with clear contributing drivers."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "situation",
+        "archetype": "big_number",
+        "renderType": "stat",
+        "headline": "Ad Spend growth was driven primarily by rate (price/value per unit), which accounts for 358% of the change MoM.",
+        "support": [],
+        "nodeIds": [
+          "fact_1"
+        ],
+        "priority": 0.95,
+        "focus": "358%",
+        "weight": 3
+      },
+      {
+        "role": "complication",
+        "archetype": "risk",
+        "renderType": "risk",
+        "headline": "Ad Spend change depends almost entirely on rate",
+        "support": [
+          "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it."
+        ],
+        "nodeIds": [
+          "risk_0"
+        ],
+        "priority": 0.85,
+        "focus": "high",
+        "weight": 2
+      },
+      {
+        "role": "evidence",
+        "archetype": "comparison",
+        "renderType": "comparison",
+        "headline": "Ad Spend growth was driven primarily by rate (price/value per unit), which accounts for 358% of the change MoM.",
+        "support": [],
+        "nodeIds": [
+          "driver_0",
+          "ev_d0"
+        ],
+        "priority": 0.78,
+        "focus": "358% contribution",
+        "weight": 2
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "situation",
+    "complication",
+    "evidence",
+    "decision",
+    "appendix"
+  ],
+  "canonicalConfidence": {
+    "score": 43.8,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 3,
+    "supported": 3,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 98,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "memo": [
+        "forecast confidence capped to decision (Low)",
+        "neutralised contradictory/banned legacy prose"
+      ],
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline"
+      ],
+      "dashboard": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -1 unsupported rec(s)"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Ad Spend Has Plateaued",
+    "situation": {
+      "currentState": "Ad Spend is growing, with clear contributing drivers.",
+      "trendState": "stable",
+      "confidence": 0.854
+    },
+    "supportingPoints": [
+      "Ad Spend growth was driven primarily by rate (price/value per unit), which accounts for 358% of the change MoM.",
+      "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it.",
+      "Ad Spend is projected to decline 40% over the next 12 months."
+    ],
+    "businessConsequence": "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it.",
+    "confidence": 0.9,
+    "whatIsHappening": "Ad Spend is growing, with clear contributing drivers.",
+    "whyItMatters": "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it.",
+    "whatToDo": "Build secondary Ad Spend drivers so the outlook does not rest on rate.",
+    "lead": "whatToDo"
+  }
+}

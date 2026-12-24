@@ -1,0 +1,811 @@
+{
+  "dataset": "olist",
+  "kind": "sqlite",
+  "semantic": {
+    "source_name": "olist",
+    "measures": [
+      "Price",
+      "Freight Value",
+      "Revenue",
+      "Record Count",
+      "Payment Installments",
+      "Payment Value",
+      "Review Score",
+      "Product Name Lenght",
+      "Product Photos Qty",
+      "Product Weight G",
+      "Product Length Cm",
+      "Product Height Cm",
+      "Product Width Cm"
+    ],
+    "ratios": [],
+    "dimensions": [
+      "Customer City",
+      "Customer State",
+      "Payment Sequential",
+      "Payment Type",
+      "Review Comment Title",
+      "Review Comment Message",
+      "Order Status",
+      "Order Approved At",
+      "Product Category Name",
+      "Seller City",
+      "Seller State"
+    ],
+    "dimension_count": 11,
+    "time_dimension": "Order Purchase Timestamp",
+    "forecastable": true,
+    "entities": [
+      {
+        "name": "Customer",
+        "table": "customers",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 2,
+        "time_dims": []
+      },
+      {
+        "name": "Item",
+        "table": "order_items",
+        "role": "fact",
+        "n_measures": 4,
+        "n_dimensions": 0,
+        "time_dims": [
+          "Shipping Limit Date"
+        ]
+      },
+      {
+        "name": "Payment",
+        "table": "order_payments",
+        "role": "fact",
+        "n_measures": 2,
+        "n_dimensions": 2,
+        "time_dims": []
+      },
+      {
+        "name": "Review",
+        "table": "order_reviews",
+        "role": "fact",
+        "n_measures": 1,
+        "n_dimensions": 2,
+        "time_dims": [
+          "Review Creation Date",
+          "Review Answer Timestamp"
+        ]
+      },
+      {
+        "name": "Order",
+        "table": "orders",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 2,
+        "time_dims": [
+          "Order Purchase Timestamp",
+          "Order Delivered Carrier Date",
+          "Order Delivered Customer Date",
+          "Order Estimated Delivery Date"
+        ]
+      },
+      {
+        "name": "Product",
+        "table": "products",
+        "role": "fact",
+        "n_measures": 6,
+        "n_dimensions": 1,
+        "time_dims": []
+      },
+      {
+        "name": "Seller",
+        "table": "sellers",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 2,
+        "time_dims": []
+      }
+    ],
+    "relationships": [
+      {
+        "from": "Item",
+        "fcol": "order_id",
+        "to": "Order",
+        "tcol": "order_id",
+        "card": "N:1"
+      },
+      {
+        "from": "Item",
+        "fcol": "product_id",
+        "to": "Product",
+        "tcol": "product_id",
+        "card": "N:1"
+      },
+      {
+        "from": "Item",
+        "fcol": "seller_id",
+        "to": "Seller",
+        "tcol": "seller_id",
+        "card": "N:1"
+      },
+      {
+        "from": "Payment",
+        "fcol": "order_id",
+        "to": "Order",
+        "tcol": "order_id",
+        "card": "N:1"
+      },
+      {
+        "from": "Review",
+        "fcol": "order_id",
+        "to": "Order",
+        "tcol": "order_id",
+        "card": "N:1"
+      },
+      {
+        "from": "Order",
+        "fcol": "customer_id",
+        "to": "Customer",
+        "tcol": "customer_id",
+        "card": "N:1"
+      }
+    ],
+    "relationship_count": 6,
+    "grain": {
+      "primary_fact": "Item",
+      "grain_label": "Order Line",
+      "raw": "primary_fact='Item' table='order_items' grain_label='Order Line' centrality_score=0.8375 selection_reason=\"'Item' chosen as the Order Line grain — richest strategic metrics, most measures, own time spine, central in the join graph.\" candidates=[FactScore(entity='Item', table='order_items', grain_lab"
+    },
+    "enrichment": {
+      "domain": "marketplace",
+      "confidence": 1.0,
+      "isConfident": true,
+      "label": "E-commerce Marketplace",
+      "kpiConcepts": [
+        "revenue",
+        "quantity",
+        "rating"
+      ],
+      "measureConcepts": {
+        "Price": "price",
+        "Freight Value": "cost",
+        "Revenue": "revenue",
+        "Record Count": "quantity",
+        "Payment Installments": "other",
+        "Payment Value": "other",
+        "Review Score": "rating",
+        "Product Name Lenght": "other",
+        "Product Photos Qty": "quantity",
+        "Product Weight G": "other",
+        "Product Length Cm": "other",
+        "Product Height Cm": "other",
+        "Product Width Cm": "other"
+      },
+      "metricNoun": "GMV",
+      "n_annotations": 31,
+      "columns": [
+        {
+          "col": "customer_city",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "customer_state",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "price",
+          "role": null,
+          "evidence": "name=price/rate (per-unit)"
+        },
+        {
+          "col": "freight_value",
+          "role": null,
+          "evidence": "name=cost/freight/expense"
+        },
+        {
+          "col": "price",
+          "role": null,
+          "evidence": "name=revenue/sales/gmv"
+        },
+        {
+          "col": "price",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "shipping_limit_date",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "payment_installments",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "payment_value",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "payment_sequential",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "payment_type",
+          "role": null,
+          "evidence": "low-cardinality status/state"
+        },
+        {
+          "col": "review_score",
+          "role": null,
+          "evidence": "name=rating/review"
+        },
+        {
+          "col": "review_comment_title",
+          "role": null,
+          "evidence": "rating dimension"
+        },
+        {
+          "col": "review_comment_message",
+          "role": null,
+          "evidence": "rating dimension"
+        },
+        {
+          "col": "review_creation_date",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "review_answer_timestamp",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "order_status",
+          "role": null,
+          "evidence": "low-cardinality status/state"
+        },
+        {
+          "col": "order_approved_at",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "order_purchase_timestamp",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "order_delivered_carrier_date",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "order_delivered_customer_date",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "order_estimated_delivery_date",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "product_name_lenght",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "product_photos_qty",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "product_weight_g",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "product_length_cm",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "product_height_cm",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "product_width_cm",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "product_category_name",
+          "role": null,
+          "evidence": "name=category/segment/genre"
+        },
+        {
+          "col": "seller_city",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "seller_state",
+          "role": null,
+          "evidence": "geographic"
+        }
+      ]
+    },
+    "ekl_evidence_hits": 0
+  },
+  "reply": "Built the full package (dashboard, presentation, memo) — one analysis, three surfaces, same story.",
+  "artifact_kinds": [
+    "dashboard",
+    "presentation",
+    "memo"
+  ],
+  "story_thesis": {
+    "headline": "GMV Is Concentrated in SP",
+    "situation": {
+      "currentState": "Revenue is growing, with clear contributing drivers.",
+      "trendState": "growing",
+      "confidence": 0.899
+    },
+    "supportingPoints": [
+      "Revenue growth is concentrated — delivered alone drove 98% of the change YoY.",
+      "Revenue is projected to grow 219908% over the next 12 months."
+    ],
+    "businessConsequence": "Revenue growth is concentrated — delivered alone drove 98% of the change YoY.",
+    "confidence": 0.898,
+    "whatIsHappening": "Revenue is growing, with clear contributing drivers.",
+    "whyItMatters": "Revenue growth is concentrated — delivered alone drove 98% of the change YoY.",
+    "whatToDo": "Increase investment in delivered to compound its contribution to Revenue growth. Pair the investment with diversification so the 219908% projection does not depend on delivered alone."
+  },
+  "artifacts": {
+    "dashboard": {
+      "present": true,
+      "widget_count": 14,
+      "widget_types": [
+        "chart",
+        "forecast",
+        "insight",
+        "kpi"
+      ],
+      "kpis": [
+        "GMV",
+        "Projected Revenue (per month)",
+        "Projected Record Count (per month)"
+      ],
+      "insight_titles": [
+        "Executive Summary",
+        "Revenue grew 219.9% YoY",
+        "Revenue led by SP (64%)",
+        "Record Count grew 224.3% YoY",
+        "Record Count led by SP (71%)",
+        "Freight Value grew 238.0% YoY",
+        "Concentration",
+        "Forecast Outlook"
+      ],
+      "chart_titles": [
+        "Trend Chart · Revenue by Order Purchase Timestamp",
+        "Customer Contribution · Revenue by Customer City",
+        "Forecast · Revenue"
+      ],
+      "quality": {
+        "overall_score": 0.814,
+        "component_scores": {
+          "prompt_coverage": 1.0,
+          "metric_quality": 0.58,
+          "insight_diversity": 0.4,
+          "filter_coverage": 0.876,
+          "forecast_coverage": 1.0,
+          "layout_quality": 1.0
+        },
+        "strengths": [
+          "prompt_coverage",
+          "filter_coverage",
+          "forecast_coverage",
+          "layout_quality"
+        ],
+        "weaknesses": [
+          "insight_diversity"
+        ],
+        "recommendations": [
+          "Diversify insights across categories; avoid repeating one story."
+        ],
+        "renderable": true,
+        "repairs_applied": []
+      },
+      "sections": [
+        "Key Metrics",
+        "Executive Summary",
+        "Growth Analysis",
+        "Customer Analysis",
+        "Forecast & Outlook"
+      ],
+      "section_supported": [
+        [
+          "kpi_overview",
+          true
+        ],
+        [
+          "growth_analysis",
+          true
+        ],
+        [
+          "customer_analysis",
+          true
+        ],
+        [
+          "forecast_outlook",
+          true
+        ]
+      ],
+      "prompt_coverage": 1.0,
+      "filters": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "executiveSummary": {
+        "summary": "Across buyers, sellers and orders, GMV is increasingly concentrated over the period. Revenue movement is attributable primarily to SP (Customer State), which rose 763,270.23 (+34%) — 60% of gross Revenue movement. Revenue stands at $13.6M. Revenue is grew 219.9% YoY, a healthy trajectory. Revenue grew 219.9% YoY. Looking ahead, Revenue is projected to grow 219908.2% over the next 12 months (high confidence). The business is in a growth posture.",
+        "summaryReason": "summary from performance, growth, driver, forecast, posture; polarity=positive",
+        "selectedFindings": [
+          {
+            "category": "growth",
+            "title": "Revenue grew 219.9% YoY",
+            "detail": "Revenue grew 219.9% YoY.",
+            "severity": "positive",
+            "score": 163.625,
+            "column": "Revenue",
+            "dimension": "Order Purchase Timestamp"
+          },
+          {
+            "category": "geography",
+            "title": "Revenue led by SP (64%)",
+            "detail": "SP accounts for 64% of Revenue ($8,753,396 of $13,591,644); lowest is AC ($267).",
+            "severity": "positive",
+            "score": 125.66400000000002,
+            "column": "Revenue",
+            "dimension": "Seller State"
+          },
+          {
+            "category": "growth",
+            "title": "Record Count grew 224.3% YoY",
+            "detail": "Record Count grew 224.3% YoY.",
+            "severity": "positive",
+            "score": 97.94000000000001,
+            "column": "Record Count",
+            "dimension": "Order Purchase Timestamp"
+          },
+          {
+            "category": "geography",
+            "title": "Record Count led by SP (71%)",
+            "detail": "SP accounts for 71% of Record Count (80,342 of 112,650); lowest is AC (1).",
+            "severity": "positive",
+            "score": 78.06880000000001,
+            "column": "Record Count",
+            "dimension": "Seller State"
+          },
+          {
+            "category": "growth",
+            "title": "Freight Value grew 238.0% YoY",
+            "detail": "Freight Value grew 238.0% YoY.",
+            "severity": "positive",
+            "score": 78.4,
+            "column": "Freight Value",
+            "dimension": "Order Purchase Timestamp"
+          }
+        ],
+        "excludedFindings": [
+          {
+            "category": "geography",
+            "title": "Revenue led by SP (38%)",
+            "detail": "SP accounts for 38% of Revenue ($5,202,955 of $13,591,644); lowest is RR ($7,829).",
+            "severity": "info",
+            "score": 101.24180000000001,
+            "column": "Revenue",
+            "dimension": "Customer State"
+          },
+          {
+            "category": "geography",
+            "title": "Revenue led by sao paulo (20%)",
+            "detail": "sao paulo accounts for 20% of Revenue ($2,702,878 of $13,591,644); lowest is palotina ($9.99).",
+            "severity": "info",
+            "score": 84.0378,
+            "column": "Revenue",
+            "dimension": "Seller City"
+          },
+          {
+            "category": "geography",
+            "title": "Record Count led by SP (42%)",
+            "detail": "SP accounts for 42% of Record Count (47,449 of 112,650); lowest is RR (52).",
+            "severity": "info",
+            "score": 60.84080000000001,
+            "column": "Record Count",
+            "dimension": "Customer State"
+          },
+          {
+            "category": "geography",
+            "title": "Freight Value led by SP (66%)",
+            "detail": "SP accounts for 66% of Freight Value (1,482,488 of 2,251,910); lowest is AC (32.84).",
+            "severity": "positive",
+            "score": 59.2116,
+            "column": "Freight Value",
+            "dimension": "Seller State"
+          },
+          {
+            "category": "forecast",
+            "title": "Revenue is forecastable",
+            "detail": "Revenue has a clean time spine (Order Purchase Timestamp) — projectable with the SSM forecaster.",
+            "severity": "info",
+            "score": 56.1,
+            "column": "Revenue",
+            "dimension": "Order Purchase Timestamp"
+          },
+          {
+            "category": "geography",
+            "title": "Record Count led by sao paulo (25%)",
+            "detail": "sao paulo accounts for 25% of Record Count (27,983 of 112,650); lowest is 04482255 (1).",
+            "severity": "info",
+            "score": 50.64560000000001,
+            "column": "Record Count",
+            "dimension": "Seller City"
+          },
+          {
+            "category": "geography",
+            "title": "Freight Value led by SP (32%)",
+            "detail": "SP accounts for 32% of Freight Value (718,723 of 2,251,910); lowest is RR (2,235).",
+            "severity": "info",
+            "score": 42.5908,
+            "column": "Freight Value",
+            "dimension": "Customer State"
+          },
+          {
+            "category": "geography",
+            "title": "Freight Value led by sao paulo (21%)",
+            "detail": "sao paulo accounts for 21% of Freight Value (478,868 of 2,251,910); lowest is sao pauo (9.56).",
+            "severity": "info",
+            "score": 37.3674,
+            "column": "Freight Value",
+            "dimension": "Seller City"
+          }
+        ],
+        "diversityScore": 0.4,
+        "polarity": "positive",
+        "headline": "GMV Is Concentrated in SP"
+      },
+      "forecast_present": true,
+      "headline": "GMV Is Concentrated in SP",
+      "industry": "Business",
+      "governanceVerdict": {
+        "direction": "up",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 87,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+          "presentation": [
+            "collapsed 1 empty scaffold slide(s)",
+            "pruned 1 vanity KPI tile(s)",
+            "reconciled hero subtitle/description to the headline",
+            "traceability: -2 unsupported rec(s)",
+            "factGate: 8 rewrite(s)"
+          ],
+          "dashboard": [
+            "neutralised contradictory/banned legacy prose",
+            "traceability: -2 unsupported rec(s)",
+            "factGate: 16 rewrite(s)"
+          ],
+          "memo": [
+            "neutralised contradictory/banned legacy prose",
+            "traceability: -1 unsupported rec(s)"
+          ]
+        }
+      },
+      "title": "olist Analytics"
+    },
+    "presentation": {
+      "present": true,
+      "slide_count": 13,
+      "slide_types": [
+        "hero",
+        "stat",
+        "kpi",
+        "risk",
+        "insight",
+        "narrative",
+        "comparison",
+        "decisionRecommendation",
+        "recommendation",
+        "outcomeScenarios",
+        "executionRoadmap",
+        "forecast",
+        "summary"
+      ],
+      "story_roles": [
+        "opening",
+        "situation",
+        "situation",
+        "complication",
+        "evidence",
+        "evidence",
+        "evidence",
+        "decision",
+        "action",
+        "action",
+        "action",
+        "appendix",
+        "close"
+      ],
+      "storyPlan_present": true,
+      "storyArc": [
+        "opening",
+        "situation",
+        "complication",
+        "evidence",
+        "decision",
+        "appendix"
+      ],
+      "has_focal_stat": false,
+      "hero": "Business Analytics Report",
+      "qualityAudit": {
+        "descriptive": 3,
+        "diagnostic": 2,
+        "predictive": 0,
+        "prescriptive": 3,
+        "quality_score": 0.625,
+        "valid_slides": 5,
+        "total_slides": 8,
+        "slides": [
+          {
+            "id": "decision",
+            "type": "decision",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_narrative",
+            "type": "narrative",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_stat",
+            "type": "stat",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_kpi",
+            "type": "kpi",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_insights",
+            "type": "insight",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_forecast",
+            "type": "forecast",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_recommendations",
+            "type": "recommendation",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_summary",
+            "type": "summary",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          }
+        ]
+      },
+      "headline": "GMV Is Concentrated in SP",
+      "title": "Business Analytics Report"
+    },
+    "memo": {
+      "present": true,
+      "sections": [
+        "Executive Summary",
+        "Key Drivers",
+        "Emerging Risks",
+        "Growth Opportunities",
+        "Forecast Outlook",
+        "Strategic Recommendations",
+        "Decision Required",
+        "Expected Outcomes",
+        "Execution Plan",
+        "Supporting Evidence"
+      ],
+      "word_count": 842,
+      "summary": "Revenue movement is attributable primarily to SP (Customer State), which rose 763,270.23 (+34%) — 60% of gross Revenue movement.",
+      "recommendations": [
+        {
+          "title": "Monitor Revenue for directional confirmation before committing resources — the signal is not yet decisive enough to act on",
+          "detail": "Revenue shows a neutral movement from its baseline, and the forecast projects continued growth of 219908.2% over the next 12 months (high confidence). Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Revenue.",
+          "urgency": "high"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "Revenue",
+          "value": "$13.6M",
+          "change": 219.9,
+          "format": "currency",
+          "timeframe": "YoY",
+          "figureId": "revenue"
+        },
+        {
+          "label": "Record Count",
+          "value": "112.7K",
+          "change": 224.3,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "record_count"
+        },
+        {
+          "label": "Freight Value",
+          "value": "2.25M",
+          "change": 238.0,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "freight_value"
+        }
+      ],
+      "decision_present": true,
+      "headline": "GMV Is Concentrated in SP",
+      "title": "Business: The Growth Story"
+    }
+  },
+  "ekl_resolve": {
+    "n_columns": 0,
+    "domain": null,
+    "mapped": 0
+  },
+  "status": "ok"
+}

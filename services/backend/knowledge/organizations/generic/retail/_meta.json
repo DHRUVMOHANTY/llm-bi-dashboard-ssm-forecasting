@@ -1,0 +1,19 @@
+{
+  "pack_id": "generic/retail",
+  "version": "1.0.0",
+  "compatibility_version": "ekl-1",
+  "status": "approved",
+  "description": "Reference implementation pack (Phase 48D): a complete, production-quality generic Retail knowledge pack demonstrating the full 9-file authoring contract end-to-end.",
+  "tags": ["retail", "reference", "generic"],
+  "owner": "platform",
+  "reviewer": "platform-knowledge",
+  "approved_by": "platform",
+  "created_at": "2026-06-27T00:00:00Z",
+  "updated_at": "2026-06-27T00:00:00Z",
+  "last_review": "2026-06-27T00:00:00Z",
+  "next_review_due": "2027-06-27T00:00:00Z",
+  "embedding_model": null,
+  "checksum": null,
+  "vectors_checksum": null,
+  "deprecation_status": { "deprecated": false, "superseded_by": null, "sunset_date": null }
+}

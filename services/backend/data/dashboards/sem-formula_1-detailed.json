@@ -1,0 +1,1019 @@
+{
+    "dashboardId": "sem-formula_1-detailed",
+    "title": "Formula 1 Analytics",
+    "description": "Semantic dashboard generated from 13 business entities via the analytical runtime.",
+    "industry": "Business",
+    "datasetId": "sqlite:/app/data/formula1.db",
+    "source": {
+        "semantic": true,
+        "entities": [
+            "Circuit",
+            "Result",
+            "Standing",
+            "Constructor",
+            "Standing",
+            "Driver",
+            "Laptime",
+            "Pitstop",
+            "Qualifying",
+            "Race",
+            "Result",
+            "Season",
+            "Statu"
+        ]
+    },
+    "theme": {
+        "themeId": "forecast"
+    },
+    "verbosity": "detailed",
+    "density": "compact",
+    "gridRowHeight": 72,
+    "gridMargin": 10,
+    "filters": [
+        {
+            "id": "flt_time",
+            "field": "Time",
+            "label": "Time",
+            "type": "date_range",
+            "reasons": [
+                "primary time dimension"
+            ],
+            "score": 1.0,
+            "tier": "primary"
+        }
+    ],
+    "filterSet": {
+        "primary": [
+            {
+                "id": "flt_time",
+                "field": "Time",
+                "label": "Time",
+                "type": "date_range",
+                "reasons": [
+                    "primary time dimension"
+                ],
+                "score": 1.0,
+                "tier": "primary"
+            }
+        ],
+        "secondary": []
+    },
+    "sections": [
+        {
+            "id": "executive_summary",
+            "title": "Executive Summary",
+            "description": "At-a-glance briefing"
+        },
+        {
+            "id": "kpi_overview",
+            "title": "KPI Overview",
+            "description": "Strategic top-line metrics"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "exec_summary",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Executive Summary",
+            "text": "Result Points moved +229.6% over the period (per-period totals; latest 10,439). Overall, the business is in a growth posture.",
+            "severity": "positive",
+            "tags": []
+        },
+        {
+            "id": "kpi_result_points",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "Result Points",
+            "metric": "Result Points",
+            "aggregation": "SUM",
+            "format": "number",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "vs previous period",
+                "changePercent": 229.61
+            },
+            "computedData": {
+                "value": 38076.55,
+                "changePercent": 229.6,
+                "sparkline": [
+                    18931.05,
+                    4389.5,
+                    65.0,
+                    2.0,
+                    0.0,
+                    4250.0,
+                    10439.0
+                ]
+            }
+        },
+        {
+            "id": "kpi_standing_points",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "Standing Points",
+            "metric": "Standing Points",
+            "aggregation": "SUM",
+            "format": "number",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "vs previous period"
+            },
+            "computedData": {
+                "value": 337050.81
+            }
+        },
+        {
+            "id": "kpi_standing_wins",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "Standing Wins",
+            "metric": "Standing Wins",
+            "aggregation": "SUM",
+            "format": "number",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "vs previous period"
+            },
+            "computedData": {
+                "value": 7995.0
+            }
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "exec_summary",
+            "x": 0,
+            "y": 1,
+            "w": 12,
+            "h": 3,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "exec_insight_0",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_kpi_overview",
+            "x": 0,
+            "y": 7,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_result_points",
+            "x": 0,
+            "y": 8,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_standing_points",
+            "x": 3,
+            "y": 8,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_standing_wins",
+            "x": 6,
+            "y": 8,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_record_count",
+            "x": 9,
+            "y": 8,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        }
+    ],
+    "archetype": "steady_state",
+    "intent": {
+        "themes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "focus": [],
+        "promptDriven": false,
+        "confidence": 0.0,
+        "matched": {},
+        "prompt": "build the full package on the key business story"
+    },
+    "sectionPlan": {
+        "sections": [
+            {
+                "id": "kpi_overview",
+                "title": "KPI Overview",
+                "description": "Strategic top-line metrics",
+                "theme": "revenue",
+                "intentPriority": 0.55,
+                "modelSupport": 0.6,
+                "score": 0.33,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "growth_analysis",
+                "title": "Growth Analysis",
+                "description": "Trend and momentum over time",
+                "theme": "growth",
+                "intentPriority": 0.495,
+                "modelSupport": 0.6,
+                "score": 0.297,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "customer_analysis",
+                "title": "Customer Analysis",
+                "description": "Contribution and segments",
+                "theme": "customer",
+                "intentPriority": 0.451,
+                "modelSupport": 0.5,
+                "score": 0.2255,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "forecast_outlook",
+                "title": "Forecast & Outlook",
+                "description": "Demand projection and confidence",
+                "theme": "forecast",
+                "intentPriority": 0.4675,
+                "modelSupport": 1.0,
+                "score": 0.4675,
+                "supported": true,
+                "matchedToken": null
+            }
+        ],
+        "requestedThemes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "coveredThemes": [
+            "customer",
+            "forecast",
+            "growth",
+            "revenue"
+        ],
+        "promptCoverage": 1.0
+    },
+    "drillPaths": [
+        {
+            "name": "Circuit \u25b8 Qualifying",
+            "kind": "entity",
+            "levels": [
+                "Circuit Name",
+                "Race Name",
+                "Q3"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Circuit \u25b8 Result",
+            "kind": "entity",
+            "levels": [
+                "Circuit Name",
+                "Race Name",
+                "Result Position Text"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Circuit \u25b8 Standing",
+            "kind": "entity",
+            "levels": [
+                "Circuit Name",
+                "Race Name",
+                "Standing Position Text"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Driver \u25b8 Qualifying",
+            "kind": "entity",
+            "levels": [
+                "Forename",
+                "Q3"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Driver \u25b8 Result",
+            "kind": "entity",
+            "levels": [
+                "Forename",
+                "Result Position Text"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Driver \u25b8 Standing",
+            "kind": "entity",
+            "levels": [
+                "Forename",
+                "Standing Position Text"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Circuit Geography",
+            "kind": "geographic",
+            "levels": [
+                "Country",
+                "Location"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "name": "Time Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Time Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Time Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Time Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Fastest Lap Time Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        }
+    ],
+    "validation": {
+        "accepted": [],
+        "repaired": [],
+        "rejected": []
+    },
+    "sectionWidgets": [
+        {
+            "section": "growth_analysis",
+            "support_score": 0.297,
+            "selected_widgets": [],
+            "rejected_widgets": [
+                {
+                    "label": "Growth",
+                    "reason": "no time spine + strategic measure"
+                }
+            ],
+            "reason": "no supportable growth widgets"
+        },
+        {
+            "section": "customer_analysis",
+            "support_score": 0.226,
+            "selected_widgets": [],
+            "rejected_widgets": [
+                {
+                    "label": "Customer Contribution",
+                    "reason": "no customer dimension reachable"
+                },
+                {
+                    "label": "Customer Growth",
+                    "reason": "no customer count measure"
+                }
+            ],
+            "reason": "no supportable customer widgets"
+        },
+        {
+            "section": "forecast_outlook",
+            "support_score": 0.468,
+            "selected_widgets": [],
+            "rejected_widgets": [
+                {
+                    "label": "Projected Record Count",
+                    "reason": "series too short to forecast"
+                },
+                {
+                    "label": "Projected Race Count",
+                    "reason": "series too short to forecast"
+                },
+                {
+                    "label": "Projected Circuit Count",
+                    "reason": "series too short to forecast"
+                }
+            ],
+            "reason": "no forecast cleared the quality threshold"
+        }
+    ],
+    "forecast": [],
+    "executiveSummary": {
+        "summary": "Across drivers, constructors and races, championship performance has held broadly flat over the period. Result Points moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Result Points moved +229.6% over the period (per-period totals; latest 10,439). Overall, the business is in a growth posture.",
+        "summaryReason": "summary from driver, posture; polarity=positive",
+        "selectedFindings": [],
+        "excludedFindings": [
+            {
+                "category": "forecast",
+                "title": "Result Points is forecastable",
+                "detail": "Result Points has a clean time spine (Time) \u2014 projectable with the SSM forecaster.",
+                "severity": "info",
+                "score": 41.4,
+                "column": "Result Points",
+                "dimension": "Time"
+            }
+        ],
+        "diversityScore": 1.0,
+        "polarity": "positive",
+        "headline": "Championship Performance Has Plateaued"
+    },
+    "quality": {
+        "overall_score": 0.71,
+        "component_scores": {
+            "prompt_coverage": 0.5,
+            "metric_quality": 0.91,
+            "insight_diversity": 1.0,
+            "filter_coverage": 0.625,
+            "forecast_coverage": 0.4,
+            "layout_quality": 0.75
+        },
+        "strengths": [
+            "metric_quality",
+            "insight_diversity",
+            "layout_quality"
+        ],
+        "weaknesses": [
+            "forecast_coverage"
+        ],
+        "recommendations": [
+            "Add a forecast section for the requested outlook."
+        ],
+        "renderable": true,
+        "repairs_applied": []
+    },
+    "executiveInsights": [
+        {
+            "metric": "Result Points",
+            "observation": "Result Points reports a year-over-year change of +230%, which is not a reliable figure: YoY magnitude +230% exceeds \u00b1100% \u2014 likely a ratio denominator crossing zero; verify the base before reporting.",
+            "driver": "This is an analytics data-quality issue, not a business movement \u2014 a ratio whose denominator approaches or crosses zero produces an unbounded percentage.",
+            "impact": "Any planning impact cannot be assessed until the metric's base is corrected; the figure must not be reported to leadership as-is.",
+            "risk": "Reporting this value unqualified would misstate performance and erode trust in the numbers.",
+            "opportunity": "Fixing the metric definition (a stable, non-zero denominator) restores a usable signal.",
+            "recommendation": "Correct the Result Points calculation (guard the ratio base) before including it in any executive view; do not narrate the raw percentage.",
+            "severity": "high",
+            "confidence": 1.0,
+            "polarity": "neutral",
+            "category": "general",
+            "archetype_hints": [
+                "growth_story",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "kpi_move"
+        }
+    ],
+    "forecastNarrative": {
+        "metric": "Record Count",
+        "headline": "Record Count forecast data is insufficient for a reliable projection.",
+        "baseCase": "Insufficient historical data to generate a reliable base-case projection.",
+        "bestCase": "Best-case scenario unavailable \u2014 data quality is below the projection threshold.",
+        "worstCase": "Worst-case scenario unavailable \u2014 data quality is below the projection threshold.",
+        "confidence": "Forecast confidence is low \u2014 this projection should not drive planning decisions."
+    },
+    "renderedFigures": [
+        {
+            "figure_id": "result_points",
+            "metric": "Result Points",
+            "value": 38076.55,
+            "delta_pct": 229.6,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null,
+            "role": "value"
+        },
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 11142.0,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": 12,
+            "role": "forecast"
+        }
+    ],
+    "recommendations": [
+        {
+            "metric": "Result Points",
+            "action": "Monitor Result Points for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+            "rationale": "",
+            "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Result Points.",
+            "urgency": "high",
+            "confidence": 1.0,
+            "confidence_label": "high",
+            "category": "general",
+            "polarity": "neutral"
+        }
+    ],
+    "analysis": {
+        "objective": "Monitor revenue performance and flag what leadership must act on.",
+        "mode": "monitor",
+        "briefing": {
+            "headline": "Result Points is the period's defining movement \u2014 the movement leadership should focus on first.",
+            "situation": "Performance is broadly steady. 1 strategic metric moved materially this period.",
+            "complication": "No acute risks are evident; the priority is sustaining the current trajectory.",
+            "outlook": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Result Points.",
+            "priorities": [
+                "Monitor Result Points for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on."
+            ],
+            "autonomous": false
+        },
+        "autonomous": false
+    },
+    "unavailable": [],
+    "decisionLayer": {
+        "briefing": {
+            "summary": "Business performance is stable with no material drivers, risks, or actions identified.",
+            "keyTakeaways": [
+                "Business performance is stable with no material drivers, risks, or actions identified."
+            ],
+            "confidence": 0.4
+        },
+        "drivers": [],
+        "risks": [],
+        "recommendations": [],
+        "forecastOutlook": null,
+        "fallback": "Business performance is stable with no material drivers, risks, or actions identified.",
+        "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "forecast"
+        ],
+        "leadershipDecision": {
+            "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+            "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+            "expectedImpact": "Gather more data before committing capital.",
+            "expectedDownside": "Acting without evidence risks misallocating resources.",
+            "costOfInaction": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+            "confidence": 37.8,
+            "confidenceLabel": "Low",
+            "impact": "Low",
+            "urgency": "low",
+            "supportingEvidence": [],
+            "alternativeAction": "Commission additional data before deciding",
+            "sufficient": false,
+            "score": 4.15,
+            "opportunities": [],
+            "evidenceCount": 0,
+            "evidenceChain": [
+                "Leadership Decision"
+            ],
+            "evidenceItems": [],
+            "traceabilityScore": 0,
+            "confidenceTraceability": {
+                "available": true,
+                "score": 37.8,
+                "label": "Low",
+                "sources": [
+                    {
+                        "source": "Forecast Confidence",
+                        "value": 50.0
+                    },
+                    {
+                        "source": "Entity Confidence",
+                        "value": 35.0
+                    },
+                    {
+                        "source": "Risk Confidence",
+                        "value": 50.0
+                    },
+                    {
+                        "source": "Opportunity Confidence",
+                        "value": 30.0
+                    }
+                ],
+                "reasons": [
+                    "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                    "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+                    "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                    "Evidence is thin; confidence capped \u2014 leadership judgement required.",
+                    "Confidence label held at the diagnosis: no reliable cause caps it below High."
+                ]
+            },
+            "challenge": {
+                "whyThis": "Insufficient evidence available.",
+                "whyNotAlternative": "No evidence supports preferring either path.",
+                "whatWouldChange": [
+                    "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+                ],
+                "evidence": []
+            },
+            "expectedOutcome": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "timeHorizon": "Unknown",
+            "outcomeScenarios": {
+                "best": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "base": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "worst": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "uncertain": true
+            },
+            "inactionExpansion": [
+                "Outcome uncertain \u2014 the cost of inaction cannot be estimated on current evidence."
+            ],
+            "executiveQuestions": {
+                "whyThis": "Insufficient evidence available to answer with confidence.",
+                "whyNow": "Insufficient evidence available to answer with confidence.",
+                "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+                "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+                "whatToExpect": "Insufficient evidence available to answer with confidence."
+            },
+            "actionPlan": {
+                "nextStep": "Gather more evidence before committing to a strategic action",
+                "owner": "Strategy",
+                "review": "30-day",
+                "validationFirst": true,
+                "actions": [
+                    {
+                        "title": "Gather more evidence before committing to a strategic action",
+                        "description": "Collect more history or a clearer signal before allocating capital.",
+                        "priority": "high",
+                        "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+                        "owner": "Strategy",
+                        "phase": "0\u201330",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Re-run the analysis once a clearer signal is available",
+                        "description": "Repeat the decision analysis when more data exists.",
+                        "priority": "medium",
+                        "rationale": "Avoids acting on noise.",
+                        "owner": "Leadership",
+                        "phase": "30\u201360",
+                        "linkedEvidence": []
+                    }
+                ],
+                "successMetrics": {
+                    "leading": [],
+                    "lagging": [],
+                    "note": "No reliable KPI identified \u2014 validate the signal before setting targets."
+                }
+            }
+        }
+    },
+    "bundleId": "f4138dce2ec2",
+    "consistency": {
+        "alignedToBundle": true,
+        "archetype": "growth_story",
+        "insightMetrics": [
+            "Result Points"
+        ],
+        "recommendationMetrics": [
+            "Result Points"
+        ],
+        "forecast": {
+            "metric": "Record Count",
+            "growthPct": null,
+            "horizon": 12
+        },
+        "narrative": "Growth Story"
+    },
+    "analyticsConsistency": {
+        "metrics_analyzed": [
+            "Circuit Count",
+            "Race Count",
+            "Record Count"
+        ],
+        "forecast_source": "ForecastOrchestrator (single, cached)",
+        "artifact_ids": {
+            "Record Count": "artifact-record_count",
+            "Race Count": "artifact-race_count",
+            "Circuit Count": "artifact-circuit_count"
+        },
+        "surfaces_checked": [
+            "dashboard",
+            "memo",
+            "presentation"
+        ],
+        "checks": 0,
+        "mismatches": [],
+        "passed": true,
+        "consistency_score": 1.0
+    },
+    "crossDatasetAudit": {
+        "consistent": true,
+        "datasets": [
+            "sqlite:/app/data/formula1.db"
+        ],
+        "bundles": [
+            "f4138dce2ec2"
+        ],
+        "artifacts": [
+            {
+                "artifact_id": "sem-formula_1-detailed",
+                "kind": "dashboard",
+                "datasetId": "sqlite:/app/data/formula1.db",
+                "bundleId": "f4138dce2ec2"
+            },
+            {
+                "artifact_id": "pres-formula-1-5969e8-detailed",
+                "kind": "presentation",
+                "datasetId": "sqlite:/app/data/formula1.db",
+                "bundleId": "f4138dce2ec2"
+            },
+            {
+                "artifact_id": "memo-formula-1-5969e8-detailed",
+                "kind": "memo",
+                "datasetId": "sqlite:/app/data/formula1.db",
+                "bundleId": "f4138dce2ec2"
+            }
+        ]
+    },
+    "narrativeAuthority": {
+        "archetype": "strategic_stagnation",
+        "legacyArchetype": "steady_state",
+        "headline": "Championship Performance Has Plateaued",
+        "executivePosition": "Across drivers, constructors and races, championship performance has held broadly flat over the period. Result Points moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "rootCauseSummary": "Result Points: insufficient dimensional data for an entity-level explanation.",
+        "decision": {
+            "optionA": "Build a new growth engine",
+            "optionB": "Continue optimising the existing base",
+            "chosen": "A",
+            "reason": "No organic growth signal exists in the current portfolio.",
+            "supporting": []
+        },
+        "confidence": 0.6,
+        "rationale": [
+            "Movement below noise \u2192 strategic_stagnation (broadly unchanged)."
+        ]
+    },
+    "canonicalDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "chosen": null,
+        "reason": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "sufficient": false,
+        "confidence": 37.8,
+        "confidenceLabel": "Low"
+    },
+    "headline": "Championship Performance Has Plateaued",
+    "narrativeConsistency": {
+        "archetype_consistent": true,
+        "headline_consistent": true,
+        "decision_consistent": true,
+        "root_cause_consistent": true,
+        "narrative_consistency_score": 100,
+        "surfaces": 3,
+        "passed": true,
+        "detail": []
+    },
+    "executiveRelevance": {
+        "executiveRelevanceScore": 0.56,
+        "signalDensity": 0.7,
+        "removedMetrics": [
+            "Record Count"
+        ],
+        "removedSlides": [
+            "What This Means",
+            "The Situation",
+            "The Complication",
+            "Key Business Insights",
+            "The Resolution"
+        ],
+        "removedCharts": [],
+        "keptKpis": [
+            "Result Points",
+            "Standing Points",
+            "Standing Wins"
+        ],
+        "finalSlideCount": 7
+    },
+    "decisionIntelligence": null,
+    "leadershipDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "expectedImpact": "Gather more data before committing capital.",
+        "expectedDownside": "Acting without evidence risks misallocating resources.",
+        "costOfInaction": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+        "confidence": 37.8,
+        "confidenceLabel": "Low",
+        "impact": "Low",
+        "urgency": "low",
+        "supportingEvidence": [],
+        "alternativeAction": "Commission additional data before deciding",
+        "sufficient": false,
+        "score": 4.15,
+        "opportunities": [],
+        "evidenceCount": 0,
+        "evidenceChain": [
+            "Leadership Decision"
+        ],
+        "evidenceItems": [],
+        "traceabilityScore": 0,
+        "confidenceTraceability": {
+            "available": true,
+            "score": 37.8,
+            "label": "Low",
+            "sources": [
+                {
+                    "source": "Forecast Confidence",
+                    "value": 50.0
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 35.0
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 50.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 30.0
+                }
+            ],
+            "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Evidence is thin; confidence capped \u2014 leadership judgement required.",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ]
+        },
+        "challenge": {
+            "whyThis": "Insufficient evidence available.",
+            "whyNotAlternative": "No evidence supports preferring either path.",
+            "whatWouldChange": [
+                "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+            ],
+            "evidence": []
+        },
+        "expectedOutcome": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+        "timeHorizon": "Unknown",
+        "outcomeScenarios": {
+            "best": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "base": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "worst": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "uncertain": true
+        },
+        "inactionExpansion": [
+            "Outcome uncertain \u2014 the cost of inaction cannot be estimated on current evidence."
+        ],
+        "executiveQuestions": {
+            "whyThis": "Insufficient evidence available to answer with confidence.",
+            "whyNow": "Insufficient evidence available to answer with confidence.",
+            "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+            "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+            "whatToExpect": "Insufficient evidence available to answer with confidence."
+        },
+        "actionPlan": {
+            "nextStep": "Gather more evidence before committing to a strategic action",
+            "owner": "Strategy",
+            "review": "30-day",
+            "validationFirst": true,
+            "actions": [
+                {
+                    "title": "Gather more evidence before committing to a strategic action",
+                    "description": "Collect more history or a clearer signal before allocating capital.",
+                    "priority": "high",
+                    "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+                    "owner": "Strategy",
+                    "phase": "0\u201330",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Re-run the analysis once a clearer signal is available",
+                    "description": "Repeat the decision analysis when more data exists.",
+                    "priority": "medium",
+                    "rationale": "Avoids acting on noise.",
+                    "owner": "Leadership",
+                    "phase": "30\u201360",
+                    "linkedEvidence": []
+                }
+            ],
+            "successMetrics": {
+                "leading": [],
+                "lagging": [],
+                "note": "No reliable KPI identified \u2014 validate the signal before setting targets."
+            }
+        }
+    },
+    "evidenceGraph": null,
+    "outcomeModel": null,
+    "expectedOutcome": null,
+    "executionPlan": null,
+    "actionPlan": null,
+    "canonicalConfidence": {
+        "score": 37.8,
+        "label": "Low"
+    },
+    "traceabilityReport": {
+        "checked": 1,
+        "supported": 1,
+        "suppressed": 0,
+        "traceabilityScore": 100
+    },
+    "governanceVerdict": {
+        "direction": "none",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 96,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+            "dashboard": [
+                "decision: canonicalDecision realigned to 'insufficient evidence'",
+                "removed 3 non-renderable forecast block(s)",
+                "neutralised contradictory/banned legacy prose"
+            ],
+            "presentation": [
+                "decision: canonicalDecision realigned to 'insufficient evidence'",
+                "recommendations reconciled to decision",
+                "collapsed 3 empty scaffold slide(s)",
+                "neutralised contradictory/banned legacy prose",
+                "pruned 1 vanity KPI tile(s)",
+                "removed manufactured 'Number to Watch' stat slide",
+                "reconciled hero subtitle/description to the headline"
+            ],
+            "memo": [
+                "decision: canonicalDecision realigned to 'insufficient evidence'",
+                "nulled empty elaboration blocks",
+                "neutralised contradictory/banned legacy prose"
+            ]
+        }
+    }
+}

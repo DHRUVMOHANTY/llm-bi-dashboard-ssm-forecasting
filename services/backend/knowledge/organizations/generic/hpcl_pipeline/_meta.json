@@ -1,0 +1,22 @@
+{
+  "pack_id": "generic/hpcl_pipeline",
+  "version": "1.0.0",
+  "compatibility_version": "ekl-1",
+  "status": "approved",
+  "owner": "downstream-pipeline-knowledge",
+  "reviewer": "domain-review-board",
+  "approved_by": "domain-review-board",
+  "created_at": "2026-07-03T00:00:00Z",
+  "updated_at": "2026-07-03T00:00:00Z",
+  "last_review": null,
+  "next_review_due": "2027-07-03T00:00:00Z",
+  "change_note": "Phase 53B-1: initial HPCL Pipeline Operations pack (transmission/distribution, SCADA, integrity, energy). Inherits core only.",
+  "embedding_model": null,
+  "checksum": null,
+  "vectors_checksum": null,
+  "deprecation_status": {
+    "deprecated": false,
+    "superseded_by": null,
+    "sunset_date": null
+  }
+}

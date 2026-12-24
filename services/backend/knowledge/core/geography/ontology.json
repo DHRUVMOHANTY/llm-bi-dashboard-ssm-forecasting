@@ -1,0 +1,21 @@
+{
+  "module": "core/geography",
+  "label": "Geography",
+  "concepts": [
+    { "id": "region", "name": "Region",
+      "aliases": ["zone", "area", "territory", "sales region"],
+      "meaning": "A broad geographic grouping used to slice performance.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.5, "concept_role": "location", "related": ["state", "city"] },
+    { "id": "state", "name": "State",
+      "aliases": ["province", "state_name"],
+      "meaning": "Administrative state/province of a record.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.4, "concept_role": "location", "related": ["region", "city"] },
+    { "id": "city", "name": "City",
+      "aliases": ["town", "city_name", "location"],
+      "meaning": "City / town of a record.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.3, "concept_role": "location", "related": ["state"] }
+  ]
+}

@@ -1,0 +1,1027 @@
+{
+  "presentationId": "pres-sample-superstor-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Risk Briefing",
+  "theme": {
+    "themeId": "executive_dark",
+    "accentOverride": "#ef4444"
+  },
+  "archetype": "risk_alert",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 14,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Risk Briefing",
+      "description": "This Business review spanning 9 months of monthly data centres on sales (-74%), with supporting indicators across 1 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "June 11, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "urgent",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation"
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "title": "What This Means",
+      "subtitle": "Drivers, risks and recommended actions",
+      "decision": {
+        "briefing": {
+          "summary": "Sales shows adverse movement that needs attention. Sales decline was driven primarily by volume (Quantity), which accounts for 68% of the change MoM. High period-to-period variation makes the Sales projection fragile — actuals could diverge sharply from plan over the next 12 months.",
+          "keyTakeaways": [
+            "Sales shows adverse movement that needs attention.",
+            "Sales decline was driven primarily by volume (Quantity), which accounts for 68% of the change MoM.",
+            "High period-to-period variation makes the Sales projection fragile — actuals could diverge sharply from plan over the next 12 months.",
+            "Recommended: Plan against a range, not a point, and revisit the forecast frequently before committing targets to the Sales forecast.",
+            "Sales is projected to grow 50% over the next 12 months."
+          ],
+          "confidence": 0.647
+        },
+        "drivers": [
+          {
+            "title": "Sales decline driven by volume",
+            "type": "volume",
+            "contributionPct": 67.7,
+            "direction": "negative",
+            "confidence": 0.68,
+            "evidence": "Sales decline was driven primarily by volume (Quantity), which accounts for 68% of the change MoM.",
+            "metric": "Sales",
+            "dimensionValue": null
+          }
+        ],
+        "risks": [
+          {
+            "title": "Sales is volatile across periods",
+            "type": "volatility",
+            "severity": 0.475,
+            "severityLabel": "moderate",
+            "confidence": 0.7,
+            "impact": "High period-to-period variation makes the Sales projection fragile — actuals could diverge sharply from plan over the next 12 months.",
+            "timeframe": "over the next 12 months",
+            "evidence": [
+              "Sales varies 35% period-to-period (coefficient of variation).",
+              "Forecast reliability is moderate as a result."
+            ],
+            "metric": "Sales"
+          }
+        ],
+        "recommendations": [
+          {
+            "title": "Stabilize the Sales outlook",
+            "type": "stabilization",
+            "action": "Plan against a range, not a point, and revisit the forecast frequently before committing targets to the Sales forecast.",
+            "rationale": "High period-to-period variation makes the Sales projection fragile — actuals could diverge sharply from plan over the next 12 months. Sales is projected to grow 50% over the next 12 months (moderate confidence); best case 720, worst case 166.",
+            "expectedImpact": "Narrows the gap between the best- and worst-case Sales scenarios, making plans more robust to surprise.",
+            "urgency": "moderate",
+            "confidence": 0.7,
+            "metric": "Sales",
+            "supportingDrivers": [],
+            "supportingRisks": [
+              "Sales is volatile across periods"
+            ],
+            "supportingForecasts": [
+              "Sales is projected to grow 50% over the next 12 months (moderate confidence); best case 720, worst case 166."
+            ]
+          }
+        ],
+        "forecastOutlook": {
+          "metric": "Sales",
+          "statement": "Sales is projected to grow 50% over the next 12 months.",
+          "growthPct": 50.3,
+          "horizon": 12,
+          "confidence": 0.507,
+          "confidenceLabel": "moderate",
+          "scenarioRange": {
+            "best": 720.49,
+            "worst": 166.4,
+            "text": "Best case 720, worst case 166."
+          }
+        },
+        "fallback": null,
+        "emptyMessages": {
+          "drivers": "No material drivers identified.",
+          "risks": "No material risks identified.",
+          "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+          "briefing",
+          "drivers",
+          "risks",
+          "recommendations",
+          "forecast"
+        ]
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_situation",
+      "act": "situation",
+      "label": "The Context",
+      "title": "The Context",
+      "headline": "The baseline — where things stood before the risk emerged.",
+      "hook": "Here is what changed.",
+      "points": [
+        "Margin % moved 0.0% year-over-year — a marginal shift from the prior period."
+      ]
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "What Needs Attention",
+      "text": "A risk is emerging. Business performance covering 9 months of data tells a clear story. Sales decreased 73.9% MoM. Profit decreased 73.9% MoM.",
+      "highlights": [
+        "Sales (-74%)",
+        "Profit (-74%)",
+        "Average Value Per Unit (-48%)"
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.41,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "text_to_aside",
+        "cinematicLevel": 0.39
+      },
+      "act": "situation"
+    },
+    {
+      "id": "slide_stat",
+      "type": "stat",
+      "layout": "spotlight",
+      "emphasis": "hero",
+      "title": "The Number to Watch",
+      "label": "Sales",
+      "value": "₹8K",
+      "trend": "negative",
+      "context": "Sales decreased 73.9% MoM.",
+      "supporting": [
+        "Profit (-74%)",
+        "Average Value Per Unit (-48%)"
+      ],
+      "unit": "INR",
+      "change": -74.0,
+      "timeframe": "YoY",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.91,
+        "mood": "urgent",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "climax",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "stat_reveal",
+        "cinematicLevel": 1.0
+      },
+      "act": "situation"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "grid",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Quantity +14.3% · Sales -73.9%",
+      "kpis": [
+        {
+          "label": "Sales",
+          "value": "₹8K",
+          "trend": "negative",
+          "unit": "INR",
+          "changePercent": -73.9,
+          "timeframe": "YoY",
+          "figureId": "sales"
+        },
+        {
+          "label": "Profit",
+          "value": "₹2K",
+          "trend": "negative",
+          "unit": "INR",
+          "changePercent": -73.9,
+          "timeframe": "YoY",
+          "figureId": "profit"
+        },
+        {
+          "label": "Quantity",
+          "value": "120.00",
+          "trend": "positive",
+          "changePercent": 14.3,
+          "timeframe": "YoY",
+          "sparkline": [
+            15.0,
+            10.0,
+            11.0,
+            15.0,
+            12.0,
+            13.0,
+            15.0,
+            14.0,
+            10.0,
+            5.0
+          ]
+        },
+        {
+          "label": "Record Count",
+          "value": "40.00",
+          "trend": "neutral",
+          "figureId": "record_count"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.54,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "kpi_grid",
+        "cinematicLevel": 0.3
+      },
+      "act": "situation"
+    },
+    {
+      "type": "section",
+      "id": "section_complication",
+      "act": "complication",
+      "label": "The Risk",
+      "title": "The Risk",
+      "headline": "This is the pattern that requires immediate leadership attention.",
+      "hook": "The window for response is narrowing.",
+      "points": [
+        "Sales declined 73.9% year-over-year — a significant contraction that signals structural pressure on the business.",
+        "Profit declined 73.9% year-over-year — a significant contraction that signals structural pressure on the business.",
+        "Average Value Per Unit declined 47.8% year-over-year — a significant contraction that signals structural pressure on the business."
+      ],
+      "drivers": [
+        "The 73.9% contraction is concentrated — segment analysis will isolate whether this is volume loss, mix deterioration, or pricing pressure.",
+        "The 73.9% contraction is concentrated — segment analysis will isolate whether this is volume loss, mix deterioration, or pricing pressure.",
+        "The 47.8% contraction is concentrated — segment analysis will isolate whether this is volume loss, mix deterioration, or pricing pressure."
+      ]
+    },
+    {
+      "id": "slide_insights",
+      "type": "insight",
+      "title": "Key Business Insights",
+      "insights": [
+        {
+          "text": "Sales decreased 73.9% MoM.",
+          "severity": "negative",
+          "source": "Sales",
+          "tags": [
+            "decline_risk"
+          ]
+        },
+        {
+          "text": "Profit decreased 73.9% MoM.",
+          "severity": "negative",
+          "source": "Profit",
+          "tags": [
+            "decline_risk"
+          ]
+        },
+        {
+          "text": "WA accounts for 26% of Sales ($2,050 of $7,900); lowest is CA ($1,900).",
+          "severity": "positive",
+          "source": "Sales",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "Average Value per Unit decreased 47.8% MoM.",
+          "severity": "negative",
+          "source": "Average Value per Unit",
+          "tags": [
+            "decline_risk"
+          ]
+        },
+        {
+          "text": "WA accounts for 26% of Profit ($410 of $1,580); lowest is CA ($380).",
+          "severity": "positive",
+          "source": "Profit",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "Sales has a clean time spine (Order Date) — projectable with the SSM forecaster.",
+          "severity": "warning",
+          "source": "Sales",
+          "tags": [
+            "anomaly"
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.47,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "card_grid",
+        "cinematicLevel": 0.35
+      },
+      "act": "complication"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Sales Analysis",
+      "chartType": "line",
+      "summary": "Sales trend over time",
+      "computedData": {
+        "categories": [
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10"
+        ],
+        "series": [
+          {
+            "name": "Sales",
+            "data": [
+              550.0,
+              530.0,
+              610.0,
+              875.0,
+              790.0,
+              870.0,
+              1200.0,
+              1050.0,
+              1130.0,
+              295.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Sales decreased 73.9% MoM.",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "urgent",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Profit Analysis",
+      "chartType": "bar",
+      "summary": "Profit comparison by State",
+      "computedData": {
+        "categories": [
+          "WA",
+          "NY",
+          "TX",
+          "CA"
+        ],
+        "series": [
+          {
+            "name": "Profit",
+            "data": [
+              410.0,
+              400.0,
+              390.0,
+              380.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Profit decreased 73.9% MoM.",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.58,
+        "mood": "urgent",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.56
+      },
+      "act": "complication"
+    },
+    {
+      "type": "section",
+      "id": "section_resolution",
+      "act": "resolution",
+      "label": "The Path Forward",
+      "title": "The Path Forward",
+      "headline": "Forecast and recommended actions to contain the risk.",
+      "hook": "",
+      "points": [],
+      "forecastOutlook": "Sales projects 50.3% growth over the next 12 months — the forecast assumes current momentum holds without disruption.",
+      "forecastBase": "The base-case projects 50.3% growth over the next 12 months, with Sales reaching $443 at the horizon. Validate whether this assumes margin health holds — the model captures volume trend, not unit economics.",
+      "recommendations": [
+        {
+          "action": "Commission a root-cause review of Sales: segment the 73.9% decline by channel and region, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+          "expectedImpact": "Left unaddressed, the trajectory points toward $166; acting now can arrest the 73.9% decline and protect the plan.",
+          "urgency": "critical"
+        },
+        {
+          "action": "Commission a root-cause review of Profit: segment the 73.9% decline by channel and region, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+          "expectedImpact": "Unaddressed, this 73.9% compounds each period and narrows the window for cost-effective corrective action.",
+          "urgency": "critical"
+        },
+        {
+          "action": "Commission a root-cause review of Average Value Per Unit: segment the 47.8% decline by channel and region, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+          "expectedImpact": "Unaddressed, this 47.8% compounds each period and narrows the window for cost-effective corrective action.",
+          "urgency": "high"
+        }
+      ]
+    },
+    {
+      "id": "slide_recommendations",
+      "type": "recommendation",
+      "title": "Strategic Recommendations",
+      "recommendations": [
+        {
+          "title": "Scale Sales Success Model",
+          "description": "Replicate the Sales success model across lower-performing regions or segments.",
+          "priority": "high",
+          "impact": "high",
+          "effort": "medium"
+        },
+        {
+          "title": "Reverse Sales Decline",
+          "description": "Launch a targeted Sales recovery programme — investigate root causes and set measurable milestones.",
+          "priority": "medium",
+          "impact": "medium",
+          "effort": "medium"
+        },
+        {
+          "title": "Scale Sales Success Model",
+          "description": "Replicate the Sales success model across lower-performing regions or segments.",
+          "priority": "medium",
+          "impact": "medium",
+          "effort": "medium"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.45,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "list_flow",
+        "cinematicLevel": 0.34
+      },
+      "act": "resolution"
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Sales Forecast",
+      "model": "Mamba SSM",
+      "metric": "Sales",
+      "forecastDays": 360,
+      "confidenceInterval": true,
+      "artifactId": "artifact-sales",
+      "forecastMeta": {
+        "model": "Mamba SSM",
+        "model_id": "exponential_smoothing_fallback",
+        "horizon_steps": 12,
+        "grain": "month",
+        "horizon_days": 360,
+        "horizon_label": "360 Days",
+        "confidence": 0.507,
+        "confidence_pct": 51,
+        "confidence_label": "moderate",
+        "interval_pct": 95
+      },
+      "summary": "Mamba SSM projects Sales to grow 50.3% over the next 12 months.",
+      "computedData": {
+        "historical": [
+          550.0,
+          530.0,
+          610.0,
+          875.0,
+          790.0,
+          870.0,
+          1200.0,
+          1050.0,
+          1130.0,
+          295.0
+        ],
+        "forecast": [
+          755.1095735066665,
+          726.7762401733332,
+          698.4429068399999,
+          670.1095735066665,
+          641.7762401733332,
+          613.4429068399999,
+          585.1095735066665,
+          556.7762401733332,
+          528.4429068399999,
+          500.10957350666655,
+          471.77624017333324,
+          443.44290683999986
+        ],
+        "lower": [
+          478.0626460737856,
+          449.7293127404523,
+          421.39597940711894,
+          393.0626460737856,
+          364.7293127404523,
+          336.39597940711894,
+          308.0626460737856,
+          279.7293127404523,
+          251.39597940711894,
+          223.06264607378563,
+          194.72931274045231,
+          166.39597940711894
+        ],
+        "upper": [
+          1032.1565009395474,
+          1003.8231676062142,
+          975.4898342728808,
+          947.1565009395474,
+          918.8231676062142,
+          890.4898342728808,
+          862.1565009395474,
+          833.8231676062142,
+          805.4898342728808,
+          777.1565009395474,
+          748.8231676062142,
+          720.4898342728808
+        ],
+        "labels": [
+          "2023-01-01",
+          "2023-02-01",
+          "2023-03-01",
+          "2023-04-01",
+          "2023-05-01",
+          "2023-06-01",
+          "2023-07-01",
+          "2023-08-01",
+          "2023-09-01",
+          "2023-10-01",
+          "2023-11-01",
+          "2023-12-01",
+          "2024-01-01",
+          "2024-02-01",
+          "2024-03-01",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-06-01",
+          "2024-07-01",
+          "2024-08-01",
+          "2024-09-01",
+          "2024-10-01"
+        ]
+      },
+      "speakerNotes": "",
+      "figureId": "sales",
+      "scenarioBest": 720.49,
+      "scenarioWorst": 166.4,
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      },
+      "act": "resolution"
+    },
+    {
+      "id": "slide_summary",
+      "type": "summary",
+      "title": "Key Takeaways",
+      "points": [
+        "Dataset: 37 records across 6 fields",
+        "Sales (-74%)",
+        "Profit (-74%)",
+        "Average Value Per Unit (-48%)"
+      ],
+      "conclusion": "Business data reveals measurable trends requiring strategic action.",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.63,
+        "mood": "urgent",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "close",
+        "layoutStyle": "editorial",
+        "attentionFlow": "list_centered",
+        "cinematicLevel": 0.63
+      },
+      "act": "resolution"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "risk_alert",
+    "title": "Risk Briefing",
+    "total_insights": 4,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Context",
+        "headline": "The baseline — where things stood before the risk emerged.",
+        "insights": [
+          {
+            "metric": "Margin %",
+            "observation": "Margin % moved 0.0% year-over-year — a marginal shift from the prior period.",
+            "driver": "Volume grew 0.0%, but confirm the gain is not masking margin compression — isolate unit economics per segment before scaling investment.",
+            "impact": "While contained for now, this warrants monitoring as an early-warning indicator of a potential structural shift.",
+            "risk": "Continued deterioration narrows the window for corrective action — each quarter of delay raises the cost and complexity of recovery.",
+            "opportunity": "Stabilizing the top-performing segments can arrest the decline and provide a platform for broader recovery.",
+            "recommendation": "Monitor Margin % closely over the next two periods and investigate early-stage drivers before the trend becomes structurally entrenched.",
+            "severity": "medium",
+            "confidence": 0.314,
+            "polarity": "neutral",
+            "category": "general",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": 0.0,
+            "source_kind": "kpi_move"
+          }
+        ],
+        "narrative_hook": "Here is what changed."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Risk",
+        "headline": "This is the pattern that requires immediate leadership attention.",
+        "insights": [
+          {
+            "metric": "Sales",
+            "observation": "Sales declined 73.9% year-over-year — a significant contraction that signals structural pressure on the business.",
+            "driver": "The 73.9% contraction is concentrated — segment analysis will isolate whether this is volume loss, mix deterioration, or pricing pressure.",
+            "impact": "At this rate, full-year headwinds are material — financial posture and investment capacity face direct pressure if unaddressed this quarter.",
+            "risk": "Continued deterioration compounds quarterly — financial reserves and investment capacity face direct pressure if the trend is not arrested within the current period.",
+            "opportunity": "Arresting the highest-impact areas of decline first will have outsized effect on overall recovery and restore leadership confidence.",
+            "recommendation": "Initiate a root-cause analysis for Sales immediately: segment the 73.9% decline by channel and geography, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+            "severity": "critical",
+            "confidence": 1.0,
+            "polarity": "negative",
+            "category": "risk",
+            "archetype_hints": [
+              "risk_alert",
+              "turnaround"
+            ],
+            "magnitude_pct": -73.89,
+            "source_kind": "kpi_move"
+          },
+          {
+            "metric": "Profit",
+            "observation": "Profit declined 73.9% year-over-year — a significant contraction that signals structural pressure on the business.",
+            "driver": "The 73.9% contraction is concentrated — segment analysis will isolate whether this is volume loss, mix deterioration, or pricing pressure.",
+            "impact": "At this rate, full-year headwinds are material — financial posture and investment capacity face direct pressure if unaddressed this quarter.",
+            "risk": "Continued deterioration compounds quarterly — financial reserves and investment capacity face direct pressure if the trend is not arrested within the current period.",
+            "opportunity": "Arresting the highest-impact areas of decline first will have outsized effect on overall recovery and restore leadership confidence.",
+            "recommendation": "Initiate a root-cause analysis for Profit immediately: segment the 73.9% decline by channel and geography, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+            "severity": "critical",
+            "confidence": 0.972,
+            "polarity": "negative",
+            "category": "risk",
+            "archetype_hints": [
+              "risk_alert",
+              "turnaround"
+            ],
+            "magnitude_pct": -73.89,
+            "source_kind": "kpi_move"
+          },
+          {
+            "metric": "Average Value Per Unit",
+            "observation": "Average Value Per Unit declined 47.8% year-over-year — a significant contraction that signals structural pressure on the business.",
+            "driver": "The 47.8% contraction is concentrated — segment analysis will isolate whether this is volume loss, mix deterioration, or pricing pressure.",
+            "impact": "At this rate, full-year headwinds are material — financial posture and investment capacity face direct pressure if unaddressed this quarter.",
+            "risk": "Continued deterioration compounds quarterly — financial reserves and investment capacity face direct pressure if the trend is not arrested within the current period.",
+            "opportunity": "Arresting the highest-impact areas of decline first will have outsized effect on overall recovery and restore leadership confidence.",
+            "recommendation": "Initiate a root-cause analysis for Average Value Per Unit immediately: segment the 47.8% decline by channel and geography, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+            "severity": "high",
+            "confidence": 0.663,
+            "polarity": "negative",
+            "category": "risk",
+            "archetype_hints": [
+              "risk_alert",
+              "turnaround"
+            ],
+            "magnitude_pct": -47.79,
+            "source_kind": "kpi_move"
+          }
+        ],
+        "narrative_hook": "The window for response is narrowing."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Path Forward",
+        "headline": "Forecast and recommended actions to contain the risk.",
+        "insights": [],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Sales",
+      "observation": "Sales declined 73.9% year-over-year — a significant contraction that signals structural pressure on the business.",
+      "driver": "The 73.9% contraction is concentrated — segment analysis will isolate whether this is volume loss, mix deterioration, or pricing pressure.",
+      "impact": "At this rate, full-year headwinds are material — financial posture and investment capacity face direct pressure if unaddressed this quarter.",
+      "risk": "Continued deterioration compounds quarterly — financial reserves and investment capacity face direct pressure if the trend is not arrested within the current period.",
+      "opportunity": "Arresting the highest-impact areas of decline first will have outsized effect on overall recovery and restore leadership confidence.",
+      "recommendation": "Initiate a root-cause analysis for Sales immediately: segment the 73.9% decline by channel and geography, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+      "severity": "critical",
+      "confidence": 1.0,
+      "polarity": "negative",
+      "category": "risk",
+      "archetype_hints": [
+        "risk_alert",
+        "turnaround"
+      ],
+      "magnitude_pct": -73.89,
+      "source_kind": "kpi_move"
+    },
+    {
+      "metric": "Profit",
+      "observation": "Profit declined 73.9% year-over-year — a significant contraction that signals structural pressure on the business.",
+      "driver": "The 73.9% contraction is concentrated — segment analysis will isolate whether this is volume loss, mix deterioration, or pricing pressure.",
+      "impact": "At this rate, full-year headwinds are material — financial posture and investment capacity face direct pressure if unaddressed this quarter.",
+      "risk": "Continued deterioration compounds quarterly — financial reserves and investment capacity face direct pressure if the trend is not arrested within the current period.",
+      "opportunity": "Arresting the highest-impact areas of decline first will have outsized effect on overall recovery and restore leadership confidence.",
+      "recommendation": "Initiate a root-cause analysis for Profit immediately: segment the 73.9% decline by channel and geography, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+      "severity": "critical",
+      "confidence": 0.972,
+      "polarity": "negative",
+      "category": "risk",
+      "archetype_hints": [
+        "risk_alert",
+        "turnaround"
+      ],
+      "magnitude_pct": -73.89,
+      "source_kind": "kpi_move"
+    },
+    {
+      "metric": "Average Value Per Unit",
+      "observation": "Average Value Per Unit declined 47.8% year-over-year — a significant contraction that signals structural pressure on the business.",
+      "driver": "The 47.8% contraction is concentrated — segment analysis will isolate whether this is volume loss, mix deterioration, or pricing pressure.",
+      "impact": "At this rate, full-year headwinds are material — financial posture and investment capacity face direct pressure if unaddressed this quarter.",
+      "risk": "Continued deterioration compounds quarterly — financial reserves and investment capacity face direct pressure if the trend is not arrested within the current period.",
+      "opportunity": "Arresting the highest-impact areas of decline first will have outsized effect on overall recovery and restore leadership confidence.",
+      "recommendation": "Initiate a root-cause analysis for Average Value Per Unit immediately: segment the 47.8% decline by channel and geography, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+      "severity": "high",
+      "confidence": 0.663,
+      "polarity": "negative",
+      "category": "risk",
+      "archetype_hints": [
+        "risk_alert",
+        "turnaround"
+      ],
+      "magnitude_pct": -47.79,
+      "source_kind": "kpi_move"
+    },
+    {
+      "metric": "Margin %",
+      "observation": "Margin % moved 0.0% year-over-year — a marginal shift from the prior period.",
+      "driver": "Volume grew 0.0%, but confirm the gain is not masking margin compression — isolate unit economics per segment before scaling investment.",
+      "impact": "While contained for now, this warrants monitoring as an early-warning indicator of a potential structural shift.",
+      "risk": "Continued deterioration narrows the window for corrective action — each quarter of delay raises the cost and complexity of recovery.",
+      "opportunity": "Stabilizing the top-performing segments can arrest the decline and provide a platform for broader recovery.",
+      "recommendation": "Monitor Margin % closely over the next two periods and investigate early-stage drivers before the trend becomes structurally entrenched.",
+      "severity": "medium",
+      "confidence": 0.314,
+      "polarity": "neutral",
+      "category": "general",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": 0.0,
+      "source_kind": "kpi_move"
+    }
+  ],
+  "recommendations": [
+    {
+      "metric": "Sales",
+      "action": "Commission a root-cause review of Sales: segment the 73.9% decline by channel and region, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+      "rationale": "Sales fell 73.9% year-over-year, and the forecast projects continued growth of 50.3% over the next 12 months (moderate confidence).",
+      "expected_impact": "Left unaddressed, the trajectory points toward $166; acting now can arrest the 73.9% decline and protect the plan.",
+      "urgency": "critical",
+      "confidence": 0.84,
+      "confidence_label": "high",
+      "category": "risk",
+      "polarity": "negative"
+    },
+    {
+      "metric": "Profit",
+      "action": "Commission a root-cause review of Profit: segment the 73.9% decline by channel and region, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+      "rationale": "Profit fell 73.9% year-over-year — a signal material enough to warrant a decision.",
+      "expected_impact": "Unaddressed, this 73.9% compounds each period and narrows the window for cost-effective corrective action.",
+      "urgency": "critical",
+      "confidence": 0.97,
+      "confidence_label": "high",
+      "category": "risk",
+      "polarity": "negative"
+    },
+    {
+      "metric": "Average Value Per Unit",
+      "action": "Commission a root-cause review of Average Value Per Unit: segment the 47.8% decline by channel and region, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+      "rationale": "Average Value Per Unit fell 47.8% year-over-year — a signal material enough to warrant a decision.",
+      "expected_impact": "Unaddressed, this 47.8% compounds each period and narrows the window for cost-effective corrective action.",
+      "urgency": "high",
+      "confidence": 0.66,
+      "confidence_label": "moderate",
+      "category": "risk",
+      "polarity": "negative"
+    },
+    {
+      "metric": "Margin %",
+      "action": "Monitor Margin % for directional confirmation before committing resources — the signal is not yet decisive enough to act on.",
+      "rationale": "Margin % shows a neutral movement from its baseline — a signal material enough to warrant a decision.",
+      "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Margin %.",
+      "urgency": "medium",
+      "confidence": 0.31,
+      "confidence_label": "low",
+      "category": "general",
+      "polarity": "neutral"
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Sales shows adverse movement that needs attention. Sales decline was driven primarily by volume (Quantity), which accounts for 68% of the change MoM. High period-to-period variation makes the Sales projection fragile — actuals could diverge sharply from plan over the next 12 months.",
+      "keyTakeaways": [
+        "Sales shows adverse movement that needs attention.",
+        "Sales decline was driven primarily by volume (Quantity), which accounts for 68% of the change MoM.",
+        "High period-to-period variation makes the Sales projection fragile — actuals could diverge sharply from plan over the next 12 months.",
+        "Recommended: Plan against a range, not a point, and revisit the forecast frequently before committing targets to the Sales forecast.",
+        "Sales is projected to grow 50% over the next 12 months."
+      ],
+      "confidence": 0.647
+    },
+    "drivers": [
+      {
+        "title": "Sales decline driven by volume",
+        "type": "volume",
+        "contributionPct": 67.7,
+        "direction": "negative",
+        "confidence": 0.68,
+        "evidence": "Sales decline was driven primarily by volume (Quantity), which accounts for 68% of the change MoM.",
+        "metric": "Sales",
+        "dimensionValue": null
+      }
+    ],
+    "risks": [
+      {
+        "title": "Sales is volatile across periods",
+        "type": "volatility",
+        "severity": 0.475,
+        "severityLabel": "moderate",
+        "confidence": 0.7,
+        "impact": "High period-to-period variation makes the Sales projection fragile — actuals could diverge sharply from plan over the next 12 months.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Sales varies 35% period-to-period (coefficient of variation).",
+          "Forecast reliability is moderate as a result."
+        ],
+        "metric": "Sales"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Stabilize the Sales outlook",
+        "type": "stabilization",
+        "action": "Plan against a range, not a point, and revisit the forecast frequently before committing targets to the Sales forecast.",
+        "rationale": "High period-to-period variation makes the Sales projection fragile — actuals could diverge sharply from plan over the next 12 months. Sales is projected to grow 50% over the next 12 months (moderate confidence); best case 720, worst case 166.",
+        "expectedImpact": "Narrows the gap between the best- and worst-case Sales scenarios, making plans more robust to surprise.",
+        "urgency": "moderate",
+        "confidence": 0.7,
+        "metric": "Sales",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Sales is volatile across periods"
+        ],
+        "supportingForecasts": [
+          "Sales is projected to grow 50% over the next 12 months (moderate confidence); best case 720, worst case 166."
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Sales",
+      "statement": "Sales is projected to grow 50% over the next 12 months.",
+      "growthPct": 50.3,
+      "horizon": 12,
+      "confidence": 0.507,
+      "confidenceLabel": "moderate",
+      "scenarioRange": {
+        "best": 720.49,
+        "worst": 166.4,
+        "text": "Best case 720, worst case 166."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "sales",
+      "metric": "Sales",
+      "value": 7900.0,
+      "delta_pct": -73.9,
+      "forecast_value": 443.44,
+      "forecast_growth": 50.3,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 40.0,
+      "delta_pct": null,
+      "forecast_value": -2.05,
+      "forecast_growth": -305.5,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "profit",
+      "metric": "Profit",
+      "value": 1580.0,
+      "delta_pct": -73.9,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "sales",
+      "metric": "Sales",
+      "value": 7900.0,
+      "delta_pct": -73.9,
+      "forecast_value": 443.44,
+      "forecast_growth": 50.3,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  }
+}

@@ -1,0 +1,539 @@
+{
+  "dataset": "perfect_demo",
+  "kind": "csv",
+  "semantic": {
+    "source_name": "perfect_demo",
+    "measures": [
+      "Revenue",
+      "Units Sold",
+      "Record Count"
+    ],
+    "ratios": [
+      "Profit Margin Pct",
+      "Average Value per Unit"
+    ],
+    "dimensions": [
+      "Region",
+      "City",
+      "Product Category",
+      "Channel"
+    ],
+    "dimension_count": 4,
+    "time_dimension": "Date",
+    "forecastable": true,
+    "entities": [
+      {
+        "name": "Sale",
+        "table": "perfect_demo_sales",
+        "role": "fact",
+        "n_measures": 4,
+        "n_dimensions": 4,
+        "time_dims": [
+          "Date"
+        ]
+      }
+    ],
+    "relationships": [],
+    "relationship_count": 0,
+    "grain": {
+      "primary_fact": "Sale",
+      "grain_label": "Perfect Demo Sale",
+      "raw": "primary_fact='Sale' table='perfect_demo_sales' grain_label='Perfect Demo Sale' centrality_score=0.0 selection_reason=\"'Sale' chosen as the Perfect Demo Sale grain — richest strategic metrics, most measures, own time spine.\" candidates=[FactScore(entity='Sale', table='perfect_demo_sales', grain_label"
+    },
+    "enrichment": {
+      "domain": "retail",
+      "confidence": 1.0,
+      "isConfident": true,
+      "label": "Retail / Wholesale",
+      "kpiConcepts": [
+        "revenue",
+        "quantity",
+        "margin"
+      ],
+      "measureConcepts": {
+        "Revenue": "revenue",
+        "Units Sold": "quantity",
+        "Profit Margin Pct": "margin",
+        "Record Count": "quantity",
+        "Average Value per Unit": "revenue"
+      },
+      "metricNoun": "sales",
+      "n_annotations": 10,
+      "columns": [
+        {
+          "col": "revenue",
+          "role": null,
+          "evidence": "name=revenue/sales/gmv"
+        },
+        {
+          "col": "units_sold",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "profit_margin_pct",
+          "role": null,
+          "evidence": "percent + 'margin'"
+        },
+        {
+          "col": "revenue",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "region",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "city",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "product_category",
+          "role": null,
+          "evidence": "name=category/segment/genre"
+        },
+        {
+          "col": "channel",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "date",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "Average Value per Unit",
+          "role": null,
+          "evidence": "currency, unnamed → assume value"
+        }
+      ]
+    },
+    "ekl_evidence_hits": 0
+  },
+  "reply": "Built the full package (dashboard, presentation, memo) — one analysis, three surfaces, same story.",
+  "artifact_kinds": [
+    "dashboard",
+    "presentation",
+    "memo"
+  ],
+  "story_thesis": {
+    "headline": "Sales Is Gradually Eroding",
+    "situation": {
+      "currentState": "Revenue is growing, with clear contributing drivers.",
+      "trendState": "growing",
+      "confidence": 0.869
+    },
+    "supportingPoints": [
+      "Momentum is fading: the 98-point gap between realised and projected Revenue growth signals the current trajectory is cooling over the next 12 months.",
+      "Revenue is projected to grow 23% over the next 12 months."
+    ],
+    "businessConsequence": "Revenue is projected to grow 23% over the next 12 months.",
+    "confidence": 0.824,
+    "whatIsHappening": "Revenue is growing, with clear contributing drivers.",
+    "whyItMatters": "Revenue is projected to grow 23% over the next 12 months.",
+    "whatToDo": "Increase investment in Online to compound its contribution to Revenue growth."
+  },
+  "artifacts": {
+    "dashboard": {
+      "present": true,
+      "widget_count": 10,
+      "widget_types": [
+        "chart",
+        "forecast",
+        "insight",
+        "kpi"
+      ],
+      "kpis": [
+        "Revenue",
+        "Units Sold",
+        "Projected Revenue (per month)",
+        "Projected Record Count (per month)"
+      ],
+      "insight_titles": [
+        "Revenue led by North (39%)",
+        "Record Count led by North (25%)",
+        "Average Value per Unit declined 0.9% YoY"
+      ],
+      "chart_titles": [
+        "Trend Chart · Revenue by Date",
+        "Customer Contribution · Revenue by Region",
+        "Forecast · Revenue"
+      ],
+      "quality": {
+        "overall_score": 0.878,
+        "component_scores": {
+          "prompt_coverage": 1.0,
+          "metric_quality": 0.767,
+          "insight_diversity": 0.6,
+          "filter_coverage": 0.85,
+          "forecast_coverage": 1.0,
+          "layout_quality": 1.0
+        },
+        "strengths": [
+          "prompt_coverage",
+          "metric_quality",
+          "filter_coverage",
+          "forecast_coverage",
+          "layout_quality"
+        ],
+        "weaknesses": [],
+        "recommendations": [],
+        "renderable": true,
+        "repairs_applied": []
+      },
+      "sections": [
+        "Key Metrics",
+        "Executive Summary",
+        "Growth Analysis",
+        "Customer Analysis",
+        "Forecast & Outlook"
+      ],
+      "section_supported": [
+        [
+          "kpi_overview",
+          true
+        ],
+        [
+          "growth_analysis",
+          true
+        ],
+        [
+          "customer_analysis",
+          true
+        ],
+        [
+          "forecast_outlook",
+          true
+        ]
+      ],
+      "prompt_coverage": 1.0,
+      "filters": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "executiveSummary": {
+        "summary": "Across outlets, products and customers, sales is gradually eroding over the period. Revenue movement is attributable primarily to Online (Channel), which fell 1,684,667.26 (-32%) — 53% of gross Revenue movement. Revenue stands at $16.5M. The business is in a growth posture.",
+        "summaryReason": "summary from performance, growth, driver, forecast, posture; polarity=positive",
+        "selectedFindings": [
+          {
+            "category": "geography",
+            "title": "Revenue led by North (39%)",
+            "detail": "North accounts for 39% of Revenue ($6,374,479 of $16,498,032); lowest is South ($2,339,393).",
+            "severity": "info",
+            "score": 97.2328,
+            "column": "Revenue",
+            "dimension": "Region"
+          },
+          {
+            "category": "geography",
+            "title": "Record Count led by North (25%)",
+            "detail": "North accounts for 25% of Record Count (3,282 of 13,128); lowest is East (3,282).",
+            "severity": "info",
+            "score": 47.2,
+            "column": "Record Count",
+            "dimension": "Region"
+          },
+          {
+            "category": "risk",
+            "title": "Average Value per Unit declined 0.9% YoY",
+            "detail": "Average Value per Unit declined 0.9% YoY.",
+            "severity": "info",
+            "score": 45.82650000000001,
+            "column": "Average Value per Unit",
+            "dimension": "Date"
+          }
+        ],
+        "excludedFindings": [
+          {
+            "category": "growth",
+            "title": "Revenue led by Online (53%)",
+            "detail": "Online accounts for 53% of Revenue ($8,823,237 of $16,498,032); lowest is Retail ($7,674,795).",
+            "severity": "positive",
+            "score": 110.5146,
+            "column": "Revenue",
+            "dimension": "Channel"
+          },
+          {
+            "category": "geography",
+            "title": "Revenue led by Boston (20%)",
+            "detail": "Boston accounts for 20% of Revenue ($3,308,187 of $16,498,032); lowest is Dallas ($772,837).",
+            "severity": "info",
+            "score": 80.6037,
+            "column": "Revenue",
+            "dimension": "City"
+          },
+          {
+            "category": "growth",
+            "title": "Record Count led by Retail (50%)",
+            "detail": "Retail accounts for 50% of Record Count (6,564 of 13,128); lowest is Online (6,564).",
+            "severity": "positive",
+            "score": 61.95000000000001,
+            "column": "Record Count",
+            "dimension": "Channel"
+          },
+          {
+            "category": "forecast",
+            "title": "Revenue is forecastable",
+            "detail": "Revenue has a clean time spine (Date) — projectable with the SSM forecaster.",
+            "severity": "info",
+            "score": 53.7,
+            "column": "Revenue",
+            "dimension": "Date"
+          },
+          {
+            "category": "geography",
+            "title": "Record Count led by Boston (17%)",
+            "detail": "Boston accounts for 17% of Record Count (2,248 of 13,128); lowest is NewYork (1,056).",
+            "severity": "info",
+            "score": 42.55080000000001,
+            "column": "Record Count",
+            "dimension": "City"
+          }
+        ],
+        "diversityScore": 0.6,
+        "polarity": "positive",
+        "headline": "Sales Is Gradually Eroding"
+      },
+      "forecast_present": true,
+      "headline": "Sales Is Gradually Eroding",
+      "industry": "Business",
+      "governanceVerdict": {
+        "direction": "down",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 86,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+          "presentation": [
+            "collapsed 1 empty scaffold slide(s)",
+            "neutralised contradictory/banned legacy prose",
+            "pruned 1 vanity KPI tile(s)",
+            "reconciled hero subtitle/description to the headline",
+            "factGate: 7 rewrite(s)"
+          ],
+          "dashboard": [
+            "neutralised contradictory/banned legacy prose",
+            "traceability: -2 unsupported rec(s)",
+            "factGate: 5 rewrite(s)"
+          ],
+          "memo": [
+            "neutralised contradictory/banned legacy prose",
+            "traceability: -2 unsupported rec(s)"
+          ]
+        }
+      },
+      "title": "perfect_demo Analytics"
+    },
+    "presentation": {
+      "present": true,
+      "slide_count": 10,
+      "slide_types": [
+        "hero",
+        "kpi",
+        "risk",
+        "insight",
+        "chart",
+        "chart",
+        "decisionRecommendation",
+        "outcomeScenarios",
+        "executionRoadmap",
+        "forecast"
+      ],
+      "story_roles": [
+        "opening",
+        "situation",
+        "complication",
+        "evidence",
+        "evidence",
+        "evidence",
+        "decision",
+        "action",
+        "action",
+        "appendix"
+      ],
+      "storyPlan_present": true,
+      "storyArc": [
+        "opening",
+        "situation",
+        "complication",
+        "evidence",
+        "decision",
+        "appendix"
+      ],
+      "has_focal_stat": false,
+      "hero": "Business Analytics Report",
+      "qualityAudit": {
+        "descriptive": 4,
+        "diagnostic": 2,
+        "predictive": 0,
+        "prescriptive": 4,
+        "quality_score": 0.6,
+        "valid_slides": 6,
+        "total_slides": 10,
+        "slides": [
+          {
+            "id": "decision",
+            "type": "decision",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_narrative",
+            "type": "narrative",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_stat",
+            "type": "stat",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_kpi",
+            "type": "kpi",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_chart_0",
+            "type": "chart",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_insights",
+            "type": "insight",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_chart_1",
+            "type": "chart",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_forecast",
+            "type": "forecast",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_recommendations",
+            "type": "recommendation",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_summary",
+            "type": "summary",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          }
+        ]
+      },
+      "headline": "Sales Is Gradually Eroding",
+      "title": "Business Analytics Report"
+    },
+    "memo": {
+      "present": true,
+      "sections": [
+        "Executive Summary",
+        "Key Drivers",
+        "Emerging Risks",
+        "Growth Opportunities",
+        "Forecast Outlook",
+        "Strategic Recommendations",
+        "Decision Required",
+        "Expected Outcomes",
+        "Execution Plan",
+        "Supporting Evidence"
+      ],
+      "word_count": 869,
+      "summary": "Revenue movement is attributable primarily to Online (Channel), which fell 1,684,667.26 (-32%) — 53% of gross Revenue movement.",
+      "recommendations": [
+        {
+          "title": "Monitor Revenue for directional confirmation before committing resources — the signal is not yet decisive enough to act on",
+          "detail": "Revenue shows a neutral movement from its baseline, and the forecast projects continued growth of 22.8% over the next 12 months (high confidence). Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Revenue.",
+          "urgency": "high"
+        }
+      ],
+      "metrics": [
+        {
+          "label": "Revenue",
+          "value": "$16.5M",
+          "change": 120.6,
+          "format": "currency",
+          "timeframe": "YoY",
+          "figureId": "revenue"
+        },
+        {
+          "label": "Record Count",
+          "value": "13.1K",
+          "change": 102.2,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "record_count"
+        }
+      ],
+      "decision_present": true,
+      "headline": "Sales Is Gradually Eroding",
+      "title": "Business: The Growth Story"
+    }
+  },
+  "ekl_resolve": {
+    "n_columns": 0,
+    "domain": null,
+    "mapped": 0
+  },
+  "status": "ok"
+}

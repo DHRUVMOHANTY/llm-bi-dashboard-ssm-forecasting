@@ -1,0 +1,182 @@
+{
+  "domain": "manufacturing",
+  "subject_singular": "the manufacturing operation",
+  "subject_plural": "production lines, machines and quality processes",
+  "metric_noun": "manufacturing efficiency and production performance",
+  "actor_terms": ["production lines", "machines", "work orders", "operators", "shifts"],
+  "motifs": [
+    "OEE declining on a constrained line while production attainment shortfalls accumulate",
+    "scrap and rework spiking after a material change or process parameter shift",
+    "capacity utilization breaching 90% with no OEE improvement programme in place before an expansion decision",
+    "MTBF declining and unplanned downtime escalating ahead of a major shutdown",
+    "schedule adherence collapsing due to changeover overruns and cascading downstream delays"
+  ],
+  "templates": {
+    "oee": "OEE {direction} to {value}% — {worst_unit} is the constraint with {component_clause} as the primary drag.",
+    "throughput": "Production throughput {direction} to {value} units; {worst_unit} is {attainment_clause} of plan.",
+    "quality": "Quality rate {direction} to {value}% on {worst_unit}; {defect_clause} is the leading defect type.",
+    "scrap": "Scrap rate {direction} to {value}% — {worst_unit} accounts for {worst_share_clause} of total scrap.",
+    "availability": "Machine availability {direction} to {value}% driven by unplanned downtime of {downtime_clause} hours on {worst_unit}.",
+    "capacity": "Capacity utilization at {value}% — {capacity_clause} before an investment case can be made.",
+    "reliability": "MTBF on {worst_unit} {direction} to {value} hours; with MTTR of {mttr_clause} hours, each failure costs {loss_clause} hours of production.",
+    "forecast": "On current trend, {metric} of {subject} is projected to {direction} to {value} by {horizon}, assuming {assumption_clause}."
+  },
+  "executive_questions": [
+    "Which production line is the current OEE bottleneck and what is the root cause of each OEE component loss?",
+    "Are we on track to meet the production plan this week and which work orders are at risk?",
+    "What is the cost of poor quality (scrap + rework) this month and which defect type is driving it?",
+    "At current capacity utilization, how many months before we need to add capacity?",
+    "Which machine has the highest product of failure frequency × MTTR and what is the downtime cost?",
+    "How does first-pass yield compare between lines, shifts and operators — and what is the gap to best-practice?",
+    "What is the minimum changeover time achievable on our highest-mix line and what investment does it require?",
+    "Is production attainment risk concentrated in a specific product family or line?"
+  ],
+  "executive_decisions": [
+    {
+      "id": "oee_vs_capex",
+      "trigger": "capital expansion request received while plant OEE is below 75%",
+      "decision": "Defer capacity expansion approval until OEE reaches 80%+ — the capacity already exists, it is hidden in losses.",
+      "rationale": "Adding capacity to an inefficient plant multiplies the inefficiency. Every OEE point below world-class represents recoverable output without capital spend.",
+      "affected_kpis": ["kpi_oee", "kpi_capacity_utilization", "kpi_production_throughput"],
+      "risk_if_not_acted": "Capital invested in new capacity is consumed by the same efficiency losses as existing capacity — no net improvement in output per dollar."
+    },
+    {
+      "id": "scrap_containment",
+      "trigger": "scrap rate exceeds 3% on any production line for two or more consecutive days",
+      "decision": "Invoke a containment action (stop-suspect-contain) — quarantine affected batches and halt the line until the root cause is identified and eliminated.",
+      "rationale": "Continuing to run at elevated scrap rates produces revenue-generating good units on top of material write-offs; however, running without containment risks propagating the defect into finished goods or customer shipments.",
+      "affected_kpis": ["kpi_scrap_rate", "kpi_defect_rate", "kpi_quality_rate"],
+      "risk_if_not_acted": "Defect propagation, customer quality escapes, and field recall risk. Scrap cost compounds for every hour the line runs without containment."
+    },
+    {
+      "id": "maintenance_prioritisation",
+      "trigger": "unplanned downtime exceeds 10% of scheduled production time in any week",
+      "decision": "Declare a maintenance emergency — review and upgrade the PM plan for the top-five failure-prone machines and reschedule production to absorb the loss.",
+      "rationale": "Reactive maintenance is 2–5× more expensive than planned maintenance and disrupts schedules. A sustained downtime rate above 10% signals a systemic reliability problem, not random failures.",
+      "affected_kpis": ["kpi_unplanned_downtime", "kpi_availability", "kpi_oee"],
+      "risk_if_not_acted": "Accelerating reliability degradation as deferred maintenance accumulates, leading to a cascade of failures during peak production periods."
+    },
+    {
+      "id": "fpy_quality_programme",
+      "trigger": "first pass yield falls below 90% for three or more consecutive weeks",
+      "decision": "Launch a structured quality improvement programme (8D or DMAIC) targeting the top three defect types — assign a cross-functional team with a defined resolution deadline.",
+      "rationale": "FPY below 90% means more than 10% of production capacity is consumed in rework or scrap — an equivalent of one shift per day on a 24/7 line is unproductive.",
+      "affected_kpis": ["kpi_first_pass_yield", "kpi_rework_rate", "kpi_defect_rate"],
+      "risk_if_not_acted": "Quality costs compound: rework capacity becomes permanently committed, leaving no headroom for schedule recovery when other disruptions occur."
+    },
+    {
+      "id": "schedule_freeze_policy",
+      "trigger": "schedule adherence falls below 80% for a week",
+      "decision": "Implement a 72-hour schedule freeze — no production changes within 72 hours of execution without plant director approval, and require a formal recovery plan for any shortfall.",
+      "rationale": "Frequent schedule changes are the leading cause of poor adherence because each change disrupts material staging, operator assignment and machine setup. A freeze creates stability for execution.",
+      "affected_kpis": ["kpi_schedule_adherence", "kpi_production_attainment", "kpi_changeover_time"],
+      "risk_if_not_acted": "Cascading schedule disruptions make recovery impossible within the period — customer delivery commitments are missed and expediting cost escalates."
+    }
+  ],
+  "business_events": [
+    {
+      "id": "oee_step_down",
+      "trigger": "OEE falls more than 10 percentage points below the 30-day rolling average",
+      "severity": "high",
+      "affected_kpis": ["kpi_oee", "kpi_availability", "kpi_performance"],
+      "expected_narrative": "OEE on {worst_unit} dropped sharply to {value}%, driven by {component_clause}, threatening production plan attainment.",
+      "recommended_decisions": ["Identify the OEE component driving the step-down", "Escalate to plant manager and schedule an immediate root-cause review", "Model the attainment impact and initiate recovery scheduling"]
+    },
+    {
+      "id": "scrap_surge",
+      "trigger": "scrap rate rises more than 2 percentage points in a shift or day",
+      "severity": "high",
+      "affected_kpis": ["kpi_scrap_rate", "kpi_quality_rate", "kpi_first_pass_yield"],
+      "expected_narrative": "A scrap surge at {worst_unit} elevated the rate to {value}%, triggering a containment review and material quarantine.",
+      "recommended_decisions": ["Initiate stop-suspect-contain on the affected batches", "Perform a process parameter audit at the affected station", "Notify the quality manager and supply chain of potential output shortfall"]
+    },
+    {
+      "id": "machine_breakdown",
+      "trigger": "a single machine incurs unplanned downtime exceeding 4 hours in a shift",
+      "severity": "critical",
+      "affected_kpis": ["kpi_unplanned_downtime", "kpi_availability", "kpi_oee"],
+      "expected_narrative": "Machine {worst_unit} experienced a {value}-hour breakdown, consuming {loss_clause}% of the shift capacity and putting the daily plan at risk.",
+      "recommended_decisions": ["Deploy a maintenance team immediately and source spare parts", "Re-sequence work orders to absorb the lost capacity on available machines", "Investigate root cause and update the PM programme to prevent recurrence"]
+    },
+    {
+      "id": "capacity_threshold_breach",
+      "trigger": "capacity utilization exceeds 90% for more than two consecutive weeks",
+      "severity": "medium",
+      "affected_kpis": ["kpi_capacity_utilization", "kpi_production_attainment", "kpi_schedule_adherence"],
+      "expected_narrative": "Capacity utilization on {worst_unit} reached {value}%, raising the risk of quality and schedule compromise from production pressure.",
+      "recommended_decisions": ["Review whether OEE improvement can yield additional capacity before an investment decision", "Assess demand forecast accuracy and pull-forward risk for the next quarter", "Prepare a capacity investment case with a 3-year demand view"]
+    },
+    {
+      "id": "changeover_overrun",
+      "trigger": "average changeover time exceeds planned changeover by more than 50% for a week",
+      "severity": "medium",
+      "affected_kpis": ["kpi_changeover_time", "kpi_schedule_adherence", "kpi_line_utilization"],
+      "expected_narrative": "Changeover overruns at {worst_unit} averaged {value} minutes, {overrun_clause}% above plan, cascading schedule delays into the following work orders.",
+      "recommended_decisions": ["Conduct a changeover observation and identify the root cause of the overrun", "Stage tooling and materials in advance to eliminate internal-to-external conversion opportunities", "Schedule a SMED workshop on the three highest-changeover lines"]
+    },
+    {
+      "id": "fpy_deterioration",
+      "trigger": "first pass yield falls below 90% on any line for three consecutive shifts",
+      "severity": "high",
+      "affected_kpis": ["kpi_first_pass_yield", "kpi_rework_rate", "kpi_defect_rate"],
+      "expected_narrative": "FPY on {worst_unit} fell to {value}%, meaning more than {rework_clause}% of output is being reworked and consuming capacity from the production pool.",
+      "recommended_decisions": ["Identify the dominant defect type from the non-conformance log", "Audit the process parameters at the station with the highest defect contribution", "Implement short-interval controls on the affected station until FPY recovers"]
+    },
+    {
+      "id": "attainment_shortfall",
+      "trigger": "production attainment falls below 90% for three or more consecutive days",
+      "severity": "high",
+      "affected_kpis": ["kpi_production_attainment", "kpi_schedule_adherence", "kpi_production_throughput"],
+      "expected_narrative": "Production attainment at {worst_unit} fell to {value}% for {duration_clause} days, creating a cumulative shortfall of {gap_clause} units against the supply plan.",
+      "recommended_decisions": ["Publish a daily recovery plan showing exactly which shifts recover the shortfall", "Identify and eliminate the top attainment driver (downtime, quality, changeover)", "Communicate the supply risk to the customer supply chain and revise delivery commitments"]
+    },
+    {
+      "id": "mtbf_decline",
+      "trigger": "MTBF on a critical-path machine falls more than 20% below its 90-day average",
+      "severity": "medium",
+      "affected_kpis": ["kpi_mtbf", "kpi_unplanned_downtime", "kpi_availability"],
+      "expected_narrative": "MTBF on {worst_unit} declined to {value} hours, signalling accelerating reliability deterioration before it shows up in OEE.",
+      "recommended_decisions": ["Schedule an immediate condition assessment on the affected machine", "Advance the next preventive maintenance interval for the at-risk machine", "Review spare parts stock for the likely failure modes"]
+    },
+    {
+      "id": "quality_escape",
+      "trigger": "defective units shipped to customers or passed to downstream assembly before inspection",
+      "severity": "critical",
+      "affected_kpis": ["kpi_defect_rate", "kpi_first_pass_yield", "kpi_quality_rate"],
+      "expected_narrative": "A quality escape at {worst_unit} was detected at {detection_point}, requiring a customer notification and field containment action.",
+      "recommended_decisions": ["Issue a customer quality alert and initiate field containment", "Audit the inspection process that failed to detect the defect", "Implement 100% inspection at the escape point until root cause is resolved"]
+    },
+    {
+      "id": "wip_accumulation",
+      "trigger": "WIP inventory turns fall below 50% of the target turns rate for two consecutive months",
+      "severity": "medium",
+      "affected_kpis": ["kpi_wip_inventory_turns", "kpi_production_cycle_time", "kpi_changeover_time"],
+      "expected_narrative": "WIP turns at {worst_unit} fell to {value} per year, indicating WIP accumulation that is extending lead time and tying up working capital.",
+      "recommended_decisions": ["Identify the bottleneck creating the WIP queue and reduce its cycle time or increase its capacity", "Review batch size policy and reduce minimum batch sizes where changeover time allows", "Implement a WIP cap at the bottleneck station and enforce it"]
+    }
+  ],
+  "kpi_dependency_graph": {
+    "oee": ["machine_availability", "machine_performance", "quality_rate"],
+    "machine_availability": ["unplanned_downtime", "machine_mtbf"],
+    "machine_performance": ["production_cycle_time", "changeover_time"],
+    "quality_rate": ["defect_rate", "rework_rate"],
+    "first_pass_yield": ["defect_rate", "rework_rate", "quality_rate"],
+    "production_throughput": ["oee", "capacity_utilization", "production_attainment"],
+    "production_attainment": ["production_throughput", "production_schedule_adherence"],
+    "capacity_utilization": ["line_utilization", "machine_utilization"],
+    "line_utilization": ["machine_utilization", "changeover_time"],
+    "unplanned_downtime": ["machine_mtbf", "machine_mttr"],
+    "machine_availability": ["machine_mtbf", "unplanned_downtime"],
+    "production_yield": ["scrap_rate", "rework_rate"],
+    "scrap_rate": ["defect_rate"],
+    "rework_rate": ["defect_rate"],
+    "wip_inventory_turns": ["production_cycle_time", "changeover_time", "production_throughput"],
+    "production_schedule_adherence": ["unplanned_downtime", "changeover_time"]
+  },
+  "executive_objectives": [
+    { "id": "improve_oee", "name": "Improve OEE", "primary_kpis": ["oee"] },
+    { "id": "reduce_downtime", "name": "Reduce Downtime", "primary_kpis": ["unplanned_downtime"] },
+    { "id": "improve_quality", "name": "Improve Quality", "primary_kpis": ["quality_rate", "defect_rate", "scrap_rate"] },
+    { "id": "increase_throughput", "name": "Increase Throughput", "primary_kpis": ["production_throughput"] }
+  ]
+}

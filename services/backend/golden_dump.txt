@@ -1,0 +1,531 @@
+====================================================================================================
+FILE: gen-25ef62dd-detailed.json   DOMAIN(auto): retail   MTIME: 2026-07-09T20:14:12.872504+00:00
+HEADLINE: ''
+EXEC SUMMARY: ''
+KPIS (4):
+  - 'Revenue_INR' format=currency value=1191189969.0 change_pct=17.7
+  - 'Order_Count' format=compact value=1370076.0 change_pct=16.5
+  - 'Gross_Margin_Pct' format=percent value=35.16 change_pct=-1.7
+  - 'Active_Customers' format=compact value=1036260.0 change_pct=17.3
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (0):
+FORECASTS (0):
+CONFIDENCE: score=None label='' factors={} reasons=[]
+
+====================================================================================================
+FILE: gen-dc518774-detailed.json   DOMAIN(auto): retail   MTIME: 2026-07-09T20:14:12.906573+00:00
+HEADLINE: ''
+EXEC SUMMARY: ''
+KPIS (6):
+  - 'Sales_Liters' format=compact value=377114349.0 change_pct=0.7
+  - 'Revenue_INR' format=currency value=36858408023.0 change_pct=0.7
+  - 'Customers' format=compact value=14734168.0 change_pct=0.3
+  - 'Profit_Margin' format=percent value=13.23 change_pct=0.3
+  - 'Marketing_Spend' format=currency value=2047115771.0 change_pct=1.2
+  - 'Employee_Count' format=compact value=831581.0 change_pct=0.3
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (0):
+FORECASTS (0):
+CONFIDENCE: score=None label='' factors={} reasons=[]
+
+====================================================================================================
+FILE: gen-d25a9b16-detailed.json   DOMAIN(auto): retail   MTIME: 2026-07-09T20:14:12.902453+00:00
+HEADLINE: ''
+EXEC SUMMARY: ''
+KPIS (6):
+  - 'Sales_Liters' format=compact value=377114349.0 change_pct=0.7
+  - 'Revenue_INR' format=currency value=36858408023.0 change_pct=0.7
+  - 'Customers' format=compact value=14734168.0 change_pct=0.3
+  - 'Profit_Margin' format=percent value=13.23 change_pct=0.3
+  - 'Marketing_Spend' format=currency value=2047115771.0 change_pct=1.2
+  - 'Employee_Count' format=compact value=831581.0 change_pct=0.3
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (0):
+FORECASTS (0):
+CONFIDENCE: score=None label='' factors={} reasons=[]
+
+====================================================================================================
+FILE: gen-db2af21d-detailed.json   DOMAIN(auto): hr   MTIME: 2026-07-18T12:48:14.357981+00:00
+HEADLINE: ''
+EXEC SUMMARY: ''
+KPIS (6):
+  - 'headcount' format=compact value=758.52 change_pct=3.1
+  - 'employee_attrition_rate' format=percent value=11.55 change_pct=0.8
+  - 'employee_retention_rate' format=percent value=88.7 change_pct=-0.4
+  - 'absenteeism_rate' format=percent value=4.47 change_pct=0.6
+  - 'payroll_cost' format=currency value=9077772916.0 change_pct=0.6
+  - 'cost_per_hire' format=currency value=85372.3 change_pct=-0.3
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (0):
+FORECASTS (0):
+CONFIDENCE: score=None label='' factors={} reasons=[]
+
+====================================================================================================
+FILE: sem-app_data_hr_-medium.json   DOMAIN(auto): hr   MTIME: 2026-07-19T12:23:33.700234+00:00
+HEADLINE: 'Payroll Cost Has Plateaued'
+EXEC SUMMARY: ''
+KPIS (6):
+  - 'Employee Attrition Rate' format=percent value=1154.6 change_pct=-0.1
+  - 'Employee Retention Rate' format=percent value=8869.86 change_pct=-0.6
+  - 'Absenteeism Rate' format=percent value=447.15 change_pct=2.6
+  - 'Offer Acceptance Rate' format=percent value=8004.66 change_pct=0.1
+  - 'Payroll Cost' format=currency value=9077772916.0 change_pct=11.9
+  - 'Payroll Cost' format=currency value=388053919.36 change_pct=-44.24
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (0):
+FORECASTS (1):
+  - metric='Payroll Cost' conf=0.715 quality_label='high' horizon=12 has_scenarios=False
+CONFIDENCE: score=42.7 label='Low' factors={'forecastConfidence': 71.5, 'entityConfidence': 35.0, 'riskCertainty': 83.0, 'opportunityQuality': 30.0, 'driverReliability': 78.0, 'traceability': 40.0} reasons=['No statistically reliable entity-level cause — directional confidence is limited.', 'Forecast confidence is available (72/100), used only to corroborate.']
+
+====================================================================================================
+FILE: sem-app_uploads_-detailed.json   DOMAIN(auto): hr   MTIME: 2026-07-18T19:09:33.230297+00:00
+HEADLINE: 'Payroll Cost Has Plateaued'
+EXEC SUMMARY: ''
+KPIS (2):
+  - 'Payroll Cost' format=currency value=9077772916.0 change_pct=11.9
+  - 'Payroll Cost' format=currency value=388053919.36 change_pct=-44.24
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (0):
+FORECASTS (1):
+  - metric='Payroll Cost' conf=0.715 quality_label='high' horizon=12 has_scenarios=False
+CONFIDENCE: score=42.7 label='Low' factors={'forecastConfidence': 71.5, 'entityConfidence': 35.0, 'riskCertainty': 83.0, 'opportunityQuality': 30.0, 'driverReliability': 78.0, 'traceability': 40.0} reasons=['No statistically reliable entity-level cause — directional confidence is limited.', 'Forecast confidence is available (72/100), used only to corroborate.']
+
+====================================================================================================
+FILE: sem-app_data_saa-medium.json   DOMAIN(auto): saas   MTIME: 2026-07-19T12:25:39.970766+00:00
+HEADLINE: 'Mrr Has Plateaued'
+EXEC SUMMARY: 'Across accounts, subscriptions and users, recurring revenue has held broadly flat over the period. Mrr moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Mrr stands at $769.4M. Enterprise accounts for 28% of Mrr ($213,413,950 of $769,'
+KPIS (7):
+  - 'Logo Churn Rate' format=percent value=324.79 change_pct=-1.9
+  - 'Revenue Churn Rate' format=percent value=376.03 change_pct=4.3
+  - 'Renewal Rate' format=percent value=8642.37 change_pct=-0.8
+  - 'Trial Conversion Rate' format=percent value=2010.07 change_pct=-13.0
+  - 'Mrr' format=currency value=769368701.0 change_pct=8.9
+  - 'Arr' format=currency value=9232424412.0 change_pct=8.9
+  - 'Mrr' format=currency value=40044812.81 change_pct=-33.39
+DRIVERS (5):
+  - metric='Mrr' contrib_pct=132.5 conf=0.95 evidence='Mrr growth is concentrated — Referral alone drove 133% of the change MoM.'
+  - metric='Mrr' contrib_pct=132.5 conf=0.95 evidence='Mrr growth was primarily driven by Referral, which contributed 133% of total Mrr growth MoM.'
+  - metric='Mrr' contrib_pct=132.1 conf=0.9 evidence='Mrr growth was driven primarily by volume (Bookings), which accounts for 132% of the change MoM.'
+  - metric='Mrr' contrib_pct=-121.8 conf=0.95 evidence='Inbound Marketing moved against the trend, offsetting 122% of Mrr growth MoM.'
+  - metric='Mrr' contrib_pct=54.8 conf=0.77 evidence='Mrr growth was also driven by Outbound Sales, which contributed 55% of total Mrr growth MoM.'
+RISKS (3):
+  - metric='Mrr' severity=0.95 conf=0.95 evidence=['Mrr growth is concentrated — Referral alone drove 133% of the change MoM.', 'Referral contributed 132% of Mrr growth MoM.']
+  - metric='Mrr' severity=0.92 conf=0.9 evidence=['Mrr growth was driven primarily by volume (Bookings), which accounts for 132% of the change MoM.', '']
+  - metric='Mrr' severity=0.723 conf=0.742 evidence=['', 'That is a 42-point slowdown in momentum.']
+RECOMMENDATIONS (2):
+  - title='Diversify Mrr beyond Referral' metric='Mrr' action='' rationale='A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth.' expected_impact='Reduces the exposure of projected Mrr performance to a single point of failure, narrowing downside risk.' conf=0.95
+  - title='Mitigate fading Mrr momentum' metric='Mrr' action='' rationale='Momentum is fading: the 42-point gap between realised and projected Mrr growth signals the current trajectory is cooling over the next 12 months.' expected_impact='Moves Mrr toward the best case (~48,699,007) and away from the worst (~31,390,619).' conf=0.742
+FORECASTS (1):
+  - metric='Mrr' conf=0.742 quality_label='high' horizon=12 has_scenarios=False
+CONFIDENCE: score=44.1 label='Low' factors={'forecastConfidence': 74.2, 'entityConfidence': 35.0, 'riskCertainty': 95.0, 'opportunityQuality': 30.0, 'driverReliability': 90.4, 'traceability': 40.0} reasons=['No statistically reliable entity-level cause — directional confidence is limited.', 'Forecast confidence is available (74/100), used only to corroborate.']
+
+====================================================================================================
+FILE: sem-p51_saas-detailed.json   DOMAIN(auto): saas   MTIME: 2026-07-09T20:14:13.125246+00:00
+HEADLINE: 'Recurring Revenue Is Gradually Eroding'
+EXEC SUMMARY: 'Across accounts, subscriptions and users, recurring revenue is gradually eroding over the period. Mrr Usd movement is attributable primarily to Enterprise (Plan), which fell 1,328,711.00 (-43%) — 70% of gross Mrr Usd movement. Mrr Usd stands at $10.3M. Enterprise accounts for 71% of Mrr Usd ($7,294,746 of $10,316,427); lowest is Pro ($1,088,583). Looking ahead, Mrr Usd is projected to decline 4.8%'
+KPIS (4):
+  - 'Mrr Usd' format=currency value=10316427.0 change_pct=19.8
+  - 'ARPU' format=currency value=114626.97 change_pct=12.4
+  - 'Mrr Usd' format=currency value=397756.59 change_pct=-4.84
+  - 'Record Count' format=number value=3.0 change_pct=0.0
+DRIVERS (4):
+  - metric='Mrr Usd' contrib_pct=76.7 conf=0.88 evidence='Mrr Usd growth is concentrated — Enterprise alone drove 77% of the change YoY.'
+  - metric='Mrr Usd' contrib_pct=76.7 conf=0.88 evidence='Mrr Usd growth was primarily driven by Enterprise, which contributed 77% of total Mrr Usd growth YoY.'
+  - metric='Mrr Usd' contrib_pct=14.8 conf=0.57 evidence='Mrr Usd growth was also driven by Starter, which contributed 15% of total Mrr Usd growth YoY.'
+  - metric='Mrr Usd' contrib_pct=8.5 conf=0.54 evidence='Mrr Usd growth was also driven by Pro, which contributed 8% of total Mrr Usd growth YoY.'
+RISKS (2):
+  - metric='Mrr Usd' severity=0.617 conf=0.88 evidence=['Mrr Usd growth is concentrated — Enterprise alone drove 77% of the change YoY.', 'Enterprise contributed 77% of Mrr Usd growth YoY.']
+  - metric='Mrr Usd' severity=0.546 conf=0.966 evidence=['', 'That is a 25-point slowdown in momentum.']
+RECOMMENDATIONS (2):
+  - title='Mitigate fading Mrr Usd momentum' metric='Mrr Usd' action='' rationale='Momentum is fading: the 25-point gap between realised and projected Mrr Usd growth signals the current trajectory is cooling over the next 12 months. Mrr Usd is projected to decline 5% over the next 1' expected_impact='Moves Mrr Usd toward the best case (~398,014) and away from the worst (~397,499).' conf=0.966
+  - title='Diversify Mrr Usd beyond Enterprise' metric='Mrr Usd' action='' rationale='A slowdown in Enterprise would materially reduce Mrr Usd over the next 12 months, since it accounts for 77% of the growth. Mrr Usd is projected to decline 5% over the next 12 months (high confidence);' expected_impact='Reduces the exposure of projected Mrr Usd performance to a single point of failure, narrowing downside risk.' conf=0.88
+FORECASTS (2):
+  - metric='Mrr Usd' conf=0.966 quality_label='high' horizon=12 has_scenarios=True
+  - metric='Record Count' conf=1.0 quality_label='high' horizon=12 has_scenarios=False
+CONFIDENCE: score=90.3 label='High' factors={'forecastConfidence': 96.6, 'entityConfidence': 90.0, 'riskCertainty': 96.6, 'opportunityQuality': 70.0} reasons=['Strong evidence: concentrated entity cause (90/100).', 'Forecast confidence is available (97/100), used only to corroborate.']
+
+====================================================================================================
+FILE: sem-app_data_crm-medium.json   DOMAIN(auto): crm   MTIME: 2026-07-19T12:23:27.389258+00:00
+HEADLINE: 'Customer Lifetime Value Has Plateaued'
+EXEC SUMMARY: 'Across accounts, customer segments and dealers, customer value and experience has held broadly flat over the period. Customer Lifetime Value moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Digital accounts for 18% of Record Count ('
+KPIS (4):
+  - 'Customer Retention Rate' format=percent value=8337.3 change_pct=1.6
+  - 'Customer Churn Rate' format=percent value=1635.95 change_pct=-9.7
+  - 'Conversion Rate' format=percent value=2157.44 change_pct=0.3
+  - 'Complaint Rate' format=percent value=278.8 change_pct=-10.2
+DRIVERS (4):
+  - metric='Record Count' contrib_pct=335.1 conf=0.9 evidence='Record Count growth was driven primarily by volume (Customer Lifetime Value), which accounts for 335% of the change MoM.'
+  - metric='Record Count' contrib_pct=-266.7 conf=0.95 evidence='Digital moved against the trend, offsetting 267% of Record Count growth MoM.'
+  - metric='Record Count' contrib_pct=266.7 conf=0.95 evidence='Record Count growth was also driven by Dealer, which contributed 267% of total Record Count growth MoM.'
+  - metric='Record Count' contrib_pct=166.7 conf=0.95 evidence='Restates the same evidence already covered under "Dealer — Record Count growth driver" — see that section for detail.'
+RISKS (1):
+  - metric='Record Count' severity=0.92 conf=0.9 evidence=['Record Count growth was driven primarily by volume (Customer Lifetime Value), which accounts for 335% of the change MoM.', '']
+RECOMMENDATIONS (1):
+  - title='' metric='Record Count' action='' rationale='' expected_impact='Reduces the exposure of projected Record Count performance to a single point of failure, narrowing downside risk.' conf=0.9
+FORECASTS (0):
+CONFIDENCE: score=39.8 label='Low' factors={'forecastConfidence': 50.0, 'entityConfidence': 35.0, 'riskCertainty': 90.0, 'opportunityQuality': 30.0, 'driverReliability': 50.0, 'traceability': 40.0} reasons=['No statistically reliable entity-level cause — directional confidence is limited.', 'Forecast confidence is moderate by default (50/100), used only to corroborate.']
+
+====================================================================================================
+FILE: sem-crm-detailed.json   DOMAIN(auto): crm   MTIME: 2026-07-19T12:20:23.692832+00:00
+HEADLINE: 'Customer Lifetime Value Has Plateaued'
+EXEC SUMMARY: 'Across accounts, customer segments and dealers, customer value and experience has held broadly flat over the period. Customer Lifetime Value moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. In business terms, Value of a customer ove'
+KPIS (1):
+  - 'Customer Lifetime Value' format=number value=78000.0 change_pct=10.0
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (1):
+  - title='' metric='Customer Lifetime Value' action='Reinforce the top contributors to Customer Lifetime Value and protect the conditions enabling this 10.0% performance.' rationale="This matters strategically: it is reinforcing the business's core growth engine." expected_impact='Sustained, this 10.0% strengthens the performance base heading into the next planning cycle and creates room for strategic investment.' conf=0.56
+FORECASTS (0):
+CONFIDENCE: score=39.0 label='Low' factors={} reasons=['No statistically reliable entity-level cause — directional confidence is limited.', 'Forecast confidence is moderate by default (50/100), used only to corroborate.']
+
+====================================================================================================
+FILE: sem-audit_chinoo-detailed.json   DOMAIN(auto): chinook   MTIME: 2026-07-09T20:14:12.984108+00:00
+HEADLINE: 'Sales Has Plateaued'
+EXEC SUMMARY: 'Across customers, tracks and artists, sales has held broadly flat over the period. Customer Count has remained effectively flat for 5 periods. The business is not experiencing a downturn — it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline. Customer Count ranges from 13 in USA to 1 in Argentina — a 92% spread worth investigating.'
+KPIS (2):
+  - 'Customer Count' format=number value=59.0 change_pct=-2.1
+  - 'Invoice Count' format=number value=412.0 change_pct=-3.6
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (1):
+  - title='' metric='Customer Count' action='Add Customer Count to the executive watch list and investigate its early-stage drivers before the 2.1% movement becomes structurally entrenched.' rationale='' expected_impact='' conf=0.93
+FORECASTS (0):
+CONFIDENCE: score=73.1 label='Moderate' factors={'forecastConfidence': 96.8, 'entityConfidence': 73.9, 'riskCertainty': 50.0, 'opportunityQuality': 35.0} reasons=['Strong evidence: stasis verdict (74/100).', 'Forecast confidence is available (97/100), used only to corroborate.']
+
+====================================================================================================
+FILE: sem-chinook-detailed.json   DOMAIN(auto): chinook   MTIME: 2026-07-10T06:31:20.337903+00:00
+HEADLINE: 'Sales Has Plateaued'
+EXEC SUMMARY: 'Across customers, tracks and artists, sales has held broadly flat over the period. Customer Count has remained effectively flat for 5 periods. The business is not experiencing a downturn — it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline. Customer Count ranges from 13 in USA to 1 in Argentina — a 92% spread worth investigating.'
+KPIS (4):
+  - 'Total' format=number value=2328.6 change_pct=-3.7
+  - 'Customer Count' format=number value=59.0 change_pct=-2.1
+  - 'Record Count' format=number value=6.65 change_pct=-5.02
+  - 'Customer Count' format=number value=6.64 change_pct=-5.11
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (2):
+  - title='' metric='Customer Count' action='Add Customer Count to the executive watch list and investigate its early-stage drivers before the 2.1% movement becomes structurally entrenched.' rationale='' expected_impact='' conf=0.93
+  - title='' metric='Total' action='Add Total to the executive watch list and investigate its early-stage drivers before the 3.7% movement becomes structurally entrenched.' rationale='' expected_impact='' conf=0.43
+FORECASTS (2):
+  - metric='Record Count' conf=0.967 quality_label='high' horizon=12 has_scenarios=False
+  - metric='Customer Count' conf=0.967 quality_label='high' horizon=12 has_scenarios=False
+CONFIDENCE: score=73.0 label='Moderate' factors={'forecastConfidence': 96.7, 'entityConfidence': 73.9, 'riskCertainty': 50.0, 'opportunityQuality': 35.0} reasons=['Strong evidence: stasis verdict (74/100).', 'Forecast confidence is available (97/100), used only to corroborate.']
+
+====================================================================================================
+FILE: gen-f0b63894-detailed.json   DOMAIN(auto): marketing   MTIME: 2026-07-10T10:13:39.066649+00:00
+HEADLINE: ''
+EXEC SUMMARY: ''
+KPIS (6):
+  - 'ad_spend' format=currency value=121822727.0 change_pct=1.9
+  - 'ad_impressions' format=compact value=297757445.0 change_pct=-2.6
+  - 'ad_clicks' format=compact value=13336604.0 change_pct=-3.9
+  - 'click_through_rate' format=percent value=4.51 change_pct=-2.2
+  - 'return_on_ad_spend' format=currency value=5957.76 change_pct=1.1
+  - 'customer_acquisition_cost' format=currency value=501005.87 change_pct=-0.7
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (0):
+FORECASTS (0):
+CONFIDENCE: score=None label='' factors={} reasons=[]
+
+====================================================================================================
+FILE: sem-app_data_log-medium.json   DOMAIN(auto): logistics   MTIME: 2026-07-19T12:25:36.397878+00:00
+HEADLINE: 'Freight Spend Has Plateaued'
+EXEC SUMMARY: 'Across shipments, routes and carriers, throughput has held broadly flat over the period. Freight Spend moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Freight Spend stands at $551.0M. Freight Spend is broadly stable (-1.5% MoM). Ca'
+KPIS (6):
+  - 'Shipment On Time Rate' format=percent value=8853.23 change_pct=0.9
+  - 'Delivery Success Rate' format=percent value=9066.58 change_pct=-0.7
+  - 'Vehicle Utilization Rate' format=percent value=7530.55 change_pct=-2.6
+  - 'Damage Rate' format=percent value=206.49 change_pct=-8.0
+  - 'Freight Spend' format=currency value=551031885.0 change_pct=-1.5
+  - 'Freight Spend' format=currency value=24727904.25 change_pct=-40.36
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (1):
+  - title='Mitigate fading Freight Spend momentum' metric='Freight Spend' action='' rationale='' expected_impact='Moves Freight Spend toward the best case (~31,810,251) and away from the worst (~17,645,557).' conf=0.6
+FORECASTS (1):
+  - metric='Freight Spend' conf=0.702 quality_label='high' horizon=12 has_scenarios=True
+CONFIDENCE: score=39.5 label='Low' factors={'forecastConfidence': 70.2, 'entityConfidence': 35.0, 'riskCertainty': 50.0, 'opportunityQuality': 30.0, 'driverReliability': 50.0, 'traceability': 40.0} reasons=['No statistically reliable entity-level cause — directional confidence is limited.', 'Forecast confidence is available (70/100), used only to corroborate.']
+
+====================================================================================================
+FILE: sem-logistics_ex-detailed.json   DOMAIN(auto): logistics   MTIME: 2026-07-09T20:14:13.072021+00:00
+HEADLINE: 'The Business Is Standing Still'
+EXEC SUMMARY: 'Record Count moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. V444_0 accounts for 68% of Record Count (6,264 of 9,215); lowest is V44_3 (854). The business is in a growth posture.'
+KPIS (0):
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (2):
+  - title='' metric='Record Count' action='Monitor Record Count for directional confirmation before committing resources — the signal is not yet decisive enough to act on.' rationale='' expected_impact='Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Record Count.' conf=0.63
+  - title='' metric='Weight' action='Monitor Weight for directional confirmation before committing resources — the signal is not yet decisive enough to act on.' rationale='' expected_impact='Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Weight.' conf=0.49
+FORECASTS (0):
+CONFIDENCE: score=31.5 label='Low' factors={} reasons=[]
+
+====================================================================================================
+FILE: sem-app_data_man-medium.json   DOMAIN(auto): manufacturing   MTIME: 2026-07-19T12:25:33.407858+00:00
+HEADLINE: 'Record Count Has Plateaued'
+EXEC SUMMARY: 'Across plants, production lines and work orders, output has held broadly flat over the period. Record Count moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Day accounts for 34% of Record Count (410 of 1,200); lowest is Afternoon (3'
+KPIS (4):
+  - 'Quality Rate' format=percent value=9499.72 change_pct=-0.2
+  - 'Scrap Rate' format=percent value=264.98 change_pct=16.8
+  - 'Defect Rate' format=percent value=204.51 change_pct=-6.5
+  - 'Rework Rate' format=percent value=305.0 change_pct=1.8
+DRIVERS (4):
+  - metric='Record Count' contrib_pct=333.3 conf=0.95 evidence='Record Count growth is concentrated — Night alone drove 333% of the change MoM.'
+  - metric='Record Count' contrib_pct=333.3 conf=0.95 evidence='Record Count growth was primarily driven by Night, which contributed 333% of total Record Count growth MoM.'
+  - metric='Record Count' contrib_pct=-166.7 conf=0.95 evidence='Afternoon moved against the trend, offsetting 167% of Record Count growth MoM.'
+  - metric='Record Count' contrib_pct=-66.7 conf=0.83 evidence='Restates the same evidence already covered under "Afternoon — Record Count decline driver" — see that section for detail.'
+RISKS (1):
+  - metric='Record Count' severity=0.95 conf=0.95 evidence=['Record Count growth is concentrated — Night alone drove 333% of the change MoM.', 'Night contributed 333% of Record Count growth MoM.']
+RECOMMENDATIONS (2):
+  - title='Diversify Record Count beyond Night' metric='Record Count' action='' rationale='Restates the same evidence already covered under "Record Count growth concentrated in Night" — see that section for detail.' expected_impact='Reduces the exposure of projected Record Count performance to a single point of failure, narrowing downside risk.' conf=0.95
+  - title='Mitigate fading Record Count momentum' metric='Record Count' action='' rationale='' expected_impact='Moves Record Count toward the best case (~72) and away from the worst (~47).' conf=0.6
+FORECASTS (0):
+CONFIDENCE: score=44.3 label='Low' factors={'forecastConfidence': 74.7, 'entityConfidence': 35.0, 'riskCertainty': 95.0, 'opportunityQuality': 30.0, 'driverReliability': 92.0, 'traceability': 40.0} reasons=['No statistically reliable entity-level cause — directional confidence is limited.', 'Forecast confidence is available (75/100), used only to corroborate.']
+
+====================================================================================================
+FILE: sem-p51_manufact-detailed.json   DOMAIN(auto): manufacturing   MTIME: 2026-07-09T20:14:13.120634+00:00
+HEADLINE: 'Performance Is Gradually Eroding'
+EXEC SUMMARY: 'Performance is gradually eroding over the period. Revenue Usd movement is attributable primarily to Plant-B (Plant), which fell 22,236,640.00 (-60%) — 56% of gross Revenue Usd movement. Revenue Usd stands at $180.4M. Revenue Usd is broadly stable (-15.1% YoY). Plant-B accounts for 51% of Revenue Usd ($91,602,829 of $180,391,606); lowest is Plant-A ($42,796,173). Looking ahead, Revenue Usd is proje'
+KPIS (4):
+  - 'Revenue Usd' format=currency value=180391606.0 change_pct=-15.1
+  - 'Scrap Units' format=number value=56338.0 change_pct=-1.5
+  - 'Revenue Usd' format=currency value=3336372.0 change_pct=-17.99
+  - 'Record Count' format=number value=3.0 change_pct=0.0
+DRIVERS (5):
+  - metric='Revenue Usd' contrib_pct=66.2 conf=0.83 evidence='Revenue Usd decline is concentrated — Plant-B alone drove 66% of the change YoY.'
+  - metric='Revenue Usd' contrib_pct=66.2 conf=0.83 evidence='Revenue Usd decline was primarily driven by Plant-B, which contributed 66% of total Revenue Usd decline YoY.'
+  - metric='Revenue Usd' contrib_pct=60.6 conf=0.61 evidence='Revenue Usd decline was driven primarily by rate (price/value per unit), which accounts for 61% of the change YoY.'
+  - metric='Revenue Usd' contrib_pct=21.6 conf=0.61 evidence='Revenue Usd decline was also driven by Plant-A, which contributed 22% of total Revenue Usd decline YoY.'
+  - metric='Revenue Usd' contrib_pct=12.3 conf=0.56 evidence='Revenue Usd decline was also driven by Plant-C, which contributed 12% of total Revenue Usd decline YoY.'
+RISKS (1):
+  - metric='Revenue Usd' severity=0.512 conf=0.83 evidence=['Revenue Usd decline is concentrated — Plant-B alone drove 66% of the change YoY.', 'Plant-B contributed 66% of Revenue Usd decline YoY.']
+RECOMMENDATIONS (2):
+  - title='Diversify Revenue Usd beyond Plant-B' metric='Revenue Usd' action='' rationale='A slowdown in Plant-B would materially reduce Revenue Usd over the next 12 months, since it accounts for 66% of the decline. Revenue Usd is projected to decline 18% over the next 12 months (high confi' expected_impact='Reduces the exposure of projected Revenue Usd performance to a single point of failure, narrowing downside risk.' conf=0.83
+  - title='Mitigate fading Revenue Usd momentum' metric='Revenue Usd' action='' rationale='Revenue Usd is projected to decline 18% — momentum is deteriorating. Revenue Usd is projected to decline 18% over the next 12 months (high confidence); best case 3,337,521, worst case 3,335,223.' expected_impact='Moves Revenue Usd toward the best case (~3,337,521) and away from the worst (~3,335,223).' conf=0.6
+FORECASTS (2):
+  - metric='Revenue Usd' conf=0.957 quality_label='high' horizon=12 has_scenarios=True
+  - metric='Record Count' conf=1.0 quality_label='high' horizon=12 has_scenarios=False
+CONFIDENCE: score=83.8 label='High' factors={'forecastConfidence': 95.7, 'entityConfidence': 82.8, 'riskCertainty': 83.0, 'opportunityQuality': 70.0} reasons=['Strong evidence: concentrated entity cause (83/100).', 'Forecast confidence is available (96/100), used only to corroborate.']
+
+====================================================================================================
+FILE: sem-app_data_sup-medium.json   DOMAIN(auto): superstore   MTIME: 2026-07-19T12:25:30.277041+00:00
+HEADLINE: 'Sales Has Plateaued'
+EXEC SUMMARY: 'Across outlets, products and customers, sales has held broadly flat over the period. Sales is distributed across segments; no statistically reliable root cause dominates the structure — the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause. Sales stands at $2.3M. West accounts for 32% of Sales ($725,458 of $2,297,201); low'
+KPIS (4):
+  - 'Sales' format=currency value=2297200.86 change_pct=None
+  - 'Profit' format=currency value=286397.02 change_pct=None
+  - 'Margin %' format=percent value=12.47 change_pct=None
+  - 'Quantity' format=number value=37873.0 change_pct=None
+DRIVERS (0):
+RISKS (1):
+  - metric='Sales' severity=0.35 conf=0.6 evidence=['outlook confidence for Sales is low (1.00).']
+RECOMMENDATIONS (0):
+FORECASTS (0):
+CONFIDENCE: score=33.9 label='Low' factors={} reasons=['No statistically reliable entity-level cause — directional confidence is limited.', 'outlook confidence is available (0/100), used only to corroborate.']
+
+====================================================================================================
+FILE: sem-superstore-detailed.json   DOMAIN(auto): superstore   MTIME: 2026-07-09T20:14:13.141750+00:00
+HEADLINE: 'Sales Has Plateaued'
+EXEC SUMMARY: 'Across outlets, products and customers, sales has held broadly flat over the period. Sales is distributed across segments; no statistically reliable root cause dominates the structure — the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause. Sales stands at $2.3M. West accounts for 32% of Sales ($725,458 of $2,297,201); low'
+KPIS (3):
+  - 'Sales' format=currency value=2297200.86 change_pct=None
+  - 'Profit' format=currency value=286397.02 change_pct=None
+  - 'Margin %' format=percent value=12.47 change_pct=None
+DRIVERS (0):
+RISKS (1):
+  - metric='Sales' severity=0.35 conf=0.6 evidence=['outlook confidence for Sales is low (1.00).']
+RECOMMENDATIONS (1):
+  - title='' metric='Sales' action='Monitor Sales for directional confirmation before committing resources — the signal is not yet decisive enough to act on.' rationale='' expected_impact='Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Sales.' conf=0.69
+FORECASTS (0):
+CONFIDENCE: score=32.2 label='Low' factors={} reasons=[]
+
+====================================================================================================
+FILE: sem-northwind-detailed.json   DOMAIN(auto): northwind   MTIME: 2026-07-09T20:14:13.076702+00:00
+HEADLINE: 'A Mixed Picture Across customers and products'
+EXEC SUMMARY: 'Across customers, products and stores, sales shows no single direction over the period. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause. Revenue stands at $448.4M. Revenue is broadly stable (-0.3% YoY). Weste'
+KPIS (8):
+  - 'Order Detail Unit Price' format=currency value=28.85 change_pct=0.2
+  - 'Revenue' format=currency value=448386633.17 change_pct=-0.3
+  - 'Customer Count' format=number value=93.0 change_pct=0.0
+  - 'Order Count' format=number value=16282.0 change_pct=-16.3
+  - 'Product Count' format=number value=77.0 change_pct=0.0
+  - 'Revenue' format=currency value=3369149.0 change_pct=15.25
+  - 'Record Count' format=number value=4400.18 change_pct=12.85
+  - 'Order Count' format=number value=107.42 change_pct=13.07
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (1):
+  - title='' metric='Revenue' action='Monitor Revenue for directional confirmation before committing resources — the signal is not yet decisive enough to act on.' rationale='' expected_impact='Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Revenue.' conf=0.93
+FORECASTS (4):
+  - metric='Revenue' conf=0.952 quality_label='high' horizon=12 has_scenarios=False
+  - metric='Record Count' conf=0.951 quality_label='high' horizon=12 has_scenarios=False
+  - metric='Order Count' conf=0.93 quality_label='high' horizon=12 has_scenarios=False
+  - metric='Product Count' conf=1.0 quality_label='high' horizon=12 has_scenarios=False
+CONFIDENCE: score=43.6 label='Low' factors={'forecastConfidence': 95.2, 'entityConfidence': 35.0, 'riskCertainty': 50.0, 'opportunityQuality': 35.0} reasons=['No statistically reliable entity-level cause — directional confidence is limited.', 'Forecast confidence is available (95/100), used only to corroborate.']
+
+====================================================================================================
+FILE: sem-northwind-medium.json   DOMAIN(auto): northwind   MTIME: 2026-07-19T12:25:20.687352+00:00
+HEADLINE: 'A Mixed Picture Across customers and products'
+EXEC SUMMARY: 'Across customers, products and stores, sales shows no single direction over the period. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause. Revenue stands at $448.4M. Revenue is broadly stable (-0.3% YoY). Weste'
+KPIS (6):
+  - 'Revenue' format=currency value=448386633.17 change_pct=-0.3
+  - 'Customer Count' format=number value=93.0 change_pct=0.0
+  - 'Order Count' format=number value=16282.0 change_pct=-16.3
+  - 'Product Count' format=number value=77.0 change_pct=0.0
+  - 'Revenue' format=currency value=3369149.25 change_pct=15.25
+  - 'Order Count' format=number value=107.42 change_pct=13.07
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (1):
+  - title='' metric='Revenue' action='Monitor Revenue for directional confirmation before committing resources — the signal is not yet decisive enough to act on.' rationale='' expected_impact='Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Revenue.' conf=0.93
+FORECASTS (3):
+  - metric='Revenue' conf=0.952 quality_label='high' horizon=12 has_scenarios=False
+  - metric='Order Count' conf=0.93 quality_label='high' horizon=12 has_scenarios=False
+  - metric='Product Count' conf=1.0 quality_label='high' horizon=12 has_scenarios=False
+CONFIDENCE: score=41.9 label='Low' factors={'forecastConfidence': 95.2, 'entityConfidence': 35.0, 'riskCertainty': 50.0, 'opportunityQuality': 35.0, 'driverReliability': 50.0, 'traceability': 40.0} reasons=['No statistically reliable entity-level cause — directional confidence is limited.', 'Forecast confidence is available (95/100), used only to corroborate.']
+
+====================================================================================================
+FILE: gen-a2410cb5-detailed.json   DOMAIN(auto): finance   MTIME: 2026-07-10T06:37:49.164081+00:00
+HEADLINE: ''
+EXEC SUMMARY: ''
+KPIS (3):
+  - 'TerritoryKey' format=number value=6.21 change_pct=-0.5
+  - 'OrderLineItem' format=number value=1.98 change_pct=1.1
+  - 'OrderQuantity' format=compact value=45314.0 change_pct=-1.9
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (0):
+FORECASTS (0):
+CONFIDENCE: score=None label='' factors={} reasons=[]
+
+====================================================================================================
+FILE: sem-app_data_hpc-medium.json   DOMAIN(auto): pipeline   MTIME: 2026-07-19T12:27:04.856798+00:00
+HEADLINE: 'Maintenance Cost Has Plateaued'
+EXEC SUMMARY: 'Across plants, production lines and work orders, output has held broadly flat over the period. Maintenance Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Maintenance Cost stands at $334.0M. HSD accounts for 25% of Maintenance'
+KPIS (5):
+  - 'Flow Rate' format=percent value=50194.95 change_pct=-5.9
+  - 'Leak Rate' format=percent value=2.49 change_pct=5.7
+  - 'Maintenance Cost' format=currency value=333998866.0 change_pct=8.4
+  - 'Energy Consumption' format=number value=2809800.35 change_pct=7.2
+  - 'Maintenance Cost' format=currency value=19079916.55 change_pct=-28.85
+DRIVERS (5):
+  - metric='Maintenance Cost' contrib_pct=136.4 conf=0.95 evidence='Maintenance Cost growth is concentrated — ATF alone drove 136% of the change MoM.'
+  - metric='Maintenance Cost' contrib_pct=136.4 conf=0.95 evidence='Maintenance Cost growth was primarily driven by ATF, which contributed 136% of total Maintenance Cost growth MoM.'
+  - metric='Maintenance Cost' contrib_pct=72.9 conf=0.73 evidence='Maintenance Cost growth was driven primarily by rate (price/value per unit), which accounts for 73% of the change MoM.'
+  - metric='Maintenance Cost' contrib_pct=-69.8 conf=0.85 evidence='MS moved against the trend, offsetting 70% of Maintenance Cost growth MoM.'
+  - metric='Maintenance Cost' contrib_pct=66.4 conf=0.83 evidence='Restates the same evidence already covered under "ATF — Maintenance Cost growth driver" — see that section for detail.'
+RISKS (2):
+  - metric='Maintenance Cost' severity=0.95 conf=0.95 evidence=['Maintenance Cost growth is concentrated — ATF alone drove 136% of the change MoM.', 'ATF contributed 136% of Maintenance Cost growth MoM.']
+  - metric='Maintenance Cost' severity=0.673 conf=0.766 evidence=['', 'That is a 37-point slowdown in momentum.']
+RECOMMENDATIONS (2):
+  - title='Diversify Maintenance Cost beyond ATF' metric='Maintenance Cost' action='' rationale='A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth.' expected_impact='Reduces the exposure of projected Maintenance Cost performance to a single point of failure, narrowing downside risk.' conf=0.95
+  - title='Mitigate fading Maintenance Cost momentum' metric='Maintenance Cost' action='' rationale='Restates the same evidence already covered under "Maintenance Cost growth is decelerating" — see that section for detail.' expected_impact='Moves Maintenance Cost toward the best case (~22,422,762) and away from the worst (~15,737,072).' conf=0.766
+FORECASTS (1):
+  - metric='Maintenance Cost' conf=0.766 quality_label='high' horizon=12 has_scenarios=False
+CONFIDENCE: score=44.1 label='Low' factors={'forecastConfidence': 76.6, 'entityConfidence': 35.0, 'riskCertainty': 95.0, 'opportunityQuality': 30.0, 'driverReliability': 86.2, 'traceability': 40.0} reasons=['No statistically reliable entity-level cause — directional confidence is limited.', 'Forecast confidence is available (77/100), used only to corroborate.']
+
+====================================================================================================
+FILE: sem-p51_lpg_term-detailed.json   DOMAIN(auto): lpg   MTIME: 2026-07-09T20:14:13.117116+00:00
+HEADLINE: 'A Mixed Picture Across operations'
+EXEC SUMMARY: 'Performance shows no single direction over the period. Revenue Inr moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause. Revenue Inr stands at $81.0B. Haldia accounts for 31% of Revenue Inr ($25,027,945,268 of $80,962,619'
+KPIS (3):
+  - 'Revenue Inr' format=currency value=80962619959.0 change_pct=-0.5
+  - 'Revenue Inr' format=currency value=2819486208.0 change_pct=-1.96
+  - 'Record Count' format=number value=4.0 change_pct=0.0
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (1):
+  - title='Mitigate fading Revenue Inr momentum' metric='Revenue Inr' action='' rationale='' expected_impact='Moves Revenue Inr toward the best case (~2,819,526,144) and away from the worst (~2,819,446,272).' conf=0.6
+FORECASTS (2):
+  - metric='Revenue Inr' conf=0.995 quality_label='high' horizon=12 has_scenarios=False
+  - metric='Record Count' conf=1.0 quality_label='high' horizon=12 has_scenarios=False
+CONFIDENCE: score=43.9 label='Low' factors={'forecastConfidence': 99.5, 'entityConfidence': 35.0, 'riskCertainty': 50.0, 'opportunityQuality': 30.0} reasons=['No statistically reliable entity-level cause — directional confidence is limited.', 'Forecast confidence is available (100/100), used only to corroborate.']
+
+====================================================================================================
+FILE: sem-formula1-detailed.json   DOMAIN(auto): unclassified   MTIME: 2026-07-09T20:14:13.046404+00:00
+HEADLINE: 'Championship Performance Has Plateaued'
+EXEC SUMMARY: 'Across drivers, constructors and races, championship performance has held broadly flat over the period. Result Points moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Result Points moved +229.6% over the period (per-period totals; l'
+KPIS (3):
+  - 'Result Points' format=number value=38076.55 change_pct=229.6
+  - 'Standing Points' format=number value=337050.81 change_pct=None
+  - 'Wins' format=number value=7665.0 change_pct=None
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (1):
+  - title='' metric='Result Points' action='Monitor Result Points for directional confirmation before committing resources — the signal is not yet decisive enough to act on.' rationale='' expected_impact='Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Result Points.' conf=1.0
+FORECASTS (0):
+CONFIDENCE: score=37.8 label='Low' factors={} reasons=[]
+
+====================================================================================================
+FILE: sem-olist_ecomme-detailed.json   DOMAIN(auto): unclassified   MTIME: 2026-07-09T20:14:13.091237+00:00
+HEADLINE: 'The Business Is Standing Still'
+EXEC SUMMARY: 'Record Count moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. credit_card accounts for 74% of Record Count (76,795 of 103,886); lowest is not_defined (3). Overall, the business is in a growth posture.'
+KPIS (0):
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (3):
+  - title='' metric='Record Count' action='Monitor Record Count for directional confirmation before committing resources — the signal is not yet decisive enough to act on.' rationale='' expected_impact='Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Record Count.' conf=0.65
+  - title='' metric='Payment Installments' action='Monitor Payment Installments for directional confirmation before committing resources — the signal is not yet decisive enough to act on.' rationale='' expected_impact='Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Payment Installments.' conf=0.74
+  - title='' metric='Payment Sequential' action='Monitor Payment Sequential for directional confirmation before committing resources — the signal is not yet decisive enough to act on.' rationale='' expected_impact='Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Payment Sequential.' conf=0.6
+FORECASTS (0):
+CONFIDENCE: score=31.5 label='Low' factors={} reasons=[]
+
+====================================================================================================
+FILE: sem-dvd_rental-detailed.json   DOMAIN(auto): unclassified   MTIME: 2026-07-09T20:14:13.041336+00:00
+HEADLINE: 'Rental Revenue Has Plateaued'
+EXEC SUMMARY: 'Across rentals, titles and customers, rental revenue has held broadly flat over the period. Amount moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Amount stands at $61.3K. PG-13 accounts for 22% of Record Count (223 of 1,000); lowe'
+KPIS (1):
+  - 'Amount' format=currency value=61312.04 change_pct=None
+DRIVERS (0):
+RISKS (1):
+  - metric='Amount' severity=0.35 conf=0.7 evidence=['Forecast confidence for Amount is low (1.00).', 'Only 1 periods of history are available to project from.']
+RECOMMENDATIONS (1):
+  - title='' metric='Rental Duration' action='Monitor Rental Duration for directional confirmation before committing resources — the signal is not yet decisive enough to act on.' rationale='' expected_impact='Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Rental Duration.' conf=0.24
+FORECASTS (0):
+CONFIDENCE: score=33.0 label='Low' factors={} reasons=[]
+
+====================================================================================================
+FILE: sem-gate_traffic-detailed.json   DOMAIN(auto): unclassified   MTIME: 2026-07-09T20:14:13.054799+00:00
+HEADLINE: 'The Business Is Standing Still'
+EXEC SUMMARY: 'Record Count moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Loading accounts for 58% of Record Count (55,294 of 94,719); lowest is Unloading (39,425). The business is in a growth posture.'
+KPIS (0):
+DRIVERS (0):
+RISKS (0):
+RECOMMENDATIONS (3):
+  - title='' metric='Record Count' action='Monitor Record Count for directional confirmation before committing resources — the signal is not yet decisive enough to act on.' rationale='' expected_impact='Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Record Count.' conf=0.59
+  - title='' metric='Dwell Time Minutes' action='Monitor Dwell Time Minutes for directional confirmation before committing resources — the signal is not yet decisive enough to act on.' rationale='' expected_impact='Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Dwell Time Minutes.' conf=0.41
+  - title='' metric='Driver Waiting Time' action='Monitor Driver Waiting Time for directional confirmation before committing resources — the signal is not yet decisive enough to act on.' rationale='' expected_impact='Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Driver Waiting Time.' conf=0.25
+FORECASTS (0):
+CONFIDENCE: score=31.5 label='Low' factors={} reasons=[]
+
+====================================================================================================
+FILE: sem-telco_churn-detailed.json   DOMAIN(auto): unclassified   MTIME: 2026-07-09T20:14:13.146419+00:00
+HEADLINE: 'Current Business Structure'
+EXEC SUMMARY: 'Record Count is distributed across segments; no statistically reliable root cause dominates the structure — the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause. No accounts for 73% of Record Count (5,174 of 7,043); lowest is Yes (1,869). Overall, the business is in a growth posture.'
+KPIS (0):
+DRIVERS (0):
+RISKS (1):
+  - metric='Record Count' severity=0.35 conf=0.6 evidence=['outlook confidence for Record Count is low (1.00).']
+RECOMMENDATIONS (1):
+  - title='Stabilize the Record Count outlook' metric='Record Count' action='Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count outlook.' rationale='Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history.' expected_impact='Narrows the gap between the best- and worst-case Record Count scenarios, making plans more robust to surprise.' conf=0.6
+FORECASTS (0):
+CONFIDENCE: score=32.2 label='Low' factors={} reasons=[]
+
+====================================================================================================
+FILE: sem-cardekho-detailed.json   DOMAIN(auto): unclassified   MTIME: 2026-07-09T20:14:12.990393+00:00
+HEADLINE: 'Current Business Structure'
+EXEC SUMMARY: 'Record Count is distributed across segments; no statistically reliable root cause dominates the structure — the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause. Dealer accounts for 62% of Record Count (9,539 of 15,411); lowest is Trustmark Dealer (173). The business is in a growth posture.'
+KPIS (0):
+DRIVERS (0):
+RISKS (1):
+  - metric='Record Count' severity=0.35 conf=0.6 evidence=['outlook confidence for Record Count is low (1.00).']
+RECOMMENDATIONS (1):
+  - title='Stabilize the Record Count outlook' metric='Record Count' action='Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count outlook.' rationale='Decisions anchored to the Record Count outlook carry elevated risk — the projection is not well-supported by the available history.' expected_impact='Narrows the gap between the best- and worst-case Record Count scenarios, making plans more robust to surprise.' conf=0.6
+FORECASTS (0):
+CONFIDENCE: score=32.2 label='Low' factors={} reasons=[]

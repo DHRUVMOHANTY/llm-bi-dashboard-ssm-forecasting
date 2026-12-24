@@ -1,0 +1,22 @@
+{
+  "pack_id": "generic/marketing",
+  "version": "1.0.0",
+  "compatibility_version": "ekl-1",
+  "status": "approved",
+  "owner": "marketing-knowledge",
+  "reviewer": "domain-review-board",
+  "approved_by": "domain-review-board",
+  "created_at": "2026-07-04T00:00:00Z",
+  "updated_at": "2026-07-04T00:00:00Z",
+  "last_review": null,
+  "next_review_due": "2027-07-04T00:00:00Z",
+  "change_note": "Phase 53L: Enterprise Marketing pack (campaign performance, paid media, demand generation, promotions, brand and market share, digital marketing, commercial growth). Generic (not HPCL-specific); works across retail, telecom, banking, manufacturing, energy and SaaS. Inherits core only; REUSES core/finance revenue+cost for the value spine, core/products brand for awareness/share, core/people customer for the acquisition spine. Domain-isolated from CRM/Retail/Finance/SaaS: no bare conversion_rate/lead_conversion/customer_acquisition/engagement_rate/mql/sql surfaces (CRM owns those); no discount/promo/markdown (retail); no spend/budget/plan (core/finance cost); no brand/brand_name (referenced from core/products, not re-authored). Marketing-specific surfaces throughout (campaign_conversion_rate, marketing_lead_conversion, marketing_acquisition, campaign_engagement_rate, mql_count/sql_count).",
+  "embedding_model": null,
+  "checksum": null,
+  "vectors_checksum": null,
+  "deprecation_status": {
+    "deprecated": false,
+    "superseded_by": null,
+    "sunset_date": null
+  }
+}

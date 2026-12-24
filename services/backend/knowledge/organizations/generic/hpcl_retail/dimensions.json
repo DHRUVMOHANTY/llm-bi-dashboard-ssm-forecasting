@@ -1,0 +1,20 @@
+{
+  "domain": "hpcl_retail",
+  "dimensions": [
+    { "id": "retail_station", "concept": "retail_station", "label": "Retail Outlet",
+      "hierarchy": ["region", "state", "city", "retail_station"],
+      "description": "Dispensing point of sale (HP###), nested within the geographic hierarchy." },
+    { "id": "fuel_type", "concept": "fuel_type", "label": "Fuel Type",
+      "hierarchy": ["fuel_type"],
+      "description": "Petrol / Diesel / Premium / CNG grade; the margin-mix grain." },
+    { "id": "marketing_campaign", "concept": "marketing_campaign", "label": "Campaign",
+      "hierarchy": ["marketing_campaign"],
+      "description": "Marketing offer / promotional period used to attribute incremental demand." },
+    { "id": "region", "concept": "region", "label": "Region",
+      "hierarchy": ["region", "state", "city"],
+      "description": "Geographic grouping (from core/geography) used to slice network performance." },
+    { "id": "period", "concept": "period", "label": "Period",
+      "hierarchy": ["fiscal_year", "quarter", "month"],
+      "description": "Reporting calendar (from core/time) for trend, seasonality and demand forecasting." }
+  ]
+}

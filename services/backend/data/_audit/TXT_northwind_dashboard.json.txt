@@ -1,0 +1,21 @@
+
+==========================================================================================
+### northwind_dashboard.json
+==========================================================================================
+TITLE: 'Northwind Analytics'
+HEADLINE: 'A Mixed Picture With No Single Driver'
+ARCHETYPE: steady_state | canonicalDecision: {"optionA": "Investigate before committing capital", "optionB": "Hold current allocation", "chosen": "B", "reason": "No single driver dominates; evidence is mixed.", "supporting": ["largest base Western Europe", "emerging Venezuela"]}
+  governanceVerdict: ok=None score=None reason=''
+  narrativeConsistency: score=None archetype=None
+EXEC SUMMARY: {"summary": "Revenue moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause. Revenue stands at $448.4M. Revenue is broadly stable (-0.3% YoY). Western Europe accounts for 31% of Revenue ($137,927,994 of $448,386,633); lowest is Eastern Europe ($5,956,183). Overall, the business is in a steady posture.", "summaryReason": "summary from performance, growth, driver, forecast, posture; polarity=neutral", "selectedFindings": [{"category": "geography", "title": "Revenue led by Western Europe (31%)", "detail": "Western Europe accounts for 31% of Revenue ($137,927,994 of $448,386,633); lowest is Eastern Europe ($5,956,183).", "severity": "info", "score": 74.5624, "column": "Revenue", "dimension": "Ship Region"}, {"cat
+KPIs:
+   - 'Revenue' = None  ()
+   - 'Average Value per Unit' = None  ()
+   - 'Customer Count' = None  ()
+   - 'Order Count' = None  ()
+   - 'Product Count' = None  ()
+   - 'Projected Revenue (per month)' = None  ()
+   - 'Projected Record Count (per month)' = None  ()
+   - 'Projected Order Count (per month)' = None  ()
+DECISION: {"recommendedAction": "Hold current allocation", "why": "No single driver dominates; evidence is mixed.", "expectedImpact": "Moves Revenue toward the best case (~3,493,293) and away from the worst (~3,245,005).", "expectedDownside": "Cedes time \u2014 the window to act may narrow while monitoring. Forgoes the alternative: investigate before committing capital.", "costOfInaction": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.", "confidence": 44.9, "confidenceLabel": "Low", "impact": "Moderate", "urgency": "low", "support
+FORECAST: [{"selected_metric": "Revenue", "forecast_quality": 0.952, "confidence": 0.952, "horizon": 12, "quality_label": "high", "renderable": true, "reason": "136 periods of history, high reliability"}, {"selected_metric": "Record Count", "forecast_quality": 0.951, "confidence": 0.951, "horizon": 12, "quality_label": "high", "renderable": true, "reason": "136 periods of history, high reliability"}, {"selected_metric": "Order Count", "forecast_quality": 0.93, "confidence": 0.93, "horizon": 12, "quality_l

@@ -1,0 +1,29 @@
+{
+  "domain": "hpcl_refinery",
+  "dimensions": [
+    { "id": "process_unit", "concept": "process_unit", "label": "Process Unit",
+      "hierarchy": ["facility", "process_unit", "process_equipment"],
+      "description": "Refinery process unit (CDU/VDU/FCC/HCU/CCR/coker/DHT/HGU/SRU), nested within the refinery facility and drilled to equipment." },
+    { "id": "crude", "concept": "crude", "label": "Crude",
+      "hierarchy": ["crude"],
+      "description": "Crude / feedstock grade and assay processed." },
+    { "id": "product_blend", "concept": "product_blend", "label": "Product",
+      "hierarchy": ["product_blend"],
+      "description": "Finished / intermediate product stream (naphtha, gasoline, diesel, ATF, SKO, LPG, fuel oil, bitumen)." },
+    { "id": "storage_tank", "concept": "storage_tank", "label": "Storage Tank",
+      "hierarchy": ["facility", "storage_tank"],
+      "description": "Crude / product storage tank in the tank farm." },
+    { "id": "process_equipment", "concept": "process_equipment", "label": "Equipment",
+      "hierarchy": ["process_unit", "process_equipment"],
+      "description": "Static / rotating equipment within a unit (furnaces, reactors, columns, exchangers)." },
+    { "id": "maintenance_type", "concept": "maintenance_type", "label": "Maintenance Type",
+      "hierarchy": ["maintenance_type"],
+      "description": "Class of maintenance work / work-order type (preventive, corrective, breakdown)." },
+    { "id": "facility", "concept": "facility", "label": "Refinery",
+      "hierarchy": ["region", "facility"],
+      "description": "The refinery site (from core/assets), nested within geography." },
+    { "id": "period", "concept": "period", "label": "Period",
+      "hierarchy": ["fiscal_year", "quarter", "month"],
+      "description": "Reporting calendar (from core/time) for throughput / margin trend and forecasting." }
+  ]
+}

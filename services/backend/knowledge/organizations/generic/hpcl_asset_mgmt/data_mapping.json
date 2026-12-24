@@ -1,0 +1,20 @@
+{
+  "domain": "hpcl_asset_mgmt",
+  "_note": "Future Data Mapping (advisory documentation; not loaded by the EKL). Likely CMMS/EAM source field names per concept — the strongest are already authored as ontology aliases so resolution picks them up.",
+  "mappings": [
+    { "concept": "mtbf", "sql": ["mtbf_hours"], "sap_pm": ["derived from EQUI + failures"], "maximo": ["MTBF"], "oracle_eam": ["MEAN_TIME_BW_FAILURES"], "excel": ["MTBF (h)"], "powerbi": ["MTBF"], "reports": ["Reliability Dashboard"] },
+    { "concept": "mttr", "sql": ["mttr_hours"], "sap_pm": ["AUSVN-AUSBS (breakdown duration)"], "maximo": ["MTTR"], "oracle_eam": ["MEAN_TIME_TO_REPAIR"], "excel": ["MTTR (h)"], "powerbi": ["MTTR"], "reports": ["Reliability Dashboard"] },
+    { "concept": "asset_uptime", "sql": ["availability_pct"], "sap_pm": ["derived downtime / calendar"], "maximo": ["AVAILABILITY"], "oracle_eam": ["ASSET_AVAILABILITY"], "excel": ["Availability %"], "powerbi": ["Availability"], "reports": ["Availability Report"] },
+    { "concept": "failure_rate", "sql": ["failure_count", "failures"], "sap_pm": ["QMEL (malfunction notif)"], "maximo": ["FAILURE_COUNT"], "oracle_eam": ["FAILURE_RATE"], "excel": ["Failures"], "powerbi": ["Failure Rate"], "reports": ["Failure Report"] },
+    { "concept": "maintenance_cost", "sql": ["maint_cost", "wo_actual_cost"], "sap_pm": ["AUFK/COSP order cost"], "maximo": ["ACTUALTOTALCOST"], "oracle_eam": ["WO_ACTUAL_COST"], "excel": ["Maint Cost"], "powerbi": ["Maintenance Cost"], "reports": ["Cost Report"] },
+    { "concept": "maintenance_backlog", "sql": ["backlog_hours", "overdue_wo"], "sap_pm": ["open orders past basic-fin date"], "maximo": ["BACKLOG"], "oracle_eam": ["OPEN_WORK_HOURS"], "excel": ["Backlog (h)"], "powerbi": ["Backlog"], "reports": ["Backlog Report"] },
+    { "concept": "pm_compliance", "sql": ["pm_compliance_pct"], "sap_pm": ["PM completed / due (IP24)"], "maximo": ["PM_COMPLIANCE"], "oracle_eam": ["PM_COMPLIANCE_PCT"], "excel": ["PM Compliance %"], "powerbi": ["PM Compliance"], "reports": ["PM Compliance Report"] },
+    { "concept": "work_order", "sql": ["work_order_id", "wo_number"], "sap_pm": ["AUFNR (order no)"], "maximo": ["WONUM"], "oracle_eam": ["WORK_ORDER_ID"], "excel": ["WO No"], "powerbi": ["Work Order"], "reports": ["Work Order Register"] },
+    { "concept": "asset", "sql": ["asset_id", "equipment_id", "tag_number"], "sap_pm": ["EQUNR (equipment) / TPLNR (func loc)"], "maximo": ["ASSETNUM"], "oracle_eam": ["ASSET_NUMBER"], "excel": ["Asset / Tag"], "powerbi": ["Asset"], "reports": ["Asset Register"] },
+    { "concept": "asset_category", "sql": ["asset_type", "equipment_class"], "sap_pm": ["EQART / object type"], "maximo": ["ASSETTYPE"], "oracle_eam": ["CATEGORY"], "excel": ["Equipment Type"], "powerbi": ["Asset Category"], "reports": ["Class Master"] },
+    { "concept": "criticality", "sql": ["criticality", "abc_class"], "sap_pm": ["ABCKZ (ABC indicator)"], "maximo": ["PRIORITY / criticality"], "oracle_eam": ["CRITICALITY"], "excel": ["Criticality"], "powerbi": ["Criticality"], "reports": ["Criticality Master"] },
+    { "concept": "failure_mode", "sql": ["failure_mode", "damage_code"], "sap_pm": ["FMEA / catalog code"], "maximo": ["FAILURECODE"], "oracle_eam": ["FAILURE_CODE"], "excel": ["Failure Mode"], "powerbi": ["Failure Mode"], "reports": ["RCA Report"] },
+    { "concept": "spare_part", "sql": ["part_number", "material_code"], "sap_pm": ["MATNR (material)"], "maximo": ["ITEMNUM"], "oracle_eam": ["ITEM_NUMBER"], "excel": ["Part No"], "powerbi": ["Spare Part"], "reports": ["Spares Master"] },
+    { "concept": "spares_availability", "sql": ["spares_fill_rate"], "sap_pm": ["MB52 stock vs reservation"], "maximo": ["ITEM_AVAILABILITY"], "oracle_eam": ["FILL_RATE"], "excel": ["Spares Availability %"], "powerbi": ["Spares Availability"], "reports": ["Inventory Service Report"] }
+  ]
+}

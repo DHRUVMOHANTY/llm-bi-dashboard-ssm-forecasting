@@ -1,0 +1,537 @@
+{
+  "domain": "hpcl_pipeline",
+  "kpis": [
+    {
+      "id": "pipeline_throughput",
+      "name": "Pipeline Throughput",
+      "concept": "pipeline_throughput",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Volume of product transported through the line per period.",
+      "business_meaning": "How much product the pipeline actually moved.",
+      "executive_meaning": "The operating scale and revenue-earning capacity of the network.",
+      "operational_meaning": "Delivered volume integrated over the period, reconciled at custody meters.",
+      "formula": "SUM(pipeline_throughput)",
+      "thresholds": {
+        "watch": "throughput plateau while demand rises = capacity constraint"
+      },
+      "related_kpis": [
+        "pipeline_utilization",
+        "flow_rate",
+        "pipeline_loss"
+      ],
+      "business_questions": [
+        "Where is throughput constrained?",
+        "Which segment or pipeline is underperforming?"
+      ],
+      "executive_decisions": [
+        "Increase throughput / debottleneck",
+        "Add pumping capacity"
+      ],
+      "narrative_template": "Pipeline throughput {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "pipeline",
+        "pipeline_section",
+        "commodity",
+        "region"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "flow_rate",
+      "name": "Flow Rate",
+      "concept": "flow_rate",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Instantaneous / average product flow rate from SCADA metering.",
+      "business_meaning": "The operating rate at which product is moving now.",
+      "executive_meaning": "The lever behind throughput; sustained low flow signals a restriction.",
+      "operational_meaning": "Average volumetric flow per hour at the metering point.",
+      "formula": "AVG(flow_rate)",
+      "thresholds": {
+        "watch": "flow falling with stable pressure = downstream restriction"
+      },
+      "related_kpis": [
+        "pipeline_throughput",
+        "pressure"
+      ],
+      "business_questions": [
+        "Why has flow dropped on this section?"
+      ],
+      "executive_decisions": [
+        "Investigate restriction",
+        "Adjust pump scheduling"
+      ],
+      "narrative_template": "Flow rate {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "pipeline",
+        "pipeline_section"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "pressure",
+      "name": "Pressure",
+      "concept": "pressure",
+      "direction": "neutral",
+      "format": "number",
+      "description": "Operating line pressure from SCADA pressure transmitters.",
+      "business_meaning": "The pressure the line is running at against its safe band.",
+      "executive_meaning": "A falling trend can mean a leak; a rising trend a blockage or over-pressure risk.",
+      "operational_meaning": "Average / min / max pressure across the section.",
+      "formula": "AVG(pressure)",
+      "thresholds": {
+        "review_below": "minimum operating pressure",
+        "review_above": "MAOP"
+      },
+      "related_kpis": [
+        "flow_rate",
+        "leak_rate",
+        "pump_efficiency"
+      ],
+      "business_questions": [
+        "Why has pressure dropped?",
+        "Which section shows abnormal pressure?"
+      ],
+      "executive_decisions": [
+        "Reduce pressure",
+        "Inspect section",
+        "Shut pipeline if leak suspected"
+      ],
+      "narrative_template": "Line pressure {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "pipeline",
+        "pipeline_section",
+        "pump_station"
+      ],
+      "expected_units": "bar",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "pipeline_loss",
+      "name": "Pipeline Loss",
+      "concept": "pipeline_loss",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Volume / percentage of product unaccounted for between injection and delivery.",
+      "business_meaning": "Product that went in but was not delivered — loss, evaporation or theft.",
+      "executive_meaning": "A direct margin leak and an integrity / security red flag.",
+      "operational_meaning": "Injected volume minus delivered volume, reconciled at custody meters.",
+      "formula": "SUM(injected_volume) - SUM(pipeline_throughput)",
+      "thresholds": {
+        "review_above": "allowable transit-loss tolerance",
+        "watch": "loss rising on one section = localized leak"
+      },
+      "related_kpis": [
+        "leak_rate",
+        "pipeline_throughput",
+        "inspection_compliance"
+      ],
+      "business_questions": [
+        "Which pipeline has the highest losses?",
+        "Is loss evaporation, measurement or theft?"
+      ],
+      "executive_decisions": [
+        "Inspect section",
+        "Increase inspection frequency",
+        "Meter calibration"
+      ],
+      "narrative_template": "Pipeline loss {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "pipeline",
+        "pipeline_section",
+        "commodity"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "leak_rate",
+      "name": "Leak Rate",
+      "concept": "leak_rate",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Detected leaks / spills / ruptures on the line in the period.",
+      "business_meaning": "How often the line lost containment.",
+      "executive_meaning": "The core safety, environmental and reputational risk metric.",
+      "operational_meaning": "Count of leak-detection alarms confirmed as genuine leaks.",
+      "formula": "SUM(leak_rate)",
+      "thresholds": {
+        "review_above": "zero-tolerance safety target"
+      },
+      "related_kpis": [
+        "pipeline_loss",
+        "inspection_compliance",
+        "emergency_shutdowns"
+      ],
+      "business_questions": [
+        "Where are leaks concentrated?",
+        "Are leaks correlating with age or coating condition?"
+      ],
+      "executive_decisions": [
+        "Inspect section",
+        "Shut pipeline",
+        "Increase inspection frequency"
+      ],
+      "narrative_template": "Leak rate {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "pipeline",
+        "pipeline_section"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "availability",
+      "name": "Availability",
+      "concept": "asset_uptime",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Share of time the pipeline / asset was available to transport product.",
+      "business_meaning": "How much of the time the line could actually run.",
+      "executive_meaning": "A controllable driver of deferred throughput and revenue.",
+      "operational_meaning": "1 minus downtime share over operating hours.",
+      "formula": "1 - (SUM(pipeline_downtime) / operating_hours)",
+      "thresholds": {
+        "review_below": "availability SLA",
+        "watch": "forced-outage share rising"
+      },
+      "related_kpis": [
+        "pipeline_downtime",
+        "repair_time"
+      ],
+      "business_questions": [
+        "Where is availability declining?",
+        "Is downtime planned or forced?"
+      ],
+      "executive_decisions": [
+        "Schedule maintenance",
+        "Invest in reliability"
+      ],
+      "narrative_template": "Pipeline availability {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "pipeline",
+        "region"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "pipeline_downtime",
+      "name": "Downtime",
+      "concept": "pipeline_downtime",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Hours the pipeline or a section was unavailable to transport product.",
+      "business_meaning": "Time the line could not move product.",
+      "executive_meaning": "The deferred-throughput exposure behind availability.",
+      "operational_meaning": "Sum of planned and forced outage hours.",
+      "formula": "SUM(pipeline_downtime)",
+      "thresholds": {
+        "watch": "forced outages clustering on one section"
+      },
+      "related_kpis": [
+        "availability",
+        "repair_time"
+      ],
+      "business_questions": [
+        "What is driving outages — maintenance, leaks or power?"
+      ],
+      "executive_decisions": [
+        "Schedule maintenance",
+        "Replace pump"
+      ],
+      "narrative_template": "Downtime {direction} to {value} hours, {driver_clause}.",
+      "related_dimensions": [
+        "pipeline",
+        "pump_station"
+      ],
+      "expected_units": "hours",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "pipeline_utilization",
+      "name": "Utilization",
+      "concept": "pipeline_utilization",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Throughput as a share of the line's rated capacity.",
+      "business_meaning": "How hard the line is being worked against its design capacity.",
+      "executive_meaning": "The signal for when to debottleneck or add capacity.",
+      "operational_meaning": "Throughput divided by rated capacity for the period.",
+      "formula": "SUM(pipeline_throughput) / rated_capacity",
+      "thresholds": {
+        "watch": "sustained >90% = capacity risk",
+        "review_below": "underused-asset threshold"
+      },
+      "related_kpis": [
+        "pipeline_throughput",
+        "pressure"
+      ],
+      "business_questions": [
+        "Where is utilization declining?",
+        "Which lines are near capacity?"
+      ],
+      "executive_decisions": [
+        "Increase throughput",
+        "Add pumping capacity",
+        "Rationalise underused lines"
+      ],
+      "narrative_template": "Utilization {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "pipeline",
+        "pipeline_section"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "energy_consumption",
+      "name": "Energy Consumption",
+      "concept": "energy_consumption",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Energy consumed to pump / compress product through the line.",
+      "business_meaning": "The energy it took to move the product.",
+      "executive_meaning": "The dominant transmission operating cost and a decarbonisation lever.",
+      "operational_meaning": "Sum of pumping / compression energy (kWh) for the period.",
+      "formula": "SUM(energy_consumption)",
+      "thresholds": {
+        "watch": "energy per kilolitre rising = efficiency loss"
+      },
+      "related_kpis": [
+        "pump_efficiency",
+        "pipeline_throughput"
+      ],
+      "business_questions": [
+        "Where is energy per kilolitre highest?"
+      ],
+      "executive_decisions": [
+        "Reduce energy usage",
+        "Optimise pump scheduling",
+        "Replace pump"
+      ],
+      "narrative_template": "Energy consumption {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "pump_station",
+        "pipeline"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "pump_efficiency",
+      "name": "Pump Efficiency",
+      "concept": "pump_efficiency",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Hydraulic work delivered per unit of energy consumed.",
+      "business_meaning": "How efficiently pumps convert energy into product movement.",
+      "executive_meaning": "A no-capex lever on energy cost per kilolitre.",
+      "operational_meaning": "Useful hydraulic power divided by input power.",
+      "formula": "AVG(pump_efficiency)",
+      "thresholds": {
+        "review_below": "design efficiency",
+        "watch": "degradation trend = impeller / wear"
+      },
+      "related_kpis": [
+        "energy_consumption",
+        "maintenance_cost"
+      ],
+      "business_questions": [
+        "Which pumps have degraded most?"
+      ],
+      "executive_decisions": [
+        "Replace pump",
+        "Schedule maintenance"
+      ],
+      "narrative_template": "Pump efficiency {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "pump_station"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "repair_time",
+      "name": "Repair Time",
+      "concept": "repair_time",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Average time to restore an asset to service after a failure (MTTR).",
+      "business_meaning": "How quickly failures are fixed.",
+      "executive_meaning": "A reliability and safety-response measure that caps availability.",
+      "operational_meaning": "Mean hours from failure to restoration.",
+      "formula": "AVG(repair_time)",
+      "thresholds": {
+        "review_above": "response-time SLA"
+      },
+      "related_kpis": [
+        "pipeline_downtime",
+        "maintenance_cost"
+      ],
+      "business_questions": [
+        "Where are repairs slowest and why?"
+      ],
+      "executive_decisions": [
+        "Spares / crew investment",
+        "Vendor SLA"
+      ],
+      "narrative_template": "Repair time {direction} to {value} hours, {driver_clause}.",
+      "related_dimensions": [
+        "pipeline_section",
+        "pump_station"
+      ],
+      "expected_units": "hours",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "inspection_compliance",
+      "name": "Inspection Compliance",
+      "concept": "inspection_compliance",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Share of scheduled inspections / pigging / CP surveys completed on time.",
+      "business_meaning": "How disciplined the integrity-inspection programme is.",
+      "executive_meaning": "A regulatory-exposure and future-leak-risk leading indicator.",
+      "operational_meaning": "Inspections completed on schedule divided by inspections due.",
+      "formula": "SUM(inspections_done) / SUM(inspections_due)",
+      "thresholds": {
+        "review_below": "regulatory minimum",
+        "watch": "backlog building on old sections"
+      },
+      "related_kpis": [
+        "leak_rate",
+        "maintenance_cost"
+      ],
+      "business_questions": [
+        "Which assets need maintenance / inspection?",
+        "Where is the inspection backlog?"
+      ],
+      "executive_decisions": [
+        "Increase inspection frequency",
+        "Inspect section"
+      ],
+      "narrative_template": "Inspection compliance {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "pipeline",
+        "pipeline_section"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "maintenance_cost",
+      "name": "Maintenance Cost",
+      "concept": "maintenance_cost",
+      "direction": "lower_is_better",
+      "format": "currency",
+      "description": "Spend on inspecting, repairing and maintaining pipeline assets.",
+      "business_meaning": "What upkeep of the network cost.",
+      "executive_meaning": "The controllable integrity-upkeep cost traded against reliability risk.",
+      "operational_meaning": "Sum of maintenance, repair and inspection spend.",
+      "formula": "SUM(maintenance_cost)",
+      "thresholds": {
+        "watch": "cost rising with repair frequency = ageing asset"
+      },
+      "related_kpis": [
+        "repair_time",
+        "inspection_compliance"
+      ],
+      "business_questions": [
+        "Which assets are cost sinks?"
+      ],
+      "executive_decisions": [
+        "Schedule maintenance",
+        "Replace pump",
+        "Reprioritise capex"
+      ],
+      "narrative_template": "Maintenance cost {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "pipeline",
+        "pump_station"
+      ],
+      "expected_units": "currency",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "emergency_shutdowns",
+      "name": "Emergency Shutdowns",
+      "concept": "emergency_shutdowns",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Count of unplanned / emergency shutdowns (ESD) in the period.",
+      "business_meaning": "How often the line had to be tripped for safety.",
+      "executive_meaning": "A safety-reliability outcome that also destroys throughput.",
+      "operational_meaning": "Count of ESD activations confirmed as unplanned.",
+      "formula": "SUM(emergency_shutdowns)",
+      "thresholds": {
+        "review_above": "safety target",
+        "watch": "repeat ESDs on one asset"
+      },
+      "related_kpis": [
+        "leak_rate",
+        "pipeline_downtime"
+      ],
+      "business_questions": [
+        "What is triggering emergency shutdowns?"
+      ],
+      "executive_decisions": [
+        "Inspect section",
+        "Shut pipeline",
+        "Root-cause and remediate"
+      ],
+      "narrative_template": "Emergency shutdowns {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "pipeline",
+        "pump_station"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    }
+  ]
+}

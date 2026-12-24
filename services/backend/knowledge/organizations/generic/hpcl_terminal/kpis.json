@@ -1,0 +1,365 @@
+{
+  "domain": "hpcl_terminal",
+  "kpis": [
+    {
+      "id": "truck_throughput",
+      "name": "Truck Throughput",
+      "concept": "truck_count",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Trucks / tanker movements processed through the terminal gates per period.",
+      "business_meaning": "How many vehicles the terminal actually cleared.",
+      "executive_meaning": "The operating scale and revenue-generating capacity of the terminal.",
+      "operational_meaning": "Count of gate-out movements across gates and shifts.",
+      "formula": "SUM(truck_count)",
+      "thresholds": {
+        "watch": "throughput plateau while demand rises = capacity constraint"
+      },
+      "related_kpis": [
+        "tonnage",
+        "gate_utilization",
+        "turnaround"
+      ],
+      "business_questions": [
+        "Is throughput capped by gate capacity or by turnaround?",
+        "Which gates carry the load?"
+      ],
+      "executive_decisions": [
+        "Add gate / gantry capacity",
+        "Slot-booking rollout"
+      ],
+      "narrative_template": "Terminal throughput {direction} to {value} trucks, {driver_clause}.",
+      "related_dimensions": [
+        "gate",
+        "commodity",
+        "operation_type"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "tonnage",
+      "name": "Tonnage",
+      "concept": "tonnage",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Tonnes of product dispatched through the terminal.",
+      "business_meaning": "The physical quantity of product moved.",
+      "executive_meaning": "The true volume story behind throughput, independent of truck count.",
+      "operational_meaning": "Sum of weighbridge-recorded tonnes loaded.",
+      "formula": "SUM(tonnage)",
+      "thresholds": {
+        "watch": "tonnage flat while trucks rise = falling load efficiency"
+      },
+      "related_kpis": [
+        "truck_throughput",
+        "load_efficiency"
+      ],
+      "business_questions": [
+        "Is volume growth trucks or load-size driven?"
+      ],
+      "executive_decisions": [
+        "Load-optimisation programmes"
+      ],
+      "narrative_template": "Dispatched tonnage {direction} to {value} MT, {driver_clause}.",
+      "related_dimensions": [
+        "gate",
+        "commodity"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "avg_dwell",
+      "name": "Average Dwell Time",
+      "concept": "dwell_time",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Average minutes a truck spends inside the terminal; a congestion signal.",
+      "business_meaning": "How long trucks sit inside the terminal on average.",
+      "executive_meaning": "A congestion and cost signal that caps effective capacity.",
+      "operational_meaning": "Average of (gate-out minus gate-in) minutes.",
+      "formula": "AVG(dwell_time)",
+      "thresholds": {
+        "review_above": "SLA dwell target",
+        "watch": "dwell rising with throughput"
+      },
+      "related_kpis": [
+        "turnaround",
+        "congestion",
+        "driver_wait"
+      ],
+      "business_questions": [
+        "Where in the flow is time lost — queue, loading or documentation?"
+      ],
+      "executive_decisions": [
+        "Process / lane redesign",
+        "Slot booking"
+      ],
+      "narrative_template": "Average dwell {direction} to {value} minutes, {driver_clause}.",
+      "related_dimensions": [
+        "gate",
+        "commodity"
+      ],
+      "expected_units": "minutes",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "turnaround",
+      "name": "Turnaround Time",
+      "concept": "turnaround_time",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Gate-in to gate-out cycle time per movement; the headline SLA metric.",
+      "business_meaning": "The end-to-end time to process a truck.",
+      "executive_meaning": "The customer-facing SLA the terminal is judged on.",
+      "operational_meaning": "Average gate-to-gate cycle time per movement.",
+      "formula": "AVG(turnaround_time)",
+      "thresholds": {
+        "review_above": "committed TAT",
+        "watch": "peak-hour TAT spikes"
+      },
+      "related_kpis": [
+        "avg_dwell",
+        "sla_breach_rate",
+        "driver_wait"
+      ],
+      "business_questions": [
+        "What share of movements miss the TAT SLA and when?"
+      ],
+      "executive_decisions": [
+        "Capacity / staffing at peak",
+        "SLA renegotiation"
+      ],
+      "narrative_template": "Turnaround {direction} to {value} minutes, {driver_clause}.",
+      "related_dimensions": [
+        "gate",
+        "operation_type"
+      ],
+      "expected_units": "minutes",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "driver_wait",
+      "name": "Driver Wait",
+      "concept": "driver_wait",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Queuing time before service; the demurrage-risk driver.",
+      "business_meaning": "How long drivers queue before being served.",
+      "executive_meaning": "The controllable root of demurrage / detention cost.",
+      "operational_meaning": "Average wait minutes from arrival to service start.",
+      "formula": "AVG(driver_wait)",
+      "thresholds": {
+        "watch": "wait time rising into peak hours"
+      },
+      "related_kpis": [
+        "demurrage",
+        "congestion",
+        "turnaround"
+      ],
+      "business_questions": [
+        "How much demurrage is queue time creating?"
+      ],
+      "executive_decisions": [
+        "Slot booking / gate staffing"
+      ],
+      "narrative_template": "Driver wait {direction} to {value} minutes, {driver_clause}.",
+      "related_dimensions": [
+        "gate"
+      ],
+      "expected_units": "minutes",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "gate_utilization",
+      "name": "Gate Utilization %",
+      "concept": "gate_utilization",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Share of gate capacity used; high is efficient but over-100 percent signals over-capacity.",
+      "business_meaning": "How hard the gates are being worked against their rated capacity.",
+      "executive_meaning": "The signal for when to add capacity versus optimise flow.",
+      "operational_meaning": "Movements processed divided by rated gate capacity.",
+      "formula": "SUM(truck_count) / SUM(gate_capacity)",
+      "thresholds": {
+        "watch": "sustained >90% = capacity risk",
+        "review_below": "target utilisation"
+      },
+      "related_kpis": [
+        "gate_capacity",
+        "congestion",
+        "truck_throughput"
+      ],
+      "business_questions": [
+        "Which gates are saturated at peak?"
+      ],
+      "executive_decisions": [
+        "Capacity expansion vs demand smoothing"
+      ],
+      "narrative_template": "Gate utilisation {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "gate"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "congestion",
+      "name": "Congestion Index",
+      "concept": "congestion_index",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Relative congestion level at the terminal; higher means heavier queuing.",
+      "business_meaning": "How congested the terminal is relative to normal flow.",
+      "executive_meaning": "A composite early-warning of capacity and service risk.",
+      "operational_meaning": "Index derived from queue length, wait and dwell.",
+      "formula": "INDEX(queue_length, driver_wait, dwell_time)",
+      "thresholds": {
+        "watch": "index trending up across shifts"
+      },
+      "related_kpis": [
+        "driver_wait",
+        "avg_dwell",
+        "gate_utilization"
+      ],
+      "business_questions": [
+        "Is congestion structural or peak-hour only?"
+      ],
+      "executive_decisions": [
+        "Demand-smoothing measures"
+      ],
+      "narrative_template": "Congestion {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "gate"
+      ],
+      "expected_units": "index",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "sla_breach_rate",
+      "name": "SLA Breach Rate",
+      "concept": "sla_breach",
+      "direction": "lower_is_better",
+      "format": "percent",
+      "description": "Share of movements exceeding their turnaround SLA.",
+      "business_meaning": "How often the terminal misses its committed turnaround.",
+      "executive_meaning": "The reliability number customers and contracts are held to.",
+      "operational_meaning": "Breached movements divided by total movements.",
+      "formula": "SUM(sla_breach) / COUNT(movements)",
+      "thresholds": {
+        "review_above": "contractual breach tolerance"
+      },
+      "related_kpis": [
+        "turnaround",
+        "driver_wait"
+      ],
+      "business_questions": [
+        "Which commodities / gates breach most?"
+      ],
+      "executive_decisions": [
+        "Targeted process fixes at breach hotspots"
+      ],
+      "narrative_template": "SLA breach rate {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "gate",
+        "commodity"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "load_efficiency",
+      "name": "Load Efficiency",
+      "concept": "load_efficiency",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Tonnes per truck relative to truck capacity; asset-fill efficiency.",
+      "business_meaning": "How fully each truck is loaded against its capacity.",
+      "executive_meaning": "A no-capex lever on tonnage per movement and cost per tonne.",
+      "operational_meaning": "Tonnes loaded divided by truck rated capacity.",
+      "formula": "SUM(tonnage) / SUM(truck_capacity)",
+      "thresholds": {
+        "review_below": "fill-rate target"
+      },
+      "related_kpis": [
+        "tonnage",
+        "truck_throughput"
+      ],
+      "business_questions": [
+        "Where are trucks leaving under-filled?"
+      ],
+      "executive_decisions": [
+        "Load-planning discipline"
+      ],
+      "narrative_template": "Load efficiency {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "commodity"
+      ],
+      "expected_units": "percent_equivalent",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "demurrage",
+      "name": "Demurrage",
+      "concept": "demurrage_cost",
+      "direction": "lower_is_better",
+      "format": "currency",
+      "description": "Detention charges incurred from trucks held beyond free time.",
+      "business_meaning": "The cash cost of trucks detained beyond agreed free time.",
+      "executive_meaning": "A direct, recoverable P&L cost tied to congestion and wait.",
+      "operational_meaning": "Sum of demurrage / detention charges for the period.",
+      "formula": "SUM(demurrage_cost)",
+      "thresholds": {
+        "watch": "demurrage rising with driver wait"
+      },
+      "related_kpis": [
+        "driver_wait",
+        "congestion"
+      ],
+      "business_questions": [
+        "How much demurrage is avoidable via faster turnaround?"
+      ],
+      "executive_decisions": [
+        "Invest in flow to cut detention cost"
+      ],
+      "narrative_template": "Demurrage {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "gate",
+        "commodity"
+      ],
+      "expected_units": "currency",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    }
+  ]
+}

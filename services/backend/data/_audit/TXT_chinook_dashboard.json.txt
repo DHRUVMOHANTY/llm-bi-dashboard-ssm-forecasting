@@ -1,0 +1,19 @@
+
+==========================================================================================
+### chinook_dashboard.json
+==========================================================================================
+TITLE: 'Chinook Analytics'
+HEADLINE: 'The Business Is Standing Still'
+ARCHETYPE: steady_state | canonicalDecision: {"optionA": "Build a new growth engine", "optionB": "Continue optimising the existing base", "chosen": "A", "reason": "No organic growth signal exists in the current portfolio.", "supporting": ["largest base USA", "emerging United Kingdom"]}
+  governanceVerdict: ok=None score=None reason=''
+  narrativeConsistency: score=None archetype=None
+EXEC SUMMARY: {"summary": "Revenue has remained effectively flat for 5 periods. The business is not experiencing a downturn \u2014 it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline. Revenue stands at $2.3K. USA accounts for 22% of Revenue ($523 of $2,329); lowest is Argentina ($37.62).", "summaryReason": "summary from performance, growth, driver, forecast, posture; polarity=negative", "selectedFindings": [{"category": "geography", "title": "Revenue led by USA (22%)", "detail": "USA accounts for 22% of Revenue ($523 of $2,329); lowest is Argentina ($37.62).", "severity": "info", "score": 68.4204, "column": "Revenue", "dimension": "Billing Country"}, {"category": "geography", "title": "Average Value per Unit varies across Billing State", "detail": "Average Value per Unit ranges from $1.25 in TX to $0.99 in AB \u2014 a 21% spread worth investig
+KPIs:
+   - 'Revenue' = None  ()
+   - 'Average Value per Unit' = None  ()
+   - 'Customer Count' = None  ()
+   - 'Projected Revenue (per month)' = None  ()
+   - 'Projected Record Count (per month)' = None  ()
+   - 'Projected Customer Count (per month)' = None  ()
+DECISION: {"recommendedAction": "Build a new growth engine", "why": "No organic growth signal exists in the current portfolio.", "expectedImpact": "Establishing a durable growth engine is the only path out of the flat trajectory; without it the business stays where it is.", "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.", "costOfInaction": "If no action is taken, the business remains flat: stagnation continues and the absent growth engine stays absent.", "confidence": 76.0, "confidenceLabel": "
+FORECAST: [{"selected_metric": "Revenue", "forecast_quality": 0.969, "confidence": 0.969, "horizon": 12, "quality_label": "high", "renderable": true, "reason": "60 periods of history, high reliability"}, {"selected_metric": "Record Count", "forecast_quality": 0.955, "confidence": 0.955, "horizon": 12, "quality_label": "high", "renderable": true, "reason": "60 periods of history, high reliability"}, {"selected_metric": "Customer Count", "forecast_quality": 0.966, "confidence": 0.966, "horizon": 12, "qualit

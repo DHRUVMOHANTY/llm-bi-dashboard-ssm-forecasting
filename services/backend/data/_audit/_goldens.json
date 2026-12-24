@@ -1,0 +1,44 @@
+[
+  {
+    "name": "chinook",
+    "quarantined": false,
+    "score": 97,
+    "crit": 0,
+    "direction": "flat"
+  },
+  {
+    "name": "northwind",
+    "quarantined": false,
+    "score": 96,
+    "crit": 0,
+    "direction": "flat"
+  },
+  {
+    "name": "adventureworks",
+    "quarantined": false,
+    "score": 99,
+    "crit": 0,
+    "direction": "none"
+  },
+  {
+    "name": "formula1",
+    "quarantined": false,
+    "score": 96,
+    "crit": 0,
+    "direction": "none"
+  },
+  {
+    "name": "superstore",
+    "quarantined": false,
+    "score": 99,
+    "crit": 0,
+    "direction": "none"
+  },
+  {
+    "name": "perfect_demo",
+    "quarantined": false,
+    "score": 98,
+    "crit": 0,
+    "direction": "down"
+  }
+]

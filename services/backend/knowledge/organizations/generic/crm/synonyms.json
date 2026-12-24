@@ -1,0 +1,19 @@
+{
+  "domain": "crm",
+  "synonyms": {
+    "customer_lifetime_value": "customer_lifetime_value",
+    "lifetime_value": "customer_lifetime_value",
+    "net_promoter": "net_promoter_score",
+    "customer_sat": "customer_satisfaction",
+    "first_call_resolution": "first_contact_resolution",
+    "attrition_rate": "customer_churn_rate",
+    "logo_retention": "customer_retention_rate",
+    "sales_funnel": "sales_pipeline",
+    "sales_qualified_lead": "prospect",
+    "marketing_qualified_lead": "lead",
+    "trouble_ticket": "case",
+    "service_request": "case",
+    "average_contract_value": "average_deal_size",
+    "close_rate": "sales_win_rate"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "domain": "hpcl_finance",
+  "_note": "Future Data Mapping (advisory documentation; not loaded by the EKL). Likely SAP FI/CO / S4HANA Finance and Oracle Financials source field names per concept — the strongest are already authored as ontology aliases so resolution picks them up.",
+  "mappings": [
+    { "concept": "operating_profit", "sql": ["operating_profit", "ebit"], "sap_fi": ["derived P&L (FAGLFLEXT)"], "sap_co": ["operating result (CO-PA)"], "oracle_fin": ["OPERATING_INCOME"], "excel": ["EBIT"], "powerbi": ["Operating Profit"], "reports": ["P&L", "CFO Pack"] },
+    { "concept": "ebitda", "sql": ["ebitda"], "sap_fi": ["EBIT + D&A (FAGLFLEXT)"], "sap_co": ["-"], "oracle_fin": ["EBITDA"], "excel": ["EBITDA"], "powerbi": ["EBITDA"], "reports": ["CFO Pack", "Investor Deck"] },
+    { "concept": "net_profit_pat", "sql": ["net_income", "pat"], "sap_fi": ["retained earnings movement"], "sap_co": ["-"], "oracle_fin": ["NET_INCOME"], "excel": ["PAT"], "powerbi": ["Net Profit"], "reports": ["P&L"] },
+    { "concept": "operating_margin", "sql": ["operating_margin_pct"], "sap_fi": ["EBIT / revenue"], "sap_co": ["CO-PA margin"], "oracle_fin": ["OPERATING_MARGIN"], "excel": ["Op Margin %"], "powerbi": ["Operating Margin"], "reports": ["P&L"] },
+    { "concept": "revenue_growth", "sql": ["revenue_growth_pct"], "sap_fi": ["revenue period-over-period"], "sap_co": ["-"], "oracle_fin": ["REVENUE_GROWTH"], "excel": ["Rev Growth %"], "powerbi": ["Revenue Growth"], "reports": ["MD&A"] },
+    { "concept": "budget_variance", "sql": ["budget_variance"], "sap_fi": ["actual - plan (FAGLFLEXT / GLPCT)"], "sap_co": ["plan/actual variance (KSBP)"], "oracle_fin": ["BUDGET_VARIANCE"], "excel": ["Variance"], "powerbi": ["Budget Variance"], "reports": ["Variance Report"] },
+    { "concept": "forecast_accuracy", "sql": ["forecast_accuracy_pct"], "sap_fi": ["actual vs BPC forecast"], "sap_co": ["-"], "oracle_fin": ["FORECAST_ACCURACY"], "excel": ["Forecast Accuracy %"], "powerbi": ["Forecast Accuracy"], "reports": ["FP&A Review"] },
+    { "concept": "working_capital", "sql": ["working_capital"], "sap_fi": ["current assets - current liabilities"], "sap_co": ["-"], "oracle_fin": ["WORKING_CAPITAL"], "excel": ["NWC"], "powerbi": ["Working Capital"], "reports": ["Balance Sheet"] },
+    { "concept": "cash_conversion_cycle", "sql": ["ccc_days"], "sap_fi": ["DIO + DSO - DPO"], "sap_co": ["-"], "oracle_fin": ["CASH_CONVERSION_CYCLE"], "excel": ["CCC (days)"], "powerbi": ["Cash Conversion Cycle"], "reports": ["Working Capital Report"] },
+    { "concept": "cash_flow", "sql": ["operating_cash_flow", "free_cash_flow"], "sap_fi": ["cash flow statement"], "sap_co": ["-"], "oracle_fin": ["OPERATING_CASH_FLOW"], "excel": ["OCF / FCF"], "powerbi": ["Cash Flow"], "reports": ["Cash Flow Statement"] },
+    { "concept": "capex", "sql": ["capex"], "sap_fi": ["asset acquisitions (AA / ANLC)"], "sap_co": ["internal orders / WBS actuals"], "oracle_fin": ["CAPITAL_EXPENDITURE"], "excel": ["Capex"], "powerbi": ["Capex"], "reports": ["Capex Report"] },
+    { "concept": "opex", "sql": ["opex"], "sap_fi": ["operating expense GL groups"], "sap_co": ["cost centre actuals (KSB1)"], "oracle_fin": ["OPERATING_EXPENSE"], "excel": ["Opex"], "powerbi": ["Opex"], "reports": ["Cost Report"] },
+    { "concept": "roce", "sql": ["roce_pct"], "sap_fi": ["EBIT / capital employed"], "sap_co": ["-"], "oracle_fin": ["ROCE"], "excel": ["ROCE %"], "powerbi": ["ROCE"], "reports": ["CFO Pack"] },
+    { "concept": "inventory_value", "sql": ["inventory_value"], "sap_fi": ["MBEW stock value / balance sheet"], "sap_co": ["-"], "oracle_fin": ["INVENTORY_VALUE"], "excel": ["Inventory Value"], "powerbi": ["Inventory Value"], "reports": ["Balance Sheet"] },
+    { "concept": "accounts_receivable", "sql": ["ar_balance"], "sap_fi": ["BSID / BSAD (AR)"], "sap_co": ["-"], "oracle_fin": ["AR_BALANCE"], "excel": ["AR"], "powerbi": ["Accounts Receivable"], "reports": ["AR Ageing"] },
+    { "concept": "accounts_payable", "sql": ["ap_balance"], "sap_fi": ["BSIK / BSAK (AP)"], "sap_co": ["-"], "oracle_fin": ["AP_BALANCE"], "excel": ["AP"], "powerbi": ["Accounts Payable"], "reports": ["AP Ageing"] },
+    { "concept": "profit_centre", "sql": ["profit_center"], "sap_fi": ["PRCTR (profit centre)"], "sap_co": ["PCA (EC-PCA)"], "oracle_fin": ["PROFIT_CENTER"], "excel": ["Profit Centre"], "powerbi": ["Profit Centre"], "reports": ["Segment P&L"] },
+    { "concept": "business_unit", "sql": ["business_unit", "segment"], "sap_fi": ["segment / business area (GSBER)"], "sap_co": ["-"], "oracle_fin": ["SEGMENT"], "excel": ["BU / Segment"], "powerbi": ["Business Unit"], "reports": ["Segment Report"] },
+    { "concept": "investment", "sql": ["project_id", "wbs"], "sap_fi": ["WBS / internal order"], "sap_co": ["investment programme (IM)"], "oracle_fin": ["PROJECT_ID"], "excel": ["Project"], "powerbi": ["Investment"], "reports": ["Capex Appraisal"] },
+    { "concept": "scenario", "sql": ["version", "scenario"], "sap_fi": ["ledger / version (RLDNR)"], "sap_co": ["plan version (VERSN)"], "oracle_fin": ["SCENARIO"], "excel": ["Version"], "powerbi": ["Scenario"], "reports": ["Plan vs Actual"] }
+  ]
+}

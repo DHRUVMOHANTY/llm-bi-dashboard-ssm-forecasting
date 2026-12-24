@@ -1,0 +1,94 @@
+{
+  "domain": "saas",
+  "rules": [
+    {
+      "id": "mrr_arr_consistency",
+      "concept": "arr",
+      "severity": "info",
+      "message": "ARR must equal MRR × 12 for monthly subscriptions within a 1% tolerance. Divergence beyond 1% indicates normalisation errors in how annual contracts are converted to monthly values, or that some contracts use non-standard monthly rates."
+    },
+    {
+      "id": "nrr_components_sum",
+      "concept": "nrr",
+      "severity": "info",
+      "message": "NRR = (Beginning MRR + Expansion MRR − Contraction MRR − Churned MRR) / Beginning MRR × 100. NRR is always expressed as a percentage. When NRR > 100%, expansion exceeds the combined drag from churn and contraction — this is a positive state, not a data error."
+    },
+    {
+      "id": "grr_ceiling",
+      "concept": "grr",
+      "severity": "error",
+      "message": "GRR cannot exceed 100%. A GRR above 100% means expansion revenue has been incorrectly included in the gross retention calculation. GRR only captures churn and contraction drag; expansion is excluded by definition."
+    },
+    {
+      "id": "grr_leq_nrr",
+      "concept": "nrr",
+      "severity": "warning",
+      "message": "GRR must be ≤ NRR. If GRR > NRR, expansion MRR has been double-counted or contraction MRR has been underreported. A GRR > NRR combination is arithmetically impossible under the standard SaaS MRR waterfall definition."
+    },
+    {
+      "id": "revenue_churn_decomposition",
+      "concept": "revenue_churn_rate",
+      "severity": "info",
+      "message": "Revenue churn (churned MRR / beginning MRR) and contraction (contracted MRR / beginning MRR) together equal 1 − GRR. Report them separately to distinguish total cancellations from partial value reductions, as the corrective actions are different."
+    },
+    {
+      "id": "ltv_cac_ratio",
+      "concept": "saas_ltv",
+      "severity": "warning",
+      "message": "The LTV/CAC ratio should exceed 3× for a SaaS business to be considered investment-grade. An LTV/CAC ratio below 1× means the business is paying more to acquire a customer than the customer will ever return — this requires immediate corrective action."
+    },
+    {
+      "id": "cac_payback_positive",
+      "concept": "cac_payback_period",
+      "severity": "error",
+      "message": "CAC payback period must be strictly positive. A zero or negative payback period implies either negative CAC (impossible unless customers are paying to be acquired) or zero MRR from new customers (a data recording error)."
+    },
+    {
+      "id": "dau_leq_mau",
+      "concept": "dau",
+      "severity": "error",
+      "message": "DAU must be ≤ MAU and WAU must be ≤ MAU for any given measurement period. A violation indicates that unique-user deduplication is not being applied — the same user is being counted multiple times within the period window."
+    },
+    {
+      "id": "stickiness_bounds",
+      "concept": "product_stickiness",
+      "severity": "warning",
+      "message": "Product stickiness (DAU/MAU) must lie between 0% and 100%. Values above 100% indicate a DAU calculation that is using a different user population than MAU. For B2B SaaS, stickiness above 80% should trigger an audit of the active-user definition."
+    },
+    {
+      "id": "churn_rate_percent_bounds",
+      "concept": "logo_churn_rate",
+      "severity": "warning",
+      "message": "Monthly logo churn rate above 10% is extremely high and almost certainly indicates a data quality issue (incorrect denominator, double-counting of churned accounts) rather than actual churn. Annual churn of 10% is high but plausible for SMB segments — monthly 10% implies 70% annual attrition."
+    },
+    {
+      "id": "expansion_non_negative",
+      "concept": "expansion_mrr",
+      "severity": "error",
+      "message": "Expansion MRR must be ≥ 0. Negative expansion MRR indicates that downgrade or contraction MRR has been netted into the expansion line. Contraction must always be reported separately from expansion for the MRR waterfall to reconcile correctly."
+    },
+    {
+      "id": "contraction_non_negative",
+      "concept": "contraction_mrr",
+      "severity": "error",
+      "message": "Contraction MRR must be ≥ 0 (it is already a deduction in the NRR formula and should not carry a negative sign). A negative contraction value means an expansion has been wrongly classified as negative contraction."
+    },
+    {
+      "id": "trial_conversion_plausible",
+      "concept": "trial_conversion_rate",
+      "severity": "warning",
+      "message": "A trial conversion rate above 60% in a self-serve or PLG model is implausible and suggests that high-intent direct purchasers are being counted in the trial base. Verify that paid-direct signups are excluded from the trial conversion denominator."
+    },
+    {
+      "id": "activation_precedes_conversion",
+      "concept": "activation_rate",
+      "severity": "info",
+      "message": "Activation rate must be measured on the same cohort and time window as trial conversion rate to be comparable. Activation events must occur before or at the point of conversion — a user who converts before reaching the activation milestone is a special case and should be tracked separately."
+    },
+    {
+      "id": "mrr_waterfall_reconciliation",
+      "severity": "error",
+      "message": "The MRR waterfall must reconcile: Ending MRR = Beginning MRR + New MRR + Reactivation MRR + Expansion MRR − Contraction MRR − Churned MRR. Any discrepancy indicates unclassified MRR movements that must be categorised before NRR and GRR are reported."
+    }
+  ]
+}

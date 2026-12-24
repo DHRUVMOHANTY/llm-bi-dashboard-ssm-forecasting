@@ -1,0 +1,827 @@
+{
+  "gen-25ef62dd-detailed.json": {
+    "domain": "retail",
+    "headline_quality": "Incorrect",
+    "headline_findings": [
+      "F001"
+    ],
+    "rec_validity_pct": null,
+    "rec_findings": [],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": null,
+    "confidence_findings": [],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": 0.25,
+    "metric_selection_findings": []
+  },
+  "gen-dc518774-detailed.json": {
+    "domain": "retail",
+    "headline_quality": "Incorrect",
+    "headline_findings": [
+      "F001"
+    ],
+    "rec_validity_pct": null,
+    "rec_findings": [],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": null,
+    "confidence_findings": [],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": 0.5,
+    "metric_selection_findings": []
+  },
+  "gen-d25a9b16-detailed.json": {
+    "domain": "retail",
+    "headline_quality": "Incorrect",
+    "headline_findings": [
+      "F001"
+    ],
+    "rec_validity_pct": null,
+    "rec_findings": [],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": null,
+    "confidence_findings": [],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": 0.5,
+    "metric_selection_findings": []
+  },
+  "gen-db2af21d-detailed.json": {
+    "domain": "hr",
+    "headline_quality": "Incorrect",
+    "headline_findings": [
+      "F001"
+    ],
+    "rec_validity_pct": null,
+    "rec_findings": [],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": 50.0,
+    "objective_findings": [
+      "F006",
+      "F006"
+    ],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": null,
+    "confidence_findings": [],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": 0.3333333333333333,
+    "metric_selection_findings": []
+  },
+  "sem-app_data_hr_-medium.json": {
+    "domain": "hr",
+    "headline_quality": "Incorrect",
+    "headline_findings": [
+      "F002",
+      "F018"
+    ],
+    "rec_validity_pct": null,
+    "rec_findings": [],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": 50.0,
+    "objective_findings": [
+      "F006",
+      "F006"
+    ],
+    "money_bias_findings": [
+      "F002"
+    ],
+    "money_bias_score": 100.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": 100.0,
+    "forecast_findings": [
+      "F005"
+    ],
+    "metric_selection_money_share": 0.3333333333333333,
+    "metric_selection_findings": []
+  },
+  "sem-app_uploads_-detailed.json": {
+    "domain": "hr",
+    "headline_quality": "Good",
+    "headline_findings": [],
+    "rec_validity_pct": null,
+    "rec_findings": [],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": 0.0,
+    "objective_findings": [
+      "F006",
+      "F006",
+      "F006",
+      "F006",
+      "F006"
+    ],
+    "money_bias_findings": [
+      "F002"
+    ],
+    "money_bias_score": 60.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": 100.0,
+    "forecast_findings": [
+      "F005"
+    ],
+    "metric_selection_money_share": 1.0,
+    "metric_selection_findings": []
+  },
+  "sem-app_data_saa-medium.json": {
+    "domain": "saas",
+    "headline_quality": "Incorrect",
+    "headline_findings": [
+      "F002",
+      "F018"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F011",
+      "F011"
+    ],
+    "duplication_pct": 3.0303030303030303,
+    "duplication_findings": [
+      "F019",
+      "F004",
+      "F004"
+    ],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [
+      "F002"
+    ],
+    "money_bias_score": 100.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": 100.0,
+    "forecast_findings": [
+      "F005"
+    ],
+    "metric_selection_money_share": 0.42857142857142855,
+    "metric_selection_findings": [
+      "F012"
+    ]
+  },
+  "sem-p51_saas-detailed.json": {
+    "domain": "saas",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F011",
+      "F011"
+    ],
+    "duplication_pct": 8.88888888888889,
+    "duplication_findings": [
+      "F004",
+      "F004",
+      "F004",
+      "F004"
+    ],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": 100.0,
+    "forecast_findings": [
+      "F005"
+    ],
+    "metric_selection_money_share": 0.75,
+    "metric_selection_findings": [
+      "F012"
+    ]
+  },
+  "sem-app_data_crm-medium.json": {
+    "domain": "crm",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F011"
+    ],
+    "duplication_pct": 4.761904761904762,
+    "duplication_findings": [
+      "F019",
+      "F004"
+    ],
+    "objective_alignment_pct": 60.0,
+    "objective_findings": [
+      "F006",
+      "F006"
+    ],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": 0.0,
+    "metric_selection_findings": [
+      "F012"
+    ]
+  },
+  "sem-crm-detailed.json": {
+    "domain": "crm",
+    "headline_quality": "Good",
+    "headline_findings": [],
+    "rec_validity_pct": 100.0,
+    "rec_findings": [],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": 20.0,
+    "objective_findings": [
+      "F006",
+      "F006",
+      "F006",
+      "F006"
+    ],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": 0.0,
+    "metric_selection_findings": []
+  },
+  "sem-audit_chinoo-detailed.json": {
+    "domain": "chinook",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F003"
+    ],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": 0.0,
+    "metric_selection_findings": []
+  },
+  "sem-chinook-detailed.json": {
+    "domain": "chinook",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F003",
+      "F003"
+    ],
+    "duplication_pct": 16.666666666666668,
+    "duplication_findings": [
+      "F004"
+    ],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": 100.0,
+    "forecast_findings": [
+      "F005",
+      "F005"
+    ],
+    "metric_selection_money_share": 0.0,
+    "metric_selection_findings": []
+  },
+  "gen-f0b63894-detailed.json": {
+    "domain": "marketing",
+    "headline_quality": "Incorrect",
+    "headline_findings": [
+      "F001"
+    ],
+    "rec_validity_pct": null,
+    "rec_findings": [],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": 50.0,
+    "objective_findings": [
+      "F006",
+      "F006"
+    ],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": null,
+    "confidence_findings": [],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": 0.5,
+    "metric_selection_findings": []
+  },
+  "sem-app_data_log-medium.json": {
+    "domain": "logistics",
+    "headline_quality": "Incorrect",
+    "headline_findings": [
+      "F002",
+      "F018"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F011"
+    ],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [
+      "F002"
+    ],
+    "money_bias_score": 100.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": 100.0,
+    "forecast_findings": [],
+    "metric_selection_money_share": 0.3333333333333333,
+    "metric_selection_findings": []
+  },
+  "sem-logistics_ex-detailed.json": {
+    "domain": "logistics",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F003",
+      "F003"
+    ],
+    "duplication_pct": 16.666666666666668,
+    "duplication_findings": [
+      "F004"
+    ],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 40.0,
+    "confidence_findings": [
+      "F008"
+    ],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": null,
+    "metric_selection_findings": []
+  },
+  "sem-app_data_man-medium.json": {
+    "domain": "manufacturing",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F011",
+      "F011"
+    ],
+    "duplication_pct": 5.555555555555555,
+    "duplication_findings": [
+      "F004",
+      "F004"
+    ],
+    "objective_alignment_pct": 20.0,
+    "objective_findings": [
+      "F006",
+      "F006",
+      "F006",
+      "F006"
+    ],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": 0.0,
+    "metric_selection_findings": [
+      "F012"
+    ]
+  },
+  "sem-p51_manufact-detailed.json": {
+    "domain": "manufacturing",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F011",
+      "F011"
+    ],
+    "duplication_pct": 8.88888888888889,
+    "duplication_findings": [
+      "F004",
+      "F004",
+      "F004",
+      "F004"
+    ],
+    "objective_alignment_pct": 20.0,
+    "objective_findings": [
+      "F006",
+      "F006",
+      "F006",
+      "F006"
+    ],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": 100.0,
+    "forecast_findings": [
+      "F005"
+    ],
+    "metric_selection_money_share": 0.5,
+    "metric_selection_findings": [
+      "F012"
+    ]
+  },
+  "sem-app_data_sup-medium.json": {
+    "domain": "superstore",
+    "headline_quality": "Incorrect",
+    "headline_findings": [
+      "F002",
+      "F018"
+    ],
+    "rec_validity_pct": null,
+    "rec_findings": [],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [
+      "F002"
+    ],
+    "money_bias_score": 100.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": 0.5,
+    "metric_selection_findings": []
+  },
+  "sem-superstore-detailed.json": {
+    "domain": "superstore",
+    "headline_quality": "Incorrect",
+    "headline_findings": [
+      "F002",
+      "F018"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F003"
+    ],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [
+      "F002"
+    ],
+    "money_bias_score": 100.0,
+    "confidence_reliability_pct": 40.0,
+    "confidence_findings": [
+      "F008"
+    ],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": 0.6666666666666666,
+    "metric_selection_findings": [
+      "F018"
+    ]
+  },
+  "sem-northwind-detailed.json": {
+    "domain": "northwind",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F003"
+    ],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": 100.0,
+    "forecast_findings": [
+      "F005",
+      "F005",
+      "F005",
+      "F005"
+    ],
+    "metric_selection_money_share": 0.375,
+    "metric_selection_findings": []
+  },
+  "sem-northwind-medium.json": {
+    "domain": "northwind",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F003"
+    ],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": 100.0,
+    "forecast_findings": [
+      "F005",
+      "F005",
+      "F005"
+    ],
+    "metric_selection_money_share": 0.3333333333333333,
+    "metric_selection_findings": []
+  },
+  "gen-a2410cb5-detailed.json": {
+    "domain": "finance",
+    "headline_quality": "Incorrect",
+    "headline_findings": [
+      "F001"
+    ],
+    "rec_validity_pct": null,
+    "rec_findings": [],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": 0.0,
+    "objective_findings": [
+      "F006",
+      "F006",
+      "F006",
+      "F006"
+    ],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": null,
+    "confidence_findings": [],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": 0.0,
+    "metric_selection_findings": []
+  },
+  "sem-app_data_hpc-medium.json": {
+    "domain": "pipeline",
+    "headline_quality": "Incorrect",
+    "headline_findings": [
+      "F002",
+      "F018"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F011",
+      "F011"
+    ],
+    "duplication_pct": 3.6363636363636362,
+    "duplication_findings": [
+      "F004",
+      "F004"
+    ],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [
+      "F002"
+    ],
+    "money_bias_score": 100.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": 100.0,
+    "forecast_findings": [
+      "F005"
+    ],
+    "metric_selection_money_share": 0.4,
+    "metric_selection_findings": [
+      "F012"
+    ]
+  },
+  "sem-p51_lpg_term-detailed.json": {
+    "domain": "lpg",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F011"
+    ],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 100.0,
+    "confidence_findings": [],
+    "forecast_quality_pct": 100.0,
+    "forecast_findings": [
+      "F005",
+      "F005"
+    ],
+    "metric_selection_money_share": 0.6666666666666666,
+    "metric_selection_findings": []
+  },
+  "sem-formula1-detailed.json": {
+    "domain": "unclassified",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F003"
+    ],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 40.0,
+    "confidence_findings": [
+      "F008"
+    ],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": 0.0,
+    "metric_selection_findings": []
+  },
+  "sem-olist_ecomme-detailed.json": {
+    "domain": "unclassified",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F003",
+      "F003",
+      "F003"
+    ],
+    "duplication_pct": 30.0,
+    "duplication_findings": [
+      "F004",
+      "F004",
+      "F004"
+    ],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 40.0,
+    "confidence_findings": [
+      "F008"
+    ],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": null,
+    "metric_selection_findings": []
+  },
+  "sem-dvd_rental-detailed.json": {
+    "domain": "unclassified",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F003",
+      "F003"
+    ],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 40.0,
+    "confidence_findings": [
+      "F008"
+    ],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": 1.0,
+    "metric_selection_findings": []
+  },
+  "sem-gate_traffic-detailed.json": {
+    "domain": "unclassified",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 0.0,
+    "rec_findings": [
+      "F003",
+      "F003",
+      "F003",
+      "F003"
+    ],
+    "duplication_pct": 30.0,
+    "duplication_findings": [
+      "F004",
+      "F004",
+      "F004"
+    ],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 40.0,
+    "confidence_findings": [
+      "F008"
+    ],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": null,
+    "metric_selection_findings": []
+  },
+  "sem-telco_churn-detailed.json": {
+    "domain": "unclassified",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 100.0,
+    "rec_findings": [],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 40.0,
+    "confidence_findings": [
+      "F008"
+    ],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": null,
+    "metric_selection_findings": []
+  },
+  "sem-cardekho-detailed.json": {
+    "domain": "unclassified",
+    "headline_quality": "Weak",
+    "headline_findings": [
+      "F020"
+    ],
+    "rec_validity_pct": 100.0,
+    "rec_findings": [],
+    "duplication_pct": 0.0,
+    "duplication_findings": [],
+    "objective_alignment_pct": null,
+    "objective_findings": [],
+    "money_bias_findings": [],
+    "money_bias_score": 0.0,
+    "confidence_reliability_pct": 40.0,
+    "confidence_findings": [
+      "F008"
+    ],
+    "forecast_quality_pct": null,
+    "forecast_findings": [],
+    "metric_selection_money_share": null,
+    "metric_selection_findings": []
+  }
+}

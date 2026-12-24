@@ -1,0 +1,20 @@
+{
+  "domain": "hpcl_pipeline",
+  "synonyms": {
+    "throughput_volume": "pipeline_throughput",
+    "line_loss": "pipeline_loss",
+    "pipeline_id": "pipeline",
+    "mttr": "repair_time",
+    "esd": "emergency_shutdowns",
+
+    "tariff_revenue": "revenue",
+    "transmission_charges": "revenue",
+    "transportation_tariff": "revenue",
+    "wheeling_charges": "revenue",
+    "pipeline_tariff": "revenue",
+
+    "opex": "cost",
+    "o_and_m_cost": "cost",
+    "operating_cost": "cost"
+  }
+}

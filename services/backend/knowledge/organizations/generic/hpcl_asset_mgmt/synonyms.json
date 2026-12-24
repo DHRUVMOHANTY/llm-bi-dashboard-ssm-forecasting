@@ -1,0 +1,16 @@
+{
+  "domain": "hpcl_asset_mgmt",
+  "synonyms": {
+    "mean_time_between_failures": "mtbf",
+    "mean_failure_interval": "mtbf",
+    "mean_time_to_repair": "mttr",
+    "remaining_useful_life": "rul",
+    "work_order_backlog": "maintenance_backlog",
+
+    "maintenance_expense": "cost",
+    "mro_spend": "cost",
+    "repair_cost": "maintenance_cost",
+
+    "reliability_cost_of_downtime": "cost"
+  }
+}

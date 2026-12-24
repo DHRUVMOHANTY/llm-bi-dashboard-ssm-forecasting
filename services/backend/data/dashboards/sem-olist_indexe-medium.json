@@ -1,0 +1,2725 @@
+{
+    "dashboardId": "sem-olist_indexe-medium",
+    "title": "olist_indexed Analytics",
+    "description": "Semantic dashboard generated from 7 business entities via the analytical runtime.",
+    "industry": "Business",
+    "datasetId": "sqlite:/tmp/olist_indexed.db",
+    "source": {
+        "semantic": true,
+        "entities": [
+            "Customer",
+            "Item",
+            "Payment",
+            "Review",
+            "Order",
+            "Product",
+            "Seller"
+        ]
+    },
+    "theme": {
+        "themeId": "forecast"
+    },
+    "verbosity": "medium",
+    "density": "standard",
+    "gridRowHeight": 80,
+    "gridMargin": 14,
+    "filters": [
+        {
+            "id": "flt_shipping_limit_date",
+            "field": "Shipping Limit Date",
+            "label": "Shipping Limit Date",
+            "type": "date_range",
+            "reasons": [
+                "primary time dimension"
+            ],
+            "score": 1.0,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_customer_state",
+            "field": "Customer State",
+            "label": "Customer State",
+            "type": "multiselect",
+            "options": [
+                "SP",
+                "RJ",
+                "MG",
+                "RS",
+                "PR",
+                "SC",
+                "BA",
+                "DF",
+                "GO",
+                "ES",
+                "PE",
+                "CE",
+                "PA",
+                "MT",
+                "MA",
+                "MS",
+                "PB",
+                "PI",
+                "RN",
+                "AL",
+                "SE",
+                "TO",
+                "RO",
+                "AM",
+                "AC",
+                "AP",
+                "RR"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "drill hierarchy level",
+                "ideal cardinality"
+            ],
+            "score": 0.75,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_seller_state",
+            "field": "Seller State",
+            "label": "Seller State",
+            "type": "multiselect",
+            "options": [
+                "SP",
+                "PR",
+                "MG",
+                "RJ",
+                "SC",
+                "RS",
+                "BA",
+                "DF",
+                "PE",
+                "GO",
+                "ES",
+                "MA",
+                "CE",
+                "PB",
+                "MT",
+                "RN",
+                "MS",
+                "RO",
+                "PI",
+                "SE",
+                "PA",
+                "AM",
+                "AC"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "drill hierarchy level",
+                "ideal cardinality"
+            ],
+            "score": 0.75,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_customer_city",
+            "field": "Customer City",
+            "label": "Customer City",
+            "type": "multiselect",
+            "options": [
+                "sao paulo",
+                "rio de janeiro",
+                "belo horizonte",
+                "brasilia",
+                "curitiba",
+                "porto alegre",
+                "campinas",
+                "salvador",
+                "guarulhos",
+                "niteroi",
+                "goiania",
+                "sao bernardo do campo",
+                "santos",
+                "fortaleza",
+                "santo andre",
+                "recife",
+                "florianopolis",
+                "osasco",
+                "jundiai",
+                "belem",
+                "sao jose dos campos",
+                "sorocaba",
+                "ribeirao preto",
+                "juiz de fora",
+                "nova iguacu",
+                "campo grande",
+                "vitoria",
+                "joao pessoa",
+                "sao goncalo",
+                "piracicaba",
+                "mogi das cruzes",
+                "barueri",
+                "sao luis",
+                "teresina",
+                "contagem",
+                "uberlandia",
+                "vila velha",
+                "sao jose do rio preto",
+                "londrina",
+                "maceio"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "drill hierarchy level"
+            ],
+            "score": 0.63,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_seller_city",
+            "field": "Seller City",
+            "label": "Seller City",
+            "type": "multiselect",
+            "options": [
+                "sao paulo",
+                "ibitinga",
+                "curitiba",
+                "rio de janeiro",
+                "guarulhos",
+                "ribeirao preto",
+                "itaquaquecetuba",
+                "guariba",
+                "santo andre",
+                "lauro de freitas",
+                "piracicaba",
+                "belo horizonte",
+                "maringa",
+                "barueri",
+                "sao jose do rio preto",
+                "sumare",
+                "sao bernardo do campo",
+                "campinas",
+                "teresopolis",
+                "salto",
+                "petropolis",
+                "santa barbara d\u00b4oeste",
+                "limeira",
+                "porto alegre",
+                "ilicinea",
+                "campo limpo paulista",
+                "londrina",
+                "cascavel",
+                "osasco",
+                "jacarei",
+                "sao jose dos campos",
+                "brasilia",
+                "franca",
+                "praia grande",
+                "joinville",
+                "recife",
+                "videira",
+                "itatiba",
+                "diadema",
+                "sorocaba"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "drill hierarchy level"
+            ],
+            "score": 0.63,
+            "tier": "primary"
+        }
+    ],
+    "filterSet": {
+        "primary": [
+            {
+                "id": "flt_shipping_limit_date",
+                "field": "Shipping Limit Date",
+                "label": "Shipping Limit Date",
+                "type": "date_range",
+                "reasons": [
+                    "primary time dimension"
+                ],
+                "score": 1.0,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_customer_state",
+                "field": "Customer State",
+                "label": "Customer State",
+                "type": "multiselect",
+                "options": [
+                    "SP",
+                    "RJ",
+                    "MG",
+                    "RS",
+                    "PR",
+                    "SC",
+                    "BA",
+                    "DF",
+                    "GO",
+                    "ES",
+                    "PE",
+                    "CE",
+                    "PA",
+                    "MT",
+                    "MA",
+                    "MS",
+                    "PB",
+                    "PI",
+                    "RN",
+                    "AL",
+                    "SE",
+                    "TO",
+                    "RO",
+                    "AM",
+                    "AC",
+                    "AP",
+                    "RR"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level",
+                    "ideal cardinality"
+                ],
+                "score": 0.75,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_seller_state",
+                "field": "Seller State",
+                "label": "Seller State",
+                "type": "multiselect",
+                "options": [
+                    "SP",
+                    "PR",
+                    "MG",
+                    "RJ",
+                    "SC",
+                    "RS",
+                    "BA",
+                    "DF",
+                    "PE",
+                    "GO",
+                    "ES",
+                    "MA",
+                    "CE",
+                    "PB",
+                    "MT",
+                    "RN",
+                    "MS",
+                    "RO",
+                    "PI",
+                    "SE",
+                    "PA",
+                    "AM",
+                    "AC"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level",
+                    "ideal cardinality"
+                ],
+                "score": 0.75,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_customer_city",
+                "field": "Customer City",
+                "label": "Customer City",
+                "type": "multiselect",
+                "options": [
+                    "sao paulo",
+                    "rio de janeiro",
+                    "belo horizonte",
+                    "brasilia",
+                    "curitiba",
+                    "porto alegre",
+                    "campinas",
+                    "salvador",
+                    "guarulhos",
+                    "niteroi",
+                    "goiania",
+                    "sao bernardo do campo",
+                    "santos",
+                    "fortaleza",
+                    "santo andre",
+                    "recife",
+                    "florianopolis",
+                    "osasco",
+                    "jundiai",
+                    "belem",
+                    "sao jose dos campos",
+                    "sorocaba",
+                    "ribeirao preto",
+                    "juiz de fora",
+                    "nova iguacu",
+                    "campo grande",
+                    "vitoria",
+                    "joao pessoa",
+                    "sao goncalo",
+                    "piracicaba",
+                    "mogi das cruzes",
+                    "barueri",
+                    "sao luis",
+                    "teresina",
+                    "contagem",
+                    "uberlandia",
+                    "vila velha",
+                    "sao jose do rio preto",
+                    "londrina",
+                    "maceio"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level"
+                ],
+                "score": 0.63,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_seller_city",
+                "field": "Seller City",
+                "label": "Seller City",
+                "type": "multiselect",
+                "options": [
+                    "sao paulo",
+                    "ibitinga",
+                    "curitiba",
+                    "rio de janeiro",
+                    "guarulhos",
+                    "ribeirao preto",
+                    "itaquaquecetuba",
+                    "guariba",
+                    "santo andre",
+                    "lauro de freitas",
+                    "piracicaba",
+                    "belo horizonte",
+                    "maringa",
+                    "barueri",
+                    "sao jose do rio preto",
+                    "sumare",
+                    "sao bernardo do campo",
+                    "campinas",
+                    "teresopolis",
+                    "salto",
+                    "petropolis",
+                    "santa barbara d\u00b4oeste",
+                    "limeira",
+                    "porto alegre",
+                    "ilicinea",
+                    "campo limpo paulista",
+                    "londrina",
+                    "cascavel",
+                    "osasco",
+                    "jacarei",
+                    "sao jose dos campos",
+                    "brasilia",
+                    "franca",
+                    "praia grande",
+                    "joinville",
+                    "recife",
+                    "videira",
+                    "itatiba",
+                    "diadema",
+                    "sorocaba"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level"
+                ],
+                "score": 0.63,
+                "tier": "primary"
+            }
+        ],
+        "secondary": [
+            {
+                "id": "flt_order_status",
+                "field": "Order Status",
+                "label": "Order Status",
+                "type": "multiselect",
+                "options": [
+                    "delivered",
+                    "shipped",
+                    "canceled",
+                    "invoiced",
+                    "processing",
+                    "unavailable",
+                    "approved"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.47,
+                "tier": "secondary"
+            }
+        ]
+    },
+    "sections": [
+        {
+            "id": "kpi_overview",
+            "title": "Key Metrics",
+            "description": "Strategic top-line metrics"
+        },
+        {
+            "id": "executive_summary",
+            "title": "Executive Summary",
+            "description": "At-a-glance briefing"
+        },
+        {
+            "id": "growth_analysis",
+            "title": "Growth Analysis",
+            "description": "Trend and momentum over time"
+        },
+        {
+            "id": "customer_analysis",
+            "title": "Customer Analysis",
+            "description": "Contribution and segments"
+        },
+        {
+            "id": "forecast_outlook",
+            "title": "Forecast & Outlook",
+            "description": "Demand projection and confidence"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "kpi_revenue",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "GMV",
+            "metric": "Revenue",
+            "aggregation": "SUM",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "YoY",
+                "changePercent": -99.99
+            },
+            "computedData": {
+                "value": 13591643.7,
+                "changePercent": -100.0,
+                "sparkline": [
+                    194.47,
+                    49580.55,
+                    10.9,
+                    80124.74,
+                    245982.01,
+                    343242.6,
+                    308148.32,
+                    505655.46,
+                    469001.05,
+                    465282.1,
+                    560093.34,
+                    617046.12,
+                    658020.23,
+                    883351.63,
+                    898920.98,
+                    845279.18,
+                    819228.85,
+                    1030527.84,
+                    958729.7,
+                    1084358.55,
+                    870736.84,
+                    811132.08,
+                    1072147.7,
+                    14502.5,
+                    145.98,
+                    199.98
+                ]
+            }
+        },
+        {
+            "id": "exec_insight_1",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Revenue led by SP (64%)",
+            "text": "SP accounts for 64% of Revenue ($8,753,396 of $13,591,644); lowest is AC ($267).",
+            "severity": "positive",
+            "tags": [
+                "Revenue",
+                "Seller State"
+            ]
+        },
+        {
+            "id": "exec_insight_3",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Record Count led by SP (71%)",
+            "text": "SP accounts for 71% of Record Count (80,342 of 112,650); lowest is AC (1).",
+            "severity": "positive",
+            "tags": [
+                "Record Count",
+                "Seller State"
+            ]
+        },
+        {
+            "id": "growth_analysis_chart_2",
+            "type": "chart",
+            "section": "growth_analysis",
+            "title": "Trend Chart \u00b7 Revenue by Shipping Limit Date",
+            "chartType": "line",
+            "aggregation": "SUM",
+            "filters": [],
+            "style": {
+                "showLegend": true,
+                "smoothLines": true
+            },
+            "xAxis": "Shipping Limit Date",
+            "yAxis": "Revenue",
+            "computedData": {
+                "categories": [
+                    "2016-09-01",
+                    "2016-10-01",
+                    "2016-12-01",
+                    "2017-01-01",
+                    "2017-02-01",
+                    "2017-03-01",
+                    "2017-04-01",
+                    "2017-05-01",
+                    "2017-06-01",
+                    "2017-07-01",
+                    "2017-08-01",
+                    "2017-09-01",
+                    "2017-10-01",
+                    "2017-11-01",
+                    "2017-12-01",
+                    "2018-01-01",
+                    "2018-02-01",
+                    "2018-03-01",
+                    "2018-04-01",
+                    "2018-05-01",
+                    "2018-06-01",
+                    "2018-07-01",
+                    "2018-08-01",
+                    "2018-09-01",
+                    "2020-02-01",
+                    "2020-04-01"
+                ],
+                "series": [
+                    {
+                        "name": "Revenue",
+                        "data": [
+                            194.47,
+                            49580.55,
+                            10.9,
+                            80124.74,
+                            245982.01,
+                            343242.6,
+                            308148.32,
+                            505655.46,
+                            469001.05,
+                            465282.1,
+                            560093.34,
+                            617046.12,
+                            658020.23,
+                            883351.63,
+                            898920.98,
+                            845279.18,
+                            819228.85,
+                            1030527.84,
+                            958729.7,
+                            1084358.55,
+                            870736.84,
+                            811132.08,
+                            1072147.7,
+                            14502.5,
+                            145.98,
+                            199.98
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "customer_analysis_chart_1",
+            "type": "chart",
+            "section": "customer_analysis",
+            "title": "Customer Contribution \u00b7 Revenue by Customer City",
+            "chartType": "bar",
+            "aggregation": "SUM",
+            "filters": [],
+            "style": {
+                "showLegend": true,
+                "smoothLines": false
+            },
+            "xAxis": "Customer City",
+            "yAxis": "Revenue",
+            "computedData": {
+                "categories": [
+                    "sao paulo",
+                    "rio de janeiro",
+                    "belo horizonte",
+                    "brasilia",
+                    "curitiba",
+                    "porto alegre",
+                    "campinas",
+                    "salvador",
+                    "guarulhos",
+                    "niteroi"
+                ],
+                "series": [
+                    {
+                        "name": "Revenue",
+                        "data": [
+                            1914924.54,
+                            992538.86,
+                            355611.13,
+                            301920.25,
+                            211738.06,
+                            190562.08,
+                            187844.53,
+                            181104.42,
+                            144268.39,
+                            117907.12
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "customer_analysis_conc_2",
+            "type": "insight",
+            "section": "customer_analysis",
+            "title": "Concentration",
+            "text": "The top 5 Customer City account for 28% of Revenue across 4110 Customer City values \u2014 a healthy spread.",
+            "severity": "info",
+            "tags": [
+                "Revenue",
+                "Customer City"
+            ]
+        },
+        {
+            "id": "forecast_outlook_forecast_chart",
+            "type": "forecast",
+            "section": "forecast_outlook",
+            "title": "Forecast \u00b7 Revenue",
+            "metric": "Revenue",
+            "model": "Mamba SSM",
+            "forecastDays": 360,
+            "confidenceInterval": true,
+            "artifactId": "artifact-revenue",
+            "forecastMeta": {
+                "model": "Mamba SSM",
+                "model_id": "mamba",
+                "horizon_steps": 12,
+                "grain": "month",
+                "horizon_days": 360,
+                "horizon_label": "360 Days",
+                "confidence": 0.82,
+                "confidence_pct": 82,
+                "confidence_label": "high",
+                "interval_pct": 95
+            },
+            "computedData": {
+                "historical": [
+                    194.47,
+                    49580.55,
+                    10.9,
+                    80124.74,
+                    245982.01,
+                    343242.6,
+                    308148.32,
+                    505655.46,
+                    469001.05,
+                    465282.1,
+                    560093.34,
+                    617046.12,
+                    658020.23,
+                    883351.63,
+                    898920.98,
+                    845279.18,
+                    819228.85,
+                    1030527.84,
+                    958729.7,
+                    1084358.55,
+                    870736.84,
+                    811132.08,
+                    1072147.7,
+                    14502.5,
+                    145.98,
+                    199.98
+                ],
+                "forecast": [
+                    285600.6875,
+                    677089.6875,
+                    654994.375,
+                    301486.5,
+                    687729.5,
+                    391003.09375,
+                    818568.75,
+                    534058.625,
+                    422468.78125,
+                    1606203.875,
+                    237573.3125,
+                    417630.4375
+                ],
+                "lower": [
+                    285430.125,
+                    676919.125,
+                    654823.8125,
+                    301315.9375,
+                    687558.9375,
+                    390832.53125,
+                    818398.1875,
+                    533888.0625,
+                    422298.21875,
+                    1606033.25,
+                    237402.75,
+                    417459.875
+                ],
+                "upper": [
+                    285771.25,
+                    677260.25,
+                    655164.9375,
+                    301657.0625,
+                    687900.0625,
+                    391173.65625,
+                    818739.3125,
+                    534229.1875,
+                    422639.34375,
+                    1606374.5,
+                    237743.875,
+                    417801.0
+                ],
+                "labels": [
+                    "2016-09-01",
+                    "2016-10-01",
+                    "2016-12-01",
+                    "2017-01-01",
+                    "2017-02-01",
+                    "2017-03-01",
+                    "2017-04-01",
+                    "2017-05-01",
+                    "2017-06-01",
+                    "2017-07-01",
+                    "2017-08-01",
+                    "2017-09-01",
+                    "2017-10-01",
+                    "2017-11-01",
+                    "2017-12-01",
+                    "2018-01-01",
+                    "2018-02-01",
+                    "2018-03-01",
+                    "2018-04-01",
+                    "2018-05-01",
+                    "2018-06-01",
+                    "2018-07-01",
+                    "2018-08-01",
+                    "2018-09-01",
+                    "2020-02-01",
+                    "2020-04-01",
+                    "2020-05-01",
+                    "2020-06-01",
+                    "2020-07-01",
+                    "2020-08-01",
+                    "2020-09-01",
+                    "2020-10-01",
+                    "2020-11-01",
+                    "2020-12-01",
+                    "2021-01-01",
+                    "2021-02-01",
+                    "2021-03-01",
+                    "2021-04-01"
+                ]
+            }
+        },
+        {
+            "id": "forecast_outlook_proj_revenue",
+            "type": "kpi",
+            "section": "forecast_outlook",
+            "title": "Projected Revenue (per month)",
+            "metric": "Revenue",
+            "format": "currency",
+            "grainLabel": "per month",
+            "comparison": {
+                "type": "percentage_change",
+                "label": "projected per month \u00b7 next 12 months",
+                "changePercent": 208736.1
+            },
+            "computedData": {
+                "value": 417630.44,
+                "changePercent": 208736.1,
+                "sparkline": [
+                    285600.6875,
+                    677089.6875,
+                    654994.375,
+                    301486.5,
+                    687729.5,
+                    391003.09375,
+                    818568.75,
+                    534058.625,
+                    422468.78125,
+                    1606203.875,
+                    237573.3125,
+                    417630.4375
+                ]
+            }
+        },
+        {
+            "id": "forecast_outlook_proj_record_count",
+            "type": "kpi",
+            "section": "forecast_outlook",
+            "title": "Projected Record Count (per month)",
+            "metric": "Record Count",
+            "format": "number",
+            "grainLabel": "per month",
+            "comparison": {
+                "type": "percentage_change",
+                "label": "projected per month \u00b7 next 12 months",
+                "changePercent": 158852.56
+            },
+            "computedData": {
+                "value": 3179.05,
+                "changePercent": 158852.56,
+                "sparkline": [
+                    2486.80322265625,
+                    5362.41162109375,
+                    5733.0986328125,
+                    3185.53466796875,
+                    6788.92333984375,
+                    3297.1669921875,
+                    7211.7587890625,
+                    4422.5830078125,
+                    3640.69384765625,
+                    13324.7314453125,
+                    1921.816162109375,
+                    3179.05126953125
+                ]
+            }
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_kpi_overview",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_revenue",
+            "x": 0,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_record_count",
+            "x": 3,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_freight_value",
+            "x": 6,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_payment_installments",
+            "x": 9,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "exec_summary",
+            "x": 0,
+            "y": 5,
+            "w": 12,
+            "h": 2,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "exec_insight_0",
+            "x": 0,
+            "y": 7,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_1",
+            "x": 4,
+            "y": 7,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_2",
+            "x": 8,
+            "y": 7,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_3",
+            "x": 0,
+            "y": 10,
+            "w": 6,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_4",
+            "x": 6,
+            "y": 10,
+            "w": 6,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_growth_analysis",
+            "x": 0,
+            "y": 13,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "growth_analysis_chart_2",
+            "x": 0,
+            "y": 14,
+            "w": 12,
+            "h": 5,
+            "minW": 4,
+            "minH": 3
+        },
+        {
+            "widgetId": "__section_customer_analysis",
+            "x": 0,
+            "y": 19,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "customer_analysis_chart_1",
+            "x": 0,
+            "y": 20,
+            "w": 12,
+            "h": 5,
+            "minW": 4,
+            "minH": 3
+        },
+        {
+            "widgetId": "customer_analysis_conc_2",
+            "x": 0,
+            "y": 25,
+            "w": 12,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_forecast_outlook",
+            "x": 0,
+            "y": 28,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "forecast_outlook_forecast_chart",
+            "x": 0,
+            "y": 29,
+            "w": 12,
+            "h": 6,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "forecast_outlook_forecast_narr",
+            "x": 0,
+            "y": 35,
+            "w": 12,
+            "h": 2,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "forecast_outlook_proj_revenue",
+            "x": 0,
+            "y": 37,
+            "w": 6,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "forecast_outlook_proj_record_count",
+            "x": 6,
+            "y": 37,
+            "w": 6,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        }
+    ],
+    "archetype": "risk_alert",
+    "intent": {
+        "themes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "focus": [],
+        "promptDriven": false,
+        "confidence": 0.0,
+        "matched": {},
+        "prompt": "build a complete executive package: dashboard, presentation and memo"
+    },
+    "sectionPlan": {
+        "sections": [
+            {
+                "id": "kpi_overview",
+                "title": "KPI Overview",
+                "description": "Strategic top-line metrics",
+                "theme": "revenue",
+                "intentPriority": 0.55,
+                "modelSupport": 1.0,
+                "score": 0.55,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "growth_analysis",
+                "title": "Growth Analysis",
+                "description": "Trend and momentum over time",
+                "theme": "growth",
+                "intentPriority": 0.495,
+                "modelSupport": 1.0,
+                "score": 0.495,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "customer_analysis",
+                "title": "Customer Analysis",
+                "description": "Contribution and segments",
+                "theme": "customer",
+                "intentPriority": 0.451,
+                "modelSupport": 1.0,
+                "score": 0.451,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "forecast_outlook",
+                "title": "Forecast & Outlook",
+                "description": "Demand projection and confidence",
+                "theme": "forecast",
+                "intentPriority": 0.4675,
+                "modelSupport": 1.0,
+                "score": 0.4675,
+                "supported": true,
+                "matchedToken": null
+            }
+        ],
+        "requestedThemes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "coveredThemes": [
+            "customer",
+            "forecast",
+            "growth",
+            "revenue"
+        ],
+        "promptCoverage": 1.0
+    },
+    "drillPaths": [
+        {
+            "name": "Customer Geography",
+            "kind": "geographic",
+            "levels": [
+                "Customer State",
+                "Customer City"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "name": "Seller Geography",
+            "kind": "geographic",
+            "levels": [
+                "Seller State",
+                "Seller City"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "name": "Shipping Limit Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Review Creation Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Review Answer Timestamp Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Order Purchase Timestamp Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Order Delivered Carrier Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Order Delivered Customer Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        },
+        {
+            "name": "Order Estimated Delivery Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        }
+    ],
+    "validation": {
+        "accepted": [
+            "Revenue by Shipping Limit Date \u2014 accepted (score 1.08)",
+            "Revenue by Customer City \u2014 accepted (score 1.11)"
+        ],
+        "repaired": [],
+        "rejected": []
+    },
+    "sectionWidgets": [
+        {
+            "section": "growth_analysis",
+            "support_score": 0.495,
+            "selected_widgets": [
+                "Trend Chart"
+            ],
+            "rejected_widgets": [
+                {
+                    "label": "Growth KPI",
+                    "reason": "duplicate growth KPI (= headline measure)"
+                }
+            ],
+            "reason": "2 widget(s) selected from growth intent map"
+        },
+        {
+            "section": "customer_analysis",
+            "support_score": 0.451,
+            "selected_widgets": [
+                "Customer Contribution",
+                "Concentration"
+            ],
+            "rejected_widgets": [
+                {
+                    "label": "Customer Growth",
+                    "reason": "no customer count measure"
+                }
+            ],
+            "reason": "2 widget(s) selected from customer intent map"
+        },
+        {
+            "section": "forecast_outlook",
+            "support_score": 0.468,
+            "selected_widgets": [
+                "Forecast Chart",
+                "Forecast Narrative",
+                "Projected Revenue",
+                "Projected Record Count"
+            ],
+            "rejected_widgets": [],
+            "reason": "forecast rendered from Mamba projection"
+        }
+    ],
+    "forecast": [
+        {
+            "selected_metric": "Revenue",
+            "forecast_quality": 0.82,
+            "confidence": 0.82,
+            "horizon": 12,
+            "quality_label": "high",
+            "renderable": true,
+            "reason": "26 periods of history, high reliability"
+        },
+        {
+            "selected_metric": "Record Count",
+            "forecast_quality": 0.818,
+            "confidence": 0.818,
+            "horizon": 12,
+            "quality_label": "high",
+            "renderable": true,
+            "reason": "26 periods of history, high reliability"
+        }
+    ],
+    "executiveSummary": {
+        "summary": "Across buyers, sellers and orders, GMV is gradually eroding over the period. Revenue movement is attributable primarily to SP (Seller State), which fell 4,877,849.36 (-100%) \u2014 65% of gross Revenue movement. Revenue stands at $13.6M. Overall, the business is in a risk posture.",
+        "summaryReason": "summary from performance, growth, driver, forecast, posture; polarity=negative",
+        "selectedFindings": [
+            {
+                "category": "geography",
+                "title": "Revenue led by SP (64%)",
+                "detail": "SP accounts for 64% of Revenue ($8,753,396 of $13,591,644); lowest is AC ($267).",
+                "severity": "positive",
+                "score": 125.66400000000002,
+                "column": "Revenue",
+                "dimension": "Seller State"
+            },
+            {
+                "category": "geography",
+                "title": "Record Count led by SP (71%)",
+                "detail": "SP accounts for 71% of Record Count (80,342 of 112,650); lowest is AC (1).",
+                "severity": "positive",
+                "score": 78.06880000000001,
+                "column": "Record Count",
+                "dimension": "Seller State"
+            }
+        ],
+        "excludedFindings": [
+            {
+                "category": "geography",
+                "title": "Revenue led by SP (38%)",
+                "detail": "SP accounts for 38% of Revenue ($5,202,955 of $13,591,644); lowest is RR ($7,829).",
+                "severity": "info",
+                "score": 101.24180000000001,
+                "column": "Revenue",
+                "dimension": "Customer State"
+            },
+            {
+                "category": "geography",
+                "title": "Revenue led by sao paulo (20%)",
+                "detail": "sao paulo accounts for 20% of Revenue ($2,702,878 of $13,591,644); lowest is palotina ($9.99).",
+                "severity": "info",
+                "score": 84.0378,
+                "column": "Revenue",
+                "dimension": "Seller City"
+            },
+            {
+                "category": "geography",
+                "title": "Record Count led by SP (42%)",
+                "detail": "SP accounts for 42% of Record Count (47,449 of 112,650); lowest is RR (52).",
+                "severity": "info",
+                "score": 60.84080000000001,
+                "column": "Record Count",
+                "dimension": "Customer State"
+            },
+            {
+                "category": "geography",
+                "title": "Freight Value led by SP (66%)",
+                "detail": "SP accounts for 66% of Freight Value (1,482,488 of 2,251,910); lowest is AC (32.84).",
+                "severity": "positive",
+                "score": 59.2116,
+                "column": "Freight Value",
+                "dimension": "Seller State"
+            },
+            {
+                "category": "forecast",
+                "title": "Revenue is forecastable",
+                "detail": "Revenue has a clean time spine (Shipping Limit Date) \u2014 projectable with the SSM forecaster.",
+                "severity": "info",
+                "score": 56.1,
+                "column": "Revenue",
+                "dimension": "Shipping Limit Date"
+            },
+            {
+                "category": "geography",
+                "title": "Record Count led by sao paulo (25%)",
+                "detail": "sao paulo accounts for 25% of Record Count (27,983 of 112,650); lowest is 04482255 (1).",
+                "severity": "info",
+                "score": 50.64560000000001,
+                "column": "Record Count",
+                "dimension": "Seller City"
+            },
+            {
+                "category": "geography",
+                "title": "Freight Value led by SP (32%)",
+                "detail": "SP accounts for 32% of Freight Value (718,723 of 2,251,910); lowest is RR (2,235).",
+                "severity": "info",
+                "score": 42.5908,
+                "column": "Freight Value",
+                "dimension": "Customer State"
+            },
+            {
+                "category": "geography",
+                "title": "Freight Value led by sao paulo (21%)",
+                "detail": "sao paulo accounts for 21% of Freight Value (478,868 of 2,251,910); lowest is sao pauo (9.56).",
+                "severity": "info",
+                "score": 37.3674,
+                "column": "Freight Value",
+                "dimension": "Seller City"
+            }
+        ],
+        "diversityScore": 0.4,
+        "polarity": "negative",
+        "headline": "GMV Is Gradually Eroding"
+    },
+    "quality": {
+        "overall_score": 0.828,
+        "component_scores": {
+            "prompt_coverage": 1.0,
+            "metric_quality": 0.65,
+            "insight_diversity": 0.4,
+            "filter_coverage": 0.876,
+            "forecast_coverage": 1.0,
+            "layout_quality": 1.0
+        },
+        "strengths": [
+            "prompt_coverage",
+            "filter_coverage",
+            "forecast_coverage",
+            "layout_quality"
+        ],
+        "weaknesses": [
+            "insight_diversity"
+        ],
+        "recommendations": [
+            "Diversify insights across categories; avoid repeating one story."
+        ],
+        "renderable": true,
+        "repairs_applied": []
+    },
+    "executiveInsights": [],
+    "forecastNarrative": {
+        "metric": "Revenue",
+        "headline": "GMV Is Gradually Eroding",
+        "baseCase": "This reflects sustained historical trend momentum as modelled by Mamba SSM.",
+        "bestCase": "",
+        "worstCase": "In the worst-case scenario, Revenue falls to $417K. Build contingency for this scenario in financial planning.",
+        "confidence": "Forecast confidence is high \u2014 26 periods of history support this projection. Use it as a reliable planning anchor."
+    },
+    "renderedFigures": [
+        {
+            "figure_id": "revenue",
+            "metric": "Revenue",
+            "value": 13591643.7,
+            "delta_pct": -100.0,
+            "forecast_value": 417630.44,
+            "forecast_growth": 208736.1,
+            "forecast_horizon": 12,
+            "role": "value"
+        },
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 112650.0,
+            "delta_pct": -100.0,
+            "forecast_value": 3179.05,
+            "forecast_growth": 158852.6,
+            "forecast_horizon": 12,
+            "role": "value"
+        },
+        {
+            "figure_id": "freight_value",
+            "metric": "Freight Value",
+            "value": 2251909.54,
+            "delta_pct": -100.0,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null,
+            "role": "value"
+        },
+        {
+            "figure_id": "revenue",
+            "metric": "Revenue",
+            "value": 13591643.7,
+            "delta_pct": -100.0,
+            "forecast_value": 417630.44,
+            "forecast_growth": 208736.1,
+            "forecast_horizon": 12,
+            "role": "forecast"
+        }
+    ],
+    "recommendations": [],
+    "analysis": {
+        "objective": "Monitor growth performance and flag what leadership must act on.",
+        "mode": "monitor",
+        "briefing": {
+            "headline": "GMV Is Gradually Eroding",
+            "situation": "Performance is broadly steady. 3 strategic metrics moved materially this period.",
+            "complication": "",
+            "outlook": "GMV Is Gradually Eroding",
+            "priorities": [
+                "",
+                "",
+                ""
+            ],
+            "autonomous": false
+        },
+        "autonomous": false
+    },
+    "unavailable": [],
+    "decisionLayer": {
+        "briefing": {
+            "summary": "Revenue is broadly stable. Revenue decline is concentrated \u2014 delivered alone drove 98% of the change YoY. A slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+            "keyTakeaways": [
+                "Revenue is broadly stable.",
+                "Revenue decline is concentrated \u2014 delivered alone drove 98% of the change YoY.",
+                "A slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline."
+            ],
+            "confidence": 0.917
+        },
+        "drivers": [
+            {
+                "title": "delivered \u2014 Revenue decline driver",
+                "type": "concentration",
+                "contributionPct": 98.3,
+                "direction": "negative",
+                "confidence": 0.95,
+                "evidence": "Revenue decline is concentrated \u2014 delivered alone drove 98% of the change YoY.",
+                "metric": "Revenue",
+                "dimensionValue": "delivered"
+            },
+            {
+                "title": "",
+                "type": "volume",
+                "contributionPct": 100.0,
+                "direction": "negative",
+                "confidence": 0.9,
+                "evidence": "",
+                "metric": "Revenue",
+                "dimensionValue": null
+            },
+            {
+                "title": "delivered \u2014 Revenue decline driver",
+                "type": "decline",
+                "contributionPct": 98.3,
+                "direction": "negative",
+                "confidence": 0.95,
+                "evidence": "Revenue decline was primarily driven by delivered, which contributed 98% of total Revenue decline YoY.",
+                "metric": "Revenue",
+                "dimensionValue": "delivered"
+            }
+        ],
+        "risks": [
+            {
+                "title": "Revenue decline concentrated in delivered",
+                "type": "concentration",
+                "severity": 0.833,
+                "severityLabel": "high",
+                "confidence": 0.95,
+                "impact": "A slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+                "timeframe": "over the next 12 months",
+                "evidence": [
+                    "Revenue decline is concentrated \u2014 delivered alone drove 98% of the change YoY.",
+                    "delivered contributed 98% of Revenue decline YoY."
+                ],
+                "metric": "Revenue"
+            },
+            {
+                "title": "",
+                "type": "dependency",
+                "severity": 0.8,
+                "severityLabel": "high",
+                "confidence": 0.9,
+                "impact": "",
+                "timeframe": "over the next 12 months",
+                "evidence": [
+                    "",
+                    ""
+                ],
+                "metric": "Revenue"
+            }
+        ],
+        "recommendations": [
+            {
+                "title": "Diversify Revenue beyond delivered",
+                "type": "diversification",
+                "action": "",
+                "rationale": "A slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+                "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+                "urgency": "high",
+                "confidence": 0.95,
+                "metric": "Revenue",
+                "supportingDrivers": [],
+                "supportingRisks": [
+                    "Revenue decline concentrated in delivered"
+                ],
+                "supportingForecasts": [
+                    ""
+                ]
+            }
+        ],
+        "forecastOutlook": {
+            "metric": "Revenue",
+            "statement": "GMV Is Gradually Eroding",
+            "growthPct": 208736.1,
+            "horizon": 12,
+            "confidence": 0.82,
+            "confidenceLabel": "high",
+            "scenarioRange": {
+                "best": 417801.0,
+                "worst": 417459.88,
+                "text": "Best case 417,801, worst case 417,460."
+            }
+        },
+        "fallback": null,
+        "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "forecast"
+        ],
+        "leadershipDecision": {
+            "recommendedAction": "Act on the identified deterioration now",
+            "why": "A concentrated negative signal is present.",
+            "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+            "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+            "costOfInaction": "If no action is taken, a slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+            "confidence": 86.5,
+            "confidenceLabel": "High",
+            "impact": "High",
+            "urgency": "high",
+            "supportingEvidence": [
+                "largest base MG",
+                "emerging SP",
+                "SP fell 4,877,849.36 (-100%) (65% of gross Revenue movement).",
+                "A slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+                "Lead opportunity: SP (Customer State) \u2014 Concentration risk."
+            ],
+            "alternativeAction": "Hold and monitor for confirmation",
+            "sufficient": true,
+            "score": 8.46,
+            "opportunities": [
+                {
+                    "entity": "SP",
+                    "dimension": "Customer State",
+                    "opportunityScore": 4.14,
+                    "growthScore": 2.9,
+                    "sizeScore": 5.78,
+                    "durabilityScore": 7.2,
+                    "riskScore": 7.0,
+                    "confidence": 0.7,
+                    "ranking": 1,
+                    "reason": "Concentration risk"
+                }
+            ],
+            "evidenceCount": 5,
+            "evidenceChain": [
+                "SP fell 4,877,849.36 (-100%)",
+                "SP fell 4,877,849.36 (-100%)",
+                "SP opportunity",
+                "Cost of inaction",
+                "",
+                "Leadership Decision"
+            ],
+            "evidenceItems": [
+                "SP fell 4,877,849.36 (-100%)",
+                "SP opportunity",
+                "Cost of inaction",
+                "Revenue decline concentrated in delivered"
+            ],
+            "traceabilityScore": 100,
+            "confidenceTraceability": {
+                "available": true,
+                "score": 86.5,
+                "label": "High",
+                "sources": [
+                    {
+                        "source": "Forecast Confidence",
+                        "value": 82.0
+                    },
+                    {
+                        "source": "Entity Confidence",
+                        "value": 87.5
+                    },
+                    {
+                        "source": "Risk Confidence",
+                        "value": 95.0
+                    },
+                    {
+                        "source": "Opportunity Confidence",
+                        "value": 70.0
+                    }
+                ],
+                "reasons": [
+                    "Strong evidence: concentrated entity cause (87/100).",
+                    "Forecast confidence is available (82/100), used only to corroborate."
+                ]
+            },
+            "challenge": {
+                "whyThis": "Recommended: Act on the identified deterioration now. Across buyers, sellers and orders, GMV is gradually eroding over the period. Revenue movement is attributable primarily to SP (Seller State), which fell 4,877,849.36 (-100%) \u2014 65% of gross Revenue movement.",
+                "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, a slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+                "whatWouldChange": [
+                    "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+                    "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+                ],
+                "evidence": [
+                    "largest base MG",
+                    "emerging SP",
+                    "SP fell 4,877,849.36 (-100%) (65% of gross Revenue movement).",
+                    "",
+                    "A slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+                    "Lead opportunity: SP (Customer State) \u2014 Concentration risk."
+                ]
+            },
+            "expectedOutcome": "The deterioration slows but Revenue does not fully recover near-term.",
+            "timeHorizon": "6\u201318 months",
+            "outcomeScenarios": {
+                "best": "Decisive action arrests the slide and Revenue stabilises.",
+                "base": "The deterioration slows but Revenue does not fully recover near-term.",
+                "worst": "The decline continues despite action; pressure persists.",
+                "uncertain": false
+            },
+            "inactionExpansion": [
+                "Revenue continues to deteriorate.",
+                "The underlying pressure compounds the longer it is left.",
+                "The emerging SP opportunity may weaken if it is not resourced."
+            ],
+            "executiveQuestions": {
+                "whyThis": "Recommended: Act on the identified deterioration now. Across buyers, sellers and orders, GMV is gradually eroding over the period. Revenue movement is attributable primarily to SP (Seller State), which fell 4,877,849.36 (-100%) \u2014 65% of gross Revenue movement.",
+                "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside. The emerging SP opportunity is time-sensitive.",
+                "whatIfWeWait": "If we wait: Revenue continues to deteriorate. The underlying pressure compounds the longer it is left. The emerging SP opportunity may weaken if it is not resourced.",
+                "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, a slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+                "whatToExpect": "Realistically: The deterioration slows but Revenue does not fully recover near-term. (confidence High, horizon 6\u201318 months)."
+            },
+            "actionPlan": {
+                "nextStep": "Confirm and address the driver of the Revenue decline",
+                "owner": "Operations",
+                "review": "30-day",
+                "validationFirst": false,
+                "actions": [
+                    {
+                        "title": "Confirm and address the driver of the Revenue decline",
+                        "description": "Validate the root cause and act on it.",
+                        "priority": "high",
+                        "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+                        "owner": "Leadership",
+                        "phase": "0\u201330",
+                        "linkedEvidence": [
+                            "SP fell 4,877,849.36 (-100%)",
+                            "SP opportunity",
+                            ""
+                        ]
+                    },
+                    {
+                        "title": "Protect the largest revenue base while intervening",
+                        "description": "Shield the core base from further erosion during the intervention.",
+                        "priority": "high",
+                        "rationale": "The largest base is the most expensive to lose.",
+                        "owner": "Sales",
+                        "phase": "0\u201330",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Instrument churn / attrition leading indicators",
+                        "description": "Track the leading signals of further deterioration.",
+                        "priority": "medium",
+                        "rationale": "Leading indicators give early warning before revenue confirms it.",
+                        "owner": "Operations",
+                        "phase": "30\u201360",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Re-measure the trajectory and confirm or change course",
+                        "description": "Reassess at 90 days against the intervention.",
+                        "priority": "medium",
+                        "rationale": "The strategy must adapt to whether the decline is arrested.",
+                        "owner": "Leadership",
+                        "phase": "60\u201390",
+                        "linkedEvidence": [
+                            "SP fell 4,877,849.36 (-100%)",
+                            "SP opportunity",
+                            ""
+                        ]
+                    }
+                ],
+                "successMetrics": {
+                    "leading": [
+                        "Churn / attrition rate",
+                        "Stabilisation of the leading indicator"
+                    ],
+                    "lagging": [
+                        "Revenue trajectory"
+                    ],
+                    "note": ""
+                }
+            }
+        }
+    },
+    "bundleId": "d40bb83100fe",
+    "consistency": {
+        "alignedToBundle": true,
+        "archetype": "steady_state",
+        "insightMetrics": [
+            "Revenue",
+            "Record Count",
+            "Freight Value"
+        ],
+        "recommendationMetrics": [
+            "Revenue",
+            "Record Count",
+            "Freight Value"
+        ],
+        "forecast": {
+            "metric": "Revenue",
+            "growthPct": 208736.1,
+            "horizon": 12
+        },
+        "narrative": "Performance Review"
+    },
+    "analyticsConsistency": {
+        "metrics_analyzed": [
+            "Record Count",
+            "Revenue"
+        ],
+        "forecast_source": "ForecastOrchestrator (single, cached)",
+        "artifact_ids": {
+            "Revenue": "artifact-revenue",
+            "Record Count": "artifact-record_count"
+        },
+        "surfaces_checked": [
+            "dashboard",
+            "memo",
+            "presentation"
+        ],
+        "checks": 2,
+        "mismatches": [],
+        "passed": true,
+        "consistency_score": 1.0
+    },
+    "crossDatasetAudit": {
+        "consistent": true,
+        "datasets": [
+            "sqlite:/tmp/olist_indexed.db"
+        ],
+        "bundles": [
+            "d40bb83100fe"
+        ],
+        "artifacts": [
+            {
+                "artifact_id": "sem-olist_indexe-medium",
+                "kind": "dashboard",
+                "datasetId": "sqlite:/tmp/olist_indexed.db",
+                "bundleId": "d40bb83100fe"
+            },
+            {
+                "artifact_id": "pres-olist-indexed-1810f4-medium",
+                "kind": "presentation",
+                "datasetId": "sqlite:/tmp/olist_indexed.db",
+                "bundleId": "d40bb83100fe"
+            },
+            {
+                "artifact_id": "memo-olist-indexed-1810f4-medium",
+                "kind": "memo",
+                "datasetId": "sqlite:/tmp/olist_indexed.db",
+                "bundleId": "d40bb83100fe"
+            }
+        ]
+    },
+    "narrativeAuthority": {
+        "archetype": "controlled_decline",
+        "legacyArchetype": "risk_alert",
+        "headline": "GMV Is Gradually Eroding",
+        "executivePosition": "Across buyers, sellers and orders, GMV is gradually eroding over the period. Revenue movement is attributable primarily to SP (Seller State), which fell 4,877,849.36 (-100%) \u2014 65% of gross Revenue movement.",
+        "rootCauseSummary": "Revenue change is concentrated in SP (Seller State), 65% of gross movement.",
+        "decision": {
+            "optionA": "Act on the identified deterioration now",
+            "optionB": "Hold and monitor for confirmation",
+            "chosen": "A",
+            "reason": "A concentrated negative signal is present.",
+            "supporting": [
+                "largest base MG",
+                "emerging SP"
+            ]
+        },
+        "confidence": 0.87,
+        "rationale": [
+            "Concentrated movement \u2192 controlled_decline (lead decline)."
+        ]
+    },
+    "canonicalDecision": {
+        "optionA": "Act on the identified deterioration now",
+        "optionB": "Hold and monitor for confirmation",
+        "chosen": "A",
+        "reason": "A concentrated negative signal is present.",
+        "supporting": [
+            "largest base MG",
+            "emerging SP"
+        ]
+    },
+    "headline": "GMV Is Gradually Eroding",
+    "narrativeConsistency": {
+        "archetype_consistent": true,
+        "headline_consistent": true,
+        "decision_consistent": true,
+        "root_cause_consistent": true,
+        "narrative_consistency_score": 100,
+        "surfaces": 3,
+        "passed": true,
+        "detail": []
+    },
+    "executiveRelevance": {
+        "executiveRelevanceScore": 0.698,
+        "signalDensity": 1.0,
+        "removedMetrics": [
+            "Freight Value",
+            "Payment Installments",
+            "Record Count"
+        ],
+        "removedSlides": [
+            "What This Means",
+            "The Current State",
+            "The Horizon",
+            "Key Business Insights",
+            "The Opportunity"
+        ],
+        "removedCharts": [],
+        "keptKpis": [
+            "Revenue"
+        ],
+        "finalSlideCount": 4
+    },
+    "decisionIntelligence": {
+        "metric": "Revenue",
+        "sufficient": true,
+        "recommendedAction": "Act on the identified deterioration now",
+        "alternativeAction": "Hold and monitor for confirmation",
+        "costOfInaction": {
+            "metric": "Revenue",
+            "expectedErosion": "A slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+            "forecastSupport": "",
+            "riskSupport": "A slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+            "severity": "high",
+            "summary": "If no action is taken, a slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline."
+        },
+        "decisionConfidence": {
+            "score": 86.5,
+            "label": "High",
+            "forecastConfidence": 82.0,
+            "entityConfidence": 87.5,
+            "riskCertainty": 95.0,
+            "opportunityQuality": 70.0,
+            "reasons": [
+                "Strong evidence: concentrated entity cause (87/100).",
+                "Forecast confidence is available (82/100), used only to corroborate."
+            ]
+        },
+        "decisionScore": {
+            "impact": 10.0,
+            "confidence": 8.65,
+            "urgency": 7.5,
+            "reversibility": 5.5,
+            "executionDifficulty": 5.5,
+            "strategicAlignment": 10.0,
+            "overall": 8.46
+        },
+        "expectedOutcome": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+        "supportingEvidence": [
+            "largest base MG",
+            "emerging SP",
+            "SP fell 4,877,849.36 (-100%) (65% of gross Revenue movement).",
+            "",
+            "A slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+            "Lead opportunity: SP (Customer State) \u2014 Concentration risk."
+        ],
+        "recommendedOption": {
+            "title": "Act on the identified deterioration now",
+            "description": "A concentrated negative signal is present.",
+            "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+            "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+            "confidence": 0.86,
+            "urgency": "high",
+            "supportingEvidence": [
+                "largest base MG",
+                "emerging SP",
+                "SP fell 4,877,849.36 (-100%) (65% of gross Revenue movement).",
+                "",
+                "A slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+                "Lead opportunity: SP (Customer State) \u2014 Concentration risk."
+            ],
+            "score": 8.46,
+            "rationale": "Across buyers, sellers and orders, GMV is gradually eroding over the period. Revenue movement is attributable primarily to SP (Seller State), which fell 4,877,849.36 (-100%) \u2014 65% of gross Revenue movement."
+        },
+        "alternativeOption": {
+            "title": "Hold and monitor for confirmation",
+            "description": "The path not taken on current evidence.",
+            "expectedImpact": "",
+            "expectedDownside": "Defers acting on: act on the identified deterioration now.",
+            "confidence": 0.66,
+            "urgency": "low",
+            "supportingEvidence": [],
+            "score": 0.0,
+            "rationale": "A concentrated negative signal is present."
+        },
+        "opportunities": [
+            {
+                "entity": "SP",
+                "dimension": "Customer State",
+                "opportunityScore": 4.14,
+                "growthScore": 2.9,
+                "sizeScore": 5.78,
+                "durabilityScore": 7.2,
+                "riskScore": 7.0,
+                "confidence": 0.7,
+                "ranking": 1,
+                "reason": "Concentration risk"
+            }
+        ],
+        "archetype": "controlled_decline",
+        "headline": "GMV Is Gradually Eroding",
+        "insufficientReason": ""
+    },
+    "leadershipDecision": {
+        "recommendedAction": "Act on the identified deterioration now",
+        "why": "A concentrated negative signal is present.",
+        "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+        "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+        "costOfInaction": "If no action is taken, a slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+        "confidence": 86.5,
+        "confidenceLabel": "High",
+        "impact": "High",
+        "urgency": "high",
+        "supportingEvidence": [
+            "largest base MG",
+            "emerging SP",
+            "SP fell 4,877,849.36 (-100%) (65% of gross Revenue movement).",
+            "A slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+            "Lead opportunity: SP (Customer State) \u2014 Concentration risk."
+        ],
+        "alternativeAction": "Hold and monitor for confirmation",
+        "sufficient": true,
+        "score": 8.46,
+        "opportunities": [
+            {
+                "entity": "SP",
+                "dimension": "Customer State",
+                "opportunityScore": 4.14,
+                "growthScore": 2.9,
+                "sizeScore": 5.78,
+                "durabilityScore": 7.2,
+                "riskScore": 7.0,
+                "confidence": 0.7,
+                "ranking": 1,
+                "reason": "Concentration risk"
+            }
+        ],
+        "evidenceCount": 5,
+        "evidenceChain": [
+            "SP fell 4,877,849.36 (-100%)",
+            "SP fell 4,877,849.36 (-100%)",
+            "SP opportunity",
+            "Cost of inaction",
+            "",
+            "Leadership Decision"
+        ],
+        "evidenceItems": [
+            "SP fell 4,877,849.36 (-100%)",
+            "SP opportunity",
+            "Cost of inaction",
+            "Revenue decline concentrated in delivered"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+            "available": true,
+            "score": 86.5,
+            "label": "High",
+            "sources": [
+                {
+                    "source": "Forecast Confidence",
+                    "value": 82.0
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 87.5
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 95.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 70.0
+                }
+            ],
+            "reasons": [
+                "Strong evidence: concentrated entity cause (87/100).",
+                "Forecast confidence is available (82/100), used only to corroborate."
+            ]
+        },
+        "challenge": {
+            "whyThis": "Recommended: Act on the identified deterioration now. Across buyers, sellers and orders, GMV is gradually eroding over the period. Revenue movement is attributable primarily to SP (Seller State), which fell 4,877,849.36 (-100%) \u2014 65% of gross Revenue movement.",
+            "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, a slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+            "whatWouldChange": [
+                "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+                "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+            ],
+            "evidence": [
+                "largest base MG",
+                "emerging SP",
+                "SP fell 4,877,849.36 (-100%) (65% of gross Revenue movement).",
+                "",
+                "A slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+                "Lead opportunity: SP (Customer State) \u2014 Concentration risk."
+            ]
+        },
+        "expectedOutcome": "The deterioration slows but Revenue does not fully recover near-term.",
+        "timeHorizon": "6\u201318 months",
+        "outcomeScenarios": {
+            "best": "Decisive action arrests the slide and Revenue stabilises.",
+            "base": "The deterioration slows but Revenue does not fully recover near-term.",
+            "worst": "The decline continues despite action; pressure persists.",
+            "uncertain": false
+        },
+        "inactionExpansion": [
+            "Revenue continues to deteriorate.",
+            "The underlying pressure compounds the longer it is left.",
+            "The emerging SP opportunity may weaken if it is not resourced."
+        ],
+        "executiveQuestions": {
+            "whyThis": "Recommended: Act on the identified deterioration now. Across buyers, sellers and orders, GMV is gradually eroding over the period. Revenue movement is attributable primarily to SP (Seller State), which fell 4,877,849.36 (-100%) \u2014 65% of gross Revenue movement.",
+            "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside. The emerging SP opportunity is time-sensitive.",
+            "whatIfWeWait": "If we wait: Revenue continues to deteriorate. The underlying pressure compounds the longer it is left. The emerging SP opportunity may weaken if it is not resourced.",
+            "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, a slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+            "whatToExpect": "Realistically: The deterioration slows but Revenue does not fully recover near-term. (confidence High, horizon 6\u201318 months)."
+        },
+        "actionPlan": {
+            "nextStep": "Confirm and address the driver of the Revenue decline",
+            "owner": "Operations",
+            "review": "30-day",
+            "validationFirst": false,
+            "actions": [
+                {
+                    "title": "Confirm and address the driver of the Revenue decline",
+                    "description": "Validate the root cause and act on it.",
+                    "priority": "high",
+                    "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+                    "owner": "Leadership",
+                    "phase": "0\u201330",
+                    "linkedEvidence": [
+                        "SP fell 4,877,849.36 (-100%)",
+                        "SP opportunity",
+                        ""
+                    ]
+                },
+                {
+                    "title": "Protect the largest revenue base while intervening",
+                    "description": "Shield the core base from further erosion during the intervention.",
+                    "priority": "high",
+                    "rationale": "The largest base is the most expensive to lose.",
+                    "owner": "Sales",
+                    "phase": "0\u201330",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Instrument churn / attrition leading indicators",
+                    "description": "Track the leading signals of further deterioration.",
+                    "priority": "medium",
+                    "rationale": "Leading indicators give early warning before revenue confirms it.",
+                    "owner": "Operations",
+                    "phase": "30\u201360",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Re-measure the trajectory and confirm or change course",
+                    "description": "Reassess at 90 days against the intervention.",
+                    "priority": "medium",
+                    "rationale": "The strategy must adapt to whether the decline is arrested.",
+                    "owner": "Leadership",
+                    "phase": "60\u201390",
+                    "linkedEvidence": [
+                        "SP fell 4,877,849.36 (-100%)",
+                        "SP opportunity",
+                        ""
+                    ]
+                }
+            ],
+            "successMetrics": {
+                "leading": [
+                    "Churn / attrition rate",
+                    "Stabilisation of the leading indicator"
+                ],
+                "lagging": [
+                    "Revenue trajectory"
+                ],
+                "note": ""
+            }
+        }
+    },
+    "evidenceGraph": {
+        "graph": {
+            "nodes": [
+                {
+                    "id": "decision",
+                    "type": "decision",
+                    "title": "Leadership Decision",
+                    "description": "GMV Is Gradually Eroding",
+                    "confidence": 0.86,
+                    "source": "decision_package"
+                },
+                {
+                    "id": "recommendation",
+                    "type": "recommendation",
+                    "title": "Act on the identified deterioration now",
+                    "description": "A concentrated negative signal is present.",
+                    "confidence": 0.86,
+                    "source": "decision_package"
+                },
+                {
+                    "id": "driver_cause",
+                    "type": "driver",
+                    "title": "SP fell 4,877,849.36 (-100%)",
+                    "description": "65% of gross Revenue movement",
+                    "confidence": 0.87,
+                    "source": "entity_cause"
+                },
+                {
+                    "id": "opportunity_0",
+                    "type": "opportunity",
+                    "title": "SP opportunity",
+                    "description": "Concentration risk",
+                    "confidence": 0.7,
+                    "source": "entity_opportunity"
+                },
+                {
+                    "id": "risk_inaction",
+                    "type": "risk",
+                    "title": "Cost of inaction",
+                    "description": "If no action is taken, a slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+                    "confidence": null,
+                    "source": "cost_of_inaction"
+                },
+                {
+                    "id": "risk_0",
+                    "type": "risk",
+                    "title": "Revenue decline concentrated in delivered",
+                    "description": "A slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+                    "confidence": 0.95,
+                    "source": "risk_engine"
+                },
+                {
+                    "id": "confidence",
+                    "type": "confidence",
+                    "title": "Confidence 86/100 (High)",
+                    "description": "Strong evidence: concentrated entity cause (87/100).; Forecast confidence is available (82/100), used only to corroborate.",
+                    "confidence": 0.86,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_forecast_confidence",
+                    "type": "confidence_source",
+                    "title": "Forecast confidence: 82/100",
+                    "description": "",
+                    "confidence": 0.82,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_entity_confidence",
+                    "type": "confidence_source",
+                    "title": "Entity confidence: 87/100",
+                    "description": "",
+                    "confidence": 0.87,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_risk_certainty",
+                    "type": "confidence_source",
+                    "title": "Risk confidence: 95/100",
+                    "description": "",
+                    "confidence": 0.95,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_opportunity_quality",
+                    "type": "confidence_source",
+                    "title": "Opportunity confidence: 70/100",
+                    "description": "",
+                    "confidence": 0.7,
+                    "source": "decision_confidence"
+                }
+            ],
+            "edges": [
+                {
+                    "source": "recommendation",
+                    "target": "decision",
+                    "relationship": "derived_from"
+                },
+                {
+                    "source": "driver_cause",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "opportunity_0",
+                    "target": "recommendation",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "forecast",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "risk_inaction",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "risk_0",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "confidence",
+                    "target": "decision",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "conf_forecast_confidence",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_entity_confidence",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_risk_certainty",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_opportunity_quality",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                }
+            ],
+            "chain": {
+                "finding": "driver_cause",
+                "driver": "driver_cause",
+                "risk": "risk_inaction",
+                "forecast": "forecast",
+                "opportunity": "opportunity_0",
+                "decision": "decision",
+                "order": [
+                    "driver_cause",
+                    "driver_cause",
+                    "opportunity_0",
+                    "risk_inaction",
+                    "forecast",
+                    "decision"
+                ]
+            },
+            "sufficient": true,
+            "note": "",
+            "evidenceCount": 5,
+            "traceabilityScore": 100
+        },
+        "traceability": {
+            "overall": 100,
+            "recommendationCoverage": 1.0,
+            "forecastCoverage": 1.0,
+            "riskCoverage": 1.0,
+            "decisionCoverage": 1.0,
+            "evidenceCompleteness": 1.0,
+            "components": {
+                "recommendation": 1.0,
+                "evidence": 1.0,
+                "decision": 1.0,
+                "forecast": 1.0,
+                "risk": 1.0
+            }
+        },
+        "challenge": {
+            "whyThis": "Recommended: Act on the identified deterioration now. Across buyers, sellers and orders, GMV is gradually eroding over the period. Revenue movement is attributable primarily to SP (Seller State), which fell 4,877,849.36 (-100%) \u2014 65% of gross Revenue movement.",
+            "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, a slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+            "whatWouldChange": [
+                "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+                "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+            ],
+            "evidence": [
+                "largest base MG",
+                "emerging SP",
+                "SP fell 4,877,849.36 (-100%) (65% of gross Revenue movement).",
+                "",
+                "A slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+                "Lead opportunity: SP (Customer State) \u2014 Concentration risk."
+            ]
+        },
+        "confidenceTraceability": {
+            "available": true,
+            "score": 86.5,
+            "label": "High",
+            "sources": [
+                {
+                    "source": "Forecast Confidence",
+                    "value": 82.0
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 87.5
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 95.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 70.0
+                }
+            ],
+            "reasons": [
+                "Strong evidence: concentrated entity cause (87/100).",
+                "Forecast confidence is available (82/100), used only to corroborate."
+            ]
+        },
+        "evidenceItems": [
+            "SP fell 4,877,849.36 (-100%)",
+            "SP opportunity",
+            "Cost of inaction",
+            "Revenue decline concentrated in delivered"
+        ],
+        "chain": {
+            "finding": "driver_cause",
+            "driver": "driver_cause",
+            "risk": "risk_inaction",
+            "forecast": "forecast",
+            "opportunity": "opportunity_0",
+            "decision": "decision",
+            "order": [
+                "driver_cause",
+                "driver_cause",
+                "opportunity_0",
+                "risk_inaction",
+                "forecast",
+                "decision"
+            ]
+        },
+        "sufficient": true,
+        "note": ""
+    },
+    "outcomeModel": {
+        "metric": "Revenue",
+        "scenario": {
+            "name": "Act on the identified deterioration now",
+            "description": "GMV Is Gradually Eroding",
+            "expectedOutcome": "The deterioration slows but Revenue does not fully recover near-term.",
+            "bestCase": "Decisive action arrests the slide and Revenue stabilises.",
+            "baseCase": "The deterioration slows but Revenue does not fully recover near-term.",
+            "worstCase": "The decline continues despite action; pressure persists.",
+            "confidence": "High",
+            "timeHorizon": "6\u201318 months"
+        },
+        "cases": [
+            {
+                "label": "best",
+                "narrative": "Decisive action arrests the slide and Revenue stabilises.",
+                "upside": "Early intervention preserves the base before erosion compounds.",
+                "downside": "Action is mis-targeted or too late and the decline continues.",
+                "riskDrivers": [
+                    "The driver of the Revenue decline may be structural.",
+                    "The forward trajectory points to further softening."
+                ],
+                "likelihood": "plausible"
+            },
+            {
+                "label": "base",
+                "narrative": "The deterioration slows but Revenue does not fully recover near-term.",
+                "upside": "Early intervention preserves the base before erosion compounds.",
+                "downside": "Action is mis-targeted or too late and the decline continues.",
+                "riskDrivers": [
+                    "The driver of the Revenue decline may be structural.",
+                    "The forward trajectory points to further softening."
+                ],
+                "likelihood": "likely"
+            },
+            {
+                "label": "worst",
+                "narrative": "The decline continues despite action; pressure persists.",
+                "upside": "Early intervention preserves the base before erosion compounds.",
+                "downside": "Action is mis-targeted or too late and the decline continues.",
+                "riskDrivers": [
+                    "The driver of the Revenue decline may be structural.",
+                    "The forward trajectory points to further softening."
+                ],
+                "likelihood": "unlikely"
+            }
+        ],
+        "impact": {
+            "recommendedAction": "Act on the identified deterioration now",
+            "expectedBenefit": "Early intervention preserves the base before erosion compounds.",
+            "costOfInaction": "If no action is taken, a slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+            "expectedTimeToEffect": "6\u201318 months",
+            "confidence": "High",
+            "evidenceLinks": [
+                "SP fell 4,877,849.36 (-100%)",
+                "SP opportunity",
+                "",
+                "Cost of inaction",
+                "Revenue decline concentrated in delivered"
+            ]
+        },
+        "inactionExpansion": [
+            "Revenue continues to deteriorate.",
+            "The underlying pressure compounds the longer it is left.",
+            "The emerging SP opportunity may weaken if it is not resourced."
+        ],
+        "questions": {
+            "whyThis": "Recommended: Act on the identified deterioration now. Across buyers, sellers and orders, GMV is gradually eroding over the period. Revenue movement is attributable primarily to SP (Seller State), which fell 4,877,849.36 (-100%) \u2014 65% of gross Revenue movement.",
+            "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside. The emerging SP opportunity is time-sensitive.",
+            "whatIfWeWait": "If we wait: Revenue continues to deteriorate. The underlying pressure compounds the longer it is left. The emerging SP opportunity may weaken if it is not resourced.",
+            "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, a slowdown in delivered would materially reduce Revenue over the next 12 months, since it accounts for 98% of the decline.",
+            "whatToExpect": "Realistically: The deterioration slows but Revenue does not fully recover near-term. (confidence High, horizon 6\u201318 months)."
+        },
+        "uncertain": false,
+        "insufficient": false,
+        "card": {
+            "recommendedAction": "Act on the identified deterioration now",
+            "expectedOutcome": "The deterioration slows but Revenue does not fully recover near-term.",
+            "confidence": "High",
+            "timeHorizon": "6\u201318 months",
+            "uncertain": false,
+            "insufficient": false
+        }
+    },
+    "expectedOutcome": {
+        "recommendedAction": "Act on the identified deterioration now",
+        "expectedOutcome": "The deterioration slows but Revenue does not fully recover near-term.",
+        "confidence": "High",
+        "timeHorizon": "6\u201318 months",
+        "uncertain": false,
+        "insufficient": false
+    },
+    "executionPlan": {
+        "decision": "Act on the identified deterioration now",
+        "objective": "Act on the identified deterioration now \u2014 The deterioration slows but Revenue does not fully recover near-term.",
+        "ownerType": "Operations",
+        "timeHorizon": "6\u201318 months",
+        "actions": [
+            {
+                "title": "Confirm and address the driver of the Revenue decline",
+                "description": "Validate the root cause and act on it.",
+                "priority": "high",
+                "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+                "owner": "Leadership",
+                "phase": "0\u201330",
+                "linkedEvidence": [
+                    "SP fell 4,877,849.36 (-100%)",
+                    "SP opportunity",
+                    ""
+                ]
+            },
+            {
+                "title": "Protect the largest revenue base while intervening",
+                "description": "Shield the core base from further erosion during the intervention.",
+                "priority": "high",
+                "rationale": "The largest base is the most expensive to lose.",
+                "owner": "Sales",
+                "phase": "0\u201330",
+                "linkedEvidence": []
+            },
+            {
+                "title": "Instrument churn / attrition leading indicators",
+                "description": "Track the leading signals of further deterioration.",
+                "priority": "medium",
+                "rationale": "Leading indicators give early warning before revenue confirms it.",
+                "owner": "Operations",
+                "phase": "30\u201360",
+                "linkedEvidence": []
+            },
+            {
+                "title": "Re-measure the trajectory and confirm or change course",
+                "description": "Reassess at 90 days against the intervention.",
+                "priority": "medium",
+                "rationale": "The strategy must adapt to whether the decline is arrested.",
+                "owner": "Leadership",
+                "phase": "60\u201390",
+                "linkedEvidence": [
+                    "SP fell 4,877,849.36 (-100%)",
+                    "SP opportunity",
+                    ""
+                ]
+            }
+        ],
+        "milestones": [
+            {
+                "window": "Days 0\u201330",
+                "focus": "Stabilise",
+                "actions": [
+                    "Confirm and address the driver of the Revenue decline",
+                    "Protect the largest revenue base while intervening"
+                ],
+                "exitCriteria": "The driver of the decline is confirmed and the bleeding is contained."
+            },
+            {
+                "window": "Days 30\u201360",
+                "focus": "Intervene",
+                "actions": [
+                    "Instrument churn / attrition leading indicators"
+                ],
+                "exitCriteria": "A targeted intervention on the root cause is in place."
+            },
+            {
+                "window": "Days 60\u201390",
+                "focus": "Assess recovery",
+                "actions": [
+                    "Re-measure the trajectory and confirm or change course"
+                ],
+                "exitCriteria": "The trajectory is re-measured; the strategy is confirmed or changed."
+            }
+        ],
+        "successMetrics": {
+            "leading": [
+                "Churn / attrition rate",
+                "Stabilisation of the leading indicator"
+            ],
+            "lagging": [
+                "Revenue trajectory"
+            ],
+            "note": ""
+        },
+        "reviewSchedule": [
+            {
+                "at": "30-day",
+                "focus": "Execution check",
+                "questions": [
+                    "Is execution actually happening?",
+                    "Are the milestones on schedule?"
+                ]
+            },
+            {
+                "at": "90-day",
+                "focus": "Early outcome check",
+                "questions": [
+                    "Is execution actually happening?",
+                    "Is the expected outcome starting to appear?"
+                ]
+            },
+            {
+                "at": "180-day",
+                "focus": "Strategy review",
+                "questions": [
+                    "Is the expected outcome starting to appear?",
+                    "Should the strategy change based on what we've learned?"
+                ]
+            }
+        ],
+        "health": {
+            "status": "unknown",
+            "note": "Execution has not started \u2014 status will update from the first review as milestones report progress."
+        },
+        "validationFirst": false,
+        "sufficient": true,
+        "card": {
+            "recommendedAction": "Act on the identified deterioration now",
+            "nextStep": "Confirm and address the driver of the Revenue decline",
+            "owner": "Operations",
+            "review": "30-day",
+            "validationFirst": false,
+            "sufficient": true
+        }
+    },
+    "actionPlan": {
+        "recommendedAction": "Act on the identified deterioration now",
+        "nextStep": "Confirm and address the driver of the Revenue decline",
+        "owner": "Operations",
+        "review": "30-day",
+        "validationFirst": false,
+        "sufficient": true
+    },
+    "canonicalConfidence": {
+        "score": 86.5,
+        "label": "High"
+    },
+    "traceabilityReport": {
+        "checked": 1,
+        "supported": 1,
+        "suppressed": 0,
+        "traceabilityScore": 100
+    },
+    "governanceVerdict": {
+        "direction": "down",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 87,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+            "presentation": [
+                "collapsed 1 empty scaffold slide(s)",
+                "neutralised contradictory/banned legacy prose",
+                "pruned 1 vanity KPI tile(s)",
+                "reconciled hero subtitle/description to the headline"
+            ],
+            "dashboard": [
+                "neutralised contradictory/banned legacy prose",
+                "factGate: 14 rewrite(s)"
+            ],
+            "memo": [
+                "neutralised contradictory/banned legacy prose"
+            ]
+        }
+    }
+}

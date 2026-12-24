@@ -1,0 +1,51 @@
+{
+  "hpcl": {
+    "score": 99,
+    "crit": 0,
+    "contradiction_kinds": {},
+    "gov_score": 99,
+    "quarantined": false
+  },
+  "chinook": {
+    "score": 97,
+    "crit": 0,
+    "contradiction_kinds": {},
+    "gov_score": 97,
+    "quarantined": false
+  },
+  "northwind": {
+    "score": 96,
+    "crit": 0,
+    "contradiction_kinds": {},
+    "gov_score": 96,
+    "quarantined": false
+  },
+  "adventureworks": {
+    "score": 99,
+    "crit": 0,
+    "contradiction_kinds": {},
+    "gov_score": 99,
+    "quarantined": false
+  },
+  "formula1": {
+    "score": 96,
+    "crit": 0,
+    "contradiction_kinds": {},
+    "gov_score": 96,
+    "quarantined": false
+  },
+  "superstore": {
+    "score": 99,
+    "crit": 0,
+    "contradiction_kinds": {},
+    "gov_score": 99,
+    "quarantined": false
+  },
+  "perfect_demo": {
+    "score": 98,
+    "crit": 0,
+    "contradiction_kinds": {},
+    "gov_score": 98,
+    "quarantined": false
+  }
+}

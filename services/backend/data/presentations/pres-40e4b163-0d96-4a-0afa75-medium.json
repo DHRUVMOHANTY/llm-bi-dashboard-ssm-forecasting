@@ -1,0 +1,2040 @@
+{
+  "presentationId": "pres-40e4b163-0d96-4a-0afa75-medium",
+  "title": "Business Analytics Report",
+  "subtitle": "Maintenance Cost Has Plateaued",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "steady_state",
+  "verbosity": "medium",
+  "density": "standard",
+  "slideCount": 10,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Maintenance Cost Has Plateaued.",
+      "description": "This Business review spanning 11 months of monthly data centres on pipeline throughput (+25%), with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 21, 2026",
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Maintenance Cost Has Plateaued",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Pipeline Throughput +2.3%.",
+      "kpis": [
+        {
+          "label": "Pipeline Throughput",
+          "value": "13.80M",
+          "trend": "positive",
+          "changePercent": 2.3,
+          "timeframe": "YoY",
+          "figureId": "pipeline_throughput"
+        },
+        {
+          "label": "Energy Consumption",
+          "value": "2.81M",
+          "trend": "positive",
+          "changePercent": 7.2,
+          "timeframe": "YoY",
+          "figureId": "energy_consumption"
+        },
+        {
+          "label": "Maintenance Cost",
+          "value": "$334.0M",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 8.4,
+          "timeframe": "YoY",
+          "figureId": "maintenance_cost"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.49,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Pipeline Throughput +2.3%",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Pipeline Throughput +2.3%"
+        ]
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_risk",
+      "type": "risk",
+      "title": "What could break this",
+      "subtitle": "The tension to confront.",
+      "risks": [
+        {
+          "title": "Maintenance Cost growth concentrated in ATF",
+          "detail": "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth.",
+          "severity": "high",
+          "timeframe": "over the next 12 months"
+        },
+        {
+          "title": "Maintenance Cost growth is decelerating",
+          "detail": "Momentum is fading: the 10-point gap between realised and projected Maintenance Cost growth signals the current trajectory is cooling over the next 12 months.",
+          "severity": "moderate",
+          "timeframe": "over the next 12 months"
+        }
+      ],
+      "storyRole": "complication"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "rootCause",
+      "title": "No Reliable Root Cause",
+      "case": "below_noise",
+      "statements": [
+        "No statistically reliable root cause identified.",
+        "Recent Maintenance Cost movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "rootCause": {
+        "metric": "Maintenance Cost",
+        "headline": "Maintenance Cost: insufficient dimensional data for an entity-level explanation.",
+        "stasis": null,
+        "attributions": [],
+        "chain": {
+          "observation": "Maintenance Cost change is not attributable to a single entity.",
+          "causes": [],
+          "business_impact": "No dimensional attribution available.",
+          "confidence": 0.3,
+          "evidence_sufficient": false
+        },
+        "opportunities": [],
+        "recommendations": [
+          "Evidence does not support a single entity-level intervention for Maintenance Cost; the movement is broad-based churn (no dominant members). Monitor before acting."
+        ]
+      },
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Maintenance Cost movement falls within normal period-to-period variation.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Maintenance Cost movement falls within normal period-to-period variation. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Maintenance Cost movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Pipeline Throughput Analysis",
+      "chartType": "line",
+      "summary": "Pipeline Throughput trend over time",
+      "computedData": {
+        "categories": [
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "series": [
+          {
+            "name": "Pipeline Throughput",
+            "data": [
+              1419248.96,
+              1299055.83,
+              1423221.19,
+              1222777.3,
+              1051898.74,
+              1023059.59,
+              1078260.41,
+              1097178.94,
+              1038003.42,
+              1056280.16,
+              1031909.14,
+              1055458.98
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "HSD accounts for 25% of Pipeline Throughput (3,510,217 of 13,796,353); lowest is MS (3,389,250).",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Pipeline Throughput is holding broadly flat",
+        "evidence": "Pipeline Throughput trend over time",
+        "implication": "Pipeline Throughput is holding steady; the story here is one of stability rather than change.",
+        "action": "",
+        "confidence": 0.5,
+        "evidenceList": [
+          "Pipeline Throughput trend over time",
+          "Pipeline Throughput is holding broadly flat."
+        ]
+      },
+      "transitionSubtitle": "The Complication",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_comparison",
+      "type": "comparison",
+      "title": "The picture cuts both ways",
+      "left": {
+        "label": "Strength",
+        "points": [
+          "Maintenance Cost is growing, with clear contributing drivers."
+        ],
+        "tone": "positive"
+      },
+      "right": {
+        "label": "Pressure",
+        "points": [
+          "Maintenance Cost growth is concentrated — ATF alone drove 136% of the change MoM.",
+          "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth."
+        ],
+        "tone": "negative"
+      },
+      "verdict": null,
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Energy Consumption Analysis",
+      "chartType": "bar",
+      "summary": "Energy Consumption comparison by Pipeline Section",
+      "computedData": {
+        "categories": [
+          "Mumbai-Pune",
+          "Vadodara-Mumbai",
+          "Mundra-Rajkot",
+          "Pune-Solapur",
+          "Rajkot-Vadodara"
+        ],
+        "series": [
+          {
+            "name": "Energy Consumption",
+            "data": [
+              578600.73,
+              577358.49,
+              559025.74,
+              558695.22,
+              536120.17
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "HSD accounts for 26% of Energy Consumption (727,543 of 2,809,800); lowest is ATF (666,426).",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.52,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Energy Consumption is growing steadily",
+        "evidence": "Energy Consumption comparison by Pipeline Section",
+        "implication": "Energy Consumption is holding steady; the story here is one of stability rather than change.",
+        "action": "",
+        "confidence": 0.5,
+        "evidenceList": [
+          "Energy Consumption comparison by Pipeline Section",
+          "Energy Consumption is growing steadily."
+        ]
+      },
+      "transitionSubtitle": "Key Business Insights",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Launch a Production Improvement Program.",
+      "leadershipDecision": {
+        "recommendedAction": "Launch a Production Improvement Program",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "expectedImpact": "Reduces the exposure of projected Maintenance Cost performance to a single point of failure, narrowing downside risk.",
+        "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "",
+        "confidence": 44.3,
+        "confidenceLabel": "Low",
+        "confidenceExplanation": {
+          "score": 44.3,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (79/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (86/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 79.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 95.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 86.2,
+              "level": "Strong"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "impact": "High",
+        "urgency": "high",
+        "supportingEvidence": [
+          "",
+          "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth."
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": true,
+        "score": 6.89,
+        "opportunities": [],
+        "explainabilityCard": {
+          "whatHappened": "Maintenance Cost Has Plateaued",
+          "why": "No organic growth signal exists in the current portfolio.",
+          "evidence": [
+            "",
+            "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth."
+          ],
+          "confidence": {
+            "score": 44.3,
+            "label": "Low",
+            "reasons": [
+              "No statistically reliable entity-level cause — directional confidence is limited.",
+              "Forecast confidence is available (79/100), used only to corroborate.",
+              "Limited opportunity sample — no material growth signal to corroborate the action.",
+              "Driver reliability from the driver engine's own confidence (86/100).",
+              "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ],
+            "evidenceStrength": [
+              {
+                "factor": "Causal evidence",
+                "score": 35.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Forecast evidence",
+                "score": 79.0,
+                "level": "Strong"
+              },
+              {
+                "factor": "Risk evidence",
+                "score": 95.0,
+                "level": "Strong"
+              },
+              {
+                "factor": "Opportunity evidence",
+                "score": 30.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Driver reliability",
+                "score": 86.2,
+                "level": "Strong"
+              },
+              {
+                "factor": "Business traceability",
+                "score": 40.0,
+                "level": "Weak"
+              }
+            ],
+            "howToImprove": [
+              "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+              "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+              "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+            ]
+          },
+          "businessImpact": "Reduces the exposure of projected Maintenance Cost performance to a single point of failure, narrowing downside risk.",
+          "recommendedAction": "Launch a Production Improvement Program",
+          "expectedOutcome": "Reduces the exposure of projected Maintenance Cost performance to a single point of failure, narrowing downside risk.",
+          "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+          "dataLimitations": "No material data limitations identified for this decision.",
+          "missingEvidence": [
+            "Causal evidence is weak (35.0/100).",
+            "Opportunity evidence is weak (30.0/100).",
+            "Business traceability is weak (40.0/100)."
+          ]
+        },
+        "evidenceCount": 4,
+        "evidenceChain": [
+          "Cost of inaction",
+          "",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Cost of inaction",
+          "Maintenance Cost growth concentrated in ATF",
+          "Maintenance Cost growth is decelerating"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 44.3,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 79.0
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 95.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (79/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (86/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Launch a Production Improvement Program. Across plants, production lines and work orders, output has held broadly flat over the period. Maintenance Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatWouldChange": [
+            "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+            "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+          ],
+          "evidence": [
+            "",
+            "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth."
+          ]
+        },
+        "expectedOutcome": "Maintenance Cost growth resumes slowly; the flat trajectory begins to lift.",
+        "timeHorizon": "6–18 months",
+        "outcomeScenarios": {
+          "best": "Maintenance Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "base": "Maintenance Cost growth resumes slowly; the flat trajectory begins to lift.",
+          "worst": "No measurable improvement — Maintenance Cost remains flat.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "The business remains flat — Maintenance Cost does not grow.",
+          "No durable growth engine forms."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Launch a Production Improvement Program. Across plants, production lines and work orders, output has held broadly flat over the period. Maintenance Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned.",
+          "whatIfWeWait": "If we wait: The business remains flat — Maintenance Cost does not grow. No durable growth engine forms.",
+          "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatToExpect": "Realistically: Maintenance Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Launch a Production Improvement Program",
+          "owner": "Operations",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Launch a Production Improvement Program",
+              "description": "Run a time-boxed pilot before committing further investment in Maintenance Cost.",
+              "priority": "high",
+              "rationale": "No single emerging segment identified — validate maintenance cost improvement directly.",
+              "owner": "Product",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Maintenance Cost growth concentrated in ATF"
+              ]
+            },
+            {
+              "title": "Run a pilot and instrument leading indicators",
+              "description": "Stand up the pilot and put leading-indicator tracking in place.",
+              "priority": "high",
+              "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+              "owner": "Strategy",
+              "phase": "30–60",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Maintenance Cost growth concentrated in ATF"
+              ]
+            },
+            {
+              "title": "Define leading and lagging success metrics",
+              "description": "Agree the KPIs the pilot will be judged on.",
+              "priority": "medium",
+              "rationale": "A plan without measurable success criteria cannot be reviewed.",
+              "owner": "Operations",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Review pilot results before committing further investment",
+              "description": "Make an evidence-based go / no-go call after the pilot.",
+              "priority": "medium",
+              "rationale": "Investing ahead of evidence risks misallocating capital.",
+              "owner": "Leadership",
+              "phase": "60–90",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Maintenance Cost growth concentrated in ATF"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "Process / yield improvement initiatives launched"
+            ],
+            "lagging": [
+              "Maintenance Cost growth"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Launch a Production Improvement Program · Low confidence · 6–18 months.",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Maintenance Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Maintenance Cost growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "base",
+          "narrative": "Maintenance Cost growth resumes slowly; the flat trajectory begins to lift.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Maintenance Cost growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "worst",
+          "narrative": "No measurable improvement — Maintenance Cost remains flat.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Maintenance Cost growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        }
+      ],
+      "expectedOutcome": "Maintenance Cost growth resumes slowly; the flat trajectory begins to lift.",
+      "inactionExpansion": [
+        "The business remains flat — Maintenance Cost does not grow.",
+        "No durable growth engine forms."
+      ],
+      "uncertain": true,
+      "insufficient": false,
+      "speakerNotes": "Realistically: Maintenance Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months).",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap — The First 90 Days",
+      "subtitle": "Launch a Production Improvement Program · Owner: Operations · 6–18 months.",
+      "objective": "Launch a Production Improvement Program — Maintenance Cost growth resumes slowly; the flat trajectory begins to lift.",
+      "owner": "Operations",
+      "validationFirst": true,
+      "milestones": [
+        {
+          "window": "Days 0–30",
+          "focus": "Validate the opportunity",
+          "actions": [
+            "Launch a Production Improvement Program",
+            "Define leading and lagging success metrics"
+          ],
+          "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+        },
+        {
+          "window": "Days 30–60",
+          "focus": "Launch a pilot",
+          "actions": [
+            "Run a pilot and instrument leading indicators"
+          ],
+          "exitCriteria": "Pilot is live with leading indicators instrumented."
+        },
+        {
+          "window": "Days 60–90",
+          "focus": "Measure results",
+          "actions": [
+            "Review pilot results before committing further investment"
+          ],
+          "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "Process / yield improvement initiatives launched"
+        ],
+        "lagging": [
+          "Maintenance Cost growth"
+        ],
+        "note": ""
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Launch a Production Improvement Program — Maintenance Cost growth resumes slowly; the flat trajectory begins to lift.",
+      "storyRole": "action"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": false,
+  "narrativeArc": {
+    "archetype_id": "growth_story",
+    "title": "Performance Review",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Situation",
+        "headline": "Performance is up — here is what is driving it.",
+        "insights": [],
+        "narrative_hook": "But every growth story has a complication."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Complication",
+        "headline": "What could erode this momentum — and what to watch.",
+        "insights": [],
+        "narrative_hook": "The data points to a clear path forward."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Resolution",
+        "headline": "Where this trajectory leads and what to do to sustain it.",
+        "insights": [],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Maintenance Cost; the movement is broad-based churn (no dominant members). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Maintenance Cost is growing, with clear contributing drivers. Maintenance Cost growth is concentrated — ATF alone drove 136% of the change MoM. A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth.",
+      "keyTakeaways": [
+        "Maintenance Cost is growing, with clear contributing drivers.",
+        "Maintenance Cost growth is concentrated — ATF alone drove 136% of the change MoM.",
+        "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth.",
+        "",
+        ""
+      ],
+      "confidence": 0.91
+    },
+    "drivers": [
+      {
+        "title": "ATF — Maintenance Cost growth driver",
+        "type": "concentration",
+        "contributionPct": 136.4,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Maintenance Cost growth is concentrated — ATF alone drove 136% of the change MoM.",
+        "metric": "Maintenance Cost",
+        "dimensionValue": "ATF"
+      },
+      {
+        "title": "ATF — Maintenance Cost growth driver",
+        "type": "growth",
+        "contributionPct": 136.4,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Maintenance Cost growth was primarily driven by ATF, which contributed 136% of total Maintenance Cost growth MoM.",
+        "metric": "Maintenance Cost",
+        "dimensionValue": "ATF"
+      },
+      {
+        "title": "Maintenance Cost growth driven by rate",
+        "type": "rate",
+        "contributionPct": 72.9,
+        "direction": "positive",
+        "confidence": 0.73,
+        "evidence": "Maintenance Cost growth was driven primarily by rate (price/value per unit), which accounts for 73% of the change MoM.",
+        "metric": "Maintenance Cost",
+        "dimensionValue": null
+      },
+      {
+        "title": "MS — Maintenance Cost decline driver",
+        "type": "decline",
+        "contributionPct": -69.8,
+        "direction": "negative",
+        "confidence": 0.85,
+        "evidence": "MS moved against the trend, offsetting 70% of Maintenance Cost growth MoM.",
+        "metric": "Maintenance Cost",
+        "dimensionValue": "MS"
+      },
+      {
+        "title": "HSD — Maintenance Cost growth driver",
+        "type": "growth",
+        "contributionPct": 66.4,
+        "direction": "positive",
+        "confidence": 0.83,
+        "evidence": "Restates the same evidence already covered under \"ATF — Maintenance Cost growth driver\" — see that section for detail.",
+        "metric": "Maintenance Cost",
+        "dimensionValue": "HSD"
+      }
+    ],
+    "risks": [
+      {
+        "title": "Maintenance Cost growth concentrated in ATF",
+        "type": "concentration",
+        "severity": 0.95,
+        "severityLabel": "high",
+        "confidence": 0.95,
+        "impact": "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Maintenance Cost growth is concentrated — ATF alone drove 136% of the change MoM.",
+          "ATF contributed 136% of Maintenance Cost growth MoM."
+        ],
+        "metric": "Maintenance Cost"
+      },
+      {
+        "title": "Maintenance Cost growth is decelerating",
+        "type": "deceleration",
+        "severity": 0.403,
+        "severityLabel": "moderate",
+        "confidence": 0.79,
+        "impact": "Momentum is fading: the 10-point gap between realised and projected Maintenance Cost growth signals the current trajectory is cooling over the next 12 months.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "",
+          "That is a 10-point slowdown in momentum."
+        ],
+        "metric": "Maintenance Cost"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Diversify Maintenance Cost beyond ATF",
+        "type": "diversification",
+        "action": "Build secondary Maintenance Cost drivers so the outlook does not rest on ATF.",
+        "rationale": "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth.",
+        "expectedImpact": "Reduces the exposure of projected Maintenance Cost performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.95,
+        "metric": "Maintenance Cost",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Maintenance Cost growth concentrated in ATF"
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      },
+      {
+        "title": "Mitigate fading Maintenance Cost momentum",
+        "type": "mitigation",
+        "action": "Investigate what powered recent Maintenance Cost performance and reinforce the repeatable drivers before the trajectory cools further.",
+        "rationale": "Restates the same evidence already covered under \"Maintenance Cost growth is decelerating\" — see that section for detail.",
+        "expectedImpact": "Moves Maintenance Cost toward the best case (~29,646,822) and away from the worst (~22,961,132).",
+        "urgency": "high",
+        "confidence": 0.79,
+        "metric": "Maintenance Cost",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Maintenance Cost growth is decelerating"
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Maintenance Cost",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": -1.9,
+      "horizon": 12,
+      "confidence": 0.79,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 29646822.42,
+        "worst": 22961132.31,
+        "text": "Best case 29,646,822, worst case 22,961,132."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Launch a Production Improvement Program",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Maintenance Cost performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "",
+      "confidence": 44.3,
+      "confidenceLabel": "Low",
+      "confidenceExplanation": {
+        "score": 44.3,
+        "label": "Low",
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (79/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Driver reliability from the driver engine's own confidence (86/100).",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ],
+        "evidenceStrength": [
+          {
+            "factor": "Causal evidence",
+            "score": 35.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Forecast evidence",
+            "score": 79.0,
+            "level": "Strong"
+          },
+          {
+            "factor": "Risk evidence",
+            "score": 95.0,
+            "level": "Strong"
+          },
+          {
+            "factor": "Opportunity evidence",
+            "score": 30.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Driver reliability",
+            "score": 86.2,
+            "level": "Strong"
+          },
+          {
+            "factor": "Business traceability",
+            "score": 40.0,
+            "level": "Weak"
+          }
+        ],
+        "howToImprove": [
+          "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+          "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+          "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+        ]
+      },
+      "impact": "High",
+      "urgency": "high",
+      "supportingEvidence": [
+        "",
+        "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth."
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 6.89,
+      "opportunities": [],
+      "explainabilityCard": {
+        "whatHappened": "Maintenance Cost Has Plateaued",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "evidence": [
+          "",
+          "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth."
+        ],
+        "confidence": {
+          "score": 44.3,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (79/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Driver reliability from the driver engine's own confidence (86/100).",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 79.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 95.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 86.2,
+              "level": "Strong"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "businessImpact": "Reduces the exposure of projected Maintenance Cost performance to a single point of failure, narrowing downside risk.",
+        "recommendedAction": "Launch a Production Improvement Program",
+        "expectedOutcome": "Reduces the exposure of projected Maintenance Cost performance to a single point of failure, narrowing downside risk.",
+        "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "dataLimitations": "No material data limitations identified for this decision.",
+        "missingEvidence": [
+          "Causal evidence is weak (35.0/100).",
+          "Opportunity evidence is weak (30.0/100).",
+          "Business traceability is weak (40.0/100)."
+        ]
+      },
+      "evidenceCount": 4,
+      "evidenceChain": [
+        "Cost of inaction",
+        "",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction",
+        "Maintenance Cost growth concentrated in ATF",
+        "Maintenance Cost growth is decelerating"
+      ],
+      "traceabilityScore": 100,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 44.3,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 79.0
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 95.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (79/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Driver reliability from the driver engine's own confidence (86/100).",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Launch a Production Improvement Program. Across plants, production lines and work orders, output has held broadly flat over the period. Maintenance Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "",
+          "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth."
+        ]
+      },
+      "expectedOutcome": "Maintenance Cost growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "6–18 months",
+      "outcomeScenarios": {
+        "best": "Maintenance Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Maintenance Cost growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement — Maintenance Cost remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat — Maintenance Cost does not grow.",
+        "No durable growth engine forms."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Launch a Production Improvement Program. Across plants, production lines and work orders, output has held broadly flat over the period. Maintenance Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned.",
+        "whatIfWeWait": "If we wait: The business remains flat — Maintenance Cost does not grow. No durable growth engine forms.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Maintenance Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a Production Improvement Program",
+        "owner": "Operations",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a Production Improvement Program",
+            "description": "Run a time-boxed pilot before committing further investment in Maintenance Cost.",
+            "priority": "high",
+            "rationale": "No single emerging segment identified — validate maintenance cost improvement directly.",
+            "owner": "Product",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Maintenance Cost growth concentrated in ATF"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Maintenance Cost growth concentrated in ATF"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Maintenance Cost growth concentrated in ATF"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "Process / yield improvement initiatives launched"
+          ],
+          "lagging": [
+            "Maintenance Cost growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 2,
+    "diagnostic": 3,
+    "predictive": 0,
+    "prescriptive": 2,
+    "quality_score": 0.714,
+    "valid_slides": 5,
+    "total_slides": 7,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "energy_consumption",
+      "metric": "Energy Consumption",
+      "value": 2809800.35,
+      "delta_pct": 7.2,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "maintenance_cost",
+      "metric": "Maintenance Cost",
+      "value": 333998866.0,
+      "delta_pct": 8.4,
+      "forecast_value": 26303977.37,
+      "forecast_growth": -1.9,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "pipeline_throughput",
+      "metric": "Pipeline Throughput",
+      "value": 13796352.66,
+      "delta_pct": 2.3,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 1200.0,
+      "delta_pct": null,
+      "forecast_value": 91.69,
+      "forecast_growth": -1.4,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "maintenance_cost",
+      "metric": "Maintenance Cost",
+      "value": 333998866.0,
+      "delta_pct": 8.4,
+      "forecast_value": 26303977.37,
+      "forecast_growth": -1.9,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "9603c209b461",
+  "datasetId": "csv:/app/uploads/40e4b163-0d96-4abc-8914-4abdc41e35d2_hpcl_pipeline_data.csv",
+  "entityRootCause": {
+    "metric": "Maintenance Cost",
+    "headline": "Maintenance Cost: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Maintenance Cost change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Maintenance Cost; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Maintenance Cost Has Plateaued",
+    "executivePosition": "Across plants, production lines and work orders, output has held broadly flat over the period. Maintenance Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Maintenance Cost: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Launch a Production Improvement Program",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Launch a Production Improvement Program",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": []
+  },
+  "headline": "Maintenance Cost Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 1,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.591,
+    "signalDensity": 0.857,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "The Situation",
+      "The Complication",
+      "Key Business Insights",
+      "The Resolution"
+    ],
+    "removedCharts": [],
+    "keptKpis": [],
+    "finalSlideCount": 7
+  },
+  "decisionIntelligence": {
+    "metric": "Maintenance Cost",
+    "sufficient": true,
+    "recommendedAction": "Launch a Production Improvement Program",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Maintenance Cost",
+      "expectedErosion": "",
+      "forecastSupport": "",
+      "riskSupport": "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth.",
+      "severity": "moderate",
+      "summary": ""
+    },
+    "decisionConfidence": {
+      "score": 44.3,
+      "label": "Low",
+      "forecastConfidence": 79.0,
+      "entityConfidence": 35.0,
+      "riskCertainty": 95.0,
+      "opportunityQuality": 30.0,
+      "driverReliability": 86.2,
+      "traceability": 40.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (79/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Driver reliability from the driver engine's own confidence (86/100).",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 7.75,
+      "confidence": 4.43,
+      "urgency": 7.5,
+      "reversibility": 5.5,
+      "executionDifficulty": 5.5,
+      "strategicAlignment": 9.7,
+      "overall": 6.89
+    },
+    "expectedOutcome": "Reduces the exposure of projected Maintenance Cost performance to a single point of failure, narrowing downside risk.",
+    "supportingEvidence": [
+      "",
+      "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth."
+    ],
+    "recommendedOption": {
+      "title": "Launch a Production Improvement Program",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Maintenance Cost performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.44,
+      "urgency": "high",
+      "supportingEvidence": [
+        "",
+        "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth."
+      ],
+      "score": 6.89,
+      "rationale": "Across plants, production lines and work orders, output has held broadly flat over the period. Maintenance Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: launch a production improvement program.",
+      "confidence": 0.24,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [],
+    "archetype": "strategic_stagnation",
+    "headline": "Maintenance Cost Has Plateaued",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Maintenance Cost Has Plateaued",
+          "confidence": 0.44,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Launch a Production Improvement Program",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.44,
+          "source": "decision_package"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "risk_0",
+          "type": "risk",
+          "title": "Maintenance Cost growth concentrated in ATF",
+          "description": "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth.",
+          "confidence": 0.95,
+          "source": "risk_engine"
+        },
+        {
+          "id": "risk_1",
+          "type": "risk",
+          "title": "Maintenance Cost growth is decelerating",
+          "description": "Momentum is fading: the 10-point gap between realised and projected Maintenance Cost growth signals the current trajectory is cooling over the next 12 months.",
+          "confidence": 0.79,
+          "source": "risk_engine"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 44/100 (Low)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is available (79/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.; Driver reliability from the driver engine's own confidence (86/100).; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.44,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 79/100",
+          "description": "",
+          "confidence": 0.79,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 95/100",
+          "description": "",
+          "confidence": 0.95,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "forecast",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_0",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_1",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": "forecast",
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "risk_inaction",
+          "forecast",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 4,
+      "traceabilityScore": 100
+    },
+    "traceability": {
+      "overall": 100,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": 1.0,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 1.0,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 1.0,
+        "decision": 1.0,
+        "forecast": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Launch a Production Improvement Program. Across plants, production lines and work orders, output has held broadly flat over the period. Maintenance Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": [
+        "",
+        "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth."
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 44.3,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 79.0
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 95.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (79/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Driver reliability from the driver engine's own confidence (86/100).",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Cost of inaction",
+      "Maintenance Cost growth concentrated in ATF",
+      "Maintenance Cost growth is decelerating"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": "forecast",
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "risk_inaction",
+        "forecast",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Maintenance Cost",
+    "scenario": {
+      "name": "Launch a Production Improvement Program",
+      "description": "Maintenance Cost Has Plateaued",
+      "expectedOutcome": "Maintenance Cost growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Maintenance Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+      "baseCase": "Maintenance Cost growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement — Maintenance Cost remains flat.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Maintenance Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Maintenance Cost growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "base",
+        "narrative": "Maintenance Cost growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Maintenance Cost growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement — Maintenance Cost remains flat.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Maintenance Cost growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Launch a Production Improvement Program",
+      "expectedBenefit": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+      "costOfInaction": "",
+      "expectedTimeToEffect": "6–18 months",
+      "confidence": "Low",
+      "evidenceLinks": [
+        "",
+        "Cost of inaction",
+        "Maintenance Cost growth concentrated in ATF",
+        "Maintenance Cost growth is decelerating"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat — Maintenance Cost does not grow.",
+      "No durable growth engine forms."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Launch a Production Improvement Program. Across plants, production lines and work orders, output has held broadly flat over the period. Maintenance Cost moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned.",
+      "whatIfWeWait": "If we wait: The business remains flat — Maintenance Cost does not grow. No durable growth engine forms.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Maintenance Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+    },
+    "uncertain": true,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Launch a Production Improvement Program",
+      "expectedOutcome": "Maintenance Cost growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months",
+      "uncertain": true,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Launch a Production Improvement Program",
+    "objective": "Launch a Production Improvement Program — Maintenance Cost growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Operations",
+    "timeHorizon": "6–18 months",
+    "actions": [
+      {
+        "title": "Launch a Production Improvement Program",
+        "description": "Run a time-boxed pilot before committing further investment in Maintenance Cost.",
+        "priority": "high",
+        "rationale": "No single emerging segment identified — validate maintenance cost improvement directly.",
+        "owner": "Product",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Maintenance Cost growth concentrated in ATF"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Maintenance Cost growth concentrated in ATF"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Maintenance Cost growth concentrated in ATF"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch a Production Improvement Program",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "Process / yield improvement initiatives launched"
+      ],
+      "lagging": [
+        "Maintenance Cost growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Launch a Production Improvement Program",
+      "nextStep": "Launch a Production Improvement Program",
+      "owner": "Operations",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "storyPlan": {
+    "subject": "Maintenance Cost",
+    "thesisHeadline": "Maintenance Cost Has Plateaued",
+    "archetype": "strategic_stagnation",
+    "beatCount": 6,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Maintenance Cost Has Plateaued",
+        "support": [
+          "Maintenance Cost is growing, with clear contributing drivers."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "situation",
+        "archetype": "big_number",
+        "renderType": "stat",
+        "headline": "Maintenance Cost growth is concentrated — ATF alone drove 136% of the change MoM.",
+        "support": [],
+        "nodeIds": [
+          "fact_1"
+        ],
+        "priority": 0.95,
+        "focus": "136%",
+        "weight": 3
+      },
+      {
+        "role": "complication",
+        "archetype": "risk",
+        "renderType": "risk",
+        "headline": "Maintenance Cost growth concentrated in ATF",
+        "support": [
+          "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth."
+        ],
+        "nodeIds": [
+          "risk_0"
+        ],
+        "priority": 0.85,
+        "focus": "high",
+        "weight": 2
+      },
+      {
+        "role": "evidence",
+        "archetype": "comparison",
+        "renderType": "comparison",
+        "headline": "Maintenance Cost growth is concentrated — ATF alone drove 136% of the change MoM.",
+        "support": [],
+        "nodeIds": [
+          "driver_0",
+          "ev_d0"
+        ],
+        "priority": 0.78,
+        "focus": "136% contribution",
+        "weight": 2
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "situation",
+    "complication",
+    "evidence",
+    "decision",
+    "appendix"
+  ],
+  "canonicalConfidence": {
+    "score": 44.3,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 3,
+    "supported": 3,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 99,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "pruned 1 vanity KPI tile(s)",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Maintenance Cost Has Plateaued",
+    "situation": {
+      "currentState": "Maintenance Cost is growing, with clear contributing drivers.",
+      "trendState": "stable",
+      "confidence": 0.91
+    },
+    "supportingPoints": [
+      "Maintenance Cost growth is concentrated — ATF alone drove 136% of the change MoM.",
+      "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth.",
+      "Maintenance Cost is projected to decline 2% over the next 12 months."
+    ],
+    "businessConsequence": "Maintenance Cost growth is concentrated — ATF alone drove 136% of the change MoM.",
+    "confidence": 0.95,
+    "whatIsHappening": "Maintenance Cost is growing, with clear contributing drivers.",
+    "whyItMatters": "Maintenance Cost growth is concentrated — ATF alone drove 136% of the change MoM.",
+    "whatToDo": "Build secondary Maintenance Cost drivers so the outlook does not rest on ATF.",
+    "lead": "whatToDo"
+  }
+}

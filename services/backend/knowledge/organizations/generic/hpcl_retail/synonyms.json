@@ -1,0 +1,34 @@
+{
+  "domain": "hpcl_retail",
+  "synonyms": {
+    "sales_liters": "sales_volume_liters",
+    "litres_sold": "sales_volume_liters",
+    "downtime_minutes": "station_downtime",
+    "digital_payments_percent": "digital_payment_share",
+    "loyalty_members": "loyalty_member",
+    "customer_satisfaction": "customer_satisfaction",
+    "station_id": "retail_station",
+    "fuel_type": "fuel_type",
+    "anomaly_flag": "anomaly_flag",
+    "marketing_spend": "marketing_spend",
+    "campaign": "marketing_campaign",
+
+    "gross_billing": "revenue",
+    "gross_billing_amount": "revenue",
+    "billing_amount": "revenue",
+    "invoice_value": "revenue",
+    "invoice_amount": "revenue",
+    "fuel_sales_value": "revenue",
+    "petro_revenue": "revenue",
+    "total_billing": "revenue",
+    "revenue_inr": "revenue",
+    "sale_value_inr": "revenue",
+
+    "blended_margin": "gross_margin",
+    "fuel_margin": "gross_margin",
+    "margin_per_litre": "gross_margin",
+
+    "product_cost": "cost",
+    "cost_of_product": "cost"
+  }
+}

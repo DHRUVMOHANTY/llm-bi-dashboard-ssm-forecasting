@@ -1,0 +1,2260 @@
+{
+  "presentationId": "pres-p51-saas-1d1bd0-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Recurring Revenue Is Gradually Eroding",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "risk_alert",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 12,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Recurring Revenue Is Gradually Eroding",
+      "description": "This Business review spanning 29 months of monthly data centres on mrr usd (+71%), with supporting indicators across 1 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 02, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Recurring Revenue Is Gradually Eroding",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_stat",
+      "type": "stat",
+      "layout": "spotlight",
+      "emphasis": "hero",
+      "title": "The Standout Number",
+      "label": "Mrr Usd",
+      "value": "$10.3M",
+      "trend": "positive",
+      "context": "Enterprise accounts for 71% of Mrr Usd ($7,294,746 of $10,316,427); lowest is Pro ($1,088,583).",
+      "supporting": [
+        "Arpu (+85%)",
+        "Record Count (+33%)"
+      ],
+      "unit": "USD",
+      "change": 71.0,
+      "timeframe": "YoY",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.9,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "climax",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "stat_reveal",
+        "cinematicLevel": 1.0
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What The Standout Number tells us",
+        "evidence": "Enterprise accounts for 71% of Mrr Usd ($7,294,746 of $10,316,427); lowest is Pro ($1,088,583).",
+        "implication": "",
+        "action": ""
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Mrr Usd +19.8%",
+      "kpis": [
+        {
+          "label": "Mrr Usd",
+          "value": "$10.3M",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 19.8,
+          "timeframe": "YoY",
+          "figureId": "mrr_usd"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.54,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Mrr Usd +19.8%",
+        "implication": "",
+        "action": ""
+      },
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_risk",
+      "type": "risk",
+      "title": "What could break this",
+      "subtitle": "The tension to confront",
+      "risks": [
+        {
+          "title": "Mrr Usd growth concentrated in Enterprise",
+          "detail": "A slowdown in Enterprise would materially reduce Mrr Usd over the next 12 months, since it accounts for 77% of the growth.",
+          "severity": "moderate",
+          "timeframe": "over the next 12 months"
+        },
+        {
+          "title": "Mrr Usd growth is decelerating",
+          "detail": "Momentum is fading: the 25-point gap between realised and projected Mrr Usd growth signals the current trajectory is cooling over the next 12 months.",
+          "severity": "moderate",
+          "timeframe": "over the next 12 months"
+        }
+      ],
+      "storyRole": "complication"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "insight",
+      "title": "Where the Change Came From",
+      "insights": [
+        {
+          "text": "Mrr Usd movement was concentrated in Enterprise (Plan).",
+          "severity": "info"
+        },
+        {
+          "text": "Approximately 70% of gross Mrr Usd movement originated from Enterprise; it fell 1,328,711.00 (-43%).",
+          "severity": "info"
+        },
+        {
+          "text": "Other entities contributed materially less.",
+          "severity": "info"
+        }
+      ],
+      "text": "Mrr Usd movement was concentrated in Enterprise (Plan). Approximately 70% of gross Mrr Usd movement originated from Enterprise; it fell 1,328,711.00 (-43%). Other entities contributed materially less.",
+      "highlights": [
+        "Mrr Usd movement was concentrated in Enterprise (Plan).",
+        "Approximately 70% of gross Mrr Usd movement originated from Enterprise; it fell 1,328,711.00 (-43%).",
+        "Other entities contributed materially less."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "Where the Upside Is",
+      "text": "An opening is visible in the data. Business performance covering 29 months of data tells a clear story. Enterprise accounts for 71% of Mrr Usd ($7,294,746 of $10,316,427); lowest is Pro ($1,088,583). ARPU ranges from $243,158 in Enterprise to $36,286 in Pro — a 85% spread worth investigating.",
+      "highlights": [
+        "Mrr Usd (+71%)",
+        "Arpu (+85%)",
+        "Record Count (+33%)"
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.41,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "text_to_aside",
+        "cinematicLevel": 0.39
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Where the Upside Is tells us",
+        "evidence": "An opening is visible in the data. Business performance covering 29 months of data tells a clear story. Enterprise accounts for 71% of Mrr Usd ($7,294,746 of $10,316,427); lowest is Pro ($1,088,583). ARPU ranges from $243,158 in Enterprise to $36,286 in Pro — a 85% spread worth investigating.",
+        "implication": "",
+        "action": ""
+      },
+      "transitionSubtitle": "What This Means",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Mrr Usd Analysis",
+      "chartType": "line",
+      "summary": "Mrr Usd trend over time",
+      "computedData": {
+        "categories": [
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-11",
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06"
+        ],
+        "series": [
+          {
+            "name": "Mrr Usd",
+            "data": [
+              261019.0,
+              277975.0,
+              273512.0,
+              281805.0,
+              292938.0,
+              297051.0,
+              299487.0,
+              303395.0,
+              306264.0,
+              311407.0,
+              321003.0,
+              320761.0,
+              340653.0,
+              344130.0,
+              345393.0,
+              338029.0,
+              346445.0,
+              349513.0,
+              363936.0,
+              377134.0,
+              372589.0,
+              381639.0,
+              385036.0,
+              389173.0,
+              386181.0,
+              405525.0,
+              404793.0,
+              404514.0,
+              417137.0,
+              417990.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Enterprise accounts for 71% of Mrr Usd ($7,294,746 of $10,316,427); lowest is Pro ($1,088,583).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Mrr Usd growth remains positive but momentum is slowing, though the forecast points to a downturn of about 5% ahead",
+        "evidence": "Mrr Usd trend over time",
+        "implication": "Growth in Mrr Usd is concentrated in Enterprise, and the forward outlook for that driver is uncertain. A slowdown in Enterprise has no compensating buffer in the current portfolio.",
+        "action": ""
+      },
+      "transitionSubtitle": "The Opportunity",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Record Count Analysis",
+      "chartType": "bar",
+      "summary": "Record Count comparison by Plan",
+      "computedData": {
+        "categories": [
+          "Enterprise",
+          "Pro",
+          "Starter"
+        ],
+        "series": [
+          {
+            "name": "Record Count",
+            "data": [
+              30.0,
+              30.0,
+              30.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Starter accounts for 33% of Record Count (30 of 90); lowest is Enterprise (30).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.53,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Record Count is holding broadly flat",
+        "evidence": "Record Count comparison by Plan",
+        "implication": "Record Count is holding steady; the story here is one of stability rather than change.",
+        "action": ""
+      },
+      "transitionSubtitle": "Key Business Insights",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Act on the identified deterioration now",
+      "leadershipDecision": {
+        "recommendedAction": "Act on the identified deterioration now",
+        "why": "A concentrated negative signal is present.",
+        "expectedImpact": "Moves Mrr Usd toward the best case (~398,014) and away from the worst (~397,499).",
+        "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+        "costOfInaction": "If no action is taken, mrr Usd is projected to decline 5% over the next 12 months.",
+        "confidence": 90.3,
+        "confidenceLabel": "High",
+        "impact": "Moderate",
+        "urgency": "high",
+        "supportingEvidence": [
+          "largest base Enterprise",
+          "emerging Enterprise",
+          "Enterprise fell 1,328,711.00 (-43%) (70% of gross Mrr Usd movement).",
+          "Mrr Usd is projected to decline 5% over the next 12 months (high confidence).",
+          "Momentum is fading: the 25-point gap between realised and projected Mrr Usd growth signals the current trajectory is cooling over the next 12 months. Mrr Usd is projected to decline 5% over the next 12 months (high confidence); best case 398,014, worst case 397,499.",
+          "Lead opportunity: Enterprise (Plan) — Material base; concentration risk."
+        ],
+        "alternativeAction": "Hold and monitor for confirmation",
+        "sufficient": true,
+        "score": 7.4,
+        "opportunities": [
+          {
+            "entity": "Enterprise",
+            "dimension": "Plan",
+            "opportunityScore": 5.32,
+            "growthScore": 3.6,
+            "sizeScore": 10.0,
+            "durabilityScore": 7.2,
+            "riskScore": 7.0,
+            "confidence": 0.7,
+            "ranking": 1,
+            "reason": "Material base; concentration risk"
+          }
+        ],
+        "evidenceCount": 6,
+        "evidenceChain": [
+          "Enterprise fell 1,328,711.00 (-43%)",
+          "Enterprise fell 1,328,711.00 (-43%)",
+          "Enterprise opportunity",
+          "Cost of inaction",
+          "Mrr Usd projected to decline 5% over 12 months",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Enterprise fell 1,328,711.00 (-43%)",
+          "Enterprise opportunity",
+          "Mrr Usd projected to decline 5% over 12 months",
+          "Cost of inaction",
+          "Mrr Usd growth concentrated in Enterprise",
+          "Mrr Usd growth is decelerating"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 90.3,
+          "label": "High",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 96.6
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 90.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 96.6
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 70.0
+            }
+          ],
+          "reasons": [
+            "Strong evidence: concentrated entity cause (90/100).",
+            "Forecast confidence is available (97/100), used only to corroborate."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Act on the identified deterioration now. Across accounts, subscriptions and users, recurring revenue is gradually eroding over the period. Mrr Usd movement is attributable primarily to Enterprise (Plan), which fell 1,328,711.00 (-43%) — 70% of gross Mrr Usd movement.",
+          "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, mrr Usd is projected to decline 5% over the next 12 months.",
+          "whatWouldChange": [
+            "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+            "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+          ],
+          "evidence": [
+            "largest base Enterprise",
+            "emerging Enterprise",
+            "Enterprise fell 1,328,711.00 (-43%) (70% of gross Mrr Usd movement).",
+            "Mrr Usd is projected to decline 5% over the next 12 months (high confidence).",
+            "Momentum is fading: the 25-point gap between realised and projected Mrr Usd growth signals the current trajectory is cooling over the next 12 months. Mrr Usd is projected to decline 5% over the next 12 months (high confidence); best case 398,014, worst case 397,499.",
+            "Lead opportunity: Enterprise (Plan) — Material base; concentration risk."
+          ]
+        },
+        "expectedOutcome": "The deterioration slows but Mrr Usd does not fully recover near-term.",
+        "timeHorizon": "6–18 months",
+        "outcomeScenarios": {
+          "best": "Decisive action arrests the slide and Mrr Usd stabilises.",
+          "base": "The deterioration slows but Mrr Usd does not fully recover near-term.",
+          "worst": "The decline continues despite action; pressure persists.",
+          "uncertain": false
+        },
+        "inactionExpansion": [
+          "Mrr Usd continues to deteriorate.",
+          "The underlying pressure compounds the longer it is left.",
+          "The emerging Enterprise opportunity may weaken if it is not resourced."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Act on the identified deterioration now. Across accounts, subscriptions and users, recurring revenue is gradually eroding over the period. Mrr Usd movement is attributable primarily to Enterprise (Plan), which fell 1,328,711.00 (-43%) — 70% of gross Mrr Usd movement.",
+          "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned. The emerging Enterprise opportunity is time-sensitive.",
+          "whatIfWeWait": "If we wait: Mrr Usd continues to deteriorate. The underlying pressure compounds the longer it is left. The emerging Enterprise opportunity may weaken if it is not resourced.",
+          "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, mrr Usd is projected to decline 5% over the next 12 months.",
+          "whatToExpect": "Realistically: The deterioration slows but Mrr Usd does not fully recover near-term. (confidence High, horizon 6–18 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Confirm and address the driver of the Mrr Usd decline",
+          "owner": "Operations",
+          "review": "30-day",
+          "validationFirst": false,
+          "actions": [
+            {
+              "title": "Confirm and address the driver of the Mrr Usd decline",
+              "description": "Validate the root cause and act on it.",
+              "priority": "high",
+              "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+              "owner": "Leadership",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "Enterprise fell 1,328,711.00 (-43%)",
+                "Enterprise opportunity",
+                "Mrr Usd projected to decline 5% over 12 months"
+              ]
+            },
+            {
+              "title": "Protect the largest revenue base while intervening",
+              "description": "Shield the core base from further erosion during the intervention.",
+              "priority": "high",
+              "rationale": "The largest base is the most expensive to lose.",
+              "owner": "Sales",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Instrument churn / attrition leading indicators",
+              "description": "Track the leading signals of further deterioration.",
+              "priority": "medium",
+              "rationale": "Leading indicators give early warning before revenue confirms it.",
+              "owner": "Operations",
+              "phase": "30–60",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Re-measure the trajectory and confirm or change course",
+              "description": "Reassess at 90 days against the intervention.",
+              "priority": "medium",
+              "rationale": "The strategy must adapt to whether the decline is arrested.",
+              "owner": "Leadership",
+              "phase": "60–90",
+              "linkedEvidence": [
+                "Enterprise fell 1,328,711.00 (-43%)",
+                "Enterprise opportunity",
+                "Mrr Usd projected to decline 5% over 12 months"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "Churn / attrition rate",
+              "Stabilisation of the leading indicator"
+            ],
+            "lagging": [
+              "Mrr Usd trajectory"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "If no action is taken, mrr Usd is projected to decline 5% over the next 12 months.",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Act on the identified deterioration now · High confidence · 6–18 months",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Decisive action arrests the slide and Mrr Usd stabilises.",
+          "upside": "Early intervention preserves the base before erosion compounds.",
+          "downside": "Action is mis-targeted or too late and the decline continues.",
+          "riskDrivers": [
+            "The driver of the Mrr Usd decline may be structural.",
+            "The forward trajectory points to further softening."
+          ],
+          "likelihood": "plausible"
+        },
+        {
+          "label": "base",
+          "narrative": "The deterioration slows but Mrr Usd does not fully recover near-term.",
+          "upside": "Early intervention preserves the base before erosion compounds.",
+          "downside": "Action is mis-targeted or too late and the decline continues.",
+          "riskDrivers": [
+            "The driver of the Mrr Usd decline may be structural.",
+            "The forward trajectory points to further softening."
+          ],
+          "likelihood": "likely"
+        },
+        {
+          "label": "worst",
+          "narrative": "The decline continues despite action; pressure persists.",
+          "upside": "Early intervention preserves the base before erosion compounds.",
+          "downside": "Action is mis-targeted or too late and the decline continues.",
+          "riskDrivers": [
+            "The driver of the Mrr Usd decline may be structural.",
+            "The forward trajectory points to further softening."
+          ],
+          "likelihood": "unlikely"
+        }
+      ],
+      "expectedOutcome": "The deterioration slows but Mrr Usd does not fully recover near-term.",
+      "inactionExpansion": [
+        "Mrr Usd continues to deteriorate.",
+        "The underlying pressure compounds the longer it is left.",
+        "The emerging Enterprise opportunity may weaken if it is not resourced."
+      ],
+      "uncertain": false,
+      "insufficient": false,
+      "speakerNotes": "Realistically: The deterioration slows but Mrr Usd does not fully recover near-term. (confidence High, horizon 6–18 months).",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap — The First 90 Days",
+      "subtitle": "Act on the identified deterioration now · Owner: Operations · 6–18 months",
+      "objective": "Act on the identified deterioration now — The deterioration slows but Mrr Usd does not fully recover near-term.",
+      "owner": "Operations",
+      "validationFirst": false,
+      "milestones": [
+        {
+          "window": "Days 0–30",
+          "focus": "Stabilise",
+          "actions": [
+            "Confirm and address the driver of the Mrr Usd decline",
+            "Protect the largest revenue base while intervening"
+          ],
+          "exitCriteria": "The driver of the decline is confirmed and the bleeding is contained."
+        },
+        {
+          "window": "Days 30–60",
+          "focus": "Intervene",
+          "actions": [
+            "Instrument churn / attrition leading indicators"
+          ],
+          "exitCriteria": "A targeted intervention on the root cause is in place."
+        },
+        {
+          "window": "Days 60–90",
+          "focus": "Assess recovery",
+          "actions": [
+            "Re-measure the trajectory and confirm or change course"
+          ],
+          "exitCriteria": "The trajectory is re-measured; the strategy is confirmed or changed."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "Churn / attrition rate",
+          "Stabilisation of the leading indicator"
+        ],
+        "lagging": [
+          "Mrr Usd trajectory"
+        ],
+        "note": ""
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Act on the identified deterioration now — The deterioration slows but Mrr Usd does not fully recover near-term.",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Mrr Usd Forecast",
+      "model": "Mamba SSM",
+      "metric": "Mrr Usd",
+      "forecastDays": 360,
+      "confidenceInterval": true,
+      "artifactId": "artifact-mrr_usd",
+      "forecastMeta": {
+        "model": "Mamba SSM",
+        "model_id": "mamba",
+        "horizon_steps": 12,
+        "grain": "month",
+        "horizon_days": 360,
+        "horizon_label": "360 Days",
+        "confidence": 0.966,
+        "confidence_pct": 97,
+        "confidence_label": "high",
+        "interval_pct": 95
+      },
+      "summary": "Mamba SSM projects Mrr Usd to decline 4.8% over the next 12 months.",
+      "computedData": {
+        "historical": [
+          261019.0,
+          277975.0,
+          273512.0,
+          281805.0,
+          292938.0,
+          297051.0,
+          299487.0,
+          303395.0,
+          306264.0,
+          311407.0,
+          321003.0,
+          320761.0,
+          340653.0,
+          344130.0,
+          345393.0,
+          338029.0,
+          346445.0,
+          349513.0,
+          363936.0,
+          377134.0,
+          372589.0,
+          381639.0,
+          385036.0,
+          389173.0,
+          386181.0,
+          405525.0,
+          404793.0,
+          404514.0,
+          417137.0,
+          417990.0
+        ],
+        "forecast": [
+          393528.46875,
+          418944.84375,
+          372780.96875,
+          362668.875,
+          413225.40625,
+          369188.1875,
+          378048.8125,
+          399110.40625,
+          403677.1875,
+          378557.625,
+          417342.9375,
+          397756.59375
+        ],
+        "lower": [
+          393270.625,
+          418687.0,
+          372523.125,
+          362411.03125,
+          412967.5625,
+          368930.34375,
+          377790.96875,
+          398852.5625,
+          403419.34375,
+          378299.78125,
+          417085.09375,
+          397498.75
+        ],
+        "upper": [
+          393786.3125,
+          419202.6875,
+          373038.8125,
+          362926.71875,
+          413483.25,
+          369446.03125,
+          378306.65625,
+          399368.25,
+          403935.03125,
+          378815.46875,
+          417600.78125,
+          398014.4375
+        ],
+        "labels": [
+          "2023-01-01",
+          "2023-02-01",
+          "2023-03-01",
+          "2023-04-01",
+          "2023-05-01",
+          "2023-06-01",
+          "2023-07-01",
+          "2023-08-01",
+          "2023-09-01",
+          "2023-10-01",
+          "2023-11-01",
+          "2023-12-01",
+          "2024-01-01",
+          "2024-02-01",
+          "2024-03-01",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-06-01",
+          "2024-07-01",
+          "2024-08-01",
+          "2024-09-01",
+          "2024-10-01",
+          "2024-11-01",
+          "2024-12-01",
+          "2025-01-01",
+          "2025-02-01",
+          "2025-03-01",
+          "2025-04-01",
+          "2025-05-01",
+          "2025-06-01",
+          "2025-07-01",
+          "2025-08-01",
+          "2025-09-01",
+          "2025-10-01",
+          "2025-11-01",
+          "2025-12-01",
+          "2026-01-01",
+          "2026-02-01",
+          "2026-03-01",
+          "2026-04-01",
+          "2026-05-01",
+          "2026-06-01"
+        ]
+      },
+      "speakerNotes": "",
+      "figureId": "mrr_usd",
+      "scenarioBest": 398014.44,
+      "scenarioWorst": 397498.75,
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "curious",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "Mrr Usd growth remains positive but momentum is slowing, though the forecast points to a downturn of about 5% ahead",
+        "evidence": "Mamba SSM projects Mrr Usd to decline 4.8% over the next 12 months.",
+        "implication": "Growth in Mrr Usd is concentrated in Enterprise, and the forward outlook for that driver is uncertain. A slowdown in Enterprise has no compensating buffer in the current portfolio.",
+        "action": ""
+      },
+      "transitionSubtitle": "The Capture Plan",
+      "storyRole": "appendix"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "opportunity",
+    "title": "Risk Briefing",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Baseline",
+        "headline": "Current performance — stable enough to act from.",
+        "insights": [
+          {
+            "metric": "Record Count",
+            "observation": "Record Count held broadly flat year-over-year (+0.0%), essentially level with the prior period.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "medium",
+            "confidence": 0.526,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": 0.0,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": "The data reveals an opening."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Opportunity",
+        "headline": "A structural signal in the data points to untapped upside.",
+        "insights": [],
+        "narrative_hook": "Here is how to capture it."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Capture Plan",
+        "headline": "Forecast trajectory and specific actions to convert insight into outcome.",
+        "insights": [],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Record Count",
+      "observation": "Record Count held broadly flat year-over-year (+0.0%), essentially level with the prior period.",
+      "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "impact": "With performance level, the planning baseline is unchanged — the question is how to create movement, not how to respond to it.",
+      "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+      "opportunity": "A stable base is a platform — the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+      "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+      "severity": "medium",
+      "confidence": 0.526,
+      "polarity": "neutral",
+      "category": "stable",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": 0.0,
+      "source_kind": "signal"
+    }
+  ],
+  "recommendations": [
+    {
+      "title": "Investigate Enterprise (Plan): it drove 70% of the gross Mrr",
+      "detail": "Investigate Enterprise (Plan): it drove 70% of the gross Mrr Usd movement (-1,328,711). Confirm whether the shift is structural before reallocating."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Mrr Usd shows an exploitable opportunity. Mrr Usd growth is concentrated — Enterprise alone drove 77% of the change YoY. A slowdown in Enterprise would materially reduce Mrr Usd over the next 12 months, since it accounts for 77% of the growth.",
+      "keyTakeaways": [
+        "Mrr Usd shows an exploitable opportunity.",
+        "Mrr Usd growth is concentrated — Enterprise alone drove 77% of the change YoY.",
+        "A slowdown in Enterprise would materially reduce Mrr Usd over the next 12 months, since it accounts for 77% of the growth.",
+        "",
+        "Mrr Usd is projected to decline 5% over the next 12 months."
+      ],
+      "confidence": 0.923
+    },
+    "drivers": [
+      {
+        "title": "Enterprise — Mrr Usd growth driver",
+        "type": "concentration",
+        "contributionPct": 76.7,
+        "direction": "positive",
+        "confidence": 0.88,
+        "evidence": "Mrr Usd growth is concentrated — Enterprise alone drove 77% of the change YoY.",
+        "metric": "Mrr Usd",
+        "dimensionValue": "Enterprise"
+      },
+      {
+        "title": "Enterprise — Mrr Usd growth driver",
+        "type": "growth",
+        "contributionPct": 76.7,
+        "direction": "positive",
+        "confidence": 0.88,
+        "evidence": "Mrr Usd growth was primarily driven by Enterprise, which contributed 77% of total Mrr Usd growth YoY.",
+        "metric": "Mrr Usd",
+        "dimensionValue": "Enterprise"
+      },
+      {
+        "title": "Starter — Mrr Usd growth driver",
+        "type": "growth",
+        "contributionPct": 14.8,
+        "direction": "positive",
+        "confidence": 0.57,
+        "evidence": "Mrr Usd growth was also driven by Starter, which contributed 15% of total Mrr Usd growth YoY.",
+        "metric": "Mrr Usd",
+        "dimensionValue": "Starter"
+      },
+      {
+        "title": "Pro — Mrr Usd growth driver",
+        "type": "growth",
+        "contributionPct": 8.5,
+        "direction": "positive",
+        "confidence": 0.54,
+        "evidence": "Mrr Usd growth was also driven by Pro, which contributed 8% of total Mrr Usd growth YoY.",
+        "metric": "Mrr Usd",
+        "dimensionValue": "Pro"
+      }
+    ],
+    "risks": [
+      {
+        "title": "Mrr Usd growth concentrated in Enterprise",
+        "type": "concentration",
+        "severity": 0.617,
+        "severityLabel": "moderate",
+        "confidence": 0.88,
+        "impact": "A slowdown in Enterprise would materially reduce Mrr Usd over the next 12 months, since it accounts for 77% of the growth.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Mrr Usd growth is concentrated — Enterprise alone drove 77% of the change YoY.",
+          "Enterprise contributed 77% of Mrr Usd growth YoY."
+        ],
+        "metric": "Mrr Usd"
+      },
+      {
+        "title": "Mrr Usd growth is decelerating",
+        "type": "deceleration",
+        "severity": 0.546,
+        "severityLabel": "moderate",
+        "confidence": 0.966,
+        "impact": "Momentum is fading: the 25-point gap between realised and projected Mrr Usd growth signals the current trajectory is cooling over the next 12 months.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "",
+          "That is a 25-point slowdown in momentum."
+        ],
+        "metric": "Mrr Usd"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Mitigate fading Mrr Usd momentum",
+        "type": "mitigation",
+        "action": "",
+        "rationale": "Momentum is fading: the 25-point gap between realised and projected Mrr Usd growth signals the current trajectory is cooling over the next 12 months. Mrr Usd is projected to decline 5% over the next 12 months (high confidence); best case 398,014, worst case 397,499.",
+        "expectedImpact": "Moves Mrr Usd toward the best case (~398,014) and away from the worst (~397,499).",
+        "urgency": "high",
+        "confidence": 0.966,
+        "metric": "Mrr Usd",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Mrr Usd growth is decelerating"
+        ],
+        "supportingForecasts": [
+          "Mrr Usd is projected to decline 5% over the next 12 months (high confidence); best case 398,014, worst case 397,499."
+        ]
+      },
+      {
+        "title": "Diversify Mrr Usd beyond Enterprise",
+        "type": "diversification",
+        "action": "",
+        "rationale": "A slowdown in Enterprise would materially reduce Mrr Usd over the next 12 months, since it accounts for 77% of the growth. Mrr Usd is projected to decline 5% over the next 12 months (high confidence); best case 398,014, worst case 397,499.",
+        "expectedImpact": "Reduces the exposure of projected Mrr Usd performance to a single point of failure, narrowing downside risk.",
+        "urgency": "moderate",
+        "confidence": 0.88,
+        "metric": "Mrr Usd",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Mrr Usd growth concentrated in Enterprise"
+        ],
+        "supportingForecasts": [
+          "Mrr Usd is projected to decline 5% over the next 12 months (high confidence); best case 398,014, worst case 397,499."
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Mrr Usd",
+      "statement": "Mrr Usd is projected to decline 5% over the next 12 months.",
+      "growthPct": -4.8,
+      "horizon": 12,
+      "confidence": 0.966,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 398014.44,
+        "worst": 397498.75,
+        "text": "Best case 398,014, worst case 397,499."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Act on the identified deterioration now",
+      "why": "A concentrated negative signal is present.",
+      "expectedImpact": "Moves Mrr Usd toward the best case (~398,014) and away from the worst (~397,499).",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+      "costOfInaction": "If no action is taken, mrr Usd is projected to decline 5% over the next 12 months.",
+      "confidence": 90.3,
+      "confidenceLabel": "High",
+      "impact": "Moderate",
+      "urgency": "high",
+      "supportingEvidence": [
+        "largest base Enterprise",
+        "emerging Enterprise",
+        "Enterprise fell 1,328,711.00 (-43%) (70% of gross Mrr Usd movement).",
+        "Mrr Usd is projected to decline 5% over the next 12 months (high confidence).",
+        "Momentum is fading: the 25-point gap between realised and projected Mrr Usd growth signals the current trajectory is cooling over the next 12 months. Mrr Usd is projected to decline 5% over the next 12 months (high confidence); best case 398,014, worst case 397,499.",
+        "Lead opportunity: Enterprise (Plan) — Material base; concentration risk."
+      ],
+      "alternativeAction": "Hold and monitor for confirmation",
+      "sufficient": true,
+      "score": 7.4,
+      "opportunities": [
+        {
+          "entity": "Enterprise",
+          "dimension": "Plan",
+          "opportunityScore": 5.32,
+          "growthScore": 3.6,
+          "sizeScore": 10.0,
+          "durabilityScore": 7.2,
+          "riskScore": 7.0,
+          "confidence": 0.7,
+          "ranking": 1,
+          "reason": "Material base; concentration risk"
+        }
+      ],
+      "evidenceCount": 6,
+      "evidenceChain": [
+        "Enterprise fell 1,328,711.00 (-43%)",
+        "Enterprise fell 1,328,711.00 (-43%)",
+        "Enterprise opportunity",
+        "Cost of inaction",
+        "Mrr Usd projected to decline 5% over 12 months",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Enterprise fell 1,328,711.00 (-43%)",
+        "Enterprise opportunity",
+        "Mrr Usd projected to decline 5% over 12 months",
+        "Cost of inaction",
+        "Mrr Usd growth concentrated in Enterprise",
+        "Mrr Usd growth is decelerating"
+      ],
+      "traceabilityScore": 100,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 90.3,
+        "label": "High",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 96.6
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 90.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 96.6
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 70.0
+          }
+        ],
+        "reasons": [
+          "Strong evidence: concentrated entity cause (90/100).",
+          "Forecast confidence is available (97/100), used only to corroborate."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Act on the identified deterioration now. Across accounts, subscriptions and users, recurring revenue is gradually eroding over the period. Mrr Usd movement is attributable primarily to Enterprise (Plan), which fell 1,328,711.00 (-43%) — 70% of gross Mrr Usd movement.",
+        "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, mrr Usd is projected to decline 5% over the next 12 months.",
+        "whatWouldChange": [
+          "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+          "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+        ],
+        "evidence": [
+          "largest base Enterprise",
+          "emerging Enterprise",
+          "Enterprise fell 1,328,711.00 (-43%) (70% of gross Mrr Usd movement).",
+          "Mrr Usd is projected to decline 5% over the next 12 months (high confidence).",
+          "Momentum is fading: the 25-point gap between realised and projected Mrr Usd growth signals the current trajectory is cooling over the next 12 months. Mrr Usd is projected to decline 5% over the next 12 months (high confidence); best case 398,014, worst case 397,499.",
+          "Lead opportunity: Enterprise (Plan) — Material base; concentration risk."
+        ]
+      },
+      "expectedOutcome": "The deterioration slows but Mrr Usd does not fully recover near-term.",
+      "timeHorizon": "6–18 months",
+      "outcomeScenarios": {
+        "best": "Decisive action arrests the slide and Mrr Usd stabilises.",
+        "base": "The deterioration slows but Mrr Usd does not fully recover near-term.",
+        "worst": "The decline continues despite action; pressure persists.",
+        "uncertain": false
+      },
+      "inactionExpansion": [
+        "Mrr Usd continues to deteriorate.",
+        "The underlying pressure compounds the longer it is left.",
+        "The emerging Enterprise opportunity may weaken if it is not resourced."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Act on the identified deterioration now. Across accounts, subscriptions and users, recurring revenue is gradually eroding over the period. Mrr Usd movement is attributable primarily to Enterprise (Plan), which fell 1,328,711.00 (-43%) — 70% of gross Mrr Usd movement.",
+        "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned. The emerging Enterprise opportunity is time-sensitive.",
+        "whatIfWeWait": "If we wait: Mrr Usd continues to deteriorate. The underlying pressure compounds the longer it is left. The emerging Enterprise opportunity may weaken if it is not resourced.",
+        "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, mrr Usd is projected to decline 5% over the next 12 months.",
+        "whatToExpect": "Realistically: The deterioration slows but Mrr Usd does not fully recover near-term. (confidence High, horizon 6–18 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Confirm and address the driver of the Mrr Usd decline",
+        "owner": "Operations",
+        "review": "30-day",
+        "validationFirst": false,
+        "actions": [
+          {
+            "title": "Confirm and address the driver of the Mrr Usd decline",
+            "description": "Validate the root cause and act on it.",
+            "priority": "high",
+            "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+            "owner": "Leadership",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "Enterprise fell 1,328,711.00 (-43%)",
+              "Enterprise opportunity",
+              "Mrr Usd projected to decline 5% over 12 months"
+            ]
+          },
+          {
+            "title": "Protect the largest revenue base while intervening",
+            "description": "Shield the core base from further erosion during the intervention.",
+            "priority": "high",
+            "rationale": "The largest base is the most expensive to lose.",
+            "owner": "Sales",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Instrument churn / attrition leading indicators",
+            "description": "Track the leading signals of further deterioration.",
+            "priority": "medium",
+            "rationale": "Leading indicators give early warning before revenue confirms it.",
+            "owner": "Operations",
+            "phase": "30–60",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Re-measure the trajectory and confirm or change course",
+            "description": "Reassess at 90 days against the intervention.",
+            "priority": "medium",
+            "rationale": "The strategy must adapt to whether the decline is arrested.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "Enterprise fell 1,328,711.00 (-43%)",
+              "Enterprise opportunity",
+              "Mrr Usd projected to decline 5% over 12 months"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "Churn / attrition rate",
+            "Stabilisation of the leading indicator"
+          ],
+          "lagging": [
+            "Mrr Usd trajectory"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 3,
+    "diagnostic": 3,
+    "predictive": 0,
+    "prescriptive": 4,
+    "quality_score": 0.7,
+    "valid_slides": 7,
+    "total_slides": 10,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 90.0,
+      "delta_pct": 0.0,
+      "forecast_value": 3.0,
+      "forecast_growth": 0.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "mrr_usd",
+      "metric": "Mrr Usd",
+      "value": 10316427.0,
+      "delta_pct": 19.8,
+      "forecast_value": 397756.59,
+      "forecast_growth": -4.8,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "mrr_usd",
+      "metric": "Mrr Usd",
+      "value": 10316427.0,
+      "delta_pct": 19.8,
+      "forecast_value": 397756.59,
+      "forecast_growth": -4.8,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "eb1c4a3667ed",
+  "datasetId": "csv:/tmp/p51_saas.csv",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "risk_alert",
+    "insightMetrics": [
+      "Mrr Usd",
+      "Arpu",
+      "Record Count"
+    ],
+    "recommendationMetrics": [
+      "Mrr Usd",
+      "Arpu",
+      "Record Count"
+    ],
+    "forecast": {
+      "metric": "Mrr Usd",
+      "growthPct": -4.8,
+      "horizon": 12
+    },
+    "narrative": "Risk Briefing"
+  },
+  "entityRootCause": {
+    "metric": "Mrr Usd",
+    "headline": "Mrr Usd change is concentrated in Enterprise (Plan), 70% of gross movement.",
+    "stasis": null,
+    "attributions": [
+      {
+        "dimension": "Plan",
+        "stability": "concentrated",
+        "net_delta": -1897530.0,
+        "gross_movement": 1897530.0,
+        "confidence": 0.9,
+        "note": "Enterprise accounts for 70% of gross Mrr Usd movement across Plan — a genuine concentration.",
+        "top_movers": [
+          {
+            "member": "Enterprise",
+            "delta": -1328711.0,
+            "pct_change": -43.2,
+            "share_of_gross": 0.7,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Starter",
+            "delta": -366272.0,
+            "pct_change": -45.5,
+            "share_of_gross": 0.193,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Pro",
+            "delta": -202547.0,
+            "pct_change": -45.0,
+            "share_of_gross": 0.107,
+            "direction": "stable"
+          }
+        ]
+      }
+    ],
+    "chain": {
+      "observation": "Mrr Usd moved -1,897,530.00 across Plan.",
+      "causes": [
+        {
+          "entity": "Enterprise",
+          "dimension": "Plan",
+          "behavior": "fell 1,328,711.00 (-43%)",
+          "metric": "Mrr Usd",
+          "contribution": "70% of gross Mrr Usd movement",
+          "confidence": 0.9
+        }
+      ],
+      "business_impact": "Enterprise is the single largest contributor to the change in Mrr Usd.",
+      "confidence": 0.9,
+      "evidence_sufficient": true
+    },
+    "opportunities": [
+      {
+        "kind": "most_concentrated",
+        "entity": "Enterprise",
+        "dimension": "Plan",
+        "evidence": "Enterprise is 72% of current Mrr Usd by Plan — concentration risk and a base to defend.",
+        "confidence": 0.7
+      }
+    ],
+    "recommendations": [
+      "Investigate Enterprise (Plan): it drove 70% of the gross Mrr Usd movement (-1,328,711). Confirm whether the shift is structural before reallocating."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "controlled_decline",
+    "legacyArchetype": "risk_alert",
+    "headline": "Recurring Revenue Is Gradually Eroding",
+    "executivePosition": "Across accounts, subscriptions and users, recurring revenue is gradually eroding over the period. Mrr Usd movement is attributable primarily to Enterprise (Plan), which fell 1,328,711.00 (-43%) — 70% of gross Mrr Usd movement.",
+    "rootCauseSummary": "Mrr Usd change is concentrated in Enterprise (Plan), 70% of gross movement.",
+    "decision": {
+      "optionA": "Act on the identified deterioration now",
+      "optionB": "Hold and monitor for confirmation",
+      "chosen": "A",
+      "reason": "A concentrated negative signal is present.",
+      "supporting": [
+        "largest base Enterprise",
+        "emerging Enterprise"
+      ]
+    },
+    "confidence": 0.9,
+    "rationale": [
+      "Concentrated movement → controlled_decline (lead decline)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Act on the identified deterioration now",
+    "optionB": "Hold and monitor for confirmation",
+    "chosen": "A",
+    "reason": "A concentrated negative signal is present.",
+    "supporting": [
+      "largest base Enterprise",
+      "emerging Enterprise"
+    ]
+  },
+  "headline": "Recurring Revenue Is Gradually Eroding",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.625,
+    "signalDensity": 0.8,
+    "removedMetrics": [
+      "Record Count"
+    ],
+    "removedSlides": [
+      "What This Means",
+      "The Baseline",
+      "The Opportunity",
+      "Key Business Insights",
+      "The Capture Plan",
+      "Strategic Recommendations",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Mrr Usd",
+      "ARPU"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Mrr Usd",
+    "sufficient": true,
+    "recommendedAction": "Act on the identified deterioration now",
+    "alternativeAction": "Hold and monitor for confirmation",
+    "costOfInaction": {
+      "metric": "Mrr Usd",
+      "expectedErosion": "Mrr Usd is projected to decline 5% over the next 12 months.",
+      "forecastSupport": "Mrr Usd is projected to decline 5% over the next 12 months (high confidence).",
+      "riskSupport": "A slowdown in Enterprise would materially reduce Mrr Usd over the next 12 months, since it accounts for 77% of the growth.",
+      "severity": "moderate",
+      "summary": "If no action is taken, mrr Usd is projected to decline 5% over the next 12 months."
+    },
+    "decisionConfidence": {
+      "score": 90.3,
+      "label": "High",
+      "forecastConfidence": 96.6,
+      "entityConfidence": 90.0,
+      "riskCertainty": 96.6,
+      "opportunityQuality": 70.0,
+      "reasons": [
+        "Strong evidence: concentrated entity cause (90/100).",
+        "Forecast confidence is available (97/100), used only to corroborate."
+      ]
+    },
+    "decisionScore": {
+      "impact": 6.23,
+      "confidence": 9.03,
+      "urgency": 7.5,
+      "reversibility": 5.5,
+      "executionDifficulty": 5.5,
+      "strategicAlignment": 10.0,
+      "overall": 7.4
+    },
+    "expectedOutcome": "Moves Mrr Usd toward the best case (~398,014) and away from the worst (~397,499).",
+    "supportingEvidence": [
+      "largest base Enterprise",
+      "emerging Enterprise",
+      "Enterprise fell 1,328,711.00 (-43%) (70% of gross Mrr Usd movement).",
+      "Mrr Usd is projected to decline 5% over the next 12 months (high confidence).",
+      "Momentum is fading: the 25-point gap between realised and projected Mrr Usd growth signals the current trajectory is cooling over the next 12 months. Mrr Usd is projected to decline 5% over the next 12 months (high confidence); best case 398,014, worst case 397,499.",
+      "Lead opportunity: Enterprise (Plan) — Material base; concentration risk."
+    ],
+    "recommendedOption": {
+      "title": "Act on the identified deterioration now",
+      "description": "A concentrated negative signal is present.",
+      "expectedImpact": "Moves Mrr Usd toward the best case (~398,014) and away from the worst (~397,499).",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: hold and monitor for confirmation.",
+      "confidence": 0.9,
+      "urgency": "high",
+      "supportingEvidence": [
+        "largest base Enterprise",
+        "emerging Enterprise",
+        "Enterprise fell 1,328,711.00 (-43%) (70% of gross Mrr Usd movement).",
+        "Mrr Usd is projected to decline 5% over the next 12 months (high confidence).",
+        "Momentum is fading: the 25-point gap between realised and projected Mrr Usd growth signals the current trajectory is cooling over the next 12 months. Mrr Usd is projected to decline 5% over the next 12 months (high confidence); best case 398,014, worst case 397,499.",
+        "Lead opportunity: Enterprise (Plan) — Material base; concentration risk."
+      ],
+      "score": 7.4,
+      "rationale": "Across accounts, subscriptions and users, recurring revenue is gradually eroding over the period. Mrr Usd movement is attributable primarily to Enterprise (Plan), which fell 1,328,711.00 (-43%) — 70% of gross Mrr Usd movement."
+    },
+    "alternativeOption": {
+      "title": "Hold and monitor for confirmation",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: act on the identified deterioration now.",
+      "confidence": 0.7,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "A concentrated negative signal is present."
+    },
+    "opportunities": [
+      {
+        "entity": "Enterprise",
+        "dimension": "Plan",
+        "opportunityScore": 5.32,
+        "growthScore": 3.6,
+        "sizeScore": 10.0,
+        "durabilityScore": 7.2,
+        "riskScore": 7.0,
+        "confidence": 0.7,
+        "ranking": 1,
+        "reason": "Material base; concentration risk"
+      }
+    ],
+    "archetype": "controlled_decline",
+    "headline": "Recurring Revenue Is Gradually Eroding",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Recurring Revenue Is Gradually Eroding",
+          "confidence": 0.9,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Act on the identified deterioration now",
+          "description": "A concentrated negative signal is present.",
+          "confidence": 0.9,
+          "source": "decision_package"
+        },
+        {
+          "id": "driver_cause",
+          "type": "driver",
+          "title": "Enterprise fell 1,328,711.00 (-43%)",
+          "description": "70% of gross Mrr Usd movement",
+          "confidence": 0.9,
+          "source": "entity_cause"
+        },
+        {
+          "id": "opportunity_0",
+          "type": "opportunity",
+          "title": "Enterprise opportunity",
+          "description": "Material base; concentration risk",
+          "confidence": 0.7,
+          "source": "entity_opportunity"
+        },
+        {
+          "id": "forecast",
+          "type": "forecast",
+          "title": "Mrr Usd projected to decline 5% over 12 months",
+          "description": "high confidence",
+          "confidence": 0.97,
+          "source": "forecast"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "If no action is taken, mrr Usd is projected to decline 5% over the next 12 months.",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "risk_0",
+          "type": "risk",
+          "title": "Mrr Usd growth concentrated in Enterprise",
+          "description": "A slowdown in Enterprise would materially reduce Mrr Usd over the next 12 months, since it accounts for 77% of the growth.",
+          "confidence": 0.88,
+          "source": "risk_engine"
+        },
+        {
+          "id": "risk_1",
+          "type": "risk",
+          "title": "Mrr Usd growth is decelerating",
+          "description": "Momentum is fading: the 25-point gap between realised and projected Mrr Usd growth signals the current trajectory is cooling over the next 12 months.",
+          "confidence": 0.97,
+          "source": "risk_engine"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 90/100 (High)",
+          "description": "Strong evidence: concentrated entity cause (90/100).; Forecast confidence is available (97/100), used only to corroborate.",
+          "confidence": 0.9,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 97/100",
+          "description": "",
+          "confidence": 0.97,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 90/100",
+          "description": "",
+          "confidence": 0.9,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 97/100",
+          "description": "",
+          "confidence": 0.97,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 70/100",
+          "description": "",
+          "confidence": 0.7,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "driver_cause",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "opportunity_0",
+          "target": "recommendation",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "forecast",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_0",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_1",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": "driver_cause",
+        "driver": "driver_cause",
+        "risk": "risk_inaction",
+        "forecast": "forecast",
+        "opportunity": "opportunity_0",
+        "decision": "decision",
+        "order": [
+          "driver_cause",
+          "driver_cause",
+          "opportunity_0",
+          "risk_inaction",
+          "forecast",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 6,
+      "traceabilityScore": 100
+    },
+    "traceability": {
+      "overall": 100,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": 1.0,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 1.0,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 1.0,
+        "decision": 1.0,
+        "forecast": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Act on the identified deterioration now. Across accounts, subscriptions and users, recurring revenue is gradually eroding over the period. Mrr Usd movement is attributable primarily to Enterprise (Plan), which fell 1,328,711.00 (-43%) — 70% of gross Mrr Usd movement.",
+      "whyNotAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, mrr Usd is projected to decline 5% over the next 12 months.",
+      "whatWouldChange": [
+        "A reversal in the negative trend, confirmed over several periods, would relax the urgency.",
+        "Evidence the deterioration is a one-off (not structural) would favour monitoring."
+      ],
+      "evidence": [
+        "largest base Enterprise",
+        "emerging Enterprise",
+        "Enterprise fell 1,328,711.00 (-43%) (70% of gross Mrr Usd movement).",
+        "Mrr Usd is projected to decline 5% over the next 12 months (high confidence).",
+        "Momentum is fading: the 25-point gap between realised and projected Mrr Usd growth signals the current trajectory is cooling over the next 12 months. Mrr Usd is projected to decline 5% over the next 12 months (high confidence); best case 398,014, worst case 397,499.",
+        "Lead opportunity: Enterprise (Plan) — Material base; concentration risk."
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 90.3,
+      "label": "High",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 96.6
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 90.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 96.6
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 70.0
+        }
+      ],
+      "reasons": [
+        "Strong evidence: concentrated entity cause (90/100).",
+        "Forecast confidence is available (97/100), used only to corroborate."
+      ]
+    },
+    "evidenceItems": [
+      "Enterprise fell 1,328,711.00 (-43%)",
+      "Enterprise opportunity",
+      "Mrr Usd projected to decline 5% over 12 months",
+      "Cost of inaction",
+      "Mrr Usd growth concentrated in Enterprise",
+      "Mrr Usd growth is decelerating"
+    ],
+    "chain": {
+      "finding": "driver_cause",
+      "driver": "driver_cause",
+      "risk": "risk_inaction",
+      "forecast": "forecast",
+      "opportunity": "opportunity_0",
+      "decision": "decision",
+      "order": [
+        "driver_cause",
+        "driver_cause",
+        "opportunity_0",
+        "risk_inaction",
+        "forecast",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Mrr Usd",
+    "scenario": {
+      "name": "Act on the identified deterioration now",
+      "description": "Recurring Revenue Is Gradually Eroding",
+      "expectedOutcome": "The deterioration slows but Mrr Usd does not fully recover near-term.",
+      "bestCase": "Decisive action arrests the slide and Mrr Usd stabilises.",
+      "baseCase": "The deterioration slows but Mrr Usd does not fully recover near-term.",
+      "worstCase": "The decline continues despite action; pressure persists.",
+      "confidence": "High",
+      "timeHorizon": "6–18 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Decisive action arrests the slide and Mrr Usd stabilises.",
+        "upside": "Early intervention preserves the base before erosion compounds.",
+        "downside": "Action is mis-targeted or too late and the decline continues.",
+        "riskDrivers": [
+          "The driver of the Mrr Usd decline may be structural.",
+          "The forward trajectory points to further softening."
+        ],
+        "likelihood": "plausible"
+      },
+      {
+        "label": "base",
+        "narrative": "The deterioration slows but Mrr Usd does not fully recover near-term.",
+        "upside": "Early intervention preserves the base before erosion compounds.",
+        "downside": "Action is mis-targeted or too late and the decline continues.",
+        "riskDrivers": [
+          "The driver of the Mrr Usd decline may be structural.",
+          "The forward trajectory points to further softening."
+        ],
+        "likelihood": "likely"
+      },
+      {
+        "label": "worst",
+        "narrative": "The decline continues despite action; pressure persists.",
+        "upside": "Early intervention preserves the base before erosion compounds.",
+        "downside": "Action is mis-targeted or too late and the decline continues.",
+        "riskDrivers": [
+          "The driver of the Mrr Usd decline may be structural.",
+          "The forward trajectory points to further softening."
+        ],
+        "likelihood": "unlikely"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Act on the identified deterioration now",
+      "expectedBenefit": "Early intervention preserves the base before erosion compounds.",
+      "costOfInaction": "If no action is taken, mrr Usd is projected to decline 5% over the next 12 months.",
+      "expectedTimeToEffect": "6–18 months",
+      "confidence": "High",
+      "evidenceLinks": [
+        "Enterprise fell 1,328,711.00 (-43%)",
+        "Enterprise opportunity",
+        "Mrr Usd projected to decline 5% over 12 months",
+        "Cost of inaction",
+        "Mrr Usd growth concentrated in Enterprise",
+        "Mrr Usd growth is decelerating"
+      ]
+    },
+    "inactionExpansion": [
+      "Mrr Usd continues to deteriorate.",
+      "The underlying pressure compounds the longer it is left.",
+      "The emerging Enterprise opportunity may weaken if it is not resourced."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Act on the identified deterioration now. Across accounts, subscriptions and users, recurring revenue is gradually eroding over the period. Mrr Usd movement is attributable primarily to Enterprise (Plan), which fell 1,328,711.00 (-43%) — 70% of gross Mrr Usd movement.",
+      "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned. The emerging Enterprise opportunity is time-sensitive.",
+      "whatIfWeWait": "If we wait: Mrr Usd continues to deteriorate. The underlying pressure compounds the longer it is left. The emerging Enterprise opportunity may weaken if it is not resourced.",
+      "whatIfAlternative": "Why not hold and monitor for confirmation? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, mrr Usd is projected to decline 5% over the next 12 months.",
+      "whatToExpect": "Realistically: The deterioration slows but Mrr Usd does not fully recover near-term. (confidence High, horizon 6–18 months)."
+    },
+    "uncertain": false,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Act on the identified deterioration now",
+      "expectedOutcome": "The deterioration slows but Mrr Usd does not fully recover near-term.",
+      "confidence": "High",
+      "timeHorizon": "6–18 months",
+      "uncertain": false,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Act on the identified deterioration now",
+    "objective": "Act on the identified deterioration now — The deterioration slows but Mrr Usd does not fully recover near-term.",
+    "ownerType": "Operations",
+    "timeHorizon": "6–18 months",
+    "actions": [
+      {
+        "title": "Confirm and address the driver of the Mrr Usd decline",
+        "description": "Validate the root cause and act on it.",
+        "priority": "high",
+        "rationale": "Leaving a decline driver unaddressed compounds the erosion.",
+        "owner": "Leadership",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "Enterprise fell 1,328,711.00 (-43%)",
+          "Enterprise opportunity",
+          "Mrr Usd projected to decline 5% over 12 months"
+        ]
+      },
+      {
+        "title": "Protect the largest revenue base while intervening",
+        "description": "Shield the core base from further erosion during the intervention.",
+        "priority": "high",
+        "rationale": "The largest base is the most expensive to lose.",
+        "owner": "Sales",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Instrument churn / attrition leading indicators",
+        "description": "Track the leading signals of further deterioration.",
+        "priority": "medium",
+        "rationale": "Leading indicators give early warning before revenue confirms it.",
+        "owner": "Operations",
+        "phase": "30–60",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Re-measure the trajectory and confirm or change course",
+        "description": "Reassess at 90 days against the intervention.",
+        "priority": "medium",
+        "rationale": "The strategy must adapt to whether the decline is arrested.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "Enterprise fell 1,328,711.00 (-43%)",
+          "Enterprise opportunity",
+          "Mrr Usd projected to decline 5% over 12 months"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Stabilise",
+        "actions": [
+          "Confirm and address the driver of the Mrr Usd decline",
+          "Protect the largest revenue base while intervening"
+        ],
+        "exitCriteria": "The driver of the decline is confirmed and the bleeding is contained."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Intervene",
+        "actions": [
+          "Instrument churn / attrition leading indicators"
+        ],
+        "exitCriteria": "A targeted intervention on the root cause is in place."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Assess recovery",
+        "actions": [
+          "Re-measure the trajectory and confirm or change course"
+        ],
+        "exitCriteria": "The trajectory is re-measured; the strategy is confirmed or changed."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "Churn / attrition rate",
+        "Stabilisation of the leading indicator"
+      ],
+      "lagging": [
+        "Mrr Usd trajectory"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": false,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Act on the identified deterioration now",
+      "nextStep": "Confirm and address the driver of the Mrr Usd decline",
+      "owner": "Operations",
+      "review": "30-day",
+      "validationFirst": false,
+      "sufficient": true
+    }
+  },
+  "storyPlan": {
+    "subject": "Mrr Usd",
+    "thesisHeadline": "Recurring Revenue Is Gradually Eroding",
+    "archetype": "controlled_decline",
+    "beatCount": 6,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Recurring Revenue Is Gradually Eroding",
+        "support": [
+          "Mrr Usd shows an exploitable opportunity."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "situation",
+        "archetype": "big_number",
+        "renderType": "stat",
+        "headline": "Mrr Usd growth is concentrated — Enterprise alone drove 77% of the change YoY.",
+        "support": [],
+        "nodeIds": [
+          "fact_1"
+        ],
+        "priority": 0.95,
+        "focus": "77%",
+        "weight": 3
+      },
+      {
+        "role": "complication",
+        "archetype": "risk",
+        "renderType": "risk",
+        "headline": "Mrr Usd growth concentrated in Enterprise",
+        "support": [
+          "A slowdown in Enterprise would materially reduce Mrr Usd over the next 12 months, since it accounts for 77% of the growth."
+        ],
+        "nodeIds": [
+          "risk_0"
+        ],
+        "priority": 0.85,
+        "focus": "moderate",
+        "weight": 2
+      },
+      {
+        "role": "evidence",
+        "archetype": "comparison",
+        "renderType": "comparison",
+        "headline": "Mrr Usd growth is concentrated — Enterprise alone drove 77% of the change YoY.",
+        "support": [],
+        "nodeIds": [
+          "driver_0",
+          "ev_d0"
+        ],
+        "priority": 0.78,
+        "focus": "77%",
+        "weight": 2
+      },
+      {
+        "role": "decision",
+        "archetype": "decision",
+        "renderType": "decision",
+        "headline": "Mitigate fading Mrr Usd momentum",
+        "support": [
+          "Momentum is fading: the 25-point gap between realised and projected Mrr Usd growth signals the current trajectory is cooling over the next 12 months. Mrr Usd is projected to decline 5% over the next 12 months (high confidence); best case 398,014, worst case 397,499."
+        ],
+        "nodeIds": [],
+        "priority": 0.92,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "appendix",
+        "archetype": "trend",
+        "renderType": "chart",
+        "headline": "Mrr Usd is projected to decline 5% over the next 12 months.",
+        "support": [],
+        "nodeIds": [
+          "forecast_0"
+        ],
+        "priority": 0.4,
+        "focus": "5%",
+        "weight": 2
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "situation",
+    "complication",
+    "evidence",
+    "decision",
+    "appendix"
+  ],
+  "canonicalConfidence": {
+    "score": 90.3,
+    "label": "High"
+  },
+  "traceabilityReport": {
+    "checked": 3,
+    "supported": 3,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "down",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 100,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "pruned 1 vanity KPI tile(s)",
+        "reconciled hero subtitle/description to the headline"
+      ],
+      "dashboard": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -1 unsupported rec(s)"
+      ],
+      "memo": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -1 unsupported rec(s)"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Recurring Revenue Is Gradually Eroding",
+    "situation": {
+      "currentState": "Mrr Usd shows an exploitable opportunity.",
+      "trendState": "declining",
+      "confidence": 0.923
+    },
+    "supportingPoints": [
+      "Mrr Usd growth is concentrated — Enterprise alone drove 77% of the change YoY.",
+      "A slowdown in Enterprise would materially reduce Mrr Usd over the next 12 months, since it accounts for 77% of the growth.",
+      "Mrr Usd is projected to decline 5% over the next 12 months."
+    ],
+    "businessConsequence": "Mrr Usd growth is concentrated — Enterprise alone drove 77% of the change YoY.",
+    "confidence": 0.966,
+    "whatIsHappening": "Mrr Usd shows an exploitable opportunity.",
+    "whyItMatters": "Mrr Usd growth is concentrated — Enterprise alone drove 77% of the change YoY.",
+    "whatToDo": "Mitigate fading Mrr Usd momentum.",
+    "lead": "whatToDo"
+  }
+}

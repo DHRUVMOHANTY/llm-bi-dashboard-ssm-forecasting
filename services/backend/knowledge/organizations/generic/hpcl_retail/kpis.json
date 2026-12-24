@@ -1,0 +1,444 @@
+{
+  "domain": "hpcl_retail",
+  "kpis": [
+    {
+      "id": "fuel_revenue",
+      "name": "Revenue",
+      "concept": "revenue",
+      "direction": "higher_is_better",
+      "format": "currency",
+      "description": "Total sales value from fuel and ancillary products across the outlet network.",
+      "business_meaning": "The top line the retail network generates from dispensing fuel and shop sales.",
+      "executive_meaning": "Scale of the retail business and the base for margin and growth targets.",
+      "operational_meaning": "Realisation multiplied by volume, summed across outlets and fuel grades.",
+      "formula": "SUM(sales_volume_liters * realisation_per_litre)",
+      "thresholds": {
+        "review_below": "plan",
+        "watch": "flat or declining vs prior year"
+      },
+      "related_kpis": [
+        "sales_volume",
+        "realisation_per_litre",
+        "gross_margin_pct"
+      ],
+      "business_questions": [
+        "Is revenue growth driven by volume or by realisation?",
+        "Which regions and grades are carrying the top line?"
+      ],
+      "executive_decisions": [
+        "Where to add capacity or outlets",
+        "Pricing / grade-mix strategy"
+      ],
+      "narrative_template": "Revenue {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "retail_station",
+        "fuel_type",
+        "region",
+        "marketing_campaign"
+      ],
+      "expected_units": "currency",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "sales_volume",
+      "name": "Sales Volume",
+      "concept": "sales_volume_liters",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Litres dispensed — the operational scale metric that price-regulated fuel retail is run on.",
+      "business_meaning": "How much physical fuel the network moves, independent of price.",
+      "executive_meaning": "The truest measure of market share and demand capture in a price-regulated market.",
+      "operational_meaning": "Sum of litres / kilolitres dispensed across pumps and grades.",
+      "formula": "SUM(sales_volume_liters)",
+      "thresholds": {
+        "watch": "volume decline while realisation flat = demand loss"
+      },
+      "related_kpis": [
+        "fuel_revenue",
+        "customers_served",
+        "station_uptime"
+      ],
+      "business_questions": [
+        "Is offtake growing faster than the market?",
+        "Are dry-outs or downtime capping volume?"
+      ],
+      "executive_decisions": [
+        "Supply / replenishment planning",
+        "Outlet network expansion"
+      ],
+      "narrative_template": "Fuel offtake {direction} to {value} litres, {driver_clause}.",
+      "related_dimensions": [
+        "retail_station",
+        "fuel_type",
+        "region"
+      ],
+      "expected_units": "litres",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "realisation_per_litre",
+      "name": "Realisation (per Litre)",
+      "concept": "realisation_per_litre",
+      "direction": "neutral",
+      "format": "currency",
+      "description": "Effective revenue per litre; isolates price effect from volume effect on revenue.",
+      "business_meaning": "The unit price actually realised after taxes and discounts.",
+      "executive_meaning": "Separates a pricing story from a volume story in the revenue line.",
+      "operational_meaning": "Revenue divided by litres dispensed for the period.",
+      "formula": "SUM(revenue) / SUM(sales_volume_liters)",
+      "thresholds": {
+        "watch": "realisation fall with stable cost compresses margin"
+      },
+      "related_kpis": [
+        "fuel_revenue",
+        "gross_margin_pct"
+      ],
+      "business_questions": [
+        "Is the top-line move price or volume?",
+        "How does realisation vary by grade?"
+      ],
+      "executive_decisions": [
+        "Grade-mix and premium-fuel push"
+      ],
+      "narrative_template": "Realisation held near {value} per litre, {driver_clause}.",
+      "related_dimensions": [
+        "fuel_type",
+        "region"
+      ],
+      "expected_units": "currency",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "gross_margin_pct",
+      "name": "Gross Margin %",
+      "concept": "gross_margin",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Blended profitability as a share of revenue across fuels and outlets.",
+      "business_meaning": "How much of every rupee of sales is retained after product cost.",
+      "executive_meaning": "The profitability lever once volume and realisation are set.",
+      "operational_meaning": "Gross profit divided by revenue, blended across the grade mix.",
+      "formula": "SUM(gross_profit) / SUM(revenue)",
+      "thresholds": {
+        "review_below": "segment benchmark",
+        "watch": "mix shift to low-margin grades"
+      },
+      "related_kpis": [
+        "realisation_per_litre",
+        "fuel_revenue"
+      ],
+      "business_questions": [
+        "Is margin moving on price, cost or mix?",
+        "Which grades dilute blended margin?"
+      ],
+      "executive_decisions": [
+        "Product-mix strategy",
+        "Non-fuel retail push"
+      ],
+      "narrative_template": "Blended margin {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "fuel_type",
+        "retail_station"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "customers_served",
+      "name": "Customers Served",
+      "concept": "customers_served",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Footfall / vehicles served — the demand funnel feeding volume.",
+      "business_meaning": "How many vehicles / customers the network actually served.",
+      "executive_meaning": "The demand funnel; volume without footfall growth is basket-size driven.",
+      "operational_meaning": "Count of fills / transactions across outlets.",
+      "formula": "SUM(customers_served)",
+      "thresholds": {
+        "watch": "footfall down while volume up = fewer, larger fills"
+      },
+      "related_kpis": [
+        "sales_volume",
+        "loyalty_members"
+      ],
+      "business_questions": [
+        "Is volume growth footfall or basket driven?",
+        "Are campaigns lifting footfall?"
+      ],
+      "executive_decisions": [
+        "Marketing spend allocation",
+        "Loyalty investment"
+      ],
+      "narrative_template": "Footfall {direction} to {value} fills, {driver_clause}.",
+      "related_dimensions": [
+        "retail_station",
+        "marketing_campaign"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "station_uptime",
+      "name": "Station Uptime %",
+      "concept": "station_uptime",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Availability of outlets and pumps to dispense; low uptime is lost-sales exposure.",
+      "business_meaning": "The share of time outlets could actually sell fuel.",
+      "executive_meaning": "A direct, controllable lever on lost sales and customer experience.",
+      "operational_meaning": "1 minus downtime share over operating hours.",
+      "formula": "1 - (SUM(station_downtime) / operating_minutes)",
+      "thresholds": {
+        "review_below": "99%",
+        "watch": "clustered outages at high-volume outlets"
+      },
+      "related_kpis": [
+        "station_downtime",
+        "sales_volume"
+      ],
+      "business_questions": [
+        "Where is downtime concentrated?",
+        "How much volume is uptime costing us?"
+      ],
+      "executive_decisions": [
+        "Maintenance / spares investment",
+        "SLA on service vendors"
+      ],
+      "narrative_template": "Station uptime {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "retail_station",
+        "region"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "station_downtime",
+      "name": "Downtime (min)",
+      "concept": "station_downtime",
+      "direction": "lower_is_better",
+      "format": "number",
+      "description": "Minutes of outlet / pump outage in the period.",
+      "business_meaning": "Time outlets or pumps could not dispense fuel.",
+      "executive_meaning": "The lost-sales exposure behind the uptime number.",
+      "operational_meaning": "Sum of outage minutes across pumps and outlets.",
+      "formula": "SUM(station_downtime)",
+      "thresholds": {
+        "watch": "rising downtime at high-throughput outlets"
+      },
+      "related_kpis": [
+        "station_uptime",
+        "sales_volume"
+      ],
+      "business_questions": [
+        "What is driving outages — power, equipment or dry-outs?"
+      ],
+      "executive_decisions": [
+        "Preventive-maintenance schedule"
+      ],
+      "narrative_template": "Downtime {direction} to {value} minutes, {driver_clause}.",
+      "related_dimensions": [
+        "retail_station"
+      ],
+      "expected_units": "minutes",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "marketing_spend",
+      "name": "Marketing Spend",
+      "concept": "marketing_spend",
+      "direction": "lower_is_better",
+      "format": "currency",
+      "description": "Demand-generation spend; the denominator of marketing ROI (Delta revenue over spend).",
+      "business_meaning": "What was spent to generate incremental forecourt demand.",
+      "executive_meaning": "The investment whose return is measured against volume / footfall lift.",
+      "operational_meaning": "Sum of campaign and promotion spend for the period.",
+      "formula": "SUM(marketing_spend)",
+      "thresholds": {
+        "watch": "spend rising faster than incremental volume"
+      },
+      "related_kpis": [
+        "customers_served",
+        "sales_volume"
+      ],
+      "business_questions": [
+        "What is the marketing ROI by campaign and region?"
+      ],
+      "executive_decisions": [
+        "Reallocate or cut under-performing campaigns"
+      ],
+      "narrative_template": "Marketing spend {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "marketing_campaign",
+        "region"
+      ],
+      "expected_units": "currency",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "loyalty_members",
+      "name": "Loyalty Members",
+      "concept": "loyalty_member",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Enrolled repeat-customer base driving ARPC and retention.",
+      "business_meaning": "Size of the enrolled, retainable customer base.",
+      "executive_meaning": "A retention asset that compounds repeat volume over time.",
+      "operational_meaning": "Latest snapshot of enrolled loyalty members (do not sum across days).",
+      "formula": "LATEST(loyalty_member)",
+      "thresholds": {
+        "watch": "enrolment growth stalling"
+      },
+      "related_kpis": [
+        "customers_served",
+        "customer_satisfaction"
+      ],
+      "business_questions": [
+        "Is the loyalty base growing and active?"
+      ],
+      "executive_decisions": [
+        "Loyalty programme investment"
+      ],
+      "narrative_template": "Loyalty base {direction} to {value} members, {driver_clause}.",
+      "related_dimensions": [
+        "retail_station",
+        "marketing_campaign"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "digital_payments",
+      "name": "Digital Payments %",
+      "concept": "digital_payment_share",
+      "direction": "higher_is_better",
+      "format": "percent",
+      "description": "Cashless-adoption rate across transactions.",
+      "business_meaning": "Share of sales settled digitally rather than in cash.",
+      "executive_meaning": "A cash-handling-cost and reconciliation-risk reducer, and a data asset.",
+      "operational_meaning": "Digital transactions divided by total transactions.",
+      "formula": "SUM(digital_txns) / SUM(total_txns)",
+      "thresholds": {
+        "target_above": "network average",
+        "watch": "regional lag in adoption"
+      },
+      "related_kpis": [
+        "customers_served",
+        "anomaly_rate"
+      ],
+      "business_questions": [
+        "Where is cashless adoption lagging?"
+      ],
+      "executive_decisions": [
+        "Digital-payment incentives / infrastructure"
+      ],
+      "narrative_template": "Digital-payment share {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "retail_station",
+        "region"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    },
+    {
+      "id": "customer_satisfaction",
+      "name": "Customer Satisfaction",
+      "concept": "customer_satisfaction",
+      "direction": "higher_is_better",
+      "format": "number",
+      "description": "Service-quality (CSAT) score at outlets.",
+      "business_meaning": "How satisfied customers are with forecourt service.",
+      "executive_meaning": "A leading indicator of retention and brand preference.",
+      "operational_meaning": "Average CSAT score (1-5) collected at outlets.",
+      "formula": "AVG(customer_satisfaction)",
+      "thresholds": {
+        "review_below": "4.0",
+        "watch": "decline concentrated at specific outlets"
+      },
+      "related_kpis": [
+        "station_uptime",
+        "loyalty_members"
+      ],
+      "business_questions": [
+        "Which outlets drag service scores?"
+      ],
+      "executive_decisions": [
+        "Service training / staffing"
+      ],
+      "narrative_template": "Customer satisfaction {direction} to {value}, {driver_clause}.",
+      "related_dimensions": [
+        "retail_station",
+        "region"
+      ],
+      "expected_units": "count",
+      "expected_range": ">= 0",
+      "impossible_values": "negative",
+      "missing_value_rule": "0 if none",
+      "anomaly_rule": "a negative value indicates a data or sign error"
+    },
+    {
+      "id": "anomaly_rate",
+      "name": "Anomaly Rate %",
+      "concept": "anomaly_flag",
+      "direction": "lower_is_better",
+      "format": "percent",
+      "description": "Share of day-end reconciliations flagged anomalous (leakage / compliance / data-quality watch).",
+      "business_meaning": "How often physical dip and metered sales fail to reconcile.",
+      "executive_meaning": "A leakage, compliance and data-integrity risk signal.",
+      "operational_meaning": "Flagged reconciliations divided by total reconciliations.",
+      "formula": "SUM(anomaly_flag) / COUNT(reconciliations)",
+      "thresholds": {
+        "review_above": "tolerance band",
+        "watch": "recurring flags at the same outlet"
+      },
+      "related_kpis": [
+        "gross_margin_pct"
+      ],
+      "business_questions": [
+        "Is leakage systematic or isolated?"
+      ],
+      "executive_decisions": [
+        "Audit / metering investigation"
+      ],
+      "narrative_template": "Reconciliation anomaly rate {direction} to {value}%, {driver_clause}.",
+      "related_dimensions": [
+        "retail_station"
+      ],
+      "expected_units": "percent",
+      "expected_range": "0 .. 100",
+      "impossible_values": "< 0 or > 100",
+      "missing_value_rule": "exclude",
+      "anomaly_rule": "value outside 0-100 indicates a data or calculation error"
+    }
+  ]
+}

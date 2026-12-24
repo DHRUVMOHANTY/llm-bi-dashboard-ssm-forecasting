@@ -1,0 +1,19 @@
+{
+  "domain": "hr",
+  "synonyms": {
+    "days_to_fill": "time_to_hire",
+    "cost_to_fill": "cost_per_hire",
+    "employee_turnover": "employee_attrition_rate",
+    "staff_turnover": "employee_attrition_rate",
+    "talent_attrition": "employee_attrition_rate",
+    "manpower": "headcount",
+    "workforce_size": "headcount",
+    "engagement_survey": "employee_engagement_score",
+    "internal_hire_ratio": "internal_mobility_rate",
+    "offer_accept_ratio": "offer_acceptance_rate",
+    "absence_percentage": "absenteeism_rate",
+    "capacity_utilization": "workforce_utilization",
+    "learning_roi": "learning_effectiveness",
+    "esat_score": "employee_satisfaction"
+  }
+}

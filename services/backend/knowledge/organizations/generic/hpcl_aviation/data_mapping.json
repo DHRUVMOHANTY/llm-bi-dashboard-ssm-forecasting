@@ -1,0 +1,22 @@
+{
+  "domain": "hpcl_aviation",
+  "_note": "Future Data Mapping (advisory documentation; not loaded by the EKL). Likely source-system field names per concept — the strongest of these are already authored as ontology aliases so resolution picks them up.",
+  "mappings": [
+    { "concept": "fuel_uplift", "sql": ["uplift_kl", "fuel_uplift", "into_plane_qty"], "sap": ["MENGE (uplift)", "ZUPLIFT"], "oracle": ["UPLIFT_VOLUME"], "excel": ["Uplift (KL)", "ATF Uplift"], "powerbi": ["Total Uplift", "ATF Sales Volume"], "reports": ["Into-Plane Sales", "Daily Uplift Report"] },
+    { "concept": "fuel_receipt", "sql": ["receipt_kl", "atf_receipt"], "sap": ["WEMNG (GR qty)"], "oracle": ["RECEIPT_VOLUME"], "excel": ["Receipt (KL)"], "powerbi": ["Total Receipts"], "reports": ["Fuel Receipt Register"] },
+    { "concept": "refuelling_time", "sql": ["refuel_minutes", "into_plane_time"], "sap": ["ZREFUEL_MIN"], "oracle": ["REFUEL_DURATION_MIN"], "excel": ["Refuelling Time (min)"], "powerbi": ["Avg Refuelling Time"], "reports": ["Turnaround Fuelling Report"] },
+    { "concept": "atf_inventory", "sql": ["closing_stock_kl", "atf_stock"], "sap": ["LABST (stock)"], "oracle": ["ONHAND_QTY"], "excel": ["Closing Stock (KL)"], "powerbi": ["Fuel Inventory"], "reports": ["Daily Stock Statement"] },
+    { "concept": "tank_utilization", "sql": ["tank_fill_pct"], "sap": ["ZTANK_UTIL"], "oracle": ["TANK_UTIL_PCT"], "excel": ["Tank Utilisation %"], "powerbi": ["Tank Utilization"], "reports": ["Tankage Report"] },
+    { "concept": "hydrant_availability", "sql": ["hydrant_avail_pct"], "sap": ["ZHYD_AVAIL"], "oracle": ["HYDRANT_AVAILABILITY"], "excel": ["Hydrant Availability %"], "powerbi": ["Hydrant Availability"], "reports": ["Hydrant Reliability Report"] },
+    { "concept": "fuel_quality_pass_rate", "sql": ["qc_pass_pct", "release_pass_rate"], "sap": ["QMEL (quality notif)"], "oracle": ["QC_PASS_RATE"], "excel": ["Quality Pass %"], "powerbi": ["Quality Pass Rate"], "reports": ["QA Release Report"] },
+    { "concept": "water_contamination_rate", "sql": ["water_ppm", "water_fail_count"], "sap": ["ZWATER_PPM"], "oracle": ["WATER_CONTENT_PPM"], "excel": ["Water (ppm)"], "powerbi": ["Water Contamination"], "reports": ["Water Detection Log"] },
+    { "concept": "density", "sql": ["density_15c", "sg"], "sap": ["ZDENSITY"], "oracle": ["DENSITY_15C"], "excel": ["Density @15C"], "powerbi": ["Avg Density"], "reports": ["Density Log"] },
+    { "concept": "on_time_refuelling", "sql": ["otr_pct"], "sap": ["ZOTR"], "oracle": ["ON_TIME_REFUEL_PCT"], "excel": ["OTR %"], "powerbi": ["On-Time Refuelling"], "reports": ["Service Level Report"] },
+    { "concept": "flight_delay_fuel", "sql": ["fuel_delay_min", "fuel_delay_count"], "sap": ["ZFUEL_DELAY"], "oracle": ["FUEL_DELAY_MINUTES"], "excel": ["Fuel Delay (min)"], "powerbi": ["Fuel Delays"], "reports": ["Delay Attribution Report"] },
+    { "concept": "safety_incidents", "sql": ["safety_incident_count", "spill_count"], "sap": ["ZINCIDENT"], "oracle": ["SAFETY_INCIDENTS"], "excel": ["Safety Incidents"], "powerbi": ["Safety Incidents"], "reports": ["HSE Incident Report"] },
+    { "concept": "fuel_loss", "sql": ["fuel_loss_kl", "gain_loss"], "sap": ["ZGAINLOSS"], "oracle": ["FUEL_LOSS_VOLUME"], "excel": ["Gain/Loss (KL)"], "powerbi": ["Fuel Loss"], "reports": ["Reconciliation Report"] },
+    { "concept": "airport", "sql": ["airport_code", "iata_code"], "sap": ["WERKS (plant)"], "oracle": ["LOCATION_CODE"], "excel": ["Airport", "IATA"], "powerbi": ["Airport"], "reports": ["Location Master"] },
+    { "concept": "airline", "sql": ["airline_code", "airline_name"], "sap": ["KUNNR (customer)"], "oracle": ["CUSTOMER_CODE"], "excel": ["Airline"], "powerbi": ["Airline"], "reports": ["Customer Master"] },
+    { "concept": "aircraft", "sql": ["tail_number", "aircraft_type"], "sap": ["ZTAIL"], "oracle": ["AIRCRAFT_REG"], "excel": ["Tail No", "A/C Type"], "powerbi": ["Aircraft Type"], "reports": ["Movement Log"] }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "pack_id": "generic/hpcl_esg_hse",
+  "version": "1.0.0",
+  "compatibility_version": "ekl-1",
+  "status": "approved",
+  "owner": "hse-sustainability-knowledge",
+  "reviewer": "domain-review-board",
+  "approved_by": "domain-review-board",
+  "created_at": "2026-07-04T00:00:00Z",
+  "updated_at": "2026-07-04T00:00:00Z",
+  "last_review": null,
+  "next_review_due": "2027-07-04T00:00:00Z",
+  "change_note": "Phase 53I: HPCL ESG / HSE / Sustainability pack (safety LTIFR/TRIR/near-miss/permits/audits/training; environment carbon/Scope 1-2/water/energy intensity/waste/flaring/effluent; incidents/CAPA/regulatory). Domain-neutral, reusable across all HPCL operating packs. Inherits core only; reuses core/assets facility+asset, core/finance cost+revenue for business impact. Domain-isolated from asset_mgmt (inspection_compliance), refinery/pipeline (energy-consumption) and finance.",
+  "embedding_model": null,
+  "checksum": null,
+  "vectors_checksum": null,
+  "deprecation_status": {
+    "deprecated": false,
+    "superseded_by": null,
+    "sunset_date": null
+  }
+}

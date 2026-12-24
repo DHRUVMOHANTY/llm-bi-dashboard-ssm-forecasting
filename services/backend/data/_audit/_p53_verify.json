@@ -1,0 +1,1271 @@
+{
+  "retail_explain": {
+    "resolved": true,
+    "org": "generic",
+    "businessUnit": "hpcl_retail",
+    "domain": "hpcl_retail",
+    "domainConfidence": 1.0,
+    "modelId": "sentence-transformers/all-MiniLM-L6-v2",
+    "embeddingsActive": true,
+    "columns": [
+      {
+        "column": "sales_liters",
+        "resolutionPath": "exact_alias_or_concept",
+        "winningConcept": "sales_volume_liters",
+        "winningName": "Sales Volume",
+        "conceptRole": "quantity",
+        "similarity": 1.0,
+        "confidence": 0.99,
+        "resolved": true,
+        "knowledgePack": "generic/hpcl_retail",
+        "topK": [
+          {
+            "concept": "sales_volume_liters",
+            "name": "Sales Volume",
+            "conceptRole": "quantity",
+            "similarity": 0.5693,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Litres of motor fuel dispensed to customers in the period \u2014 the true operational scale of a fuel-retail network, distinct from the money it earns.",
+            "aliasesMatched": [
+              "sales_liters",
+              "litres",
+              "liters",
+              "kilolitres",
+              "kl",
+              "volume_dispensed",
+              "fuel_volume",
+              "litres_sold"
+            ]
+          },
+          {
+            "concept": "realisation_per_litre",
+            "name": "Realisation",
+            "conceptRole": "price",
+            "similarity": 0.3803,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Effective revenue earned per litre dispensed (revenue divided by volume). Separates the price effect from the volume effect on top line.",
+            "aliasesMatched": [
+              "realisation",
+              "realization",
+              "rupees_per_litre",
+              "price_per_litre",
+              "per_litre_realisation",
+              "net_realisation"
+            ]
+          },
+          {
+            "concept": "revenue",
+            "name": "Revenue",
+            "conceptRole": "revenue",
+            "similarity": 0.3677,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Money earned from selling goods or services.",
+            "aliasesMatched": [
+              "sales",
+              "turnover",
+              "income",
+              "gross sales",
+              "net sales",
+              "amount",
+              "total_revenue"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "realisation_per_litre",
+            "name": "Realisation",
+            "conceptRole": "price",
+            "similarity": 0.3803,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Effective revenue earned per litre dispensed (revenue divided by volume). Separates the price effect from the volume effect on top line.",
+            "aliasesMatched": [
+              "realisation",
+              "realization",
+              "rupees_per_litre",
+              "price_per_litre",
+              "per_litre_realisation",
+              "net_realisation"
+            ]
+          },
+          {
+            "concept": "revenue",
+            "name": "Revenue",
+            "conceptRole": "revenue",
+            "similarity": 0.3677,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Money earned from selling goods or services.",
+            "aliasesMatched": [
+              "sales",
+              "turnover",
+              "income",
+              "gross sales",
+              "net sales",
+              "amount",
+              "total_revenue"
+            ]
+          }
+        ]
+      },
+      {
+        "column": "fuel_type",
+        "resolutionPath": "exact_alias_or_concept",
+        "winningConcept": "fuel_type",
+        "winningName": "Fuel Type",
+        "conceptRole": "category",
+        "similarity": 1.0,
+        "confidence": 0.97,
+        "resolved": true,
+        "knowledgePack": "generic/hpcl_retail",
+        "topK": [
+          {
+            "concept": "fuel_type",
+            "name": "Fuel Type",
+            "conceptRole": "category",
+            "similarity": 0.6486,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "The dispensed fuel product (Petrol/MS, Diesel/HSD, Premium, CNG). Drives the blended-margin mix across the network.",
+            "aliasesMatched": [
+              "fuel",
+              "fuel_grade",
+              "product_grade",
+              "petrol",
+              "diesel",
+              "cng",
+              "premium_fuel",
+              "ms_hsd"
+            ]
+          },
+          {
+            "concept": "sales_volume_liters",
+            "name": "Sales Volume",
+            "conceptRole": "quantity",
+            "similarity": 0.2456,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Litres of motor fuel dispensed to customers in the period \u2014 the true operational scale of a fuel-retail network, distinct from the money it earns.",
+            "aliasesMatched": [
+              "sales_liters",
+              "litres",
+              "liters",
+              "kilolitres",
+              "kl",
+              "volume_dispensed",
+              "fuel_volume",
+              "litres_sold"
+            ]
+          },
+          {
+            "concept": "retail_station",
+            "name": "Retail Outlet",
+            "conceptRole": "category",
+            "similarity": 0.1799,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "A dispensing point of sale (petrol pump / retail outlet, e.g. HP###) \u2014 the network unit and primary operating asset, nested within geography.",
+            "aliasesMatched": [
+              "station",
+              "station_id",
+              "outlet",
+              "ro",
+              "fuel_station",
+              "pump_station",
+              "retail_outlet"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "sales_volume_liters",
+            "name": "Sales Volume",
+            "conceptRole": "quantity",
+            "similarity": 0.2456,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Litres of motor fuel dispensed to customers in the period \u2014 the true operational scale of a fuel-retail network, distinct from the money it earns.",
+            "aliasesMatched": [
+              "sales_liters",
+              "litres",
+              "liters",
+              "kilolitres",
+              "kl",
+              "volume_dispensed",
+              "fuel_volume",
+              "litres_sold"
+            ]
+          },
+          {
+            "concept": "retail_station",
+            "name": "Retail Outlet",
+            "conceptRole": "category",
+            "similarity": 0.1799,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "A dispensing point of sale (petrol pump / retail outlet, e.g. HP###) \u2014 the network unit and primary operating asset, nested within geography.",
+            "aliasesMatched": [
+              "station",
+              "station_id",
+              "outlet",
+              "ro",
+              "fuel_station",
+              "pump_station",
+              "retail_outlet"
+            ]
+          }
+        ]
+      },
+      {
+        "column": "station_id",
+        "resolutionPath": "exact_alias_or_concept",
+        "winningConcept": "retail_station",
+        "winningName": "Retail Outlet",
+        "conceptRole": "category",
+        "similarity": 1.0,
+        "confidence": 0.97,
+        "resolved": true,
+        "knowledgePack": "generic/hpcl_retail",
+        "topK": [
+          {
+            "concept": "station_uptime",
+            "name": "Station Uptime",
+            "conceptRole": "utilization",
+            "similarity": 0.3136,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Share of operating time an outlet and its pumps were available to dispense (derived as 1 minus downtime share).",
+            "aliasesMatched": [
+              "uptime",
+              "availability",
+              "station_availability",
+              "pump_availability"
+            ]
+          },
+          {
+            "concept": "retail_station",
+            "name": "Retail Outlet",
+            "conceptRole": "category",
+            "similarity": 0.2952,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "A dispensing point of sale (petrol pump / retail outlet, e.g. HP###) \u2014 the network unit and primary operating asset, nested within geography.",
+            "aliasesMatched": [
+              "station",
+              "station_id",
+              "outlet",
+              "ro",
+              "fuel_station",
+              "pump_station",
+              "retail_outlet"
+            ]
+          },
+          {
+            "concept": "employee",
+            "name": "Employee",
+            "conceptRole": "category",
+            "similarity": 0.253,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "A person employed by the business.",
+            "aliasesMatched": [
+              "staff member",
+              "worker",
+              "salesperson",
+              "employee_name",
+              "rep_name"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "station_uptime",
+            "name": "Station Uptime",
+            "conceptRole": "utilization",
+            "similarity": 0.3136,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Share of operating time an outlet and its pumps were available to dispense (derived as 1 minus downtime share).",
+            "aliasesMatched": [
+              "uptime",
+              "availability",
+              "station_availability",
+              "pump_availability"
+            ]
+          },
+          {
+            "concept": "employee",
+            "name": "Employee",
+            "conceptRole": "category",
+            "similarity": 0.253,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "A person employed by the business.",
+            "aliasesMatched": [
+              "staff member",
+              "worker",
+              "salesperson",
+              "employee_name",
+              "rep_name"
+            ]
+          }
+        ]
+      },
+      {
+        "column": "fuel_offtake",
+        "resolutionPath": "token_overlap",
+        "winningConcept": "sales_volume_liters",
+        "winningName": "Sales Volume",
+        "conceptRole": "quantity",
+        "similarity": 0.5,
+        "confidence": 0.7425,
+        "resolved": false,
+        "knowledgePack": "generic/hpcl_retail",
+        "topK": [
+          {
+            "concept": "fuel_type",
+            "name": "Fuel Type",
+            "conceptRole": "category",
+            "similarity": 0.2918,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "The dispensed fuel product (Petrol/MS, Diesel/HSD, Premium, CNG). Drives the blended-margin mix across the network.",
+            "aliasesMatched": [
+              "fuel",
+              "fuel_grade",
+              "product_grade",
+              "petrol",
+              "diesel",
+              "cng",
+              "premium_fuel",
+              "ms_hsd"
+            ]
+          },
+          {
+            "concept": "sales_volume_liters",
+            "name": "Sales Volume",
+            "conceptRole": "quantity",
+            "similarity": 0.28,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Litres of motor fuel dispensed to customers in the period \u2014 the true operational scale of a fuel-retail network, distinct from the money it earns.",
+            "aliasesMatched": [
+              "sales_liters",
+              "litres",
+              "liters",
+              "kilolitres",
+              "kl",
+              "volume_dispensed",
+              "fuel_volume",
+              "litres_sold"
+            ]
+          },
+          {
+            "concept": "realisation_per_litre",
+            "name": "Realisation",
+            "conceptRole": "price",
+            "similarity": 0.213,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Effective revenue earned per litre dispensed (revenue divided by volume). Separates the price effect from the volume effect on top line.",
+            "aliasesMatched": [
+              "realisation",
+              "realization",
+              "rupees_per_litre",
+              "price_per_litre",
+              "per_litre_realisation",
+              "net_realisation"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "fuel_type",
+            "name": "Fuel Type",
+            "conceptRole": "category",
+            "similarity": 0.2918,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "The dispensed fuel product (Petrol/MS, Diesel/HSD, Premium, CNG). Drives the blended-margin mix across the network.",
+            "aliasesMatched": [
+              "fuel",
+              "fuel_grade",
+              "product_grade",
+              "petrol",
+              "diesel",
+              "cng",
+              "premium_fuel",
+              "ms_hsd"
+            ]
+          },
+          {
+            "concept": "realisation_per_litre",
+            "name": "Realisation",
+            "conceptRole": "price",
+            "similarity": 0.213,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Effective revenue earned per litre dispensed (revenue divided by volume). Separates the price effect from the volume effect on top line.",
+            "aliasesMatched": [
+              "realisation",
+              "realization",
+              "rupees_per_litre",
+              "price_per_litre",
+              "per_litre_realisation",
+              "net_realisation"
+            ]
+          }
+        ]
+      },
+      {
+        "column": "motorist_footcount",
+        "resolutionPath": "OTHER",
+        "winningConcept": null,
+        "winningName": null,
+        "conceptRole": null,
+        "similarity": null,
+        "confidence": 0.0,
+        "resolved": false,
+        "knowledgePack": "generic/hpcl_retail",
+        "topK": [
+          {
+            "concept": "customers_served",
+            "name": "Customers Served",
+            "conceptRole": "throughput",
+            "similarity": 0.3316,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Count of customer fills / vehicles served at outlets in the period (footfall), whether or not each converts to a large basket.",
+            "aliasesMatched": [
+              "customers",
+              "footfall",
+              "vehicles_served",
+              "transactions_count",
+              "fills",
+              "customer_count"
+            ]
+          },
+          {
+            "concept": "headcount",
+            "name": "Headcount",
+            "conceptRole": "quantity",
+            "similarity": 0.2747,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Number of employees in a unit or period.",
+            "aliasesMatched": [
+              "fte",
+              "staff count",
+              "employee count",
+              "headcount_total"
+            ]
+          },
+          {
+            "concept": "employee",
+            "name": "Employee",
+            "conceptRole": "category",
+            "similarity": 0.2437,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "A person employed by the business.",
+            "aliasesMatched": [
+              "staff member",
+              "worker",
+              "salesperson",
+              "employee_name",
+              "rep_name"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "customers_served",
+            "name": "Customers Served",
+            "conceptRole": "throughput",
+            "similarity": 0.3316,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Count of customer fills / vehicles served at outlets in the period (footfall), whether or not each converts to a large basket.",
+            "aliasesMatched": [
+              "customers",
+              "footfall",
+              "vehicles_served",
+              "transactions_count",
+              "fills",
+              "customer_count"
+            ]
+          },
+          {
+            "concept": "headcount",
+            "name": "Headcount",
+            "conceptRole": "quantity",
+            "similarity": 0.2747,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Number of employees in a unit or period.",
+            "aliasesMatched": [
+              "fte",
+              "staff count",
+              "employee count",
+              "headcount_total"
+            ]
+          },
+          {
+            "concept": "employee",
+            "name": "Employee",
+            "conceptRole": "category",
+            "similarity": 0.2437,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "A person employed by the business.",
+            "aliasesMatched": [
+              "staff member",
+              "worker",
+              "salesperson",
+              "employee_name",
+              "rep_name"
+            ]
+          }
+        ]
+      },
+      {
+        "column": "pump_reliability",
+        "resolutionPath": "token_overlap",
+        "winningConcept": "station_downtime",
+        "winningName": "Downtime",
+        "conceptRole": "tenure",
+        "similarity": 0.5,
+        "confidence": 0.72,
+        "resolved": false,
+        "knowledgePack": "generic/hpcl_retail",
+        "topK": [
+          {
+            "concept": "station_uptime",
+            "name": "Station Uptime",
+            "conceptRole": "utilization",
+            "similarity": 0.2765,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Share of operating time an outlet and its pumps were available to dispense (derived as 1 minus downtime share).",
+            "aliasesMatched": [
+              "uptime",
+              "availability",
+              "station_availability",
+              "pump_availability"
+            ]
+          },
+          {
+            "concept": "station_downtime",
+            "name": "Downtime",
+            "conceptRole": "tenure",
+            "similarity": 0.1549,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Minutes an outlet or its dispensing units were unavailable in the period; unavailable time is lost-sales exposure. (Closest ConceptRole is tenure \u2014 a duration; the enum has no reliability role.)",
+            "aliasesMatched": [
+              "downtime",
+              "downtime_minutes",
+              "outage",
+              "outage_minutes",
+              "pump_downtime"
+            ]
+          },
+          {
+            "concept": "retail_station",
+            "name": "Retail Outlet",
+            "conceptRole": "category",
+            "similarity": 0.1185,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "A dispensing point of sale (petrol pump / retail outlet, e.g. HP###) \u2014 the network unit and primary operating asset, nested within geography.",
+            "aliasesMatched": [
+              "station",
+              "station_id",
+              "outlet",
+              "ro",
+              "fuel_station",
+              "pump_station",
+              "retail_outlet"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "station_uptime",
+            "name": "Station Uptime",
+            "conceptRole": "utilization",
+            "similarity": 0.2765,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Share of operating time an outlet and its pumps were available to dispense (derived as 1 minus downtime share).",
+            "aliasesMatched": [
+              "uptime",
+              "availability",
+              "station_availability",
+              "pump_availability"
+            ]
+          },
+          {
+            "concept": "retail_station",
+            "name": "Retail Outlet",
+            "conceptRole": "category",
+            "similarity": 0.1185,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "A dispensing point of sale (petrol pump / retail outlet, e.g. HP###) \u2014 the network unit and primary operating asset, nested within geography.",
+            "aliasesMatched": [
+              "station",
+              "station_id",
+              "outlet",
+              "ro",
+              "fuel_station",
+              "pump_station",
+              "retail_outlet"
+            ]
+          }
+        ]
+      },
+      {
+        "column": "gross_billing",
+        "resolutionPath": "token_overlap",
+        "winningConcept": "revenue",
+        "winningName": "Revenue",
+        "conceptRole": "revenue",
+        "similarity": 0.5,
+        "confidence": 0.7462,
+        "resolved": false,
+        "knowledgePack": "generic/hpcl_retail",
+        "topK": [
+          {
+            "concept": "gross_profit",
+            "name": "Gross Profit",
+            "conceptRole": "profit",
+            "similarity": 0.5405,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Revenue minus cost of goods sold.",
+            "aliasesMatched": [
+              "profit",
+              "gross margin amount",
+              "net profit",
+              "earnings"
+            ]
+          },
+          {
+            "concept": "gross_margin",
+            "name": "Gross Margin",
+            "conceptRole": "margin",
+            "similarity": 0.5064,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Gross profit as a percentage of revenue.",
+            "aliasesMatched": [
+              "margin",
+              "margin pct",
+              "margin_percent",
+              "profit margin",
+              "gm%"
+            ]
+          },
+          {
+            "concept": "revenue",
+            "name": "Revenue",
+            "conceptRole": "revenue",
+            "similarity": 0.4209,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Money earned from selling goods or services.",
+            "aliasesMatched": [
+              "sales",
+              "turnover",
+              "income",
+              "gross sales",
+              "net sales",
+              "amount",
+              "total_revenue"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "gross_profit",
+            "name": "Gross Profit",
+            "conceptRole": "profit",
+            "similarity": 0.5405,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Revenue minus cost of goods sold.",
+            "aliasesMatched": [
+              "profit",
+              "gross margin amount",
+              "net profit",
+              "earnings"
+            ]
+          },
+          {
+            "concept": "gross_margin",
+            "name": "Gross Margin",
+            "conceptRole": "margin",
+            "similarity": 0.5064,
+            "knowledgePack": "generic/hpcl_retail",
+            "businessMeaning": "Gross profit as a percentage of revenue.",
+            "aliasesMatched": [
+              "margin",
+              "margin pct",
+              "margin_percent",
+              "profit margin",
+              "gm%"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "terminal_explain": {
+    "resolved": true,
+    "org": "generic",
+    "businessUnit": "hpcl_terminal",
+    "domain": "hpcl_terminal",
+    "domainConfidence": 1.0,
+    "modelId": "sentence-transformers/all-MiniLM-L6-v2",
+    "embeddingsActive": true,
+    "columns": [
+      {
+        "column": "load_weight_tons",
+        "resolutionPath": "exact_alias_or_concept",
+        "winningConcept": "tonnage",
+        "winningName": "Tonnage",
+        "conceptRole": "quantity",
+        "similarity": 1.0,
+        "confidence": 0.98,
+        "resolved": true,
+        "knowledgePack": "generic/hpcl_terminal",
+        "topK": [
+          {
+            "concept": "tonnage",
+            "name": "Tonnage",
+            "conceptRole": "quantity",
+            "similarity": 0.5826,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Physical weight of product loaded / dispatched through the terminal (tonnes) \u2014 volume moved, distinct from the number of trucks.",
+            "aliasesMatched": [
+              "tonnage",
+              "load_weight_tons",
+              "declared_qty_tons",
+              "tons",
+              "tonnes",
+              "loaded_tons"
+            ]
+          },
+          {
+            "concept": "load_efficiency",
+            "name": "Load Efficiency",
+            "conceptRole": "utilization",
+            "similarity": 0.4581,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Tonnes moved per truck relative to truck capacity; a fill / asset-efficiency ratio.",
+            "aliasesMatched": [
+              "load_efficiency",
+              "tons_per_truck",
+              "fill_rate",
+              "load_factor"
+            ]
+          },
+          {
+            "concept": "commodity",
+            "name": "Commodity",
+            "conceptRole": "category",
+            "similarity": 0.2159,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "The product / cargo type handled (e.g. MS, HSD, LPG, bitumen); a key handling and dwell driver.",
+            "aliasesMatched": [
+              "commodity",
+              "cargo",
+              "cargo_type",
+              "dry_cargo_type",
+              "product_handled"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "load_efficiency",
+            "name": "Load Efficiency",
+            "conceptRole": "utilization",
+            "similarity": 0.4581,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Tonnes moved per truck relative to truck capacity; a fill / asset-efficiency ratio.",
+            "aliasesMatched": [
+              "load_efficiency",
+              "tons_per_truck",
+              "fill_rate",
+              "load_factor"
+            ]
+          },
+          {
+            "concept": "commodity",
+            "name": "Commodity",
+            "conceptRole": "category",
+            "similarity": 0.2159,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "The product / cargo type handled (e.g. MS, HSD, LPG, bitumen); a key handling and dwell driver.",
+            "aliasesMatched": [
+              "commodity",
+              "cargo",
+              "cargo_type",
+              "dry_cargo_type",
+              "product_handled"
+            ]
+          }
+        ]
+      },
+      {
+        "column": "gate_used",
+        "resolutionPath": "exact_alias_or_concept",
+        "winningConcept": "gate",
+        "winningName": "Gate",
+        "conceptRole": "category",
+        "similarity": 1.0,
+        "confidence": 0.97,
+        "resolved": true,
+        "knowledgePack": "generic/hpcl_terminal",
+        "topK": [
+          {
+            "concept": "gate",
+            "name": "Gate",
+            "conceptRole": "category",
+            "similarity": 0.663,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "A loading / dispatch gate or lane at the terminal; the capacity unit whose utilisation and congestion are managed.",
+            "aliasesMatched": [
+              "gate",
+              "gate_no",
+              "lane",
+              "gate_used",
+              "bay",
+              "loading_bay"
+            ]
+          },
+          {
+            "concept": "gate_utilization",
+            "name": "Gate Utilization",
+            "conceptRole": "utilization",
+            "similarity": 0.5188,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Share of a gate's hourly capacity that is used; the capacity-pressure measure (target is high but bounded by 100 percent).",
+            "aliasesMatched": [
+              "gate_utilization",
+              "utilisation",
+              "utilization",
+              "capacity_used",
+              "gate_util"
+            ]
+          },
+          {
+            "concept": "gate_capacity",
+            "name": "Gate Capacity",
+            "conceptRole": "throughput",
+            "similarity": 0.4324,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "The rated number of trucks a gate can process per hour; the ceiling that utilisation is measured against. (Closest ConceptRole is throughput - a capacity-as-throughput proxy.)",
+            "aliasesMatched": [
+              "gate_capacity",
+              "capacity",
+              "trucks_per_hour",
+              "throughput_capacity",
+              "rated_capacity"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "gate_utilization",
+            "name": "Gate Utilization",
+            "conceptRole": "utilization",
+            "similarity": 0.5188,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Share of a gate's hourly capacity that is used; the capacity-pressure measure (target is high but bounded by 100 percent).",
+            "aliasesMatched": [
+              "gate_utilization",
+              "utilisation",
+              "utilization",
+              "capacity_used",
+              "gate_util"
+            ]
+          },
+          {
+            "concept": "gate_capacity",
+            "name": "Gate Capacity",
+            "conceptRole": "throughput",
+            "similarity": 0.4324,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "The rated number of trucks a gate can process per hour; the ceiling that utilisation is measured against. (Closest ConceptRole is throughput - a capacity-as-throughput proxy.)",
+            "aliasesMatched": [
+              "gate_capacity",
+              "capacity",
+              "trucks_per_hour",
+              "throughput_capacity",
+              "rated_capacity"
+            ]
+          }
+        ]
+      },
+      {
+        "column": "dwell_time_minutes",
+        "resolutionPath": "exact_alias_or_concept",
+        "winningConcept": "dwell_time",
+        "winningName": "Dwell Time",
+        "conceptRole": "tenure",
+        "similarity": 1.0,
+        "confidence": 0.97,
+        "resolved": true,
+        "knowledgePack": "generic/hpcl_terminal",
+        "topK": [
+          {
+            "concept": "dwell_time",
+            "name": "Dwell Time",
+            "conceptRole": "tenure",
+            "similarity": 0.6602,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Average time a truck spends inside the terminal from entry to exit; longer dwell signals congestion. (Closest ConceptRole is tenure - a duration.)",
+            "aliasesMatched": [
+              "dwell",
+              "dwell_time_minutes",
+              "time_in_terminal",
+              "yard_time"
+            ]
+          },
+          {
+            "concept": "driver_wait",
+            "name": "Driver Wait",
+            "conceptRole": "tenure",
+            "similarity": 0.3702,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Time drivers spend queuing before being served; drives demurrage / detention cost exposure. (Closest ConceptRole is tenure.)",
+            "aliasesMatched": [
+              "driver_wait",
+              "driver_waiting_time",
+              "queue_time",
+              "wait_time",
+              "waiting_minutes"
+            ]
+          },
+          {
+            "concept": "turnaround_time",
+            "name": "Turnaround",
+            "conceptRole": "tenure",
+            "similarity": 0.2854,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Elapsed time from gate-in to gate-out for a truck movement (exit minus entry); the headline cycle-time SLA. (Closest ConceptRole is tenure.)",
+            "aliasesMatched": [
+              "turnaround",
+              "turnaround_time",
+              "gate_to_gate",
+              "cycle_time",
+              "tat"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "driver_wait",
+            "name": "Driver Wait",
+            "conceptRole": "tenure",
+            "similarity": 0.3702,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Time drivers spend queuing before being served; drives demurrage / detention cost exposure. (Closest ConceptRole is tenure.)",
+            "aliasesMatched": [
+              "driver_wait",
+              "driver_waiting_time",
+              "queue_time",
+              "wait_time",
+              "waiting_minutes"
+            ]
+          },
+          {
+            "concept": "turnaround_time",
+            "name": "Turnaround",
+            "conceptRole": "tenure",
+            "similarity": 0.2854,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Elapsed time from gate-in to gate-out for a truck movement (exit minus entry); the headline cycle-time SLA. (Closest ConceptRole is tenure.)",
+            "aliasesMatched": [
+              "turnaround",
+              "turnaround_time",
+              "gate_to_gate",
+              "cycle_time",
+              "tat"
+            ]
+          }
+        ]
+      },
+      {
+        "column": "lorry_throughput",
+        "resolutionPath": "token_overlap",
+        "winningConcept": "gate_capacity",
+        "winningName": "Gate Capacity",
+        "conceptRole": "throughput",
+        "similarity": 0.5,
+        "confidence": 0.72,
+        "resolved": false,
+        "knowledgePack": "generic/hpcl_terminal",
+        "topK": [
+          {
+            "concept": "gate_capacity",
+            "name": "Gate Capacity",
+            "conceptRole": "throughput",
+            "similarity": 0.3761,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "The rated number of trucks a gate can process per hour; the ceiling that utilisation is measured against. (Closest ConceptRole is throughput - a capacity-as-throughput proxy.)",
+            "aliasesMatched": [
+              "gate_capacity",
+              "capacity",
+              "trucks_per_hour",
+              "throughput_capacity",
+              "rated_capacity"
+            ]
+          },
+          {
+            "concept": "truck_count",
+            "name": "Truck Count",
+            "conceptRole": "throughput",
+            "similarity": 0.2979,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Number of trucks / tanker movements handled through the terminal gates per period \u2014 the primary throughput measure of a dispatch terminal.",
+            "aliasesMatched": [
+              "trucks",
+              "truck_count",
+              "predicted_truck_count",
+              "movements",
+              "vehicles",
+              "tanker_count"
+            ]
+          },
+          {
+            "concept": "load_efficiency",
+            "name": "Load Efficiency",
+            "conceptRole": "utilization",
+            "similarity": 0.2725,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Tonnes moved per truck relative to truck capacity; a fill / asset-efficiency ratio.",
+            "aliasesMatched": [
+              "load_efficiency",
+              "tons_per_truck",
+              "fill_rate",
+              "load_factor"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "truck_count",
+            "name": "Truck Count",
+            "conceptRole": "throughput",
+            "similarity": 0.2979,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Number of trucks / tanker movements handled through the terminal gates per period \u2014 the primary throughput measure of a dispatch terminal.",
+            "aliasesMatched": [
+              "trucks",
+              "truck_count",
+              "predicted_truck_count",
+              "movements",
+              "vehicles",
+              "tanker_count"
+            ]
+          },
+          {
+            "concept": "load_efficiency",
+            "name": "Load Efficiency",
+            "conceptRole": "utilization",
+            "similarity": 0.2725,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Tonnes moved per truck relative to truck capacity; a fill / asset-efficiency ratio.",
+            "aliasesMatched": [
+              "load_efficiency",
+              "tons_per_truck",
+              "fill_rate",
+              "load_factor"
+            ]
+          }
+        ]
+      },
+      {
+        "column": "berth_occupancy",
+        "resolutionPath": "OTHER",
+        "winningConcept": null,
+        "winningName": null,
+        "conceptRole": null,
+        "similarity": null,
+        "confidence": 0.0,
+        "resolved": false,
+        "knowledgePack": "generic/hpcl_terminal",
+        "topK": [
+          {
+            "concept": "dwell_time",
+            "name": "Dwell Time",
+            "conceptRole": "tenure",
+            "similarity": 0.2739,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Average time a truck spends inside the terminal from entry to exit; longer dwell signals congestion. (Closest ConceptRole is tenure - a duration.)",
+            "aliasesMatched": [
+              "dwell",
+              "dwell_time_minutes",
+              "time_in_terminal",
+              "yard_time"
+            ]
+          },
+          {
+            "concept": "facility",
+            "name": "Facility",
+            "conceptRole": "location",
+            "similarity": 0.2574,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "A physical site or plant the business operates from.",
+            "aliasesMatched": [
+              "plant",
+              "site",
+              "depot",
+              "terminal",
+              "facility_name"
+            ]
+          },
+          {
+            "concept": "driver_wait",
+            "name": "Driver Wait",
+            "conceptRole": "tenure",
+            "similarity": 0.2503,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Time drivers spend queuing before being served; drives demurrage / detention cost exposure. (Closest ConceptRole is tenure.)",
+            "aliasesMatched": [
+              "driver_wait",
+              "driver_waiting_time",
+              "queue_time",
+              "wait_time",
+              "waiting_minutes"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "dwell_time",
+            "name": "Dwell Time",
+            "conceptRole": "tenure",
+            "similarity": 0.2739,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Average time a truck spends inside the terminal from entry to exit; longer dwell signals congestion. (Closest ConceptRole is tenure - a duration.)",
+            "aliasesMatched": [
+              "dwell",
+              "dwell_time_minutes",
+              "time_in_terminal",
+              "yard_time"
+            ]
+          },
+          {
+            "concept": "facility",
+            "name": "Facility",
+            "conceptRole": "location",
+            "similarity": 0.2574,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "A physical site or plant the business operates from.",
+            "aliasesMatched": [
+              "plant",
+              "site",
+              "depot",
+              "terminal",
+              "facility_name"
+            ]
+          },
+          {
+            "concept": "driver_wait",
+            "name": "Driver Wait",
+            "conceptRole": "tenure",
+            "similarity": 0.2503,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Time drivers spend queuing before being served; drives demurrage / detention cost exposure. (Closest ConceptRole is tenure.)",
+            "aliasesMatched": [
+              "driver_wait",
+              "driver_waiting_time",
+              "queue_time",
+              "wait_time",
+              "waiting_minutes"
+            ]
+          }
+        ]
+      },
+      {
+        "column": "haulier_delay",
+        "resolutionPath": "OTHER",
+        "winningConcept": null,
+        "winningName": null,
+        "conceptRole": null,
+        "similarity": null,
+        "confidence": 0.0,
+        "resolved": false,
+        "knowledgePack": "generic/hpcl_terminal",
+        "topK": [
+          {
+            "concept": "driver_wait",
+            "name": "Driver Wait",
+            "conceptRole": "tenure",
+            "similarity": 0.3599,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Time drivers spend queuing before being served; drives demurrage / detention cost exposure. (Closest ConceptRole is tenure.)",
+            "aliasesMatched": [
+              "driver_wait",
+              "driver_waiting_time",
+              "queue_time",
+              "wait_time",
+              "waiting_minutes"
+            ]
+          },
+          {
+            "concept": "dwell_time",
+            "name": "Dwell Time",
+            "conceptRole": "tenure",
+            "similarity": 0.2972,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Average time a truck spends inside the terminal from entry to exit; longer dwell signals congestion. (Closest ConceptRole is tenure - a duration.)",
+            "aliasesMatched": [
+              "dwell",
+              "dwell_time_minutes",
+              "time_in_terminal",
+              "yard_time"
+            ]
+          },
+          {
+            "concept": "turnaround_time",
+            "name": "Turnaround",
+            "conceptRole": "tenure",
+            "similarity": 0.2888,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Elapsed time from gate-in to gate-out for a truck movement (exit minus entry); the headline cycle-time SLA. (Closest ConceptRole is tenure.)",
+            "aliasesMatched": [
+              "turnaround",
+              "turnaround_time",
+              "gate_to_gate",
+              "cycle_time",
+              "tat"
+            ]
+          }
+        ],
+        "rejectedConcepts": [
+          {
+            "concept": "driver_wait",
+            "name": "Driver Wait",
+            "conceptRole": "tenure",
+            "similarity": 0.3599,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Time drivers spend queuing before being served; drives demurrage / detention cost exposure. (Closest ConceptRole is tenure.)",
+            "aliasesMatched": [
+              "driver_wait",
+              "driver_waiting_time",
+              "queue_time",
+              "wait_time",
+              "waiting_minutes"
+            ]
+          },
+          {
+            "concept": "dwell_time",
+            "name": "Dwell Time",
+            "conceptRole": "tenure",
+            "similarity": 0.2972,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Average time a truck spends inside the terminal from entry to exit; longer dwell signals congestion. (Closest ConceptRole is tenure - a duration.)",
+            "aliasesMatched": [
+              "dwell",
+              "dwell_time_minutes",
+              "time_in_terminal",
+              "yard_time"
+            ]
+          },
+          {
+            "concept": "turnaround_time",
+            "name": "Turnaround",
+            "conceptRole": "tenure",
+            "similarity": 0.2888,
+            "knowledgePack": "generic/hpcl_terminal",
+            "businessMeaning": "Elapsed time from gate-in to gate-out for a truck movement (exit minus entry); the headline cycle-time SLA. (Closest ConceptRole is tenure.)",
+            "aliasesMatched": [
+              "turnaround",
+              "turnaround_time",
+              "gate_to_gate",
+              "cycle_time",
+              "tat"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "perf_full_mean_ms": 0.246,
+  "perf_cached_mean_ms": 0.025
+}

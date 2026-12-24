@@ -1,0 +1,33 @@
+{
+  "domain": "hpcl_asset_mgmt",
+  "rules": [
+    { "id": "availability_higher_better", "concept": "asset_uptime", "severity": "info",
+      "message": "Higher availability is better; it is the reliability outcome that caps production." },
+    { "id": "mtbf_higher_better", "concept": "mtbf", "severity": "info",
+      "message": "Higher MTBF is better; longer intervals between failures mean a more dependable asset." },
+    { "id": "mttr_lower_better", "concept": "mttr", "severity": "info",
+      "message": "Lower MTTR is better; faster repair restores availability sooner." },
+    { "id": "failure_rate_lower_better", "concept": "failure_rate", "severity": "info",
+      "message": "Lower failure rate is better; failures drive downtime, cost and safety risk." },
+    { "id": "inspection_compliance_higher_better", "concept": "inspection_compliance", "severity": "info",
+      "message": "Higher inspection compliance is better and protects integrity and regulatory standing." },
+    { "id": "maintenance_cost_lower_better", "concept": "maintenance_cost", "severity": "info",
+      "message": "Lower maintenance cost is better provided reliability is maintained; watch a fall driven by deferral." },
+    { "id": "asset_health_higher_better", "concept": "asset_health_score", "severity": "info",
+      "message": "Higher asset health is better; a falling health score is a leading indicator of failure." },
+    { "id": "emergency_repairs_lower_better", "concept": "emergency_repairs", "severity": "info",
+      "message": "Lower emergency / reactive repairs is better; a high reactive share signals a failing preventive programme." },
+    { "id": "mttr_le_mtbf", "concept": "mttr", "severity": "warning",
+      "message": "MTTR should be much smaller than MTBF; MTTR approaching or exceeding MTBF indicates a chronically failing asset or a data error." },
+    { "id": "availability_bound", "concept": "asset_uptime", "severity": "warning",
+      "message": "Availability must fall within 0-100 percent; values outside this range indicate a data error." },
+    { "id": "downtime_within_calendar", "concept": "downtime", "severity": "warning",
+      "message": "Downtime hours cannot exceed the calendar hours in the period; values above indicate double-counting or a data error." },
+    { "id": "mtbf_non_negative", "concept": "mtbf", "severity": "error",
+      "message": "MTBF cannot be negative." },
+    { "id": "failure_non_negative", "concept": "failure_rate", "severity": "error",
+      "message": "Failure counts cannot be negative." },
+    { "id": "event_date_plausible", "severity": "error",
+      "message": "Work-order / failure / inspection timestamps must fall within a plausible calendar range; implausible dates (e.g. year offsets in the thousands) indicate timestamp corruption and must be rejected before analysis." }
+  ]
+}

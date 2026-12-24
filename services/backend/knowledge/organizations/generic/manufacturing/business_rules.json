@@ -1,0 +1,94 @@
+{
+  "domain": "manufacturing",
+  "rules": [
+    {
+      "id": "oee_component_bounds",
+      "concept": "oee",
+      "severity": "info",
+      "message": "OEE is the product of Availability × Performance × Quality; each component must independently lie between 0% and 100%. OEE itself must therefore be ≤ the minimum of its three components."
+    },
+    {
+      "id": "availability_higher_better",
+      "concept": "machine_availability",
+      "severity": "info",
+      "message": "Higher machine availability is better. Planned maintenance windows reduce the scheduled-time denominator but do not count as downtime; only unplanned stoppages reduce availability."
+    },
+    {
+      "id": "performance_rate_higher_better",
+      "concept": "machine_performance",
+      "severity": "info",
+      "message": "Higher performance rate is better. The ideal cycle time used as the denominator should be set to the actual best-sustained rate observed, not a theoretical maximum, to avoid permanently depressed performance scores."
+    },
+    {
+      "id": "quality_rate_higher_better",
+      "concept": "quality_rate",
+      "severity": "info",
+      "message": "Higher quality rate is better. Reworked units that subsequently pass must be excluded from the quality rate numerator to accurately reflect quality-related OEE loss."
+    },
+    {
+      "id": "fpy_higher_better",
+      "concept": "first_pass_yield",
+      "severity": "info",
+      "message": "Higher first pass yield is better. FPY is a stricter measure than quality rate — a reworked unit that passes after repair counts in quality rate but not in FPY."
+    },
+    {
+      "id": "scrap_lower_better",
+      "concept": "scrap_rate",
+      "severity": "info",
+      "message": "Lower scrap rate is better. Scrap consumes material, machine time and labour without revenue return and must be reported at gross output, not good-unit denominator."
+    },
+    {
+      "id": "rework_lower_better",
+      "concept": "rework_rate",
+      "severity": "info",
+      "message": "Lower rework rate is better. Rework hides capacity waste; it must be tracked separately from scrap because it represents a distinct economic impact (recoverable defect cost vs. write-off cost)."
+    },
+    {
+      "id": "percent_kpi_bounds",
+      "concept": "oee",
+      "severity": "warning",
+      "message": "All manufacturing KPIs expressed as percentages (OEE, availability, performance, quality rate, FPY, scrap rate, rework rate, yield, attainment, utilization, schedule adherence) must lie in the range 0–100. A value outside this range indicates a calculation, denominator or data-entry error."
+    },
+    {
+      "id": "cycle_time_positive",
+      "concept": "production_cycle_time",
+      "severity": "warning",
+      "message": "Production cycle time must be strictly positive. A zero or negative value indicates a timestamp sequence error or a data truncation issue. All duration metrics (cycle time, changeover time, MTBF, MTTR) must satisfy this constraint."
+    },
+    {
+      "id": "downtime_shift_ceiling",
+      "concept": "unplanned_downtime",
+      "severity": "warning",
+      "message": "Total unplanned downtime in a shift must not exceed the scheduled shift duration. If it does, overlapping or unclosed downtime events are present and must be de-duplicated before reporting."
+    },
+    {
+      "id": "mtbf_mttr_consistency",
+      "concept": "machine_mtbf",
+      "severity": "warning",
+      "message": "MTBF must be greater than MTTR for the same machine in the same period. An MTBF ≤ MTTR would imply the machine spends more time being repaired than running — flag this combination as a data quality issue."
+    },
+    {
+      "id": "fpy_leq_quality_rate",
+      "concept": "first_pass_yield",
+      "severity": "warning",
+      "message": "First pass yield cannot exceed quality rate for the same line and period. If FPY > quality rate, the quality rate denominator includes reworked passes that the FPY calculation is excluding — the definitions are inconsistently applied."
+    },
+    {
+      "id": "oee_period_consistency",
+      "severity": "error",
+      "message": "OEE components (availability, performance, quality) must be calculated over the same scheduled-time denominator and the same set of machines in the same period before being combined or compared across periods."
+    },
+    {
+      "id": "attainment_plan_required",
+      "concept": "production_attainment",
+      "severity": "error",
+      "message": "Production attainment cannot be reported without a defined planned production target for the same period, product and line. An attainment figure without a corresponding plan is meaningless and must be suppressed."
+    },
+    {
+      "id": "scrap_rework_sum_constraint",
+      "concept": "scrap_rate",
+      "severity": "warning",
+      "message": "Scrap rate + rework rate must not exceed 100% for any line, shift and product combination. A combined rate above 100% indicates a recording error or double-counting of non-conformances."
+    }
+  ]
+}

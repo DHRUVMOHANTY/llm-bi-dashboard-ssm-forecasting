@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Communication Studio (Stitch light) — thin scrollbars */
+.studio-scroll::-webkit-scrollbar { width: 5px; height: 5px; }
+.studio-scroll::-webkit-scrollbar-thumb { background: #d3e4fe; border-radius: 10px; }
+.studio-scroll::-webkit-scrollbar-track { background: transparent; }
+
+/* ── Aurora motion ────────────────────────────────────────────────────────────
+ * Landing entry rise. The RESTING (resolved) state is fully visible — content is never
+ * gated on the animation firing. We use @starting-style so the FROM state applies only on
+ * first paint; if the transition is paused/unsupported (headless, reduced-motion, old
+ * browsers) the element simply resolves to opacity 1, in place. GPU-only (transform +
+ * opacity), ease-out-expo, sub-600ms. Stagger via inline transition-delay. */
+@media (prefers-reduced-motion: no-preference) {
+  .aurora-rise {
+    transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  @starting-style {
+    .aurora-rise { opacity: 0; transform: translateY(10px); }
+  }
+}
+
+/* App-wide reduced-motion guard for CSS-driven motion (Tailwind transitions, pulses).
+ * framer-motion is handled separately via <MotionConfig reducedMotion="user">, which keeps
+ * opacity and drops movement. Here we collapse CSS animation/transition to near-instant. */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer base {
+  /*
+   * DS v2 'Clarity' defaults — Stripe-restraint light, CSS-only fallback before
+   * ThemeLoader hydrates. All values are overridden at runtime by ThemeLoader.inject()
+   * in ThemeProvider. Do NOT add other .theme-* classes here — themes live in /themes/*.json.
+   * Ink navy text, one confident indigo accent, flat hairline surfaces — no cyan, no glow.
+   */
+  :root {
+    /* ── Colors (HSL format for Tailwind) ── */
+    --background: 0 0% 100%;
+    --foreground: 210 73% 15%;          /* ink navy #0a2540 */
+    --card: 0 0% 100%;
+    --card-foreground: 210 73% 15%;
+    --primary: 173 77% 20%;            /* Aurora Teal #0C5B52 */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 98%;           /* #f6f9fc */
+    --secondary-foreground: 210 73% 15%;
+    --muted: 210 40% 98%;
+    --muted-foreground: 214 18% 30%;    /* DS V4 slate #3f4b5b — headroom for /70 dilution, ≥4.5:1 on white */
+    --accent: 173 77% 20%;
+    --accent-foreground: 0 0% 100%;
+    --border: 214 31% 91%;              /* hairline #e3e8ee */
+    --input: 210 40% 98%;
+    --ring: 173 77% 20%;
+    --destructive: 347 79% 49%;         /* #df1b41 */
+    --success: 142 69% 29%;             /* #15803d */
+    --warning: 31 91% 36%;              /* #b45309 */
+    --radius: 0.625rem;
+
+    /* ── Chart series (HSL) — restrained: indigo ramp + navy + slate, alert hues last ── */
+    --chart-1: 173 77% 20%;            /* Aurora Teal */
+    --chart-2: 210 73% 15%;             /* ink navy */
+    --chart-3: 170 45% 48%;             /* Aurora teal light */
+    --chart-4: 215 25% 31%;             /* slate */
+    --chart-5: 190 100% 30%;            /* deep teal accent */
+    --chart-6: 214 15% 72%;             /* ink-300 wash */
+    --chart-7: 347 79% 49%;             /* alert red */
+    --chart-8: 142 69% 29%;             /* positive green */
+
+    /* ── Gradient tokens (flat / barely-there — no diagonal brand gradients) ── */
+    --gradient-hero: radial-gradient(ellipse at 70% 0%, rgba(12, 91, 82, 0.05) 0%, transparent 62%);
+    --gradient-card: none;
+    --gradient-primary: linear-gradient(180deg, #0C5B52 0%, #0a4a43 100%);
+    --gradient-sidebar: linear-gradient(180deg, #ffffff 0%, #ffffff 100%);
+    --gradient-chart-area: linear-gradient(180deg, rgba(12, 91, 82, 0.06) 0%, transparent 100%);
+
+    /* ── Surface tokens (was glassmorphism — now flat hairline cards) ── */
+    --glass-bg: #ffffff;
+    --glass-bg-hover: #f6f9fc;
+    --glass-border: rgba(10, 37, 64, 0.08);
+    --glass-blur: 0px;
+    --glass-shadow: 0 1px 2px rgba(10, 37, 64, 0.04), 0 1px 3px rgba(10, 37, 64, 0.06);
+    --glass-saturate: 100%;
+
+    /* ── Chart render tokens ── */
+    --chart-grid: rgba(10, 37, 64, 0.06);
+    --chart-axis: #8792a2;
+    --chart-tooltip-bg: #ffffff;
+    --chart-tooltip-border: rgba(10, 37, 64, 0.10);
+
+    /* ── Font tokens — humanist text (Inter) paired with a geometric grotesk display ── */
+    --font-sans: 'Inter', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border box-border;
+  }
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* ── Glassmorphism utilities ────────────────────────────────────────────────
+   Components use className="glass" — all values driven by CSS vars from loader.
+   ────────────────────────────────────────────────────────────────────────── */
+@layer utilities {
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+    -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+  }
+
+  .glass-hover:hover {
+    background: var(--glass-bg-hover);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-sidebar {
+    background: var(--gradient-sidebar);
+  }
+
+  .gradient-chart-area {
+    background: var(--gradient-chart-area);
+  }
+}
+
+/* ── Custom scrollbar ── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { @apply bg-border rounded-full; }
+::-webkit-scrollbar-thumb:hover { @apply bg-muted-foreground/40; }
+
+/* ── react-grid-layout overrides ── */
+.react-grid-item.react-grid-placeholder {
+  @apply bg-primary/10 rounded-lg border border-primary/30;
+}
+.react-resizable-handle {
+  @apply opacity-0 transition-opacity;
+}
+.react-grid-item:hover .react-resizable-handle {
+  @apply opacity-100;
+}

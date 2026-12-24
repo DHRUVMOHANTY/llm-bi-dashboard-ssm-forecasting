@@ -1,0 +1,91 @@
+[
+  {
+    "name": "HPCL Retail",
+    "industry": "hpcl_retail",
+    "totalColumns": 18,
+    "legacyDomain": "generic",
+    "legacyConfidence": 0.4,
+    "legacyResolved": 13,
+    "eklDomain": "hpcl_retail",
+    "eklConfidence": 1.0,
+    "eklResolved": 17,
+    "improvement": 4,
+    "eklFilledColumns": [
+      "anomaly_flag",
+      "customers",
+      "digital_payments_percent",
+      "downtime_minutes"
+    ],
+    "detectedKpis": [
+      "margin",
+      "quantity",
+      "rating",
+      "retention",
+      "revenue",
+      "throughput",
+      "utilization"
+    ],
+    "detectedDimensions": [
+      "category",
+      "location",
+      "status"
+    ],
+    "unknownColumns": [
+      "temperature"
+    ],
+    "coverage": 0.9444
+  },
+  {
+    "name": "HPCL Terminal",
+    "industry": "hpcl_terminal",
+    "totalColumns": 13,
+    "legacyDomain": "generic",
+    "legacyConfidence": 0.24,
+    "legacyResolved": 7,
+    "eklDomain": "hpcl_terminal",
+    "eklConfidence": 1.0,
+    "eklResolved": 13,
+    "improvement": 6,
+    "eklFilledColumns": [
+      "congestion_index",
+      "driver_waiting_time",
+      "dwell_time_minutes",
+      "gate_capacity",
+      "load_weight_tons",
+      "turnaround_time"
+    ],
+    "detectedKpis": [
+      "quantity",
+      "throughput",
+      "utilization"
+    ],
+    "detectedDimensions": [
+      "category"
+    ],
+    "unknownColumns": [],
+    "coverage": 1.0
+  },
+  {
+    "name": "Energy",
+    "industry": "energy",
+    "totalColumns": 6,
+    "legacyDomain": "generic",
+    "legacyConfidence": 0.19,
+    "legacyResolved": 5,
+    "eklDomain": "logistics",
+    "eklConfidence": 0.62,
+    "eklResolved": 6,
+    "improvement": 1,
+    "eklFilledColumns": [
+      "line_loss"
+    ],
+    "detectedKpis": [
+      "throughput"
+    ],
+    "detectedDimensions": [
+      "category"
+    ],
+    "unknownColumns": [],
+    "coverage": 1.0
+  }
+]

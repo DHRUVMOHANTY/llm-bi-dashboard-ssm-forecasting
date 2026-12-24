@@ -1,0 +1,29 @@
+{
+  "domain": "hpcl_refinery",
+  "rules": [
+    { "id": "yield_higher_better", "concept": "product_yield", "severity": "info",
+      "message": "Higher valuable-product yield is better; a falling distillate yield signals a crude, catalyst or severity issue." },
+    { "id": "energy_lower_better", "concept": "specific_energy_consumption", "severity": "info",
+      "message": "Higher specific energy consumption (energy per barrel) is worse; rising SEC erodes margin and raises emissions." },
+    { "id": "downtime_lower_better", "concept": "unit_downtime", "severity": "info",
+      "message": "Lower downtime is better; forced outages defer throughput and margin." },
+    { "id": "utilization_higher_better", "concept": "unit_utilization", "severity": "info",
+      "message": "Higher capacity utilisation is better up to nameplate; sustained utilisation near 100 percent flags a bottleneck." },
+    { "id": "sulfur_lower_better", "concept": "sulfur_content", "severity": "info",
+      "message": "Lower sulfur is better and is a hard fuel spec; sulfur above spec cannot be dispatched and must be reprocessed." },
+    { "id": "recovery_higher_better", "concept": "product_recovery", "severity": "info",
+      "message": "Higher product recovery is better; recovery losses go to fuel gas or flare and reduce margin." },
+    { "id": "turnaround_reduces_utilization", "concept": "turnaround_duration", "severity": "info",
+      "message": "A turnaround takes a unit offline and reduces its utilisation for the duration; plan around it rather than reading it as a decline." },
+    { "id": "shutdown_reduces_throughput", "concept": "shutdown_frequency", "severity": "info",
+      "message": "Unplanned shutdowns reduce refinery throughput; repeated trips on one unit indicate a reliability problem." },
+    { "id": "utilization_bound", "concept": "unit_utilization", "severity": "warning",
+      "message": "Unit utilisation above ~100 percent of rated capacity indicates over-rate operation or a capacity-data error." },
+    { "id": "yield_within_100", "concept": "product_yield", "severity": "warning",
+      "message": "Total product yield across all products should not exceed 100 percent of feed (allowing for volume swell); values above indicate a reconciliation error." },
+    { "id": "throughput_non_negative", "concept": "refinery_throughput", "severity": "error",
+      "message": "Crude throughput cannot be negative." },
+    { "id": "reading_date_plausible", "severity": "error",
+      "message": "Reading / event timestamps must fall within a plausible calendar range; implausible dates (e.g. year offsets in the thousands) indicate timestamp corruption and must be rejected before analysis." }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "dataset": "cardekho",
+  "kind": "csv",
+  "semantic": {
+    "source_name": "cardekho",
+    "measures": [
+      "Vehicle Age",
+      "Km Driven",
+      "Mileage",
+      "Engine",
+      "Max Power",
+      "Seats",
+      "Selling Price",
+      "Record Count"
+    ],
+    "ratios": [],
+    "dimensions": [
+      "Car Name",
+      "Brand",
+      "Model",
+      "Seller Type",
+      "Fuel Type",
+      "Transmission Type"
+    ],
+    "dimension_count": 6,
+    "time_dimension": null,
+    "forecastable": false,
+    "entities": [
+      {
+        "name": "Cardekho",
+        "table": "cardekho",
+        "role": "fact",
+        "n_measures": 8,
+        "n_dimensions": 6,
+        "time_dims": []
+      }
+    ],
+    "relationships": [],
+    "relationship_count": 0,
+    "grain": {
+      "primary_fact": "Cardekho",
+      "grain_label": "Cardekho",
+      "raw": "primary_fact='Cardekho' table='cardekho' grain_label='Cardekho' centrality_score=0.0 selection_reason=\"'Cardekho' chosen as the Cardekho grain — richest strategic metrics.\" candidates=[FactScore(entity='Cardekho', table='cardekho', grain_label='Cardekho', score=0.4505, centrality=0.0, measure_densit"
+    },
+    "enrichment": {
+      "domain": "generic",
+      "confidence": 0.42,
+      "isConfident": false,
+      "label": "Business Performance",
+      "kpiConcepts": [
+        "revenue",
+        "profit",
+        "quantity"
+      ],
+      "measureConcepts": {
+        "Vehicle Age": "other",
+        "Km Driven": "other",
+        "Mileage": "other",
+        "Engine": "other",
+        "Max Power": "other",
+        "Seats": "other",
+        "Selling Price": "price",
+        "Record Count": "quantity"
+      },
+      "metricNoun": "performance",
+      "n_annotations": 14,
+      "columns": [
+        {
+          "col": "vehicle_age",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "km_driven",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "mileage",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "engine",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "max_power",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "seats",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "selling_price",
+          "role": null,
+          "evidence": "name=price/rate (per-unit)"
+        },
+        {
+          "col": "vehicle_age",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "car_name",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "brand",
+          "role": null,
+          "evidence": "name=category/segment/genre"
+        },
+        {
+          "col": "model",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "seller_type",
+          "role": null,
+          "evidence": "low-cardinality status/state"
+        },
+        {
+          "col": "fuel_type",
+          "role": null,
+          "evidence": "low-cardinality status/state"
+        },
+        {
+          "col": "transmission_type",
+          "role": null,
+          "evidence": "low-cardinality status/state"
+        }
+      ]
+    },
+    "ekl_evidence_hits": 0
+  },
+  "reply": "Built the full package (dashboard, presentation, memo) on Vehicle Age — one analysis, three surfaces, same story.",
+  "artifact_kinds": [
+    "dashboard",
+    "presentation",
+    "memo"
+  ],
+  "story_thesis": {
+    "headline": "The Business Is Standing Still",
+    "situation": {
+      "currentState": "The business is growing, with clear contributing drivers.",
+      "trendState": "stable",
+      "confidence": 0.6
+    },
+    "supportingPoints": [],
+    "businessConsequence": null,
+    "confidence": 0.6,
+    "whatIsHappening": "The business is growing, with clear contributing drivers.",
+    "whyItMatters": "The business is growing, with clear contributing drivers.",
+    "whatToDo": "Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count forecast."
+  },
+  "artifacts": {
+    "dashboard": {
+      "present": true,
+      "widget_count": 5,
+      "widget_types": [
+        "insight"
+      ],
+      "kpis": [],
+      "insight_titles": [
+        "Executive Summary",
+        "Record Count led by Dealer (62%)",
+        "Record Count led by Maruti (32%)",
+        "Engine varies across Seller Type",
+        "Km Driven varies across Seller Type"
+      ],
+      "chart_titles": [],
+      "quality": {
+        "overall_score": 0.64,
+        "component_scores": {
+          "prompt_coverage": 0.5,
+          "metric_quality": 0.56,
+          "insight_diversity": 1.0,
+          "filter_coverage": 0.39,
+          "layout_quality": 0.75
+        },
+        "strengths": [
+          "insight_diversity",
+          "layout_quality"
+        ],
+        "weaknesses": [
+          "filter_coverage"
+        ],
+        "recommendations": [
+          "Offer a few more high-quality executive filters."
+        ],
+        "renderable": true,
+        "repairs_applied": []
+      },
+      "sections": [
+        "Key Metrics",
+        "Executive Summary"
+      ],
+      "section_supported": [
+        [
+          "kpi_overview",
+          false
+        ],
+        [
+          "growth_analysis",
+          false
+        ],
+        [
+          "customer_analysis",
+          true
+        ],
+        [
+          "forecast_outlook",
+          false
+        ]
+      ],
+      "prompt_coverage": 0.25,
+      "filters": [
+        null
+      ],
+      "executiveSummary": {
+        "summary": "Record Count is distributed across segments; no statistically reliable root cause dominates the structure — the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause. Dealer accounts for 62% of Record Count (9,539 of 15,411); lowest is Trustmark Dealer (173). The business is in a growth posture.",
+        "summaryReason": "summary from driver, posture; polarity=positive",
+        "selectedFindings": [
+          {
+            "category": "growth",
+            "title": "Record Count led by Dealer (62%)",
+            "detail": "Dealer accounts for 62% of Record Count (9,539 of 15,411); lowest is Trustmark Dealer (173).",
+            "severity": "positive",
+            "score": 77.82100000000001,
+            "column": "Record Count",
+            "dimension": "Seller Type"
+          },
+          {
+            "category": "product",
+            "title": "Record Count led by Maruti (32%)",
+            "detail": "Maruti accounts for 32% of Record Count (4,992 of 15,411); lowest is Force (1).",
+            "severity": "info",
+            "score": 60.41600000000001,
+            "column": "Record Count",
+            "dimension": "Brand"
+          },
+          {
+            "category": "opportunity",
+            "title": "Engine varies across Seller Type",
+            "detail": "Engine ranges from 1,533 in Dealer to 1,212 in Trustmark Dealer — a 21% spread worth investigating.",
+            "severity": "info",
+            "score": 31.784,
+            "column": "Engine",
+            "dimension": "Seller Type"
+          },
+          {
+            "category": "risk",
+            "title": "Km Driven varies across Seller Type",
+            "detail": "Km Driven ranges from 59,662 in Individual to 31,339 in Trustmark Dealer — a 47% spread worth investigating.",
+            "severity": "warning",
+            "score": 39.992000000000004,
+            "column": "Km Driven",
+            "dimension": "Seller Type"
+          }
+        ],
+        "excludedFindings": [
+          {
+            "category": "growth",
+            "title": "Record Count led by Petrol (50%)",
+            "detail": "Petrol accounts for 50% of Record Count (7,643 of 15,411); lowest is Electric (4).",
+            "severity": "info",
+            "score": 70.56400000000001,
+            "column": "Record Count",
+            "dimension": "Fuel Type"
+          },
+          {
+            "category": "risk",
+            "title": "Km Driven varies across Fuel Type",
+            "detail": "Km Driven ranges from 77,158 in LPG to 42,544 in Petrol — a 45% spread worth investigating.",
+            "severity": "warning",
+            "score": 38.944,
+            "column": "Km Driven",
+            "dimension": "Fuel Type"
+          }
+        ],
+        "diversityScore": 1.0,
+        "polarity": "positive",
+        "headline": "this is a cross-sectional snapshot"
+      },
+      "forecast_present": false,
+      "headline": "Current Business Structure",
+      "industry": "Business",
+      "governanceVerdict": {
+        "direction": "none",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 100,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+          "dashboard": [
+            "reframed to cross-sectional (no time dimension)",
+            "nulled empty elaboration blocks",
+            "neutralised contradictory/banned legacy prose"
+          ],
+          "presentation": [
+            "reframed to cross-sectional (no time dimension)",
+            "recommendations reconciled to decision",
+            "collapsed 2 empty scaffold slide(s)",
+            "removed manufactured 'Number to Watch' stat slide",
+            "reconciled hero subtitle/description to the headline"
+          ],
+          "memo": [
+            "reframed to cross-sectional (no time dimension)",
+            "nulled empty elaboration blocks",
+            "neutralised contradictory/banned legacy prose"
+          ]
+        }
+      },
+      "title": "cardekho Analytics"
+    },
+    "presentation": {
+      "present": true,
+      "slide_count": 10,
+      "slide_types": [
+        "hero",
+        "kpi",
+        "risk",
+        "insight",
+        "narrative",
+        "chart",
+        "comparison",
+        "decisionRecommendation",
+        "recommendation",
+        "summary"
+      ],
+      "story_roles": [
+        "opening",
+        "situation",
+        "complication",
+        "evidence",
+        "evidence",
+        "evidence",
+        "evidence",
+        "decision",
+        "action",
+        "close"
+      ],
+      "storyPlan_present": true,
+      "storyArc": [
+        "opening",
+        "complication",
+        "evidence",
+        "decision"
+      ],
+      "has_focal_stat": false,
+      "hero": "Business Analytics Report",
+      "qualityAudit": {
+        "descriptive": 3,
+        "diagnostic": 2,
+        "predictive": 0,
+        "prescriptive": 4,
+        "quality_score": 0.667,
+        "valid_slides": 6,
+        "total_slides": 9,
+        "slides": [
+          {
+            "id": "decision",
+            "type": "decision",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_narrative",
+            "type": "narrative",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_stat",
+            "type": "stat",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_kpi",
+            "type": "kpi",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_chart_0",
+            "type": "chart",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_insights",
+            "type": "insight",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_chart_1",
+            "type": "chart",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_recommendations",
+            "type": "recommendation",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_summary",
+            "type": "summary",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          }
+        ]
+      },
+      "headline": "Current Business Structure",
+      "title": "Business Analytics Report"
+    },
+    "memo": {
+      "present": true,
+      "sections": [
+        "Executive Summary",
+        "Key Drivers",
+        "Emerging Risks",
+        "Growth Opportunities",
+        "Strategic Recommendations",
+        "Decision Required",
+        "Expected Outcomes",
+        "Supporting Evidence"
+      ],
+      "word_count": 377,
+      "summary": "Record Count is distributed across segments; no statistically reliable root cause dominates the structure — the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause.",
+      "recommendations": [],
+      "metrics": [
+        {
+          "label": "Record Count",
+          "value": "15.4K",
+          "change": null,
+          "format": "number",
+          "timeframe": "by segment",
+          "figureId": "record_count"
+        },
+        {
+          "label": "Km Driven",
+          "value": "55.6K",
+          "change": null,
+          "format": "number",
+          "timeframe": "by segment",
+          "figureId": "km_driven"
+        },
+        {
+          "label": "Engine",
+          "value": "1.5K",
+          "change": null,
+          "format": "number",
+          "timeframe": "by segment",
+          "figureId": "engine"
+        }
+      ],
+      "decision_present": true,
+      "headline": "Current Business Structure",
+      "title": "Business: The Growth Story"
+    }
+  },
+  "ekl_resolve": {
+    "n_columns": 0,
+    "domain": null,
+    "mapped": 0
+  },
+  "status": "ok"
+}

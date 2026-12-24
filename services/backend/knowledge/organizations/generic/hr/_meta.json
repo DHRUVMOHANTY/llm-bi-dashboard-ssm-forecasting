@@ -1,0 +1,22 @@
+{
+  "pack_id": "generic/hr",
+  "version": "1.0.0",
+  "compatibility_version": "ekl-1",
+  "status": "approved",
+  "owner": "hr-people-knowledge",
+  "reviewer": "domain-review-board",
+  "approved_by": "domain-review-board",
+  "created_at": "2026-07-04T00:00:00Z",
+  "updated_at": "2026-07-04T00:00:00Z",
+  "last_review": null,
+  "next_review_due": "2027-07-04T00:00:00Z",
+  "change_note": "Phase 53M: Enterprise Human Resources pack (workforce analytics, recruitment, org structure, performance, attendance/leave, learning, succession, workforce planning). Generic (works for every enterprise). Inherits core only; REUSES core/people headcount for the Headcount KPI (does NOT re-author it) and core/people employee as the person dimension (manager specialises it, not shadows it); core/finance revenue+cost for the value spine. Domain-isolated from CRM/Finance/Asset/ESG: no bare retention_rate/attrition_rate/engagement_score/satisfaction_score/csat (CRM owns those), no bare attrition/churn_rate (saas), no bare turnover (core/finance revenue), no bare department (core/finance cost_centre) — used employee_*/staff_* prefixes and org_department/dept. Marketing recruitment_conversion (not conversion_rate).",
+  "embedding_model": null,
+  "checksum": null,
+  "vectors_checksum": null,
+  "deprecation_status": {
+    "deprecated": false,
+    "superseded_by": null,
+    "sunset_date": null
+  }
+}

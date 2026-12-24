@@ -1,0 +1,36 @@
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+node_modules/
+.next/
+dist/
+build/
+*.log
+model_cache/
+checkpoints/
+uploads/
+*.pth
+*.bin
+*.safetensors
+
+# Local env files, caches, tooling
+.env.*
+!.env.example
+!.env.local.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.claude/settings.local.json
+$null
+nul
+*.db
+*.db-shm
+*.db-wal
+services/backend/CUsers*
+
+# Internship report and handover docs live in a private repo
+HPCL_Internship_Report_Dhruv_Mohanty.pdf
+SYSTEM_MAP.pdf
+HANDOVER MOST IMP/

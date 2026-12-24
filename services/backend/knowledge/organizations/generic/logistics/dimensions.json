@@ -1,0 +1,103 @@
+{
+  "domain": "logistics",
+  "dimensions": [
+    {
+      "id": "carrier",
+      "concept": "carrier",
+      "label": "Carrier / 3PL",
+      "hierarchy": ["carrier"],
+      "description": "The carrier, 3PL or courier contracted to move freight — the primary vendor dimension for performance and cost."
+    },
+    {
+      "id": "route",
+      "concept": "route",
+      "label": "Route / Lane",
+      "hierarchy": ["region", "route"],
+      "description": "Origin-to-destination freight lane (rolling up through core/geography region)."
+    },
+    {
+      "id": "vehicle",
+      "concept": "vehicle",
+      "label": "Vehicle / Fleet Asset",
+      "hierarchy": ["carrier", "vehicle"],
+      "description": "Individual vehicle in the fleet, owned or contracted; child of its carrier."
+    },
+    {
+      "id": "shipment",
+      "concept": "shipment",
+      "label": "Shipment",
+      "hierarchy": ["consignment", "shipment"],
+      "description": "Discrete shipment record — the grain at which on-time, damage and loss are tracked."
+    },
+    {
+      "id": "consignment",
+      "concept": "consignment",
+      "label": "Consignment / Load",
+      "hierarchy": ["consignment"],
+      "description": "Consolidated load grouping multiple shipments on one vehicle trip."
+    },
+    {
+      "id": "hub",
+      "concept": "hub",
+      "label": "Hub / Sort Center",
+      "hierarchy": ["region", "hub"],
+      "description": "Sorting / cross-dock hub node in the logistics network (rolling up through region)."
+    },
+    {
+      "id": "delivery_station",
+      "concept": "delivery_station",
+      "label": "Depot / Delivery Station",
+      "hierarchy": ["hub", "delivery_station"],
+      "description": "Local last-mile depot serving a delivery zone; child of its hub."
+    },
+    {
+      "id": "delivery_zone",
+      "concept": "delivery_zone",
+      "label": "Delivery Zone",
+      "hierarchy": ["delivery_station", "delivery_zone"],
+      "description": "Geographic delivery area (postal zone / pincode cluster) served by a depot."
+    },
+    {
+      "id": "service_type",
+      "concept": "service_type",
+      "label": "Service Type",
+      "hierarchy": ["service_type"],
+      "description": "Delivery service tier (express, next-day, standard, economy, same-day) setting transit commitment."
+    },
+    {
+      "id": "shipment_status",
+      "concept": "shipment_status",
+      "label": "Shipment Status",
+      "hierarchy": ["shipment_status"],
+      "description": "Current lifecycle state of a shipment: picked-up, in-transit, out-for-delivery, delivered, failed, returned."
+    },
+    {
+      "id": "dock",
+      "concept": "dock",
+      "label": "Loading Dock / Bay",
+      "hierarchy": ["hub", "dock"],
+      "description": "Physical dock door or bay where vehicles are loaded and unloaded; child of hub."
+    },
+    {
+      "id": "reverse_logistics",
+      "concept": "reverse_logistics",
+      "label": "Reverse Logistics",
+      "hierarchy": ["reverse_logistics"],
+      "description": "Returns network for RTO (return-to-origin) and reverse pickup flows."
+    },
+    {
+      "id": "region",
+      "concept": "region",
+      "label": "Region",
+      "hierarchy": ["region"],
+      "description": "Geographic region (from core/geography) for network-wide logistics roll-up."
+    },
+    {
+      "id": "period",
+      "concept": "period",
+      "label": "Period",
+      "hierarchy": ["fiscal_year", "quarter", "month"],
+      "description": "Reporting calendar (from core/time) for logistics trend and SLA analysis."
+    }
+  ]
+}

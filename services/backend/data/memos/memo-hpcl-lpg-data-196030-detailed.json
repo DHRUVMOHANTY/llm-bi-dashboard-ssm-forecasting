@@ -1,0 +1,1130 @@
+{
+  "memoId": "memo-hpcl-lpg-data-196030-detailed",
+  "datasetId": "csv:/app/data/hpcl_lpg_data.csv",
+  "type": "memo",
+  "title": "Dispatch Volume Has Plateaued",
+  "subtitle": "Business · Prepared July 20, 2026",
+  "audience": null,
+  "archetype": "steady_state",
+  "themeId": "boardroom_light",
+  "accent": "#a78bfa",
+  "generatedAt": "2026-07-20T15:19:38.434381",
+  "summary": "Dispatch Volume moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+  "metrics": [
+    {
+      "label": "Record Count",
+      "value": "1.2K",
+      "change": 3.3,
+      "format": "number",
+      "timeframe": "YoY",
+      "figureId": "record_count"
+    },
+    {
+      "label": "Dispatch Volume",
+      "value": "18.71M",
+      "change": 6.6,
+      "format": "number",
+      "timeframe": "YoY",
+      "figureId": "dispatch_volume"
+    },
+    {
+      "label": "Customer Complaints",
+      "value": "7.63",
+      "change": 1.9,
+      "format": "number",
+      "timeframe": "YoY",
+      "figureId": "customer_complaints"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Customer Complaints held broadly flat year-over-year (+1.9%), essentially level with the prior period",
+      "detail": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "severity": "info"
+    }
+  ],
+  "recommendations": [],
+  "outlook": "This assumes no structural change to current trend drivers. Forecast confidence is high — 12 periods of history support this projection. Use it as a reliable planning anchor.",
+  "footer": "Prepared by AI Analytics · Business · July 20, 2026",
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Record Count is growing, with clear contributing drivers. Nashik Bottling moved against the trend, offsetting 567% of Record Count growth MoM.",
+      "keyTakeaways": [
+        "Record Count is growing, with clear contributing drivers.",
+        "Nashik Bottling moved against the trend, offsetting 567% of Record Count growth MoM.",
+        "",
+        ""
+      ],
+      "confidence": 0.917
+    },
+    "drivers": [
+      {
+        "title": "Nashik Bottling — Record Count decline driver",
+        "type": "decline",
+        "contributionPct": -566.7,
+        "direction": "negative",
+        "confidence": 0.95,
+        "evidence": "Nashik Bottling moved against the trend, offsetting 567% of Record Count growth MoM.",
+        "metric": "Record Count",
+        "dimensionValue": "Nashik Bottling"
+      },
+      {
+        "title": "Mumbai Bottling — Record Count growth driver",
+        "type": "growth",
+        "contributionPct": 433.3,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Record Count growth was also driven by Mumbai Bottling, which contributed 433% of total Record Count growth MoM.",
+        "metric": "Record Count",
+        "dimensionValue": "Mumbai Bottling"
+      },
+      {
+        "title": "",
+        "type": "volume",
+        "contributionPct": 198.8,
+        "direction": "positive",
+        "confidence": 0.9,
+        "evidence": "Record Count growth was driven primarily by volume (Dispatch Volume), which accounts for 199% of the change MoM.",
+        "metric": "Record Count",
+        "dimensionValue": null
+      },
+      {
+        "title": "Pune Bottling — Record Count growth driver",
+        "type": "growth",
+        "contributionPct": 166.7,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Restates the same evidence already covered under \"Mumbai Bottling — Record Count growth driver\" — see that section for detail.",
+        "metric": "Record Count",
+        "dimensionValue": "Pune Bottling"
+      }
+    ],
+    "risks": [
+      {
+        "title": "",
+        "type": "dependency",
+        "severity": 0.92,
+        "severityLabel": "high",
+        "confidence": 0.9,
+        "impact": "",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Record Count growth was driven primarily by volume (Dispatch Volume), which accounts for 199% of the change MoM.",
+          ""
+        ],
+        "metric": "Record Count"
+      }
+    ],
+    "recommendations": [],
+    "forecastOutlook": null,
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Record Count performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "",
+      "confidence": 39.8,
+      "confidenceLabel": "Low",
+      "confidenceExplanation": {
+        "score": 39.8,
+        "label": "Low",
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "No driver-engine confidence available for this metric — driver reliability held neutral.",
+          "Evidence is thin; confidence capped — leadership judgement required.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ],
+        "evidenceStrength": [
+          {
+            "factor": "Causal evidence",
+            "score": 35.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Forecast evidence",
+            "score": 50.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Risk evidence",
+            "score": 90.0,
+            "level": "Strong"
+          },
+          {
+            "factor": "Opportunity evidence",
+            "score": 30.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Driver reliability",
+            "score": 50.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Business traceability",
+            "score": 40.0,
+            "level": "Weak"
+          }
+        ],
+        "howToImprove": [
+          "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+          "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+          "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+        ]
+      },
+      "impact": "High",
+      "urgency": "high",
+      "supportingEvidence": [],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 6.02,
+      "opportunities": [],
+      "explainabilityCard": {
+        "whatHappened": "Dispatch Volume Has Plateaued",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "evidence": [],
+        "confidence": {
+          "score": 39.8,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "No driver-engine confidence available for this metric — driver reliability held neutral.",
+            "Evidence is thin; confidence capped — leadership judgement required.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 90.0,
+              "level": "Strong"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 30.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "businessImpact": "Reduces the exposure of projected Record Count performance to a single point of failure, narrowing downside risk.",
+        "recommendedAction": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+        "expectedOutcome": "Reduces the exposure of projected Record Count performance to a single point of failure, narrowing downside risk.",
+        "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "dataLimitations": "No material data limitations identified for this decision.",
+        "missingEvidence": [
+          "Causal evidence is weak (35.0/100).",
+          "Opportunity evidence is weak (30.0/100).",
+          "Business traceability is weak (40.0/100)."
+        ]
+      },
+      "evidenceCount": 1,
+      "evidenceChain": [
+        "Cost of inaction",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction"
+      ],
+      "traceabilityScore": 80,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 39.8,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 50.0
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 90.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "No driver-engine confidence available for this metric — driver reliability held neutral.",
+          "Evidence is thin; confidence capped — leadership judgement required.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Dispatch Volume. Across plants, distributors and routes, throughput has held broadly flat over the period. Dispatch Volume moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": []
+      },
+      "expectedOutcome": "Dispatch Volume growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "6–18 months",
+      "outcomeScenarios": {
+        "best": "Dispatch Volume growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Dispatch Volume growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement — Dispatch Volume remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat — Dispatch Volume does not grow.",
+        "No durable growth engine forms."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Dispatch Volume. Across plants, distributors and routes, throughput has held broadly flat over the period. Dispatch Volume moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+        "whatIfWeWait": "If we wait: The business remains flat — Dispatch Volume does not grow. No durable growth engine forms.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Dispatch Volume growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+        "owner": "Strategy",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+            "description": "Run a time-boxed pilot before committing further investment in Dispatch Volume.",
+            "priority": "high",
+            "rationale": "No single emerging segment identified — validate dispatch volume improvement directly.",
+            "owner": "Strategy",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "Cost of inaction"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New initiative activity"
+          ],
+          "lagging": [
+            "Dispatch Volume growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "paragraphs": [
+        "Dispatch Volume moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+      ]
+    },
+    {
+      "title": "Key Drivers",
+      "paragraphs": [
+        "No statistically reliable root cause identified.",
+        "Worth a closer look, recent Dispatch Volume movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ]
+    },
+    {
+      "title": "Emerging Risks",
+      "paragraphs": [
+        "The analysis reveals compound risks — signals that are individually concerning but, taken together, represent a structural fragility greater than either alone.",
+        "This is a high-severity compound exposure.",
+        "Beyond the compound signals, individual risk factors also warrant monitoring:.",
+        "This is a high-severity exposure over the next 12 months."
+      ]
+    },
+    {
+      "title": "Growth Opportunities",
+      "paragraphs": [
+        "No entity currently shows growth momentum on a material base — the portfolio lacks an organic growth signal. This is itself the finding."
+      ]
+    },
+    {
+      "title": "Forecast Outlook",
+      "paragraphs": [
+        "Confidence in this outlook is low."
+      ]
+    },
+    {
+      "title": "Strategic Recommendations",
+      "paragraphs": [
+        "Evidence does not support a single entity-level intervention for Dispatch Volume; the movement is broad-based churn (no dominant members). Monitor before acting."
+      ]
+    },
+    {
+      "title": "Decision Required",
+      "paragraphs": [
+        "Recommended Action: Launch a Targeted Improvement Initiative for Dispatch Volume.",
+        "Why: No organic growth signal exists in the current portfolio.",
+        "Expected Impact: Reduces the exposure of projected Record Count performance to a single point of failure, narrowing downside risk.",
+        "Expected Downside: Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+        "Confidence: Low (40/100)."
+      ]
+    },
+    {
+      "title": "Expected Outcomes",
+      "paragraphs": [
+        "If we act:.",
+        "Best — Dispatch Volume growth momentum is restored as new channels take hold. (uncertain on current evidence).",
+        "Base — Dispatch Volume growth resumes slowly; the flat trajectory begins to lift.",
+        "Worst — No measurable improvement — Dispatch Volume remains flat.",
+        "Expected — Dispatch Volume growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months).",
+        "Confidence is low — treat these scenarios as directional, not point estimates.",
+        "If we do nothing: The business remains flat — Dispatch Volume does not grow. No durable growth engine forms."
+      ]
+    },
+    {
+      "title": "Execution Plan",
+      "paragraphs": [
+        "Objective: Launch a Targeted Improvement Initiative for Dispatch Volume — Dispatch Volume growth resumes slowly; the flat trajectory begins to lift.",
+        "This is a validate-first plan — prove the opportunity with a pilot before committing major investment.",
+        "What happens next: Launch a Targeted Improvement Initiative for Dispatch Volume; Run a pilot and instrument leading indicators; Define leading and lagging success metrics; Review pilot results before committing further investment.",
+        "Who owns it: Strategy (Leadership sponsors).",
+        "How success is measured: leading — New initiative activity; lagging — Dispatch Volume growth.",
+        "When leadership reviews progress: 30-day (Execution check); 90-day (Early outcome check); 180-day (Strategy review)."
+      ]
+    },
+    {
+      "title": "Supporting Evidence",
+      "paragraphs": [
+        "1. Cost of inaction."
+      ]
+    }
+  ],
+  "wordCount": 734,
+  "renderedFigures": [
+    {
+      "figure_id": "customer_complaints",
+      "metric": "Customer Complaints",
+      "value": 7.635,
+      "delta_pct": 1.9,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 1200.0,
+      "delta_pct": 3.3,
+      "forecast_value": 59.49,
+      "forecast_growth": -36.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "dispatch_volume",
+      "metric": "Dispatch Volume",
+      "value": 18708327.0,
+      "delta_pct": 6.6,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 1200.0,
+      "delta_pct": 3.3,
+      "forecast_value": 59.49,
+      "forecast_growth": -36.0,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "bundleId": "c523b0ad84c5",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Record Count",
+      "Dispatch Volume",
+      "Customer Complaints"
+    ],
+    "recommendationMetrics": [
+      "Record Count",
+      "Dispatch Volume"
+    ],
+    "forecast": {
+      "metric": "Record Count",
+      "growthPct": -36.0,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "entityRootCause": {
+    "metric": "Dispatch Volume",
+    "headline": "Dispatch Volume: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Dispatch Volume change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Dispatch Volume; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Dispatch Volume Has Plateaued",
+    "executivePosition": "Across plants, distributors and routes, throughput has held broadly flat over the period. Dispatch Volume moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Dispatch Volume: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": []
+  },
+  "headline": "Dispatch Volume Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.56,
+    "signalDensity": 0.667,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "The Situation",
+      "The Complication",
+      "Key Business Insights",
+      "The Resolution",
+      "Strategic Recommendations",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Dispatch Volume"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Dispatch Volume",
+    "sufficient": true,
+    "recommendedAction": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Dispatch Volume",
+      "expectedErosion": "",
+      "forecastSupport": "",
+      "riskSupport": "",
+      "severity": "high",
+      "summary": ""
+    },
+    "decisionConfidence": {
+      "score": 39.8,
+      "label": "Low",
+      "forecastConfidence": 50.0,
+      "entityConfidence": 35.0,
+      "riskCertainty": 90.0,
+      "opportunityQuality": 30.0,
+      "driverReliability": 50.0,
+      "traceability": 40.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "No driver-engine confidence available for this metric — driver reliability held neutral.",
+        "Evidence is thin; confidence capped — leadership judgement required.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 7.6,
+      "confidence": 3.98,
+      "urgency": 7.5,
+      "reversibility": 5.5,
+      "executionDifficulty": 5.5,
+      "strategicAlignment": 4.8,
+      "overall": 6.02
+    },
+    "expectedOutcome": "Reduces the exposure of projected Record Count performance to a single point of failure, narrowing downside risk.",
+    "supportingEvidence": [],
+    "recommendedOption": {
+      "title": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Record Count performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.4,
+      "urgency": "high",
+      "supportingEvidence": [],
+      "score": 6.02,
+      "rationale": "Across plants, distributors and routes, throughput has held broadly flat over the period. Dispatch Volume moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: launch a targeted improvement initiative for dispatch volume.",
+      "confidence": 0.2,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [],
+    "archetype": "strategic_stagnation",
+    "headline": "Dispatch Volume Has Plateaued",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Dispatch Volume Has Plateaued",
+          "confidence": 0.4,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.4,
+          "source": "decision_package"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 40/100 (Low)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is moderate by default (50/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.; No driver-engine confidence available for this metric — driver reliability held neutral.; Evidence is thin; confidence capped — leadership judgement required.; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.4,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 50/100",
+          "description": "",
+          "confidence": 0.5,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 90/100",
+          "description": "",
+          "confidence": 0.9,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": null,
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "risk_inaction",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 1,
+      "traceabilityScore": 80
+    },
+    "traceability": {
+      "overall": 80,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": null,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 0.33,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 0.33,
+        "decision": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Dispatch Volume. Across plants, distributors and routes, throughput has held broadly flat over the period. Dispatch Volume moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": []
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 39.8,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 50.0
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 90.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is moderate by default (50/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "No driver-engine confidence available for this metric — driver reliability held neutral.",
+        "Evidence is thin; confidence capped — leadership judgement required.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Cost of inaction"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": null,
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "risk_inaction",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Dispatch Volume",
+    "scenario": {
+      "name": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+      "description": "Dispatch Volume Has Plateaued",
+      "expectedOutcome": "Dispatch Volume growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Dispatch Volume growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+      "baseCase": "Dispatch Volume growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement — Dispatch Volume remains flat.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Dispatch Volume growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Dispatch Volume growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "base",
+        "narrative": "Dispatch Volume growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Dispatch Volume growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement — Dispatch Volume remains flat.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Dispatch Volume growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+      "expectedBenefit": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+      "costOfInaction": "",
+      "expectedTimeToEffect": "6–18 months",
+      "confidence": "Low",
+      "evidenceLinks": [
+        "Cost of inaction"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat — Dispatch Volume does not grow.",
+      "No durable growth engine forms."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Launch a Targeted Improvement Initiative for Dispatch Volume. Across plants, distributors and routes, throughput has held broadly flat over the period. Dispatch Volume moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because the cost of waiting is material and rising — delay compounds the downside.",
+      "whatIfWeWait": "If we wait: The business remains flat — Dispatch Volume does not grow. No durable growth engine forms.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Dispatch Volume growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6–18 months)."
+    },
+    "uncertain": true,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+      "expectedOutcome": "Dispatch Volume growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Low",
+      "timeHorizon": "6–18 months",
+      "uncertain": true,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+    "objective": "Launch a Targeted Improvement Initiative for Dispatch Volume — Dispatch Volume growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Strategy",
+    "timeHorizon": "6–18 months",
+    "actions": [
+      {
+        "title": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+        "description": "Run a time-boxed pilot before committing further investment in Dispatch Volume.",
+        "priority": "high",
+        "rationale": "No single emerging segment identified — validate dispatch volume improvement directly.",
+        "owner": "Strategy",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "Cost of inaction"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch a Targeted Improvement Initiative for Dispatch Volume",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "New initiative activity"
+      ],
+      "lagging": [
+        "Dispatch Volume growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+      "nextStep": "Launch a Targeted Improvement Initiative for Dispatch Volume",
+      "owner": "Strategy",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "canonicalConfidence": {
+    "score": 39.8,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 2,
+    "supported": 0,
+    "suppressed": 2,
+    "traceabilityScore": 0
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 99,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "memo": [
+        "forecast confidence capped to decision (Low)",
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -2 unsupported rec(s)"
+      ],
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "pruned 1 vanity KPI tile(s)",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline",
+        "traceability: -2 unsupported rec(s)"
+      ],
+      "dashboard": [
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -3 unsupported rec(s)"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Dispatch Volume Has Plateaued",
+    "situation": {
+      "currentState": "Dispatch Volume Has Plateaued.",
+      "trendState": "stable",
+      "confidence": 0.917
+    },
+    "supportingPoints": [],
+    "businessConsequence": null,
+    "confidence": 0.9,
+    "whatIsHappening": "Dispatch Volume Has Plateaued.",
+    "whyItMatters": "Dispatch Volume Has Plateaued.",
+    "whatToDo": "Build secondary Record Count drivers so the outlook does not rest on volume.",
+    "lead": "whyItMatters"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "domain": "retail",
+  "rules": [
+    { "id": "non_negative_margin", "concept": "gross_margin",
+      "expression": "gross_margin >= 0", "severity": "warning",
+      "message": "Gross margin should not be negative; check cost allocation." },
+    { "id": "discount_ceiling", "concept": "discount",
+      "expression": "discount <= revenue", "severity": "warning",
+      "message": "Discount should not exceed gross revenue for a line item." },
+    { "id": "sell_through_bounds", "concept": "sell_through",
+      "expression": "0 <= sell_through <= 1", "severity": "error",
+      "message": "Sell-through rate must be between 0 and 100%." },
+    { "id": "non_negative_units", "concept": "units_sold",
+      "expression": "units_sold >= 0", "severity": "error",
+      "message": "Units sold cannot be negative outside of explicit returns handling." }
+  ]
+}

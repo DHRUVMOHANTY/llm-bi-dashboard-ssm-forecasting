@@ -1,0 +1,958 @@
+{
+    "dashboardId": "sem-insurance_he-detailed",
+    "title": "insurance_health Analytics",
+    "description": "Semantic dashboard generated from 1 business entities via the analytical runtime.",
+    "industry": "Business",
+    "datasetId": "csv:/app/data/audit/insurance.csv",
+    "source": {
+        "semantic": true,
+        "entities": [
+            "Insurance"
+        ]
+    },
+    "theme": {
+        "themeId": "customer"
+    },
+    "verbosity": "detailed",
+    "density": "compact",
+    "gridRowHeight": 72,
+    "gridMargin": 10,
+    "filters": [
+        {
+            "id": "flt_region",
+            "field": "Region",
+            "label": "Region",
+            "type": "multiselect",
+            "options": [
+                "southwest",
+                "northeast",
+                "northwest",
+                "southeast"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "ideal cardinality"
+            ],
+            "score": 0.55,
+            "tier": "primary"
+        }
+    ],
+    "filterSet": {
+        "primary": [
+            {
+                "id": "flt_region",
+                "field": "Region",
+                "label": "Region",
+                "type": "multiselect",
+                "options": [
+                    "southwest",
+                    "northeast",
+                    "northwest",
+                    "southeast"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.55,
+                "tier": "primary"
+            }
+        ],
+        "secondary": [
+            {
+                "id": "flt_sex",
+                "field": "Sex",
+                "label": "Sex",
+                "type": "multiselect",
+                "options": [
+                    "female",
+                    "male"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_smoker",
+                "field": "Smoker",
+                "label": "Smoker",
+                "type": "multiselect",
+                "options": [
+                    "no",
+                    "yes"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            }
+        ]
+    },
+    "sections": [
+        {
+            "id": "kpi_overview",
+            "title": "Key Metrics",
+            "description": "Strategic top-line metrics"
+        },
+        {
+            "id": "executive_summary",
+            "title": "Executive Summary",
+            "description": "At-a-glance briefing"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "exec_summary",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Executive Summary",
+            "text": "no accounts for 80% of Record Count (1,064 of 1,338); lowest is yes (274). Overall, the business is in a growth posture.",
+            "severity": "positive",
+            "tags": []
+        },
+        {
+            "id": "exec_insight_0",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Record Count led by no (80%)",
+            "text": "no accounts for 80% of Record Count (1,064 of 1,338); lowest is yes (274).",
+            "severity": "positive",
+            "tags": [
+                "Record Count",
+                "Smoker"
+            ]
+        },
+        {
+            "id": "exec_insight_1",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Record Count led by southeast (27%)",
+            "text": "southeast accounts for 27% of Record Count (364 of 1,338); lowest is northeast (324).",
+            "severity": "info",
+            "tags": [
+                "Record Count",
+                "Region"
+            ]
+        },
+        {
+            "id": "exec_insight_2",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Age varies across Smoker",
+            "text": "Age ranges from 39.39 in no to 38.51 in yes \u2014 a 2% spread worth investigating.",
+            "severity": "info",
+            "tags": [
+                "Age",
+                "Smoker"
+            ]
+        },
+        {
+            "id": "exec_insight_3",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Age varies across Region",
+            "text": "Age ranges from 39.46 in southwest to 38.94 in southeast \u2014 a 1% spread worth investigating.",
+            "severity": "info",
+            "tags": [
+                "Age",
+                "Region"
+            ]
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_kpi_overview",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_age",
+            "x": 0,
+            "y": 1,
+            "w": 6,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_record_count",
+            "x": 6,
+            "y": 1,
+            "w": 6,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "exec_summary",
+            "x": 0,
+            "y": 5,
+            "w": 12,
+            "h": 3,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "exec_insight_0",
+            "x": 0,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_1",
+            "x": 4,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_2",
+            "x": 8,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_3",
+            "x": 0,
+            "y": 11,
+            "w": 12,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        }
+    ],
+    "archetype": "steady_state",
+    "intent": {
+        "themes": [
+            "revenue",
+            "growth",
+            "customer",
+            "outlook"
+        ],
+        "focus": [],
+        "promptDriven": false,
+        "confidence": 0.0,
+        "matched": {},
+        "prompt": "build a full package \u2014 dashboard, presentation and memo"
+    },
+    "sectionPlan": {
+        "sections": [
+            {
+                "id": "kpi_overview",
+                "title": "KPI Overview",
+                "description": "Strategic top-line metrics",
+                "theme": "revenue",
+                "intentPriority": 0.55,
+                "modelSupport": 0.0,
+                "score": 0.0,
+                "supported": false,
+                "matchedToken": null
+            },
+            {
+                "id": "growth_analysis",
+                "title": "Growth Analysis",
+                "description": "structure across segments",
+                "theme": "growth",
+                "intentPriority": 0.495,
+                "modelSupport": 0.0,
+                "score": 0.0,
+                "supported": false,
+                "matchedToken": null
+            },
+            {
+                "id": "customer_analysis",
+                "title": "Customer Analysis",
+                "description": "Contribution and segments",
+                "theme": "customer",
+                "intentPriority": 0.451,
+                "modelSupport": 0.5,
+                "score": 0.2255,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "forecast_outlook",
+                "title": "outlook & Outlook",
+                "description": "Demand projection and confidence",
+                "theme": "outlook",
+                "intentPriority": 0.4675,
+                "modelSupport": 0.0,
+                "score": 0.0,
+                "supported": false,
+                "matchedToken": null
+            }
+        ],
+        "requestedThemes": [
+            "revenue",
+            "growth",
+            "customer",
+            "outlook"
+        ],
+        "coveredThemes": [
+            "customer"
+        ],
+        "promptCoverage": 0.25
+    },
+    "drillPaths": [],
+    "validation": {
+        "accepted": [],
+        "repaired": [],
+        "rejected": []
+    },
+    "sectionWidgets": [
+        {
+            "section": "customer_analysis",
+            "support_score": 0.226,
+            "selected_widgets": [],
+            "rejected_widgets": [
+                {
+                    "label": "Customer Contribution",
+                    "reason": "no customer dimension reachable"
+                },
+                {
+                    "label": "Customer Growth",
+                    "reason": "no customer count measure"
+                }
+            ],
+            "reason": "no supportable customer widgets"
+        }
+    ],
+    "forecast": [],
+    "executiveSummary": {
+        "summary": "Record Count is distributed across segments; no statistically reliable root cause dominates the structure \u2014 the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause. no accounts for 80% of Record Count (1,064 of 1,338); lowest is yes (274). Overall, the business is in a growth posture.",
+        "summaryReason": "summary from driver, posture; polarity=positive",
+        "selectedFindings": [
+            {
+                "category": "growth",
+                "title": "Record Count led by no (80%)",
+                "detail": "no accounts for 80% of Record Count (1,064 of 1,338); lowest is yes (274).",
+                "severity": "positive",
+                "score": 88.21680000000002,
+                "column": "Record Count",
+                "dimension": "Smoker"
+            },
+            {
+                "category": "geography",
+                "title": "Record Count led by southeast (27%)",
+                "detail": "southeast accounts for 27% of Record Count (364 of 1,338); lowest is northeast (324).",
+                "severity": "info",
+                "score": 57.348000000000006,
+                "column": "Record Count",
+                "dimension": "Region"
+            },
+            {
+                "category": "opportunity",
+                "title": "Age varies across Smoker",
+                "detail": "Age ranges from 39.39 in no to 38.51 in yes \u2014 a 2% spread worth investigating.",
+                "severity": "info",
+                "score": 24.288,
+                "column": "Age",
+                "dimension": "Smoker"
+            },
+            {
+                "category": "geography",
+                "title": "Age varies across Region",
+                "detail": "Age ranges from 39.46 in southwest to 38.94 in southeast \u2014 a 1% spread worth investigating.",
+                "severity": "info",
+                "score": 23.92,
+                "column": "Age",
+                "dimension": "Region"
+            }
+        ],
+        "excludedFindings": [
+            {
+                "category": "growth",
+                "title": "Record Count led by male (51%)",
+                "detail": "male accounts for 51% of Record Count (676 of 1,338); lowest is female (662).",
+                "severity": "positive",
+                "score": 71.1068,
+                "column": "Record Count",
+                "dimension": "Sex"
+            },
+            {
+                "category": "opportunity",
+                "title": "Age varies across Sex",
+                "detail": "Age ranges from 39.5 in female to 38.92 in male \u2014 a 1% spread worth investigating.",
+                "severity": "info",
+                "score": 23.992,
+                "column": "Age",
+                "dimension": "Sex"
+            }
+        ],
+        "diversityScore": 0.75,
+        "polarity": "positive",
+        "headline": "this is a cross-sectional snapshot"
+    },
+    "quality": {
+        "overall_score": 0.599,
+        "component_scores": {
+            "prompt_coverage": 0.5,
+            "metric_quality": 0.56,
+            "insight_diversity": 0.75,
+            "filter_coverage": 0.4,
+            "layout_quality": 0.75
+        },
+        "strengths": [
+            "insight_diversity",
+            "layout_quality"
+        ],
+        "weaknesses": [
+            "filter_coverage"
+        ],
+        "recommendations": [
+            "Offer a few more high-quality executive filters."
+        ],
+        "renderable": true,
+        "repairs_applied": []
+    },
+    "executiveInsights": [
+        {
+            "metric": "Record Count",
+            "observation": "A reliable across segments change could not be established for Record Count in this dataset \u2014 the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.882,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "growth_story",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+        },
+        {
+            "metric": "Age",
+            "observation": "A reliable across segments change could not be established for Age in this dataset \u2014 the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Age as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "low",
+            "confidence": 0.243,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "steady_state",
+                "growth_story"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+        }
+    ],
+    "forecastNarrative": {
+        "metric": "Record Count",
+        "headline": "Record Count outlook data is insufficient for a reliable projection.",
+        "baseCase": "Insufficient historical data to generate a reliable base-case projection.",
+        "bestCase": "Best-case scenario unavailable \u2014 data quality is below the projection threshold.",
+        "worstCase": "Worst-case scenario unavailable \u2014 data quality is below the projection threshold.",
+        "confidence": "outlook confidence is low \u2014 this projection should not drive planning decisions."
+    },
+    "renderedFigures": [
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 1338.0,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": 12,
+            "role": "value"
+        },
+        {
+            "figure_id": "age",
+            "metric": "Age",
+            "value": 39.20702541106129,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null,
+            "role": "value"
+        },
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 1338.0,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": 12,
+            "role": "forecast"
+        }
+    ],
+    "recommendations": [
+        {
+            "metric": "Record Count",
+            "action": "Monitor Record Count for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+            "rationale": "",
+            "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Record Count.",
+            "urgency": "high",
+            "confidence": 0.67,
+            "confidence_label": "moderate",
+            "category": "stable",
+            "polarity": "neutral"
+        },
+        {
+            "metric": "Age",
+            "action": "Monitor Age for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+            "rationale": "",
+            "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Age.",
+            "urgency": "low",
+            "confidence": 0.24,
+            "confidence_label": "low",
+            "category": "stable",
+            "polarity": "neutral"
+        }
+    ],
+    "analysis": {
+        "objective": "Monitor growth performance and flag what leadership must act on.",
+        "mode": "monitor",
+        "briefing": {
+            "headline": "Record Count is the period's defining movement \u2014 the movement leadership should focus on first.",
+            "situation": "Performance is broadly steady. 1 strategic metric is distributed materially in this dataset.",
+            "complication": "With no acute downside, the key watch-item is Age \u2014 monitor it for any reversal of the current patterns.",
+            "outlook": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Record Count.",
+            "priorities": [
+                "Monitor Record Count for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+                "Monitor Age for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on."
+            ],
+            "autonomous": false
+        },
+        "autonomous": false
+    },
+    "unavailable": [],
+    "decisionLayer": {
+        "briefing": {
+            "summary": "Business performance is stable with no material drivers, risks, or actions identified.",
+            "keyTakeaways": [
+                "Business performance is stable with no material drivers, risks, or actions identified."
+            ],
+            "confidence": 0.4
+        },
+        "drivers": [],
+        "risks": [],
+        "recommendations": [],
+        "forecastOutlook": null,
+        "fallback": "Business performance is stable with no material drivers, risks, or actions identified.",
+        "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "outlook"
+        ],
+        "leadershipDecision": {
+            "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+            "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+            "expectedImpact": "Gather more data before committing capital.",
+            "expectedDownside": "Acting without evidence risks misallocating resources.",
+            "costOfInaction": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+            "confidence": 31.5,
+            "confidenceLabel": "Low",
+            "impact": "Low",
+            "urgency": "low",
+            "supportingEvidence": [],
+            "alternativeAction": "Commission additional data before deciding",
+            "sufficient": false,
+            "score": 4.03,
+            "opportunities": [],
+            "evidenceCount": 0,
+            "evidenceChain": [
+                "Leadership Decision"
+            ],
+            "evidenceItems": [],
+            "traceabilityScore": 0,
+            "confidenceTraceability": {
+                "available": true,
+                "score": 31.5,
+                "label": "Low",
+                "sources": [
+                    {
+                        "source": "outlook Confidence",
+                        "value": 0.0
+                    },
+                    {
+                        "source": "Entity Confidence",
+                        "value": 35.0
+                    },
+                    {
+                        "source": "Risk Confidence",
+                        "value": 50.0
+                    },
+                    {
+                        "source": "Opportunity Confidence",
+                        "value": 30.0
+                    }
+                ],
+                "reasons": [
+                    "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                    "outlook confidence is available (0/100), used only to corroborate.",
+                    "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                    "Confidence label held at the diagnosis: no reliable cause caps it below High."
+                ]
+            },
+            "challenge": {
+                "whyThis": "Insufficient evidence available.",
+                "whyNotAlternative": "No evidence supports preferring either path.",
+                "whatWouldChange": [
+                    "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+                ],
+                "evidence": []
+            },
+            "expectedOutcome": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "timeHorizon": "Unknown",
+            "outcomeScenarios": {
+                "best": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "base": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "worst": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "uncertain": true
+            },
+            "inactionExpansion": [
+                "Outcome uncertain \u2014 the cost of inaction cannot be estimated on current evidence."
+            ],
+            "executiveQuestions": {
+                "whyThis": "Insufficient evidence available to answer with confidence.",
+                "whyNow": "Insufficient evidence available to answer with confidence.",
+                "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+                "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+                "whatToExpect": "Insufficient evidence available to answer with confidence."
+            },
+            "actionPlan": {
+                "nextStep": "Gather more evidence before committing to a strategic action",
+                "owner": "Strategy",
+                "review": "30-day",
+                "validationFirst": true,
+                "actions": [
+                    {
+                        "title": "Gather more evidence before committing to a strategic action",
+                        "description": "Collect more history or a clearer signal before allocating capital.",
+                        "priority": "high",
+                        "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+                        "owner": "Strategy",
+                        "phase": "0\u201330",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Re-run the analysis once a clearer signal is available",
+                        "description": "Repeat the decision analysis when more data exists.",
+                        "priority": "medium",
+                        "rationale": "Avoids acting on noise.",
+                        "owner": "Leadership",
+                        "phase": "30\u201360",
+                        "linkedEvidence": []
+                    }
+                ],
+                "successMetrics": {
+                    "leading": [],
+                    "lagging": [],
+                    "note": "No reliable KPI identified \u2014 validate the signal before setting targets."
+                }
+            }
+        }
+    },
+    "bundleId": "8a196bba6f58",
+    "consistency": {
+        "alignedToBundle": true,
+        "archetype": "growth_story",
+        "insightMetrics": [
+            "Record Count",
+            "Age"
+        ],
+        "recommendationMetrics": [
+            "Record Count",
+            "Age"
+        ],
+        "forecast": {
+            "metric": "Record Count",
+            "growthPct": null,
+            "horizon": 12
+        },
+        "narrative": "Growth Story"
+    },
+    "analyticsConsistency": {
+        "metrics_analyzed": [
+            "Record Count"
+        ],
+        "forecast_source": "ForecastOrchestrator (single, cached)",
+        "artifact_ids": {
+            "Record Count": "artifact-record_count"
+        },
+        "surfaces_checked": [
+            "dashboard",
+            "memo",
+            "presentation"
+        ],
+        "checks": 0,
+        "mismatches": [],
+        "passed": true,
+        "consistency_score": 1.0
+    },
+    "crossDatasetAudit": {
+        "consistent": true,
+        "datasets": [
+            "csv:/app/data/audit/insurance.csv"
+        ],
+        "bundles": [
+            "8a196bba6f58"
+        ],
+        "artifacts": [
+            {
+                "artifact_id": "sem-insurance_he-detailed",
+                "kind": "dashboard",
+                "datasetId": "csv:/app/data/audit/insurance.csv",
+                "bundleId": "8a196bba6f58"
+            },
+            {
+                "artifact_id": "pres-insurance-health-be3bf8-detailed",
+                "kind": "presentation",
+                "datasetId": "csv:/app/data/audit/insurance.csv",
+                "bundleId": "8a196bba6f58"
+            },
+            {
+                "artifact_id": "memo-insurance-health-be3bf8-detailed",
+                "kind": "memo",
+                "datasetId": "csv:/app/data/audit/insurance.csv",
+                "bundleId": "8a196bba6f58"
+            }
+        ]
+    },
+    "narrativeAuthority": {
+        "archetype": "strategic_stagnation",
+        "legacyArchetype": "steady_state",
+        "headline": "Current Business Structure",
+        "executivePosition": "Record Count is distributed across segments; no statistically reliable root cause dominates the structure \u2014 the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause.",
+        "rootCauseSummary": "Record Count: insufficient dimensional data for an entity-level explanation.",
+        "decision": {
+            "optionA": "Insufficient evidence for a forward-looking recommendation \u2014 review the current business structure",
+            "optionB": "Continue optimising the existing base",
+            "chosen": "A",
+            "reason": "No organic growth signal exists in the current portfolio.",
+            "supporting": []
+        },
+        "confidence": 0.6,
+        "rationale": [
+            "Movement below noise \u2192 strategic_stagnation (broadly unchanged)."
+        ]
+    },
+    "canonicalDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "chosen": null,
+        "reason": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "sufficient": false,
+        "confidence": 31.5,
+        "confidenceLabel": "Low"
+    },
+    "headline": "Current Business Structure",
+    "narrativeConsistency": {
+        "archetype_consistent": true,
+        "headline_consistent": true,
+        "decision_consistent": true,
+        "root_cause_consistent": true,
+        "narrative_consistency_score": 100,
+        "surfaces": 3,
+        "passed": true,
+        "detail": []
+    },
+    "executiveRelevance": {
+        "executiveRelevanceScore": 0.516,
+        "signalDensity": 0.5,
+        "removedMetrics": [
+            "Age",
+            "Record Count"
+        ],
+        "removedSlides": [
+            "What This Means",
+            "The Situation",
+            "The Complication",
+            "Key Business Insights",
+            "The Resolution"
+        ],
+        "removedCharts": [
+            "Record Count Analysis"
+        ],
+        "keptKpis": [],
+        "finalSlideCount": 8
+    },
+    "decisionIntelligence": null,
+    "leadershipDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "expectedImpact": "Gather more data before committing capital.",
+        "expectedDownside": "Acting without evidence risks misallocating resources.",
+        "costOfInaction": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+        "confidence": 31.5,
+        "confidenceLabel": "Low",
+        "impact": "Low",
+        "urgency": "low",
+        "supportingEvidence": [],
+        "alternativeAction": "Commission additional data before deciding",
+        "sufficient": false,
+        "score": 4.03,
+        "opportunities": [],
+        "evidenceCount": 0,
+        "evidenceChain": [
+            "Leadership Decision"
+        ],
+        "evidenceItems": [],
+        "traceabilityScore": 0,
+        "confidenceTraceability": {
+            "available": true,
+            "score": 31.5,
+            "label": "Low",
+            "sources": [
+                {
+                    "source": "outlook Confidence",
+                    "value": 0.0
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 35.0
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 50.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 30.0
+                }
+            ],
+            "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "outlook confidence is available (0/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ]
+        },
+        "challenge": {
+            "whyThis": "Insufficient evidence available.",
+            "whyNotAlternative": "No evidence supports preferring either path.",
+            "whatWouldChange": [
+                "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+            ],
+            "evidence": []
+        },
+        "expectedOutcome": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+        "timeHorizon": "Unknown",
+        "outcomeScenarios": {
+            "best": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "base": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "worst": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "uncertain": true
+        },
+        "inactionExpansion": [
+            "Outcome uncertain \u2014 the cost of inaction cannot be estimated on current evidence."
+        ],
+        "executiveQuestions": {
+            "whyThis": "Insufficient evidence available to answer with confidence.",
+            "whyNow": "Insufficient evidence available to answer with confidence.",
+            "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+            "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+            "whatToExpect": "Insufficient evidence available to answer with confidence."
+        },
+        "actionPlan": {
+            "nextStep": "Gather more evidence before committing to a strategic action",
+            "owner": "Strategy",
+            "review": "30-day",
+            "validationFirst": true,
+            "actions": [
+                {
+                    "title": "Gather more evidence before committing to a strategic action",
+                    "description": "Collect more history or a clearer signal before allocating capital.",
+                    "priority": "high",
+                    "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+                    "owner": "Strategy",
+                    "phase": "0\u201330",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Re-run the analysis once a clearer signal is available",
+                    "description": "Repeat the decision analysis when more data exists.",
+                    "priority": "medium",
+                    "rationale": "Avoids acting on noise.",
+                    "owner": "Leadership",
+                    "phase": "30\u201360",
+                    "linkedEvidence": []
+                }
+            ],
+            "successMetrics": {
+                "leading": [],
+                "lagging": [],
+                "note": "No reliable KPI identified \u2014 validate the signal before setting targets."
+            }
+        }
+    },
+    "evidenceGraph": null,
+    "outcomeModel": null,
+    "expectedOutcome": null,
+    "executionPlan": null,
+    "actionPlan": null,
+    "trendAnalysisUnavailable": "Trend analysis is unavailable \u2014 this dataset has no reliable time dimension, so findings describe the current cross-sectional structure, not a trajectory.",
+    "canonicalConfidence": {
+        "score": 31.5,
+        "label": "Low"
+    },
+    "traceabilityReport": {
+        "checked": 2,
+        "supported": 2,
+        "suppressed": 0,
+        "traceabilityScore": 100
+    },
+    "governanceVerdict": {
+        "direction": "none",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 100,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+            "dashboard": [
+                "reframed to cross-sectional (no time dimension)",
+                "nulled empty elaboration blocks",
+                "neutralised contradictory/banned legacy prose"
+            ],
+            "presentation": [
+                "reframed to cross-sectional (no time dimension)",
+                "recommendations reconciled to decision",
+                "collapsed 3 empty scaffold slide(s)",
+                "removed manufactured 'Number to Watch' stat slide",
+                "reconciled hero subtitle/description to the headline"
+            ],
+            "memo": [
+                "reframed to cross-sectional (no time dimension)",
+                "nulled empty elaboration blocks",
+                "neutralised contradictory/banned legacy prose"
+            ]
+        }
+    }
+}

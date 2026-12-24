@@ -1,0 +1,15 @@
+{
+  "domain": "hpcl_retail",
+  "rules": [
+    { "id": "digital_payment_bounds", "concept": "digital_payment_share", "severity": "error",
+      "message": "Digital payments share must lie within 0-100 percent; a value outside this range indicates a units or calculation error." },
+    { "id": "margin_bounds", "concept": "gross_margin", "severity": "warning",
+      "message": "Blended profit margin is expected within 0-100 percent; review outliers for cost or price data issues." },
+    { "id": "downtime_per_day_bound", "concept": "station_downtime", "severity": "warning",
+      "message": "Daily downtime should not exceed 1440 minutes (24 hours) per outlet-day." },
+    { "id": "sales_volume_non_negative", "concept": "sales_volume_liters", "severity": "error",
+      "message": "Sales volume (litres dispensed) cannot be negative." },
+    { "id": "loyalty_not_exceed_customers", "concept": "loyalty_member", "severity": "warning",
+      "message": "Cumulative loyalty members should not exceed cumulative customers served for the same scope." }
+  ]
+}

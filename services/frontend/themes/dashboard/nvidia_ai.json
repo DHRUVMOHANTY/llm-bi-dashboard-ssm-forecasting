@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "id": "nvidia_ai",
+    "label": "NVIDIA AI",
+    "description": "Pure black with NVIDIA green — GPU-accelerated AI aesthetic",
+    "isDark": true,
+    "version": "1.0.0",
+    "category": "dashboard"
+  },
+  "color": {
+    "background": "#0a0a0a",
+    "foreground": "#f0f0f0",
+    "card": "#111111",
+    "cardForeground": "#f0f0f0",
+    "primary": "#76b900",
+    "primaryForeground": "#0a0a0a",
+    "secondary": "#181818",
+    "secondaryForeground": "#f0f0f0",
+    "muted": "#1c1c1c",
+    "mutedForeground": "#737373",
+    "accent": "#76b900",
+    "accentForeground": "#0a0a0a",
+    "border": "#2a2a2a",
+    "input": "#1c1c1c",
+    "ring": "#76b900",
+    "destructive": "#ef4444",
+    "success": "#76b900",
+    "warning": "#f59e0b"
+  },
+  "gradient": {
+    "hero": "radial-gradient(ellipse at 20% 50%, rgba(118, 185, 0, 0.14) 0%, transparent 60%)",
+    "card": "linear-gradient(135deg, rgba(118, 185, 0, 0.05) 0%, transparent 100%)",
+    "primary": "linear-gradient(135deg, #76b900 0%, #4a7500 100%)",
+    "sidebar": "linear-gradient(180deg, #0a0a0a 0%, #111111 100%)",
+    "chartArea": "linear-gradient(180deg, rgba(118, 185, 0, 0.07) 0%, transparent 100%)"
+  },
+  "glass": {
+    "bg": "rgba(255, 255, 255, 0.02)",
+    "bgHover": "rgba(255, 255, 255, 0.05)",
+    "border": "rgba(118, 185, 0, 0.15)",
+    "blur": "12px",
+    "shadow": "0 8px 32px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(118, 185, 0, 0.06)",
+    "saturate": "160%"
+  },
+  "typography": {
+    "fontSans": "Inter",
+    "fontMono": "JetBrains Mono",
+    "fontDisplay": "Inter",
+    "fontHeading": "Inter",
+    "fontBody": "Inter",
+    "radius": "0.375rem"
+  },
+  "chart": {
+    "palette": ["#76b900", "#00bfff", "#f39c12", "#9b59b6", "#e74c3c", "#1abc9c", "#e67e22", "#3498db"],
+    "grid": "rgba(255, 255, 255, 0.05)",
+    "axis": "#737373",
+    "tooltipBg": "rgba(10, 10, 10, 0.97)",
+    "tooltipBorder": "rgba(118, 185, 0, 0.25)"
+  },
+  "ppt": {
+    "background": "#0a0a0a",
+    "text": "#f0f0f0",
+    "accent": "#76b900",
+    "accentSecondary": "#4a7500",
+    "fontHeading": "Inter",
+    "fontBody": "Inter"
+  }
+}

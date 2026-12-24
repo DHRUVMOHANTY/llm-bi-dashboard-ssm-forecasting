@@ -1,0 +1,26 @@
+{
+  "domain": "hpcl_finance",
+  "dimensions": [
+    { "id": "business_unit", "concept": "business_unit", "label": "Business Unit / Segment",
+      "hierarchy": ["business_unit", "profit_centre"],
+      "description": "Reportable business unit / segment, decomposing into profit centres." },
+    { "id": "profit_centre", "concept": "profit_centre", "label": "Profit Centre",
+      "hierarchy": ["business_unit", "profit_centre"],
+      "description": "Unit accountable for revenue and cost (its own profit)." },
+    { "id": "cost_centre", "concept": "cost_centre", "label": "Cost Centre",
+      "hierarchy": ["profit_centre", "cost_centre"],
+      "description": "Unit accountable for cost only (from core/finance), nested under a profit centre." },
+    { "id": "investment", "concept": "investment", "label": "Investment / Capital Project",
+      "hierarchy": ["business_unit", "investment"],
+      "description": "Capital project appraised and tracked for returns (NPV / IRR / ROI)." },
+    { "id": "scenario", "concept": "scenario", "label": "Scenario / Version",
+      "hierarchy": ["scenario"],
+      "description": "Planning version (actual / budget / forecast / scenario) for variance analysis." },
+    { "id": "region", "concept": "region", "label": "Region",
+      "hierarchy": ["region"],
+      "description": "Geography (from core/geography) for regional financial roll-up." },
+    { "id": "period", "concept": "period", "label": "Period",
+      "hierarchy": ["fiscal_year", "quarter", "month"],
+      "description": "Reporting calendar (from core/time) for financial trend, budgeting and forecasting." }
+  ]
+}

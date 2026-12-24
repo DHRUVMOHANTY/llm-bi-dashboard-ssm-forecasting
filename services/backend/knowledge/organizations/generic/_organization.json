@@ -1,0 +1,9 @@
+{
+  "id": "generic",
+  "display_name": "Generic (cross-organization fallback)",
+  "locale": "en",
+  "currency": "USD",
+  "default_units": "metric",
+  "fallback_org": null,
+  "knowledge_version": "0.1"
+}

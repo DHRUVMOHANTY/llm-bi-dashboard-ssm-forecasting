@@ -1,0 +1,13 @@
+{
+  "n_reports": 1,
+  "final_score": 87,
+  "critical": 0,
+  "contradictions": [
+    {
+      "sev": "major",
+      "kind": "forecast_reconcile",
+      "metric": "Revenue Inr",
+      "msg": "Revenue Inr: forecast level 2443861964.38 (month) vs current 36858408023.00 implies -93.4%, but the stated forecast change is -13.6%. Likely a grain mismatch \u2014 label the forecast grain so the level and % agree."
+    }
+  ]
+}

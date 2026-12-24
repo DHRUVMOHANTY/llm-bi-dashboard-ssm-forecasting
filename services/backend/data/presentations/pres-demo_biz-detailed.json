@@ -1,0 +1,461 @@
+{
+  "presentationId": "pres-demo_biz-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Turnaround Analysis",
+  "theme": {
+    "themeId": "executive_dark"
+  },
+  "archetype": "turnaround",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 10,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Turnaround Analysis",
+      "description": "This Business review spanning 8 months of monthly data centres on revenue (+145%), with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "June 04, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      }
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "A Mixed Picture",
+      "text": "The story cuts both ways. Business performance covering 8 months of data tells a clear story. Revenue moved +145.2% over the period (per-period totals; latest $4,800). Profit moved +124.9% across the analysed period.",
+      "highlights": [
+        "Revenue (+145%)",
+        "Profit up 124.9%",
+        "Cost up 175.0%"
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.43,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "text_to_aside",
+        "cinematicLevel": 0.39
+      }
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "grid",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Revenue +143.3%",
+      "kpis": [
+        {
+          "label": "Revenue",
+          "value": "₹25K",
+          "trend": "positive",
+          "unit": "INR",
+          "changePercent": 143.3,
+          "sparkline": [
+            800.0,
+            1300.0,
+            1800.0,
+            2300.0,
+            2800.0,
+            3300.0,
+            3800.0,
+            4300.0,
+            4800.0
+          ]
+        },
+        {
+          "label": "Profit",
+          "value": "₹15K",
+          "trend": "positive",
+          "unit": "INR",
+          "changePercent": 124.9,
+          "sparkline": [
+            575.0,
+            850.0,
+            1125.0,
+            1400.0,
+            1675.0,
+            1950.0,
+            2225.0,
+            2500.0,
+            2775.0
+          ]
+        },
+        {
+          "label": "Cost",
+          "value": "₹10K",
+          "trend": "positive",
+          "unit": "INR",
+          "changePercent": 175.0,
+          "sparkline": [
+            225.0,
+            450.0,
+            675.0,
+            900.0,
+            1125.0,
+            1350.0,
+            1575.0,
+            1800.0,
+            2025.0
+          ]
+        },
+        {
+          "label": "Quantity",
+          "value": "225.00",
+          "trend": "positive",
+          "changePercent": 175.0,
+          "sparkline": [
+            5.0,
+            10.0,
+            15.0,
+            20.0,
+            25.0,
+            30.0,
+            35.0,
+            40.0,
+            45.0
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.57,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "kpi_grid",
+        "cinematicLevel": 0.31
+      }
+    },
+    {
+      "id": "slide_stat",
+      "type": "stat",
+      "layout": "spotlight",
+      "emphasis": "hero",
+      "title": "The Standout Number",
+      "label": "Revenue",
+      "value": "₹25K",
+      "trend": "positive",
+      "context": "Revenue moved +145.2% over the period (per-period totals; latest $4,800).",
+      "supporting": [
+        "Profit up 124.9%",
+        "Cost up 175.0%"
+      ],
+      "unit": "INR",
+      "change": 145.0,
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.95,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "climax",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "stat_reveal",
+        "cinematicLevel": 1.0
+      }
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Revenue Analysis",
+      "chartType": "line",
+      "summary": "Revenue trend over time",
+      "computedData": {
+        "categories": [
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09"
+        ],
+        "series": [
+          {
+            "name": "Revenue",
+            "data": [
+              800.0,
+              1300.0,
+              1800.0,
+              2300.0,
+              2800.0,
+              3300.0,
+              3800.0,
+              4300.0,
+              4800.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Revenue moved +145.2% over the period (per-period totals; latest $4,800).",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      }
+    },
+    {
+      "id": "slide_insights",
+      "type": "insight",
+      "title": "Key Business Insights",
+      "insights": [
+        {
+          "text": "Revenue moved +145.2% over the period (per-period totals; latest $4,800).",
+          "severity": "positive",
+          "source": "Revenue",
+          "tags": [
+            "growth_leader"
+          ]
+        },
+        {
+          "text": "Software accounts for 61% of Revenue ($15,480 of $25,200); lowest is Hardware ($9,720).",
+          "severity": "positive",
+          "source": "Revenue",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "Enterprise accounts for 60% of Revenue ($15,120 of $25,200); lowest is SMB ($10,080).",
+          "severity": "positive",
+          "source": "Revenue",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "East accounts for 41% of Revenue ($10,260 of $25,200); lowest is North ($5,040).",
+          "severity": "positive",
+          "source": "Revenue",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "Average Value per Unit moved -17.0% over the period (average rate; latest $107).",
+          "severity": "negative",
+          "source": "Average Value per Unit",
+          "tags": [
+            "decline_risk"
+          ]
+        },
+        {
+          "text": "Margin % moved -9.9% over the period (average rate; latest 57.8%).",
+          "severity": "negative",
+          "source": "Margin %",
+          "tags": [
+            "decline_risk"
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.49,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "card_grid",
+        "cinematicLevel": 0.35
+      }
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Profit Analysis",
+      "chartType": "bar",
+      "summary": "Profit comparison by Region",
+      "computedData": {
+        "categories": [
+          "East",
+          "South",
+          "North"
+        ],
+        "series": [
+          {
+            "name": "Profit",
+            "data": [
+              6210.0,
+              5850.0,
+              3015.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Profit moved +124.9% across the analysed period.",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.61,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.56
+      }
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Revenue Forecast",
+      "model": "mamba_ssm",
+      "metric": "Revenue",
+      "forecastDays": 180,
+      "confidenceInterval": true,
+      "summary": "Mamba SSM projects Revenue trends over the next 6 periods. Monitor closely to adjust strategy.",
+      "computedData": {
+        "historical": [
+          800.0,
+          1300.0,
+          1800.0,
+          2300.0,
+          2800.0,
+          3300.0,
+          3800.0,
+          4300.0,
+          4800.0
+        ],
+        "forecast": [],
+        "lower": [],
+        "upper": [],
+        "anomalies": [],
+        "labels": [
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09"
+        ]
+      },
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "balanced",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      }
+    },
+    {
+      "id": "slide_recommendations",
+      "type": "recommendation",
+      "title": "Strategic Recommendations",
+      "recommendations": [
+        {
+          "title": "Accelerate Revenue Growth",
+          "description": "Accelerate Revenue investment to sustain the growth momentum and maximise peak-period returns.",
+          "priority": "high",
+          "impact": "high",
+          "effort": "medium"
+        },
+        {
+          "title": "Reverse Average Value Per Unit Decline",
+          "description": "Launch a targeted Average Value Per Unit recovery programme — investigate root causes and set measurable milestones.",
+          "priority": "medium",
+          "impact": "medium",
+          "effort": "medium"
+        },
+        {
+          "title": "Accelerate Revenue Growth",
+          "description": "Accelerate Revenue investment to sustain the growth momentum and maximise peak-period returns.",
+          "priority": "medium",
+          "impact": "medium",
+          "effort": "medium"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.48,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "list_flow",
+        "cinematicLevel": 0.35
+      }
+    },
+    {
+      "id": "slide_summary",
+      "type": "summary",
+      "title": "Key Takeaways",
+      "points": [
+        "Dataset: 45 records across 7 fields",
+        "Revenue (+145%)",
+        "Profit up 124.9%",
+        "Cost up 175.0%"
+      ],
+      "conclusion": "Business data reveals measurable trends requiring strategic action.",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.67,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "close",
+        "layoutStyle": "editorial",
+        "attentionFlow": "list_centered",
+        "cinematicLevel": 0.64
+      }
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "source": {
+    "semantic": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "domain": "hpcl_procurement",
+  "synonyms": {
+    "spend_under_management": "spend_under_contract",
+    "sum_ratio": "spend_under_contract",
+    "maverick_spend": "emergency_procurement_rate",
+    "off_contract_buying": "emergency_procurement_rate",
+    "procure_to_pay_cycle": "procurement_lead_time",
+    "supplier_scorecard_rating": "supplier_performance_score",
+    "incoming_reject_rate": "supplier_defect_rate",
+    "price_variance_ppv": "purchase_price_variance",
+    "three_way_matching": "three_way_match_rate",
+    "outline_agreement": "contract",
+    "material_group_code": "procurement_category",
+    "diverse_spend_ratio": "supplier_diversity"
+  }
+}

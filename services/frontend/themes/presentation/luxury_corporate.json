@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "id": "luxury_corporate",
+    "label": "Luxury Corporate",
+    "description": "Near black with gold accents — premium luxury brand presentations",
+    "isDark": true,
+    "version": "1.0.0",
+    "category": "presentation"
+  },
+  "color": {
+    "background": "#0d0d0d",
+    "foreground": "#f5e6c8",
+    "card": "#141414",
+    "cardForeground": "#f5e6c8",
+    "primary": "#c9a84c",
+    "primaryForeground": "#0d0d0d",
+    "secondary": "#1c1c1c",
+    "secondaryForeground": "#f5e6c8",
+    "muted": "#1f1f1f",
+    "mutedForeground": "#8a7a60",
+    "accent": "#c9a84c",
+    "accentForeground": "#0d0d0d",
+    "border": "#2a2520",
+    "input": "#1f1f1f",
+    "ring": "#c9a84c",
+    "destructive": "#ef4444",
+    "success": "#22c55e",
+    "warning": "#f59e0b"
+  },
+  "gradient": {
+    "hero": "radial-gradient(ellipse at 20% 50%, rgba(201, 168, 76, 0.1) 0%, transparent 60%)",
+    "card": "linear-gradient(135deg, rgba(201, 168, 76, 0.05) 0%, transparent 100%)",
+    "primary": "linear-gradient(135deg, #c9a84c 0%, #8b6914 100%)",
+    "sidebar": "linear-gradient(180deg, #0d0d0d 0%, #141414 100%)",
+    "chartArea": "linear-gradient(180deg, rgba(201, 168, 76, 0.05) 0%, transparent 100%)"
+  },
+  "glass": {
+    "bg": "rgba(201, 168, 76, 0.03)",
+    "bgHover": "rgba(201, 168, 76, 0.06)",
+    "border": "rgba(201, 168, 76, 0.18)",
+    "blur": "16px",
+    "shadow": "0 8px 40px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(201, 168, 76, 0.08)",
+    "saturate": "160%"
+  },
+  "typography": {
+    "fontSans": "Inter",
+    "fontMono": "JetBrains Mono",
+    "fontDisplay": "Playfair Display",
+    "fontHeading": "Playfair Display",
+    "fontBody": "Inter",
+    "radius": "0.25rem"
+  },
+  "chart": {
+    "palette": ["#c9a84c", "#e8c97a", "#8b6914", "#f5e6c8", "#d4af70", "#b8962e", "#a07820", "#c4a865"],
+    "grid": "rgba(201, 168, 76, 0.08)",
+    "axis": "#8a7a60",
+    "tooltipBg": "rgba(13, 13, 13, 0.97)",
+    "tooltipBorder": "rgba(201, 168, 76, 0.25)"
+  },
+  "ppt": {
+    "background": "#0d0d0d",
+    "text": "#f5e6c8",
+    "accent": "#c9a84c",
+    "accentSecondary": "#8b6914",
+    "fontHeading": "Playfair Display",
+    "fontBody": "Garamond"
+  }
+}

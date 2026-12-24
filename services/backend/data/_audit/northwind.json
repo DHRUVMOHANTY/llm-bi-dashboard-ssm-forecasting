@@ -1,0 +1,1245 @@
+{
+  "dataset": "northwind",
+  "kind": "sqlite",
+  "semantic": {
+    "source_name": "northwind",
+    "measures": [
+      "Order Detail Unit Price",
+      "Quantity",
+      "Revenue",
+      "Record Count",
+      "Order Count",
+      "Product Count",
+      "Customer Count",
+      "Supplier Count",
+      "Freight",
+      "Product Unit Price",
+      "Units In Stock",
+      "Units On Order",
+      "Reorder Level"
+    ],
+    "ratios": [
+      "Discount",
+      "Average Value per Unit"
+    ],
+    "dimensions": [
+      "Category Name",
+      "Description",
+      "Customer Desc",
+      "Customer Company Name",
+      "Customer Contact Name",
+      "Customer Contact Title",
+      "Customer Address",
+      "Customer City",
+      "Customer Region",
+      "Customer Country",
+      "Customer Phone",
+      "Customer Fax",
+      "Last Name",
+      "First Name",
+      "Title",
+      "Title Of Courtesy",
+      "Employee Address",
+      "Employee City",
+      "Employee Region",
+      "Employee Country",
+      "Home Phone",
+      "Extension",
+      "Notes",
+      "Photo Path",
+      "Ship Name",
+      "Ship Address",
+      "Ship City",
+      "Ship Region",
+      "Ship Country",
+      "Product Name",
+      "Quantity Per Unit",
+      "Discontinued",
+      "Region Description",
+      "Shipper Company Name",
+      "Shipper Phone",
+      "Supplier Company Name",
+      "Supplier Contact Name",
+      "Supplier Contact Title",
+      "Supplier Address",
+      "Supplier City",
+      "Supplier Region",
+      "Supplier Country",
+      "Supplier Phone",
+      "Supplier Fax",
+      "Home Page",
+      "Territory Description"
+    ],
+    "dimension_count": 46,
+    "time_dimension": "Order Date",
+    "forecastable": true,
+    "entities": [
+      {
+        "name": "Category",
+        "table": "Categories",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 2,
+        "time_dims": []
+      },
+      {
+        "name": "Customer Customer Demo",
+        "table": "CustomerCustomerDemo",
+        "role": "bridge",
+        "n_measures": 0,
+        "n_dimensions": 0,
+        "time_dims": []
+      },
+      {
+        "name": "Customer Demographic",
+        "table": "CustomerDemographics",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 1,
+        "time_dims": []
+      },
+      {
+        "name": "Customer",
+        "table": "Customers",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 9,
+        "time_dims": []
+      },
+      {
+        "name": "Employee Territory",
+        "table": "EmployeeTerritories",
+        "role": "bridge",
+        "n_measures": 0,
+        "n_dimensions": 0,
+        "time_dims": []
+      },
+      {
+        "name": "Employee",
+        "table": "Employees",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 12,
+        "time_dims": [
+          "Birth Date",
+          "Hire Date"
+        ]
+      },
+      {
+        "name": "Order Detail",
+        "table": "Order Details",
+        "role": "fact",
+        "n_measures": 9,
+        "n_dimensions": 0,
+        "time_dims": []
+      },
+      {
+        "name": "Order",
+        "table": "Orders",
+        "role": "fact",
+        "n_measures": 1,
+        "n_dimensions": 5,
+        "time_dims": [
+          "Order Date",
+          "Required Date",
+          "Shipped Date"
+        ]
+      },
+      {
+        "name": "Product",
+        "table": "Products",
+        "role": "fact",
+        "n_measures": 4,
+        "n_dimensions": 3,
+        "time_dims": []
+      },
+      {
+        "name": "Region",
+        "table": "Regions",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 1,
+        "time_dims": []
+      },
+      {
+        "name": "Shipper",
+        "table": "Shippers",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 2,
+        "time_dims": []
+      },
+      {
+        "name": "Supplier",
+        "table": "Suppliers",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 10,
+        "time_dims": []
+      },
+      {
+        "name": "Territory",
+        "table": "Territories",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 1,
+        "time_dims": []
+      }
+    ],
+    "relationships": [
+      {
+        "from": "Customer Customer Demo",
+        "fcol": "CustomerTypeID",
+        "to": "Customer Demographic",
+        "tcol": "CustomerTypeID",
+        "card": "1:1"
+      },
+      {
+        "from": "Customer Customer Demo",
+        "fcol": "CustomerID",
+        "to": "Customer",
+        "tcol": "CustomerID",
+        "card": "1:1"
+      },
+      {
+        "from": "Employee Territory",
+        "fcol": "EmployeeID",
+        "to": "Category",
+        "tcol": "CategoryID",
+        "card": "1:1"
+      },
+      {
+        "from": "Employee Territory",
+        "fcol": "EmployeeID",
+        "to": "Employee",
+        "tcol": "EmployeeID",
+        "card": "1:1"
+      },
+      {
+        "from": "Employee Territory",
+        "fcol": "EmployeeID",
+        "to": "Product",
+        "tcol": "ProductID",
+        "card": "1:1"
+      },
+      {
+        "from": "Employee Territory",
+        "fcol": "EmployeeID",
+        "to": "Region",
+        "tcol": "RegionID",
+        "card": "1:1"
+      },
+      {
+        "from": "Employee Territory",
+        "fcol": "EmployeeID",
+        "to": "Shipper",
+        "tcol": "ShipperID",
+        "card": "1:1"
+      },
+      {
+        "from": "Employee Territory",
+        "fcol": "EmployeeID",
+        "to": "Supplier",
+        "tcol": "SupplierID",
+        "card": "1:1"
+      },
+      {
+        "from": "Employee Territory",
+        "fcol": "TerritoryID",
+        "to": "Territory",
+        "tcol": "TerritoryID",
+        "card": "1:1"
+      },
+      {
+        "from": "Employee",
+        "fcol": "ReportsTo",
+        "to": "Category",
+        "tcol": "CategoryID",
+        "card": "N:1"
+      },
+      {
+        "from": "Employee",
+        "fcol": "ReportsTo",
+        "to": "Employee",
+        "tcol": "EmployeeID",
+        "card": "N:1"
+      },
+      {
+        "from": "Employee",
+        "fcol": "ReportsTo",
+        "to": "Product",
+        "tcol": "ProductID",
+        "card": "N:1"
+      },
+      {
+        "from": "Employee",
+        "fcol": "ReportsTo",
+        "to": "Supplier",
+        "tcol": "SupplierID",
+        "card": "N:1"
+      },
+      {
+        "from": "Order Detail",
+        "fcol": "OrderID",
+        "to": "Order",
+        "tcol": "OrderID",
+        "card": "1:1"
+      },
+      {
+        "from": "Order Detail",
+        "fcol": "ProductID",
+        "to": "Product",
+        "tcol": "ProductID",
+        "card": "1:1"
+      },
+      {
+        "from": "Order",
+        "fcol": "ShipVia",
+        "to": "Category",
+        "tcol": "CategoryID",
+        "card": "N:1"
+      },
+      {
+        "from": "Order",
+        "fcol": "EmployeeID",
+        "to": "Category",
+        "tcol": "CategoryID",
+        "card": "N:1"
+      },
+      {
+        "from": "Order",
+        "fcol": "CustomerID",
+        "to": "Customer",
+        "tcol": "CustomerID",
+        "card": "N:1"
+      },
+      {
+        "from": "Order",
+        "fcol": "EmployeeID",
+        "to": "Employee",
+        "tcol": "EmployeeID",
+        "card": "N:1"
+      },
+      {
+        "from": "Order",
+        "fcol": "ShipVia",
+        "to": "Employee",
+        "tcol": "EmployeeID",
+        "card": "N:1"
+      },
+      {
+        "from": "Order",
+        "fcol": "EmployeeID",
+        "to": "Product",
+        "tcol": "ProductID",
+        "card": "N:1"
+      },
+      {
+        "from": "Order",
+        "fcol": "ShipVia",
+        "to": "Product",
+        "tcol": "ProductID",
+        "card": "N:1"
+      },
+      {
+        "from": "Order",
+        "fcol": "ShipVia",
+        "to": "Region",
+        "tcol": "RegionID",
+        "card": "N:1"
+      },
+      {
+        "from": "Order",
+        "fcol": "ShipVia",
+        "to": "Shipper",
+        "tcol": "ShipperID",
+        "card": "N:1"
+      },
+      {
+        "from": "Order",
+        "fcol": "EmployeeID",
+        "to": "Supplier",
+        "tcol": "SupplierID",
+        "card": "N:1"
+      },
+      {
+        "from": "Order",
+        "fcol": "ShipVia",
+        "to": "Supplier",
+        "tcol": "SupplierID",
+        "card": "N:1"
+      },
+      {
+        "from": "Product",
+        "fcol": "CategoryID",
+        "to": "Category",
+        "tcol": "CategoryID",
+        "card": "N:1"
+      },
+      {
+        "from": "Product",
+        "fcol": "SupplierID",
+        "to": "Category",
+        "tcol": "CategoryID",
+        "card": "N:1"
+      },
+      {
+        "from": "Product",
+        "fcol": "SupplierID",
+        "to": "Employee",
+        "tcol": "EmployeeID",
+        "card": "N:1"
+      },
+      {
+        "from": "Product",
+        "fcol": "CategoryID",
+        "to": "Employee",
+        "tcol": "EmployeeID",
+        "card": "N:1"
+      },
+      {
+        "from": "Product",
+        "fcol": "SupplierID",
+        "to": "Region",
+        "tcol": "RegionID",
+        "card": "N:1"
+      },
+      {
+        "from": "Product",
+        "fcol": "SupplierID",
+        "to": "Shipper",
+        "tcol": "ShipperID",
+        "card": "N:1"
+      },
+      {
+        "from": "Product",
+        "fcol": "SupplierID",
+        "to": "Supplier",
+        "tcol": "SupplierID",
+        "card": "N:1"
+      },
+      {
+        "from": "Product",
+        "fcol": "CategoryID",
+        "to": "Supplier",
+        "tcol": "SupplierID",
+        "card": "N:1"
+      },
+      {
+        "from": "Territory",
+        "fcol": "RegionID",
+        "to": "Category",
+        "tcol": "CategoryID",
+        "card": "N:1"
+      },
+      {
+        "from": "Territory",
+        "fcol": "RegionID",
+        "to": "Employee",
+        "tcol": "EmployeeID",
+        "card": "N:1"
+      },
+      {
+        "from": "Territory",
+        "fcol": "RegionID",
+        "to": "Product",
+        "tcol": "ProductID",
+        "card": "N:1"
+      },
+      {
+        "from": "Territory",
+        "fcol": "RegionID",
+        "to": "Region",
+        "tcol": "RegionID",
+        "card": "N:1"
+      },
+      {
+        "from": "Territory",
+        "fcol": "RegionID",
+        "to": "Shipper",
+        "tcol": "ShipperID",
+        "card": "N:1"
+      },
+      {
+        "from": "Territory",
+        "fcol": "RegionID",
+        "to": "Supplier",
+        "tcol": "SupplierID",
+        "card": "N:1"
+      }
+    ],
+    "relationship_count": 40,
+    "grain": {
+      "primary_fact": "Order Detail",
+      "grain_label": "Order Line",
+      "raw": "primary_fact='Order Detail' table='Order Details' grain_label='Order Line' centrality_score=0.4944 selection_reason=\"'Order Detail' chosen as the Order Line grain — richest strategic metrics, most measures, reachable time spine.\" candidates=[FactScore(entity='Order Detail', table='Order Details', gr"
+    },
+    "enrichment": {
+      "domain": "retail",
+      "confidence": 1.0,
+      "isConfident": true,
+      "label": "Retail / Wholesale",
+      "kpiConcepts": [
+        "revenue",
+        "quantity",
+        "profit"
+      ],
+      "measureConcepts": {
+        "Order Detail Unit Price": "price",
+        "Quantity": "quantity",
+        "Discount": "discount",
+        "Revenue": "revenue",
+        "Record Count": "quantity",
+        "Order Count": "quantity",
+        "Product Count": "quantity",
+        "Customer Count": "quantity",
+        "Supplier Count": "quantity",
+        "Freight": "cost",
+        "Product Unit Price": "price",
+        "Units In Stock": "inventory",
+        "Units On Order": "inventory",
+        "Reorder Level": "inventory",
+        "Average Value per Unit": "revenue"
+      },
+      "metricNoun": "sales",
+      "n_annotations": 66,
+      "columns": [
+        {
+          "col": "CategoryName",
+          "role": null,
+          "evidence": "name=category/segment/genre"
+        },
+        {
+          "col": "Description",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "CustomerDesc",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "CompanyName",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "ContactName",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "ContactTitle",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "Address",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "City",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "Region",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "Country",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "Phone",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "Fax",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "LastName",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "FirstName",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "Title",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "TitleOfCourtesy",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "Address",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "City",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "Region",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "Country",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "HomePhone",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "Extension",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "Notes",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "PhotoPath",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "BirthDate",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "HireDate",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "UnitPrice",
+          "role": null,
+          "evidence": "name=price/rate (per-unit)"
+        },
+        {
+          "col": "Quantity",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "Discount",
+          "role": null,
+          "evidence": "name=discount"
+        },
+        {
+          "col": "UnitPrice",
+          "role": null,
+          "evidence": "name=revenue/sales/gmv"
+        },
+        {
+          "col": "OrderID",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "OrderID",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "ProductID",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "CustomerID",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "SupplierID",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "Freight",
+          "role": null,
+          "evidence": "name=cost/freight/expense"
+        },
+        {
+          "col": "ShipName",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "ShipAddress",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "ShipCity",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "ShipRegion",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "ShipCountry",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "OrderDate",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "RequiredDate",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "ShippedDate",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "UnitPrice",
+          "role": null,
+          "evidence": "name=price/rate (per-unit)"
+        },
+        {
+          "col": "UnitsInStock",
+          "role": null,
+          "evidence": "name=stock/inventory/level"
+        },
+        {
+          "col": "UnitsOnOrder",
+          "role": null,
+          "evidence": "name=stock/inventory/level"
+        },
+        {
+          "col": "ReorderLevel",
+          "role": null,
+          "evidence": "name=stock/inventory/level"
+        },
+        {
+          "col": "ProductName",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "QuantityPerUnit",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "Discontinued",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "RegionDescription",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "CompanyName",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "Phone",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "CompanyName",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "ContactName",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "ContactTitle",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "Address",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "City",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "Region",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "Country",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "Phone",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "Fax",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "HomePage",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "TerritoryDescription",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "Average Value per Unit",
+          "role": null,
+          "evidence": "currency, unnamed → assume value"
+        }
+      ]
+    },
+    "ekl_evidence_hits": 0
+  },
+  "reply": "Built the full package (dashboard, presentation, memo) — one analysis, three surfaces, same story.",
+  "artifact_kinds": [
+    "dashboard",
+    "presentation",
+    "memo"
+  ],
+  "story_thesis": {
+    "headline": "A Mixed Picture Across customers and products",
+    "situation": {
+      "currentState": "Business performance is stable with no material drivers, risks, or actions identified.",
+      "trendState": "growing",
+      "confidence": 0.952
+    },
+    "supportingPoints": [
+      "Revenue is projected to grow 15% over the next 12 months."
+    ],
+    "businessConsequence": "Revenue is projected to grow 15% over the next 12 months.",
+    "confidence": 0.952,
+    "whatIsHappening": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "whyItMatters": "Revenue is projected to grow 15% over the next 12 months.",
+    "whatToDo": null
+  },
+  "artifacts": {
+    "dashboard": {
+      "present": true,
+      "widget_count": 13,
+      "widget_types": [
+        "chart",
+        "forecast",
+        "insight",
+        "kpi"
+      ],
+      "kpis": [
+        "Revenue",
+        "Customer Count",
+        "Order Count",
+        "Product Count",
+        "Projected Revenue (per month)",
+        "Projected Record Count (per month)",
+        "Projected Order Count (per month)"
+      ],
+      "insight_titles": [
+        "Revenue led by Western Europe (31%)",
+        "Revenue is forecastable",
+        "Customer Count flat 0.0% YoY"
+      ],
+      "chart_titles": [
+        "Trend Chart · Revenue by Order Date",
+        "Customer Contribution · Revenue by Customer Country",
+        "Forecast · Revenue"
+      ],
+      "quality": {
+        "overall_score": 0.99,
+        "component_scores": {
+          "prompt_coverage": 1.0,
+          "metric_quality": 1.0,
+          "insight_diversity": 1.0,
+          "filter_coverage": 0.896,
+          "forecast_coverage": 1.0,
+          "layout_quality": 1.0
+        },
+        "strengths": [
+          "prompt_coverage",
+          "metric_quality",
+          "insight_diversity",
+          "filter_coverage",
+          "forecast_coverage",
+          "layout_quality"
+        ],
+        "weaknesses": [],
+        "recommendations": [],
+        "renderable": true,
+        "repairs_applied": []
+      },
+      "sections": [
+        "Key Metrics",
+        "Executive Summary",
+        "Growth Analysis",
+        "Customer Analysis",
+        "Forecast & Outlook"
+      ],
+      "section_supported": [
+        [
+          "kpi_overview",
+          true
+        ],
+        [
+          "growth_analysis",
+          true
+        ],
+        [
+          "customer_analysis",
+          true
+        ],
+        [
+          "forecast_outlook",
+          true
+        ]
+      ],
+      "prompt_coverage": 1.0,
+      "filters": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "executiveSummary": {
+        "summary": "Across customers, products and stores, sales shows no single direction over the period. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause. Revenue stands at $448.4M. Revenue is broadly stable (-0.3% YoY). Western Europe accounts for 31% of Revenue ($137,927,994 of $448,386,633); lowest is Eastern Europe ($5,956,183). The business is in a steady posture.",
+        "summaryReason": "summary from performance, growth, driver, forecast, posture; polarity=neutral",
+        "selectedFindings": [
+          {
+            "category": "geography",
+            "title": "Revenue led by Western Europe (31%)",
+            "detail": "Western Europe accounts for 31% of Revenue ($137,927,994 of $448,386,633); lowest is Eastern Europe ($5,956,183).",
+            "severity": "info",
+            "score": 94.7144,
+            "column": "Revenue",
+            "dimension": "Ship Region"
+          },
+          {
+            "category": "forecast",
+            "title": "Revenue is forecastable",
+            "detail": "Revenue has a clean time spine (Order Date) — projectable with the SSM forecaster.",
+            "severity": "info",
+            "score": 56.4,
+            "column": "Revenue",
+            "dimension": "Order Date"
+          },
+          {
+            "category": "customer",
+            "title": "Customer Count flat 0.0% YoY",
+            "detail": "Customer Count held flat 0.0% YoY.",
+            "severity": "info",
+            "score": 35.400000000000006,
+            "column": "Customer Count",
+            "dimension": "Order Date"
+          }
+        ],
+        "excludedFindings": [
+          {
+            "category": "geography",
+            "title": "Revenue led by USA (14%)",
+            "detail": "USA accounts for 14% of Revenue ($63,856,338 of $448,386,633); lowest is Ireland ($4,514,249).",
+            "severity": "info",
+            "score": 79.1856,
+            "column": "Revenue",
+            "dimension": "Ship Country"
+          },
+          {
+            "category": "geography",
+            "title": "Revenue led by London (6%)",
+            "detail": "London accounts for 6% of Revenue ($26,669,117 of $448,386,633); lowest is Lille ($4,032,039).",
+            "severity": "info",
+            "score": 71.38359999999999,
+            "column": "Revenue",
+            "dimension": "Ship City"
+          }
+        ],
+        "diversityScore": 1.0,
+        "polarity": "neutral",
+        "headline": "A Mixed Picture Across customers and products"
+      },
+      "forecast_present": true,
+      "headline": "A Mixed Picture Across customers and products",
+      "industry": "Business",
+      "governanceVerdict": {
+        "direction": "flat",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 73,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+          "presentation": [
+            "recommendations reconciled to decision",
+            "collapsed 1 empty scaffold slide(s)",
+            "neutralised contradictory/banned legacy prose",
+            "pruned 2 vanity KPI tile(s)",
+            "reconciled hero subtitle/description to the headline",
+            "traceability: -3 unsupported rec(s)"
+          ],
+          "memo": [
+            "forecast confidence capped to decision (Low)",
+            "neutralised contradictory/banned legacy prose"
+          ],
+          "dashboard": [
+            "neutralised contradictory/banned legacy prose",
+            "traceability: -2 unsupported rec(s)"
+          ]
+        }
+      },
+      "title": "northwind Analytics"
+    },
+    "presentation": {
+      "present": true,
+      "slide_count": 10,
+      "slide_types": [
+        "hero",
+        "kpi",
+        "insight",
+        "chart",
+        "chart",
+        "decisionRecommendation",
+        "recommendation",
+        "outcomeScenarios",
+        "executionRoadmap",
+        "forecast"
+      ],
+      "story_roles": [
+        "opening",
+        "situation",
+        "evidence",
+        "evidence",
+        "evidence",
+        "decision",
+        "action",
+        "action",
+        "action",
+        "appendix"
+      ],
+      "storyPlan_present": true,
+      "storyArc": [
+        "opening",
+        "situation",
+        "evidence",
+        "appendix"
+      ],
+      "has_focal_stat": false,
+      "hero": "Business Analytics Report",
+      "qualityAudit": {
+        "descriptive": 3,
+        "diagnostic": 3,
+        "predictive": 2,
+        "prescriptive": 1,
+        "quality_score": 0.667,
+        "valid_slides": 6,
+        "total_slides": 9,
+        "slides": [
+          {
+            "id": "decision",
+            "type": "decision",
+            "class": "predictive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_narrative",
+            "type": "narrative",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_kpi",
+            "type": "kpi",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_chart_0",
+            "type": "chart",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_insights",
+            "type": "insight",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_chart_1",
+            "type": "chart",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_forecast",
+            "type": "forecast",
+            "class": "predictive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_recommendations",
+            "type": "recommendation",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_summary",
+            "type": "summary",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          }
+        ]
+      },
+      "headline": "A Mixed Picture Across customers and products",
+      "title": "Business Analytics Report"
+    },
+    "memo": {
+      "present": true,
+      "sections": [
+        "Executive Summary",
+        "Key Drivers",
+        "Emerging Risks",
+        "Growth Opportunities",
+        "Forecast Outlook",
+        "Strategic Recommendations",
+        "Decision Required",
+        "Expected Outcomes",
+        "Execution Plan",
+        "Supporting Evidence"
+      ],
+      "word_count": 305,
+      "summary": "Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause.",
+      "recommendations": [],
+      "metrics": [
+        {
+          "label": "Revenue",
+          "value": "$448.4M",
+          "change": -0.3,
+          "format": "currency",
+          "timeframe": "YoY",
+          "figureId": "revenue"
+        },
+        {
+          "label": "Customer Count",
+          "value": "93.00",
+          "change": 0.0,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "customer_count"
+        },
+        {
+          "label": "Order Count",
+          "value": "16.3K",
+          "change": null,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "order_count"
+        },
+        {
+          "label": "Record Count",
+          "value": "609.3K",
+          "change": null,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "record_count"
+        },
+        {
+          "label": "Product Count",
+          "value": "77.00",
+          "change": null,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "product_count"
+        }
+      ],
+      "decision_present": true,
+      "headline": "A Mixed Picture Across customers and products",
+      "title": "Business: Holding Steady"
+    }
+  },
+  "ekl_resolve": {
+    "n_columns": 0,
+    "domain": null,
+    "mapped": 0
+  },
+  "status": "ok"
+}

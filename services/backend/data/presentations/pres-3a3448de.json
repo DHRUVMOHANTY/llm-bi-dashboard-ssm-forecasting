@@ -1,0 +1,270 @@
+{
+  "presentationId": "pres-3a3448de",
+  "title": "Managing Marketing Spends",
+  "subtitle": "AI-Generated Business Intelligence",
+  "theme": {
+    "themeId": "nvidia_ai_presentation"
+  },
+  "verbosity": "detailed",
+  "slideCount": 9,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Managing Marketing Spends",
+      "subtitle": "AI-Generated Business Intelligence",
+      "description": "This report analyses Oil & Gas / Retail performance spanning 0 months of daily data, tracking Sales Liters and Revenue across 4 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "May 31, 2026",
+      "speakerNotes": ""
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "title": "Executive KPI Summary",
+      "subtitle": "Sales Liters peaked at 17,100 in Jan 2026.",
+      "kpis": [
+        {
+          "label": "Sales Liters",
+          "value": "343K",
+          "trend": "positive",
+          "changePercent": 11.9,
+          "sparkline": [
+            343000.0
+          ]
+        },
+        {
+          "label": "Revenue",
+          "value": "₹36.3M",
+          "trend": "positive",
+          "unit": "INR",
+          "changePercent": 11.8,
+          "sparkline": [
+            36255000.0
+          ]
+        },
+        {
+          "label": "Customers",
+          "value": "12K",
+          "trend": "positive",
+          "changePercent": 15.4,
+          "sparkline": [
+            11730.0
+          ]
+        },
+        {
+          "label": "Profit Margin",
+          "value": "12.5%",
+          "trend": "positive",
+          "unit": "%",
+          "changePercent": 6.0,
+          "sparkline": [
+            12.48
+          ]
+        }
+      ],
+      "speakerNotes": ""
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "title": "Sales Liters Analysis",
+      "chartType": "line",
+      "summary": "Sales Liters peaked at 17,100 in Jan 2026.",
+      "computedData": {
+        "categories": [
+          "2026-01-01",
+          "2026-01-02",
+          "2026-01-03",
+          "2026-01-04",
+          "2026-01-05",
+          "2026-01-06",
+          "2026-01-07"
+        ],
+        "series": [
+          {
+            "name": "Sales Liters",
+            "data": [
+              43800.0,
+              45800.0,
+              47300.0,
+              49000.0,
+              50600.0,
+              52400.0,
+              54100.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": ""
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "title": "Revenue Analysis",
+      "chartType": "area",
+      "summary": "Revenue grew 11.8% in the second half of the dataset period.",
+      "computedData": {
+        "categories": [
+          "2026-01-01",
+          "2026-01-02",
+          "2026-01-03",
+          "2026-01-04",
+          "2026-01-05",
+          "2026-01-06",
+          "2026-01-07"
+        ],
+        "series": [
+          {
+            "name": "Revenue Inr",
+            "data": [
+              4601000.0,
+              4815000.0,
+              4995000.0,
+              5178000.0,
+              5360000.0,
+              5555000.0,
+              5751000.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": ""
+    },
+    {
+      "id": "slide_chart_2",
+      "type": "chart",
+      "title": "Sales Liters Analysis",
+      "chartType": "bar",
+      "summary": "Sales Liters comparison by Region",
+      "computedData": {
+        "categories": [
+          "West",
+          "South",
+          "North"
+        ],
+        "series": [
+          {
+            "name": "Sales Liters",
+            "data": [
+              175100.0,
+              110300.0,
+              57600.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": ""
+    },
+    {
+      "id": "slide_insights",
+      "type": "insight",
+      "title": "Key Business Insights",
+      "insights": [
+        {
+          "text": "Sales Liters grew 11.9% in the second half of the dataset period.",
+          "severity": "positive",
+          "source": "Sales_Liters",
+          "tags": [
+            "growth_leader"
+          ]
+        },
+        {
+          "text": "Sales Liters peaked at 17,100 in Jan 2026.",
+          "severity": "positive",
+          "source": "Sales_Liters",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "Sales Liters was lowest at 7,200 in Jan 2026.",
+          "severity": "negative",
+          "source": "Sales_Liters",
+          "tags": [
+            "bottom_performer"
+          ]
+        },
+        {
+          "text": "Revenue grew 11.8% in the second half of the dataset period.",
+          "severity": "positive",
+          "source": "Revenue_INR",
+          "tags": [
+            "growth_leader"
+          ]
+        },
+        {
+          "text": "Revenue peaked at 1,852,000 in Jan 2026.",
+          "severity": "positive",
+          "source": "Revenue_INR",
+          "tags": [
+            "top_performer"
+          ]
+        }
+      ],
+      "speakerNotes": ""
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "Market Analysis",
+      "text": "Macro trend: Sales Liters grew 11.9% in the second half of the dataset period.",
+      "highlights": [
+        "Sales Liters grew 11.9% in the second half of the dataset period.",
+        "Sales Liters peaked at 17,100 in Jan 2026.",
+        "Sales Liters was lowest at 7,200 in Jan 2026."
+      ],
+      "speakerNotes": ""
+    },
+    {
+      "id": "slide_recommendations",
+      "type": "recommendation",
+      "title": "Strategic Recommendations",
+      "recommendations": [
+        {
+          "title": "Accelerate Sales Liters Growth",
+          "description": "Accelerate Sales Liters investment to sustain the growth momentum and maximise peak-period returns.",
+          "priority": "high",
+          "impact": "high",
+          "effort": "medium"
+        },
+        {
+          "title": "Fix Sales Liters Underperformance",
+          "description": "Conduct an operational review of Sales Liters to identify underperformance drivers and corrective actions.",
+          "priority": "medium",
+          "impact": "medium",
+          "effort": "medium"
+        },
+        {
+          "title": "Leverage Sales Liters Correlation",
+          "description": "Leverage the Sales Liters performance correlation to create compounding gains across related metrics.",
+          "priority": "medium",
+          "impact": "medium",
+          "effort": "medium"
+        }
+      ],
+      "speakerNotes": ""
+    },
+    {
+      "id": "slide_summary",
+      "type": "summary",
+      "title": "Key Takeaways",
+      "points": [
+        "Dataset: 28 records across 11 fields",
+        "Top KPIs: Sales Liters, Revenue, Customers",
+        "Sales Liters grew 11.9% in the second half of the dataset period.",
+        "Sales Liters peaked at 17,100 in Jan 2026."
+      ],
+      "conclusion": "Oil & Gas / Retail data reveals measurable trends requiring strategic action.",
+      "speakerNotes": ""
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true
+}

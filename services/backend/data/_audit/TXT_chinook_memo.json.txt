@@ -1,0 +1,28 @@
+
+==========================================================================================
+### chinook_memo.json
+==========================================================================================
+TITLE: 'The Business Is Standing Still'  SUBTITLE: 'Prepared June 19, 2026'
+HEADLINE: 'The Business Is Standing Still'
+ARCHETYPE: steady_state
+  governanceVerdict: ok=None score=None reason=''
+  narrativeConsistency: score=None archetype=None
+SUMMARY: 'Revenue has remained effectively flat for 5 periods. The business is not experiencing a downturn — it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.'
+METRICS:
+   - Revenue: $2.3K  
+   - Average Value per Unit: $1.04  
+   - Customer Count: 59.00  
+   - Record Count: 2.2K  
+   - Artist Count: 204.00  
+SECTIONS:
+   [Executive Summary] Revenue has remained effectively flat for 5 periods. The business is not experiencing a downturn — it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.
+   [Key Drivers] The business is not declining — it is standing still. | Revenue has remained effectively unchanged across 5 periods (mean 466, ±3%, net +0.2%). | The challenge is creating growth, not stopping a decline.
+   [Emerging Risks] The analysis reveals compound risks — signals that are individually concerning but, taken together, represent a structural fragility greater than either alone. | This is a high-severity compound exposure. | Beyond the compound signals, individual risk factors also warrant monitoring: | This is a high-severity exposure over the next 12 months.
+   [Growth Opportunities] United Kingdom (Billing Country): United Kingdom grew +190% (10→29) — the fastest-growing Billing Country member on a material base. Confidence 60%.
+   [Forecast Outlook] Confidence in this outlook is high.
+   [Strategic Recommendations] The priority is not defending a Revenue wiggle but building a durable growth engine — five periods of flat performance show no segment is compounding. The largest current base is USA (Billing Country); build a repeatable acquisition motion around it rather than defending a noise-level dip. | Expand on United Kingdom (Billing Country) — United Kingdom grew +190% (10→29) — the fastest-growing Billing Country member on a material base.
+   [Decision Required] Recommended Action: Build a new growth engine | Why: No organic growth signal exists in the current portfolio. | Expected Impact: Establishing a durable growth engine is the only path out of the flat trajectory; without it the business stays where it is. | Expected Downside: Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base. | Cost Of Inaction: If no action is taken, the business remains flat: stagnation continues and the absent growth engine stays absent. | Confidence: Moderate (76/100) | Supporting Evidence: largest base USA emerging United Kingdom Revenue has been effectively flat for 5 periods (mean 466
+   [Expected Outcomes] If we act: | Best — Revenue growth momentum is restored as new channels take hold. | Base — Revenue growth resumes slowly; the flat trajectory begins to lift. | Worst — No measurable improvement — Revenue remains flat. | Expected — Revenue growth resumes slowly; the flat trajectory begins to lift. (confidence Moderate, horizon 12–24 months). | If we do nothing: The business remains flat — Revenue does not grow. No durable growth engine forms. The emerging United Kingdom opportunity may weaken if it is not resourced.
+   [Execution Plan] Objective: Build a new growth engine — Revenue growth resumes slowly; the flat trajectory begins to lift. | This is a validate-first plan — prove the opportunity with a pilot before committing major investment. | What happens next: Launch United Kingdom acquisition experiment; Run a pilot and instrument leading indicators; Define leading and lagging success metrics; Review pilot results before committing further investment. | Who owns it: Marketing (Leadership sponsors). | How success is measured: leading — New customer acquisition, Qualified pipeline in United Kingdom; lagging — Revenue growth. | When leadership reviews progress: 30-day (Execution check); 90-day (Early outcome check); 180-d
+   [Supporting Evidence] 1. No durable growth engine | 2. United Kingdom opportunity | 3. Cost of inaction
+ENTITY ROOT CAUSE: {"metric": "Revenue", "headline": "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.", "stasis": {"periods": 5, "mean": 465.72, "cv": 0.029, "net_growth_pct": 0.2, "is_stasis": true, "headline": "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.", "confidence": 

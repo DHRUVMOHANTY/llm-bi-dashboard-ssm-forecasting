@@ -1,0 +1,675 @@
+{
+  "presentationId": "pres-6648a7a0-5984-45-6a4d52-medium",
+  "title": "Business Analytics Report",
+  "subtitle": "Risk Briefing",
+  "theme": {
+    "themeId": "luxury_corporate",
+    "accentOverride": "#ef4444"
+  },
+  "archetype": "risk_alert",
+  "verbosity": "medium",
+  "density": "standard",
+  "slideCount": 9,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Risk Briefing",
+      "description": "This Business review centres on product key up 1.4%, with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "June 11, 2026",
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation"
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "title": "What This Means",
+      "subtitle": "Drivers, risks and recommended actions",
+      "decision": {
+        "briefing": {
+          "summary": "The business shows adverse movement that needs attention. Decisions anchored to the Record Count forecast carry elevated risk — the projection is not well-supported by the available history. Recommended: Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count forecast.",
+          "keyTakeaways": [
+            "The business shows adverse movement that needs attention.",
+            "Decisions anchored to the Record Count forecast carry elevated risk — the projection is not well-supported by the available history.",
+            "Recommended: Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count forecast."
+          ],
+          "confidence": 0.6
+        },
+        "drivers": [],
+        "risks": [
+          {
+            "title": "Record Count outlook rests on weak evidence",
+            "type": "confidence",
+            "severity": 0.35,
+            "severityLabel": "low",
+            "confidence": 0.6,
+            "impact": "Decisions anchored to the Record Count forecast carry elevated risk — the projection is not well-supported by the available history.",
+            "timeframe": "over the next 12 months",
+            "evidence": [
+              "Forecast confidence for Record Count is low (1.00)."
+            ],
+            "metric": "Record Count"
+          }
+        ],
+        "recommendations": [
+          {
+            "title": "Stabilize the Record Count outlook",
+            "type": "stabilization",
+            "action": "Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count forecast.",
+            "rationale": "Decisions anchored to the Record Count forecast carry elevated risk — the projection is not well-supported by the available history.",
+            "expectedImpact": "Narrows the gap between the best- and worst-case Record Count scenarios, making plans more robust to surprise.",
+            "urgency": "moderate",
+            "confidence": 0.6,
+            "metric": "Record Count",
+            "supportingDrivers": [],
+            "supportingRisks": [
+              "Record Count outlook rests on weak evidence"
+            ],
+            "supportingForecasts": []
+          }
+        ],
+        "forecastOutlook": null,
+        "fallback": null,
+        "emptyMessages": {
+          "drivers": "No material drivers identified.",
+          "risks": "No material risks identified.",
+          "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+          "briefing",
+          "drivers",
+          "risks",
+          "recommendations",
+          "forecast"
+        ]
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_situation",
+      "act": "situation",
+      "label": "The Context",
+      "title": "The Context",
+      "headline": "The baseline — where things stood before the risk emerged.",
+      "hook": "Here is what changed.",
+      "points": [
+        "Record Count moved 1.0% year-over-year — a marginal shift from the prior period.",
+        "Order Line Item moved 1.0% year-over-year — a marginal shift from the prior period."
+      ]
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Product Key +1.4%",
+      "kpis": [
+        {
+          "label": "Product Key",
+          "value": "13.16M",
+          "trend": "positive",
+          "changePercent": 1.4,
+          "timeframe": "YoY",
+          "sparkline": [
+            444.0,
+            1671.0,
+            1301.0,
+            235.0,
+            1175.0,
+            223.0,
+            1044.0,
+            220.0,
+            1733.0,
+            1560.0,
+            2021.0,
+            528.0
+          ]
+        },
+        {
+          "label": "Customer Key",
+          "value": "563.56M",
+          "trend": "neutral",
+          "figureId": "customer_key"
+        },
+        {
+          "label": "Territory Key",
+          "value": "183.0K",
+          "trend": "positive",
+          "changePercent": 0.9,
+          "timeframe": "YoY",
+          "sparkline": [
+            8.0,
+            24.0,
+            30.0,
+            9.0,
+            18.0,
+            9.0,
+            20.0,
+            9.0,
+            24.0,
+            27.0,
+            28.0,
+            1.0
+          ]
+        },
+        {
+          "label": "Order Line Item",
+          "value": "58.5K",
+          "trend": "neutral",
+          "figureId": "order_line_item"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.47,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation"
+    },
+    {
+      "type": "section",
+      "id": "section_complication",
+      "act": "complication",
+      "label": "The Risk",
+      "title": "The Risk",
+      "headline": "This is the pattern that requires immediate leadership attention.",
+      "hook": "The window for response is narrowing.",
+      "points": [],
+      "drivers": []
+    },
+    {
+      "id": "slide_insights",
+      "type": "insight",
+      "title": "Key Business Insights",
+      "insights": [
+        {
+          "text": "3/1/2017 accounts for 1% of Record Count (306 of 29,481); lowest is 1/1/2017 (98).",
+          "severity": "positive",
+          "source": "Record Count",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "SO70714 accounts for 0% of Record Count (8 of 29,481); lowest is SO74132 (1).",
+          "severity": "positive",
+          "source": "Record Count",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "3/1/2017 accounts for 1% of Customer Key (5,916,373 of 563,561,874); lowest is 1/1/2017 (1,778,846).",
+          "severity": "positive",
+          "source": "Customer Key",
+          "tags": [
+            "top_performer"
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.41,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "standard",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "card_grid",
+        "cinematicLevel": 0.34
+      },
+      "act": "complication"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Product Key Analysis",
+      "chartType": "bar",
+      "summary": "Product Key comparison by Order Number",
+      "computedData": {
+        "categories": [
+          "SO70714",
+          "SO64042",
+          "SO62210",
+          "SO71961",
+          "SO64542",
+          "SO64043",
+          "SO63100",
+          "SO72927",
+          "SO61412",
+          "SO62984",
+          "SO65540",
+          "SO71388"
+        ],
+        "series": [
+          {
+            "name": "Product Key",
+            "data": [
+              3577.0,
+              3339.0,
+              3107.0,
+              3081.0,
+              3077.0,
+              3072.0,
+              3061.0,
+              3054.0,
+              3050.0,
+              3042.0,
+              3004.0,
+              2994.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Product Key moved +1.4% across the analysed period.",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Customer Key Analysis",
+      "chartType": "bar",
+      "summary": "Customer Key comparison by Order Number",
+      "computedData": {
+        "categories": [
+          "SO72927",
+          "SO63100",
+          "SO71079",
+          "SO68639",
+          "SO62682",
+          "SO65742",
+          "SO71553",
+          "SO72945",
+          "SO64043",
+          "SO72825",
+          "SO62341",
+          "SO67479"
+        ],
+        "series": [
+          {
+            "name": "Customer Key",
+            "data": [
+              184093.0,
+              170958.0,
+              159804.0,
+              158256.0,
+              156342.0,
+              154572.0,
+              153150.0,
+              152958.0,
+              148524.0,
+              147582.0,
+              147400.0,
+              147310.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Customer Key moved +3.6% across the analysed period.",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.5,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "standard",
+        "pacingRole": "close",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication"
+    },
+    {
+      "type": "section",
+      "id": "section_resolution",
+      "act": "resolution",
+      "label": "The Path Forward",
+      "title": "The Path Forward",
+      "headline": "Forecast and recommended actions to contain the risk.",
+      "hook": "",
+      "points": [
+        "Customer Key moved 1.0% year-over-year — a marginal shift from the prior period."
+      ],
+      "forecastOutlook": "Record Count forecast data is insufficient for a reliable projection.",
+      "forecastBase": "Insufficient historical data to generate a reliable base-case projection.",
+      "recommendations": [
+        {
+          "action": "Hold the Record Count trajectory and use this stable window to invest in the next growth lever.",
+          "expectedImpact": "Sustained, this 1.0% strengthens the performance base heading into the next planning cycle and creates room for strategic investment.",
+          "urgency": "medium"
+        },
+        {
+          "action": "Hold the Customer Key trajectory and use this stable window to invest in the next growth lever.",
+          "expectedImpact": "Sustained, this 1.0% strengthens the performance base heading into the next planning cycle and creates room for strategic investment.",
+          "urgency": "medium"
+        },
+        {
+          "action": "Monitor Order Line Item for directional confirmation before committing resources — the signal is not yet decisive enough to act on.",
+          "expectedImpact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Order Line Item.",
+          "urgency": "low"
+        }
+      ]
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": false,
+  "narrativeArc": {
+    "archetype_id": "risk_alert",
+    "title": "Risk Briefing",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Context",
+        "headline": "The baseline — where things stood before the risk emerged.",
+        "insights": [
+          {
+            "metric": "Record Count",
+            "observation": "Record Count moved 1.0% year-over-year — a marginal shift from the prior period.",
+            "driver": "Volume grew 1.0%, but confirm the gain is not masking margin compression — isolate unit economics per segment before scaling investment.",
+            "impact": "Performance is on track, with limited upside risk to current planning assumptions.",
+            "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Record Count for demand or margin reversals that could erode gains quickly.",
+            "opportunity": "Identifying the segments contributing most to this performance and reinforcing those conditions can create a durable, compounding advantage.",
+            "recommendation": "Maintain current trajectory for Record Count and use this stability window to invest in future growth levers.",
+            "severity": "medium",
+            "confidence": 0.419,
+            "polarity": "positive",
+            "category": "growth",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": 1.0379566500457922,
+            "source_kind": "signal"
+          },
+          {
+            "metric": "Order Line Item",
+            "observation": "Order Line Item moved 1.0% year-over-year — a marginal shift from the prior period.",
+            "driver": "Volume grew 1.0%, but confirm the gain is not masking margin compression — isolate unit economics per segment before scaling investment.",
+            "impact": "While contained for now, this warrants monitoring as an early-warning indicator of a potential structural shift.",
+            "risk": "Continued deterioration narrows the window for corrective action — each quarter of delay raises the cost and complexity of recovery.",
+            "opportunity": "Stabilizing the top-performing segments can arrest the decline and provide a platform for broader recovery.",
+            "recommendation": "Monitor Order Line Item closely over the next two periods and investigate early-stage drivers before the trend becomes structurally entrenched.",
+            "severity": "low",
+            "confidence": 0.274,
+            "polarity": "neutral",
+            "category": "general",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": 0.9946337628601701,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": "Here is what changed."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Risk",
+        "headline": "This is the pattern that requires immediate leadership attention.",
+        "insights": [],
+        "narrative_hook": "The window for response is narrowing."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Path Forward",
+        "headline": "Forecast and recommended actions to contain the risk.",
+        "insights": [
+          {
+            "metric": "Customer Key",
+            "observation": "Customer Key moved 1.0% year-over-year — a marginal shift from the prior period.",
+            "driver": "Volume grew 1.0%, but confirm the gain is not masking margin compression — isolate unit economics per segment before scaling investment.",
+            "impact": "Performance is on track, with limited upside risk to current planning assumptions.",
+            "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Customer Key for demand or margin reversals that could erode gains quickly.",
+            "opportunity": "Identifying the segments contributing most to this performance and reinforcing those conditions can create a durable, compounding advantage.",
+            "recommendation": "Maintain current trajectory for Customer Key and use this stability window to invest in future growth levers.",
+            "severity": "medium",
+            "confidence": 0.304,
+            "polarity": "positive",
+            "category": "growth",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": 1.0498178235527693,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Record Count",
+      "observation": "Record Count moved 1.0% year-over-year — a marginal shift from the prior period.",
+      "driver": "Volume grew 1.0%, but confirm the gain is not masking margin compression — isolate unit economics per segment before scaling investment.",
+      "impact": "Performance is on track, with limited upside risk to current planning assumptions.",
+      "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Record Count for demand or margin reversals that could erode gains quickly.",
+      "opportunity": "Identifying the segments contributing most to this performance and reinforcing those conditions can create a durable, compounding advantage.",
+      "recommendation": "Maintain current trajectory for Record Count and use this stability window to invest in future growth levers.",
+      "severity": "medium",
+      "confidence": 0.419,
+      "polarity": "positive",
+      "category": "growth",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": 1.0379566500457922,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Customer Key",
+      "observation": "Customer Key moved 1.0% year-over-year — a marginal shift from the prior period.",
+      "driver": "Volume grew 1.0%, but confirm the gain is not masking margin compression — isolate unit economics per segment before scaling investment.",
+      "impact": "Performance is on track, with limited upside risk to current planning assumptions.",
+      "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Customer Key for demand or margin reversals that could erode gains quickly.",
+      "opportunity": "Identifying the segments contributing most to this performance and reinforcing those conditions can create a durable, compounding advantage.",
+      "recommendation": "Maintain current trajectory for Customer Key and use this stability window to invest in future growth levers.",
+      "severity": "medium",
+      "confidence": 0.304,
+      "polarity": "positive",
+      "category": "growth",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": 1.0498178235527693,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Order Line Item",
+      "observation": "Order Line Item moved 1.0% year-over-year — a marginal shift from the prior period.",
+      "driver": "Volume grew 1.0%, but confirm the gain is not masking margin compression — isolate unit economics per segment before scaling investment.",
+      "impact": "While contained for now, this warrants monitoring as an early-warning indicator of a potential structural shift.",
+      "risk": "Continued deterioration narrows the window for corrective action — each quarter of delay raises the cost and complexity of recovery.",
+      "opportunity": "Stabilizing the top-performing segments can arrest the decline and provide a platform for broader recovery.",
+      "recommendation": "Monitor Order Line Item closely over the next two periods and investigate early-stage drivers before the trend becomes structurally entrenched.",
+      "severity": "low",
+      "confidence": 0.274,
+      "polarity": "neutral",
+      "category": "general",
+      "archetype_hints": [
+        "steady_state",
+        "growth_story"
+      ],
+      "magnitude_pct": 0.9946337628601701,
+      "source_kind": "signal"
+    }
+  ],
+  "recommendations": [
+    {
+      "metric": "Record Count",
+      "action": "Hold the Record Count trajectory and use this stable window to invest in the next growth lever.",
+      "rationale": "Record Count rose 1.0% year-over-year — a signal material enough to warrant a decision.",
+      "expected_impact": "Sustained, this 1.0% strengthens the performance base heading into the next planning cycle and creates room for strategic investment.",
+      "urgency": "medium",
+      "confidence": 0.39,
+      "confidence_label": "low",
+      "category": "growth",
+      "polarity": "positive"
+    },
+    {
+      "metric": "Customer Key",
+      "action": "Hold the Customer Key trajectory and use this stable window to invest in the next growth lever.",
+      "rationale": "Customer Key rose 1.0% year-over-year — a signal material enough to warrant a decision.",
+      "expected_impact": "Sustained, this 1.0% strengthens the performance base heading into the next planning cycle and creates room for strategic investment.",
+      "urgency": "medium",
+      "confidence": 0.3,
+      "confidence_label": "low",
+      "category": "growth",
+      "polarity": "positive"
+    },
+    {
+      "metric": "Order Line Item",
+      "action": "Monitor Order Line Item for directional confirmation before committing resources — the signal is not yet decisive enough to act on.",
+      "rationale": "Order Line Item rose 1.0% year-over-year — a signal material enough to warrant a decision.",
+      "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Order Line Item.",
+      "urgency": "low",
+      "confidence": 0.27,
+      "confidence_label": "low",
+      "category": "general",
+      "polarity": "neutral"
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "The business shows adverse movement that needs attention. Decisions anchored to the Record Count forecast carry elevated risk — the projection is not well-supported by the available history. Recommended: Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count forecast.",
+      "keyTakeaways": [
+        "The business shows adverse movement that needs attention.",
+        "Decisions anchored to the Record Count forecast carry elevated risk — the projection is not well-supported by the available history.",
+        "Recommended: Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count forecast."
+      ],
+      "confidence": 0.6
+    },
+    "drivers": [],
+    "risks": [
+      {
+        "title": "Record Count outlook rests on weak evidence",
+        "type": "confidence",
+        "severity": 0.35,
+        "severityLabel": "low",
+        "confidence": 0.6,
+        "impact": "Decisions anchored to the Record Count forecast carry elevated risk — the projection is not well-supported by the available history.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Forecast confidence for Record Count is low (1.00)."
+        ],
+        "metric": "Record Count"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Stabilize the Record Count outlook",
+        "type": "stabilization",
+        "action": "Gather more history (or a leading indicator) and plan against a range before committing targets to the Record Count forecast.",
+        "rationale": "Decisions anchored to the Record Count forecast carry elevated risk — the projection is not well-supported by the available history.",
+        "expectedImpact": "Narrows the gap between the best- and worst-case Record Count scenarios, making plans more robust to surprise.",
+        "urgency": "moderate",
+        "confidence": 0.6,
+        "metric": "Record Count",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Record Count outlook rests on weak evidence"
+        ],
+        "supportingForecasts": []
+      }
+    ],
+    "forecastOutlook": null,
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "order_line_item",
+      "metric": "Order Line Item",
+      "value": 58514.0,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "customer_key",
+      "metric": "Customer Key",
+      "value": 563561874.0,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 29481.0,
+      "delta_pct": null,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  }
+}

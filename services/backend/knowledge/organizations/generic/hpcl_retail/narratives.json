@@ -1,0 +1,13 @@
+{
+  "domain": "hpcl_retail",
+  "subject_singular": "the fuel-retail network",
+  "subject_plural": "outlets and regions",
+  "metric_noun": "sales",
+  "actor_terms": ["stations", "regions", "fuel grades", "campaigns"],
+  "motifs": [
+    "growth is volume-led or price-led (realisation)",
+    "blended-margin compression across the fuel mix",
+    "downtime as lost-sales exposure",
+    "loyalty and digital adoption lifting ARPC"
+  ]
+}

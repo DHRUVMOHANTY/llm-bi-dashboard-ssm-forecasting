@@ -1,0 +1,511 @@
+{
+  "dataset": "hpcl_retail",
+  "kind": "csv",
+  "semantic": {
+    "source_name": "hpcl_retail",
+    "measures": [
+      "Sales Liters",
+      "Revenue Inr",
+      "Temperature",
+      "Marketing Spend",
+      "Employee Count",
+      "Customer Satisfaction",
+      "Downtime Minutes",
+      "Record Count"
+    ],
+    "ratios": [
+      "Profit Margin",
+      "Digital Payments Percent",
+      "Average Value per Unit"
+    ],
+    "dimensions": [
+      "Region",
+      "City",
+      "Fuel Type",
+      "Campaign",
+      "Anomaly Flag"
+    ],
+    "dimension_count": 5,
+    "time_dimension": "Date",
+    "forecastable": true,
+    "entities": [
+      {
+        "name": "Huge",
+        "table": "hpcl_retail_huge",
+        "role": "fact",
+        "n_measures": 10,
+        "n_dimensions": 5,
+        "time_dims": [
+          "Date"
+        ]
+      }
+    ],
+    "relationships": [],
+    "relationship_count": 0,
+    "grain": {
+      "primary_fact": "Huge",
+      "grain_label": "Hpcl Retail Huge",
+      "raw": "primary_fact='Huge' table='hpcl_retail_huge' grain_label='Hpcl Retail Huge' centrality_score=0.0 selection_reason=\"'Huge' chosen as the Hpcl Retail Huge grain — richest strategic metrics, most measures, own time spine.\" candidates=[FactScore(entity='Huge', table='hpcl_retail_huge', grain_label='Hpcl"
+    },
+    "enrichment": {
+      "domain": "retail",
+      "confidence": 1.0,
+      "isConfident": true,
+      "label": "Retail / Wholesale",
+      "kpiConcepts": [
+        "margin",
+        "quantity"
+      ],
+      "measureConcepts": {
+        "Sales Liters": "quantity",
+        "Revenue Inr": "revenue",
+        "Profit Margin": "margin",
+        "Temperature": "other",
+        "Marketing Spend": "cost",
+        "Employee Count": "quantity",
+        "Customer Satisfaction": "rating",
+        "Downtime Minutes": "other",
+        "Digital Payments Percent": "other",
+        "Record Count": "quantity",
+        "Average Value per Unit": "revenue"
+      },
+      "metricNoun": "sales",
+      "n_annotations": 17,
+      "columns": [
+        {
+          "col": "Sales_Liters",
+          "role": null,
+          "evidence": "name=sales in physical volume unit → quantity"
+        },
+        {
+          "col": "Revenue_INR",
+          "role": null,
+          "evidence": "name=revenue/sales/gmv"
+        },
+        {
+          "col": "Profit_Margin",
+          "role": null,
+          "evidence": "percent + 'margin'"
+        },
+        {
+          "col": "Temperature",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "Marketing_Spend",
+          "role": null,
+          "evidence": "name=cost/freight/expense"
+        },
+        {
+          "col": "Employee_Count",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "Customer_Satisfaction",
+          "role": null,
+          "evidence": "name=rating/review"
+        },
+        {
+          "col": "Downtime_Minutes",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "Digital_Payments_Percent",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "Sales_Liters",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "Region",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "City",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "Fuel_Type",
+          "role": null,
+          "evidence": "low-cardinality status/state"
+        },
+        {
+          "col": "Campaign",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "Anomaly_Flag",
+          "role": null,
+          "evidence": "low-cardinality status/state"
+        },
+        {
+          "col": "Date",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "Average Value per Unit",
+          "role": null,
+          "evidence": "currency, unnamed → assume value"
+        }
+      ]
+    },
+    "ekl_evidence_hits": 0
+  },
+  "reply": "Built the full package (dashboard, presentation, memo) — one analysis, three surfaces, same story.",
+  "artifact_kinds": [
+    "dashboard",
+    "presentation",
+    "memo"
+  ],
+  "story_thesis": {
+    "headline": "Sales Has Plateaued",
+    "situation": {
+      "currentState": "Revenue Inr is growing, with clear contributing drivers.",
+      "trendState": "stable",
+      "confidence": 0.914
+    },
+    "supportingPoints": [
+      "Revenue Inr growth is concentrated — 0 alone drove 102% of the change MoM.",
+      "A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth.",
+      "Revenue Inr is projected to decline 14% over the next 12 months."
+    ],
+    "businessConsequence": "Revenue Inr growth is concentrated — 0 alone drove 102% of the change MoM.",
+    "confidence": 0.95,
+    "whatIsHappening": "Revenue Inr is growing, with clear contributing drivers.",
+    "whyItMatters": "Revenue Inr growth is concentrated — 0 alone drove 102% of the change MoM.",
+    "whatToDo": "Diversify Revenue Inr beyond 0"
+  },
+  "artifacts": {
+    "dashboard": {
+      "present": true,
+      "widget_count": 8,
+      "widget_types": [
+        "chart",
+        "forecast",
+        "kpi"
+      ],
+      "kpis": [
+        "Revenue Inr",
+        "Marketing Spend",
+        "Sales Liters",
+        "Projected Revenue Inr (per month)",
+        "Projected Record Count (per month)"
+      ],
+      "insight_titles": [],
+      "chart_titles": [
+        "Trend Chart · Revenue Inr by Date",
+        "Customer Contribution · Revenue Inr by Region",
+        "Forecast · Revenue Inr"
+      ],
+      "quality": {
+        "overall_score": 0.918,
+        "component_scores": {
+          "prompt_coverage": 1.0,
+          "metric_quality": 1.0,
+          "insight_diversity": 0.6,
+          "filter_coverage": 0.782,
+          "forecast_coverage": 1.0,
+          "layout_quality": 1.0
+        },
+        "strengths": [
+          "prompt_coverage",
+          "metric_quality",
+          "filter_coverage",
+          "forecast_coverage",
+          "layout_quality"
+        ],
+        "weaknesses": [],
+        "recommendations": [],
+        "renderable": true,
+        "repairs_applied": []
+      },
+      "sections": [
+        "Key Metrics",
+        "Executive Summary",
+        "Growth Analysis",
+        "Customer Analysis",
+        "Forecast & Outlook"
+      ],
+      "section_supported": [
+        [
+          "kpi_overview",
+          true
+        ],
+        [
+          "growth_analysis",
+          true
+        ],
+        [
+          "customer_analysis",
+          true
+        ],
+        [
+          "forecast_outlook",
+          true
+        ]
+      ],
+      "prompt_coverage": 1.0,
+      "filters": [
+        null,
+        null,
+        null
+      ],
+      "executiveSummary": {},
+      "forecast_present": true,
+      "headline": "Sales Has Plateaued",
+      "industry": "Business",
+      "governanceVerdict": {
+        "direction": "flat",
+        "passed": false,
+        "quarantined": true,
+        "consistencyScore": 0,
+        "criticalContradictions": 4,
+        "reason": "4 critical contradiction(s); consistency 0/100 (floor 80).",
+        "changes": {
+          "memo": [
+            "forecast confidence capped to decision (Low)",
+            "neutralised contradictory/banned legacy prose",
+            "stripped recommendations",
+            "stripped outlook",
+            "stripped highlights",
+            "stripped 7 narrative memo section(s)",
+            "stamped governance quarantine notice"
+          ],
+          "presentation": [
+            "collapsed 1 empty scaffold slide(s)",
+            "neutralised contradictory/banned legacy prose",
+            "removed manufactured 'Number to Watch' stat slide",
+            "reconciled hero subtitle/description to the headline",
+            "stripped executiveInsights",
+            "stripped narrativeArc",
+            "stripped recommendations",
+            "removed 4 narrative slide(s)",
+            "stamped governance quarantine notice"
+          ],
+          "dashboard": [
+            "neutralised contradictory/banned legacy prose",
+            "traceability: -3 unsupported rec(s)",
+            "stripped executiveInsights",
+            "stripped forecastNarrative",
+            "stripped recommendations",
+            "stripped analysis",
+            "stripped executiveSummary",
+            "stripped 5 insight widget(s)",
+            "stamped governance quarantine notice"
+          ]
+        }
+      },
+      "title": "hpcl_retail Analytics"
+    },
+    "presentation": {
+      "present": true,
+      "slide_count": 7,
+      "slide_types": [
+        "hero",
+        "kpi",
+        "chart",
+        "chart",
+        "decisionRecommendation",
+        "outcomeScenarios",
+        "executionRoadmap"
+      ],
+      "story_roles": [
+        "opening",
+        "situation",
+        "evidence",
+        "evidence",
+        "decision",
+        "action",
+        "action"
+      ],
+      "storyPlan_present": true,
+      "storyArc": [
+        "opening",
+        "situation",
+        "complication",
+        "evidence",
+        "decision",
+        "appendix"
+      ],
+      "has_focal_stat": false,
+      "hero": "Business Analytics Report",
+      "qualityAudit": {
+        "descriptive": 3,
+        "diagnostic": 3,
+        "predictive": 0,
+        "prescriptive": 4,
+        "quality_score": 0.7,
+        "valid_slides": 7,
+        "total_slides": 10,
+        "slides": [
+          {
+            "id": "decision",
+            "type": "decision",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_narrative",
+            "type": "narrative",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_stat",
+            "type": "stat",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_kpi",
+            "type": "kpi",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_chart_0",
+            "type": "chart",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_insights",
+            "type": "insight",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_chart_1",
+            "type": "chart",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_forecast",
+            "type": "forecast",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_recommendations",
+            "type": "recommendation",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_summary",
+            "type": "summary",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          }
+        ]
+      },
+      "headline": "Sales Has Plateaued",
+      "title": "Business Analytics Report"
+    },
+    "memo": {
+      "present": true,
+      "sections": [
+        "Decision Required",
+        "Expected Outcomes",
+        "Execution Plan"
+      ],
+      "word_count": 738,
+      "summary": "Revenue Inr moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "recommendations": null,
+      "metrics": [
+        {
+          "label": "Revenue Inr",
+          "value": "₹36.9B",
+          "change": 5.3,
+          "format": "currency",
+          "timeframe": "YoY",
+          "figureId": "revenue_inr"
+        },
+        {
+          "label": "Marketing Spend",
+          "value": "₹2.0B",
+          "change": 3.0,
+          "format": "currency",
+          "timeframe": "YoY",
+          "figureId": "marketing_spend"
+        },
+        {
+          "label": "Sales Liters",
+          "value": "377.11M",
+          "change": 5.2,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "sales_liters"
+        },
+        {
+          "label": "Record Count",
+          "value": "29.2K",
+          "change": null,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "record_count"
+        }
+      ],
+      "decision_present": true,
+      "headline": "Sales Has Plateaued",
+      "title": "Business: The Growth Story"
+    }
+  },
+  "ekl_resolve": {
+    "n_columns": 0,
+    "domain": null,
+    "mapped": 0
+  },
+  "status": "ok"
+}

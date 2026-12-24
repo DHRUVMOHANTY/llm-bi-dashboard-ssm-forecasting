@@ -1,0 +1,2349 @@
+{
+    "dashboardId": "sem-hpcl51d-detailed",
+    "title": "hpcl51d Analytics",
+    "description": "Semantic dashboard generated from 1 business entities via the analytical runtime.",
+    "industry": "Business",
+    "datasetId": "csv:/app/data/hpcl_retail_huge.csv",
+    "source": {
+        "semantic": true,
+        "entities": [
+            "Huge"
+        ]
+    },
+    "theme": {
+        "themeId": "forecast"
+    },
+    "verbosity": "detailed",
+    "density": "compact",
+    "gridRowHeight": 72,
+    "gridMargin": 10,
+    "filters": [
+        {
+            "id": "flt_date",
+            "field": "Date",
+            "label": "Date",
+            "type": "date_range",
+            "reasons": [
+                "primary time dimension"
+            ],
+            "score": 1.0,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_region",
+            "field": "Region",
+            "label": "Region",
+            "type": "multiselect",
+            "options": [
+                "West",
+                "South",
+                "East",
+                "North"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "drill hierarchy level",
+                "ideal cardinality"
+            ],
+            "score": 0.75,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_city",
+            "field": "City",
+            "label": "City",
+            "type": "multiselect",
+            "options": [
+                "Pune",
+                "Kolkata",
+                "Lucknow",
+                "Chennai",
+                "Ahmedabad",
+                "Bhubaneswar",
+                "Mumbai",
+                "Bangalore",
+                "Patna",
+                "Jaipur",
+                "Chandigarh",
+                "Hyderabad",
+                "Kochi",
+                "Surat",
+                "Delhi",
+                "Ranchi"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "drill hierarchy level",
+                "ideal cardinality"
+            ],
+            "score": 0.69,
+            "tier": "primary"
+        }
+    ],
+    "filterSet": {
+        "primary": [
+            {
+                "id": "flt_date",
+                "field": "Date",
+                "label": "Date",
+                "type": "date_range",
+                "reasons": [
+                    "primary time dimension"
+                ],
+                "score": 1.0,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_region",
+                "field": "Region",
+                "label": "Region",
+                "type": "multiselect",
+                "options": [
+                    "West",
+                    "South",
+                    "East",
+                    "North"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level",
+                    "ideal cardinality"
+                ],
+                "score": 0.75,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_city",
+                "field": "City",
+                "label": "City",
+                "type": "multiselect",
+                "options": [
+                    "Pune",
+                    "Kolkata",
+                    "Lucknow",
+                    "Chennai",
+                    "Ahmedabad",
+                    "Bhubaneswar",
+                    "Mumbai",
+                    "Bangalore",
+                    "Patna",
+                    "Jaipur",
+                    "Chandigarh",
+                    "Hyderabad",
+                    "Kochi",
+                    "Surat",
+                    "Delhi",
+                    "Ranchi"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level",
+                    "ideal cardinality"
+                ],
+                "score": 0.69,
+                "tier": "primary"
+            }
+        ],
+        "secondary": [
+            {
+                "id": "flt_campaign",
+                "field": "Campaign",
+                "label": "Campaign",
+                "type": "multiselect",
+                "options": [
+                    "Festival Boost",
+                    "Premium Drive",
+                    "Fuel Cashback",
+                    "Weekend Promo",
+                    "Corporate Offer",
+                    "EV Push"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.47,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_fuel_type",
+                "field": "Fuel Type",
+                "label": "Fuel Type",
+                "type": "multiselect",
+                "options": [
+                    "Petrol",
+                    "Diesel",
+                    "Premium Petrol",
+                    "CNG",
+                    "EV Charging"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.47,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_anomaly_flag",
+                "field": "Anomaly Flag",
+                "label": "Anomaly Flag",
+                "type": "multiselect",
+                "options": [
+                    "0",
+                    "1"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            }
+        ]
+    },
+    "sections": [
+        {
+            "id": "kpi_overview",
+            "title": "Key Metrics",
+            "description": "Strategic top-line metrics"
+        },
+        {
+            "id": "executive_summary",
+            "title": "Executive Summary",
+            "description": "At-a-glance briefing"
+        },
+        {
+            "id": "growth_analysis",
+            "title": "Growth Analysis",
+            "description": "Trend and momentum over time"
+        },
+        {
+            "id": "customer_analysis",
+            "title": "Customer Analysis",
+            "description": "Contribution and segments"
+        },
+        {
+            "id": "forecast_outlook",
+            "title": "Forecast & Outlook",
+            "description": "Demand projection and confidence"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "kpi_revenue_inr",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "Revenue Inr",
+            "metric": "Revenue Inr",
+            "aggregation": "SUM",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "MoM",
+                "changePercent": 5.35
+            },
+            "computedData": {
+                "value": 36858408023.0,
+                "changePercent": 5.3,
+                "sparkline": [
+                    3306362570.0,
+                    3150767450.0,
+                    3357126249.0,
+                    2897160047.0,
+                    2737419364.0,
+                    2771082723.0,
+                    3239864449.0,
+                    3533868513.0,
+                    3298462413.0,
+                    3055319730.0,
+                    2683667591.0,
+                    2827306924.0
+                ]
+            }
+        },
+        {
+            "id": "kpi_marketing_spend",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "Marketing Spend",
+            "metric": "Marketing Spend",
+            "aggregation": "SUM",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "MoM",
+                "changePercent": 3.01
+            },
+            "computedData": {
+                "value": 2047115771.0,
+                "changePercent": 3.0,
+                "sparkline": [
+                    173682306.0,
+                    156504720.0,
+                    174472062.0,
+                    165459609.0,
+                    170202910.0,
+                    168076655.0,
+                    174964981.0,
+                    176357377.0,
+                    168921151.0,
+                    175346355.0,
+                    169020336.0,
+                    174107309.0
+                ]
+            }
+        },
+        {
+            "id": "kpi_sales_liters",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "Sales Liters",
+            "metric": "Sales Liters",
+            "aggregation": "SUM",
+            "format": "number",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "MoM",
+                "changePercent": 5.23
+            },
+            "computedData": {
+                "value": 377114349.0,
+                "changePercent": 5.2,
+                "sparkline": [
+                    33816271.0,
+                    32207265.0,
+                    34340328.0,
+                    29655717.0,
+                    28016038.0,
+                    28366716.0,
+                    33119197.0,
+                    36173673.0,
+                    33733712.0,
+                    31253099.0,
+                    27496583.0,
+                    28935750.0
+                ]
+            }
+        },
+        {
+            "id": "exec_insight_0",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Revenue Inr led by West (25%)",
+            "text": "West accounts for 25% of Revenue Inr ($9,232,775,156 of $36,858,408,023); lowest is North ($9,207,981,538).",
+            "severity": "info",
+            "tags": [
+                "Revenue Inr",
+                "Region"
+            ]
+        },
+        {
+            "id": "exec_insight_1",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Revenue Inr led by Festival Boost (17%)",
+            "text": "Festival Boost accounts for 17% of Revenue Inr ($6,228,888,666 of $36,858,408,023); lowest is EV Push ($6,016,926,533).",
+            "severity": "info",
+            "tags": [
+                "Revenue Inr",
+                "Campaign"
+            ]
+        },
+        {
+            "id": "exec_insight_2",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Revenue Inr is forecastable",
+            "text": "Revenue Inr has a clean time spine (Date) \u2014 projectable with the SSM forecaster.",
+            "severity": "info",
+            "tags": [
+                "Revenue Inr",
+                "Date"
+            ]
+        },
+        {
+            "id": "exec_insight_3",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Marketing Spend led by South (25%)",
+            "text": "South accounts for 25% of Marketing Spend ($513,005,581 of $2,047,115,771); lowest is West ($510,302,253).",
+            "severity": "info",
+            "tags": [
+                "Marketing Spend",
+                "Region"
+            ]
+        },
+        {
+            "id": "exec_insight_4",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Marketing Spend led by Festival Boost (17%)",
+            "text": "Festival Boost accounts for 17% of Marketing Spend ($349,009,526 of $2,047,115,771); lowest is EV Push ($333,105,681).",
+            "severity": "info",
+            "tags": [
+                "Marketing Spend",
+                "Campaign"
+            ]
+        },
+        {
+            "id": "growth_analysis_chart_2",
+            "type": "chart",
+            "section": "growth_analysis",
+            "title": "Trend Chart \u00b7 Revenue Inr by Date",
+            "chartType": "line",
+            "aggregation": "SUM",
+            "filters": [],
+            "style": {
+                "showLegend": true,
+                "smoothLines": true
+            },
+            "xAxis": "Date",
+            "yAxis": "Revenue Inr",
+            "computedData": {
+                "categories": [
+                    "2025-01-01",
+                    "2025-02-01",
+                    "2025-03-01",
+                    "2025-04-01",
+                    "2025-05-01",
+                    "2025-06-01",
+                    "2025-07-01",
+                    "2025-08-01",
+                    "2025-09-01",
+                    "2025-10-01",
+                    "2025-11-01",
+                    "2025-12-01"
+                ],
+                "series": [
+                    {
+                        "name": "Revenue Inr",
+                        "data": [
+                            3306362570.0,
+                            3150767450.0,
+                            3357126249.0,
+                            2897160047.0,
+                            2737419364.0,
+                            2771082723.0,
+                            3239864449.0,
+                            3533868513.0,
+                            3298462413.0,
+                            3055319730.0,
+                            2683667591.0,
+                            2827306924.0
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "customer_analysis_chart_1",
+            "type": "chart",
+            "section": "customer_analysis",
+            "title": "Customer Contribution \u00b7 Revenue Inr by Region",
+            "chartType": "bar",
+            "aggregation": "SUM",
+            "filters": [],
+            "style": {
+                "showLegend": true,
+                "smoothLines": false
+            },
+            "xAxis": "Region",
+            "yAxis": "Revenue Inr",
+            "computedData": {
+                "categories": [
+                    "West",
+                    "South",
+                    "East",
+                    "North"
+                ],
+                "series": [
+                    {
+                        "name": "Revenue Inr",
+                        "data": [
+                            9232775156.0,
+                            9209534870.0,
+                            9208116459.0,
+                            9207981538.0
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "forecast_outlook_forecast_chart",
+            "type": "forecast",
+            "section": "forecast_outlook",
+            "title": "Forecast \u00b7 Revenue Inr",
+            "metric": "Revenue Inr",
+            "model": "Mamba SSM",
+            "forecastDays": 360,
+            "confidenceInterval": true,
+            "artifactId": "artifact-revenue_inr",
+            "forecastMeta": {
+                "model": "Mamba SSM",
+                "model_id": "exponential_smoothing_fallback",
+                "horizon_steps": 12,
+                "grain": "month",
+                "horizon_days": 360,
+                "horizon_label": "360 Days",
+                "confidence": 0.806,
+                "confidence_pct": 81,
+                "confidence_label": "high",
+                "interval_pct": 95
+            },
+            "computedData": {
+                "historical": [
+                    3306362570.0,
+                    3150767450.0,
+                    3357126249.0,
+                    2897160047.0,
+                    2737419364.0,
+                    2771082723.0,
+                    3239864449.0,
+                    3533868513.0,
+                    3298462413.0,
+                    3055319730.0,
+                    2683667591.0,
+                    2827306924.0
+                ],
+                "forecast": [
+                    2922917610.3767824,
+                    2879367097.1040554,
+                    2835816583.831328,
+                    2792266070.558601,
+                    2748715557.2858734,
+                    2705165044.0131464,
+                    2661614530.740419,
+                    2618064017.467692,
+                    2574513504.1949644,
+                    2530962990.9222374,
+                    2487412477.64951,
+                    2443861964.3767824
+                ],
+                "lower": [
+                    2652234811.7093663,
+                    2608684298.4366393,
+                    2565133785.163912,
+                    2521583271.891185,
+                    2478032758.6184573,
+                    2434482245.3457303,
+                    2390931732.073003,
+                    2347381218.800276,
+                    2303830705.5275483,
+                    2260280192.2548213,
+                    2216729678.982094,
+                    2173179165.7093663
+                ],
+                "upper": [
+                    3193600409.0441985,
+                    3150049895.7714715,
+                    3106499382.498744,
+                    3062948869.226017,
+                    3019398355.9532895,
+                    2975847842.6805625,
+                    2932297329.407835,
+                    2888746816.135108,
+                    2845196302.8623805,
+                    2801645789.5896535,
+                    2758095276.316926,
+                    2714544763.0441985
+                ],
+                "labels": [
+                    "2025-01-01",
+                    "2025-02-01",
+                    "2025-03-01",
+                    "2025-04-01",
+                    "2025-05-01",
+                    "2025-06-01",
+                    "2025-07-01",
+                    "2025-08-01",
+                    "2025-09-01",
+                    "2025-10-01",
+                    "2025-11-01",
+                    "2025-12-01",
+                    "2026-01-01",
+                    "2026-02-01",
+                    "2026-03-01",
+                    "2026-04-01",
+                    "2026-05-01",
+                    "2026-06-01",
+                    "2026-07-01",
+                    "2026-08-01",
+                    "2026-09-01",
+                    "2026-10-01",
+                    "2026-11-01",
+                    "2026-12-01"
+                ]
+            }
+        },
+        {
+            "id": "forecast_outlook_proj_revenue_inr",
+            "type": "kpi",
+            "section": "forecast_outlook",
+            "title": "Projected Revenue Inr (per month)",
+            "metric": "Revenue Inr",
+            "format": "currency",
+            "grainLabel": "per month",
+            "comparison": {
+                "type": "percentage_change",
+                "label": "projected per month \u00b7 next 12 months",
+                "changePercent": -13.56
+            },
+            "computedData": {
+                "value": 2443861964.38,
+                "changePercent": -13.56,
+                "sparkline": [
+                    2922917610.3767824,
+                    2879367097.1040554,
+                    2835816583.831328,
+                    2792266070.558601,
+                    2748715557.2858734,
+                    2705165044.0131464,
+                    2661614530.740419,
+                    2618064017.467692,
+                    2574513504.1949644,
+                    2530962990.9222374,
+                    2487412477.64951,
+                    2443861964.3767824
+                ]
+            }
+        },
+        {
+            "id": "forecast_outlook_proj_record_count",
+            "type": "kpi",
+            "section": "forecast_outlook",
+            "title": "Projected Record Count (per month)",
+            "metric": "Record Count",
+            "format": "number",
+            "grainLabel": "per month",
+            "comparison": {
+                "type": "percentage_change",
+                "label": "projected per month \u00b7 next 12 months",
+                "changePercent": -1.26
+            },
+            "computedData": {
+                "value": 2448.73,
+                "changePercent": -1.26,
+                "sparkline": [
+                    2448.7270499671995,
+                    2448.7270499671995,
+                    2448.7270499671995,
+                    2448.7270499671995,
+                    2448.7270499671995,
+                    2448.7270499671995,
+                    2448.7270499671995,
+                    2448.7270499671995,
+                    2448.7270499671995,
+                    2448.7270499671995,
+                    2448.7270499671995,
+                    2448.7270499671995
+                ]
+            }
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_kpi_overview",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_revenue_inr",
+            "x": 0,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_marketing_spend",
+            "x": 3,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_sales_liters",
+            "x": 6,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_record_count",
+            "x": 9,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "exec_summary",
+            "x": 0,
+            "y": 5,
+            "w": 12,
+            "h": 2,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "exec_insight_0",
+            "x": 0,
+            "y": 7,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_1",
+            "x": 4,
+            "y": 7,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_2",
+            "x": 8,
+            "y": 7,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_3",
+            "x": 0,
+            "y": 10,
+            "w": 6,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_4",
+            "x": 6,
+            "y": 10,
+            "w": 6,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_growth_analysis",
+            "x": 0,
+            "y": 13,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "growth_analysis_chart_2",
+            "x": 0,
+            "y": 14,
+            "w": 12,
+            "h": 5,
+            "minW": 4,
+            "minH": 3
+        },
+        {
+            "widgetId": "__section_customer_analysis",
+            "x": 0,
+            "y": 19,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "customer_analysis_chart_1",
+            "x": 0,
+            "y": 20,
+            "w": 12,
+            "h": 5,
+            "minW": 4,
+            "minH": 3
+        },
+        {
+            "widgetId": "__section_forecast_outlook",
+            "x": 0,
+            "y": 25,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "forecast_outlook_forecast_chart",
+            "x": 0,
+            "y": 26,
+            "w": 12,
+            "h": 6,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "forecast_outlook_forecast_narr",
+            "x": 0,
+            "y": 32,
+            "w": 12,
+            "h": 2,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "forecast_outlook_proj_revenue_inr",
+            "x": 0,
+            "y": 34,
+            "w": 6,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "forecast_outlook_proj_record_count",
+            "x": 6,
+            "y": 34,
+            "w": 6,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        }
+    ],
+    "archetype": "steady_state",
+    "intent": {
+        "themes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "focus": [],
+        "promptDriven": false,
+        "confidence": 0.0,
+        "matched": {},
+        "prompt": "Create a full executive package with dashboard, presentation and memo. detailed"
+    },
+    "sectionPlan": {
+        "sections": [
+            {
+                "id": "kpi_overview",
+                "title": "KPI Overview",
+                "description": "Strategic top-line metrics",
+                "theme": "revenue",
+                "intentPriority": 0.55,
+                "modelSupport": 1.0,
+                "score": 0.55,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "growth_analysis",
+                "title": "Growth Analysis",
+                "description": "Trend and momentum over time",
+                "theme": "growth",
+                "intentPriority": 0.495,
+                "modelSupport": 1.0,
+                "score": 0.495,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "customer_analysis",
+                "title": "Customer Analysis",
+                "description": "Contribution and segments",
+                "theme": "customer",
+                "intentPriority": 0.451,
+                "modelSupport": 0.5,
+                "score": 0.2255,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "forecast_outlook",
+                "title": "Forecast & Outlook",
+                "description": "Demand projection and confidence",
+                "theme": "forecast",
+                "intentPriority": 0.4675,
+                "modelSupport": 1.0,
+                "score": 0.4675,
+                "supported": true,
+                "matchedToken": null
+            }
+        ],
+        "requestedThemes": [
+            "revenue",
+            "growth",
+            "customer",
+            "forecast"
+        ],
+        "coveredThemes": [
+            "customer",
+            "forecast",
+            "growth",
+            "revenue"
+        ],
+        "promptCoverage": 1.0
+    },
+    "drillPaths": [
+        {
+            "name": "Huge Geography",
+            "kind": "geographic",
+            "levels": [
+                "Region",
+                "City"
+            ],
+            "confidence": 0.9
+        },
+        {
+            "name": "Date Calendar",
+            "kind": "time",
+            "levels": [
+                "Year",
+                "Quarter",
+                "Month",
+                "Day"
+            ],
+            "confidence": 1.0
+        }
+    ],
+    "validation": {
+        "accepted": [
+            "Revenue Inr by Date \u2014 accepted (score 1.01)",
+            "Revenue Inr by Region \u2014 accepted (score 1.04)"
+        ],
+        "repaired": [],
+        "rejected": []
+    },
+    "sectionWidgets": [
+        {
+            "section": "growth_analysis",
+            "support_score": 0.495,
+            "selected_widgets": [
+                "Trend Chart"
+            ],
+            "rejected_widgets": [
+                {
+                    "label": "Growth KPI",
+                    "reason": "duplicate growth KPI (= headline measure)"
+                },
+                {
+                    "label": "Time Comparison",
+                    "reason": "duplicate growth KPI (= headline measure)"
+                }
+            ],
+            "reason": "3 widget(s) selected from growth intent map"
+        },
+        {
+            "section": "customer_analysis",
+            "support_score": 0.226,
+            "selected_widgets": [
+                "Customer Contribution"
+            ],
+            "rejected_widgets": [
+                {
+                    "label": "Customer Growth",
+                    "reason": "no customer count measure"
+                }
+            ],
+            "reason": "1 widget(s) selected from customer intent map"
+        },
+        {
+            "section": "forecast_outlook",
+            "support_score": 0.468,
+            "selected_widgets": [
+                "Forecast Chart",
+                "Forecast Narrative",
+                "Projected Revenue Inr",
+                "Projected Record Count"
+            ],
+            "rejected_widgets": [],
+            "reason": "forecast rendered from Mamba projection"
+        }
+    ],
+    "forecast": [
+        {
+            "selected_metric": "Revenue Inr",
+            "forecast_quality": 0.806,
+            "confidence": 0.806,
+            "horizon": 12,
+            "quality_label": "high",
+            "renderable": true,
+            "reason": "12 periods of history, high reliability"
+        },
+        {
+            "selected_metric": "Record Count",
+            "forecast_quality": 0.862,
+            "confidence": 0.862,
+            "horizon": 12,
+            "quality_label": "high",
+            "renderable": true,
+            "reason": "12 periods of history, high reliability"
+        }
+    ],
+    "executiveSummary": {
+        "summary": "Across outlets, products and customers, sales has held broadly flat over the period. Revenue Inr moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. Revenue Inr stands at $36.9B. West accounts for 25% of Revenue Inr ($9,232,775,156 of $36,858,408,023); lowest is North ($9,207,981,538). The business is in a growth posture.",
+        "summaryReason": "summary from performance, growth, driver, forecast, posture; polarity=positive",
+        "selectedFindings": [
+            {
+                "category": "geography",
+                "title": "Revenue Inr led by West (25%)",
+                "detail": "West accounts for 25% of Revenue Inr ($9,232,775,156 of $36,858,408,023); lowest is North ($9,207,981,538).",
+                "severity": "info",
+                "score": 78.408,
+                "column": "Revenue Inr",
+                "dimension": "Region"
+            },
+            {
+                "category": "growth",
+                "title": "Revenue Inr led by Festival Boost (17%)",
+                "detail": "Festival Boost accounts for 17% of Revenue Inr ($6,228,888,666 of $36,858,408,023); lowest is EV Push ($6,016,926,533).",
+                "severity": "info",
+                "score": 71.6925,
+                "column": "Revenue Inr",
+                "dimension": "Campaign"
+            },
+            {
+                "category": "forecast",
+                "title": "Revenue Inr is forecastable",
+                "detail": "Revenue Inr has a clean time spine (Date) \u2014 projectable with the SSM forecaster.",
+                "severity": "info",
+                "score": 49.5,
+                "column": "Revenue Inr",
+                "dimension": "Date"
+            },
+            {
+                "category": "geography",
+                "title": "Marketing Spend led by South (25%)",
+                "detail": "South accounts for 25% of Marketing Spend ($513,005,581 of $2,047,115,771); lowest is West ($510,302,253).",
+                "severity": "info",
+                "score": 70.5692,
+                "column": "Marketing Spend",
+                "dimension": "Region"
+            },
+            {
+                "category": "growth",
+                "title": "Marketing Spend led by Festival Boost (17%)",
+                "detail": "Festival Boost accounts for 17% of Marketing Spend ($349,009,526 of $2,047,115,771); lowest is EV Push ($333,105,681).",
+                "severity": "info",
+                "score": 63.9928,
+                "column": "Marketing Spend",
+                "dimension": "Campaign"
+            }
+        ],
+        "excludedFindings": [
+            {
+                "category": "geography",
+                "title": "Revenue Inr led by Pune (6%)",
+                "detail": "Pune accounts for 6% of Revenue Inr ($2,322,787,854 of $36,858,408,023); lowest is Ranchi ($2,283,377,142).",
+                "severity": "info",
+                "score": 62.94749999999999,
+                "column": "Revenue Inr",
+                "dimension": "City"
+            },
+            {
+                "category": "geography",
+                "title": "Marketing Spend led by Chennai (6%)",
+                "detail": "Chennai accounts for 6% of Marketing Spend ($130,838,333 of $2,047,115,771); lowest is Ranchi ($126,290,157).",
+                "severity": "info",
+                "score": 55.268,
+                "column": "Marketing Spend",
+                "dimension": "City"
+            },
+            {
+                "category": "geography",
+                "title": "Sales Liters led by West (25%)",
+                "detail": "West accounts for 25% of Sales Liters (94,496,494 of 377,114,349); lowest is North (94,184,218).",
+                "severity": "info",
+                "score": 53.239900000000006,
+                "column": "Sales Liters",
+                "dimension": "Region"
+            },
+            {
+                "category": "growth",
+                "title": "Sales Liters led by Premium Drive (17%)",
+                "detail": "Premium Drive accounts for 17% of Sales Liters (63,697,519 of 377,114,349); lowest is EV Push (61,529,495).",
+                "severity": "info",
+                "score": 47.813500000000005,
+                "column": "Sales Liters",
+                "dimension": "Campaign"
+            },
+            {
+                "category": "geography",
+                "title": "Sales Liters led by Pune (6%)",
+                "detail": "Pune accounts for 6% of Sales Liters (23,792,156 of 377,114,349); lowest is Ranchi (23,355,076).",
+                "severity": "info",
+                "score": 40.7645,
+                "column": "Sales Liters",
+                "dimension": "City"
+            }
+        ],
+        "diversityScore": 0.6,
+        "polarity": "positive",
+        "headline": "Sales Has Plateaued"
+    },
+    "quality": {
+        "overall_score": 0.918,
+        "component_scores": {
+            "prompt_coverage": 1.0,
+            "metric_quality": 1.0,
+            "insight_diversity": 0.6,
+            "filter_coverage": 0.782,
+            "forecast_coverage": 1.0,
+            "layout_quality": 1.0
+        },
+        "strengths": [
+            "prompt_coverage",
+            "metric_quality",
+            "filter_coverage",
+            "forecast_coverage",
+            "layout_quality"
+        ],
+        "weaknesses": [],
+        "recommendations": [],
+        "renderable": true,
+        "repairs_applied": []
+    },
+    "executiveInsights": [],
+    "forecastNarrative": {
+        "metric": "Revenue Inr",
+        "headline": "Sales Has Plateaued",
+        "baseCase": "This assumes no structural change to current trend drivers.",
+        "bestCase": "The best-case scenario puts Revenue Inr at $2714.5M at the horizon \u2014 the upper bound if early recovery measures gain traction.",
+        "worstCase": "",
+        "confidence": "Forecast confidence is high \u2014 12 periods of history support this projection. Use it as a reliable planning anchor."
+    },
+    "renderedFigures": [
+        {
+            "figure_id": "revenue_inr",
+            "metric": "Revenue Inr",
+            "value": 36858408023.0,
+            "delta_pct": 5.3,
+            "forecast_value": 2443861964.38,
+            "forecast_growth": -13.6,
+            "forecast_horizon": 12,
+            "role": "value"
+        },
+        {
+            "figure_id": "marketing_spend",
+            "metric": "Marketing Spend",
+            "value": 2047115771.0,
+            "delta_pct": 3.0,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null,
+            "role": "value"
+        },
+        {
+            "figure_id": "sales_liters",
+            "metric": "Sales Liters",
+            "value": 377114349.0,
+            "delta_pct": 5.2,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null,
+            "role": "value"
+        },
+        {
+            "figure_id": "revenue_inr",
+            "metric": "Revenue Inr",
+            "value": 36858408023.0,
+            "delta_pct": 5.3,
+            "forecast_value": 2443861964.38,
+            "forecast_growth": -13.6,
+            "forecast_horizon": 12,
+            "role": "forecast"
+        }
+    ],
+    "recommendations": [
+        {
+            "metric": "Revenue Inr",
+            "action": "Reinforce the top contributors to Revenue Inr and protect the conditions enabling this 5.3% performance.",
+            "rationale": "",
+            "expected_impact": "",
+            "urgency": "high",
+            "confidence": 0.83,
+            "confidence_label": "high",
+            "category": "growth",
+            "polarity": "positive"
+        }
+    ],
+    "analysis": {
+        "objective": "Monitor growth opportunities performance and flag what leadership must act on.",
+        "mode": "monitor",
+        "briefing": {
+            "headline": "Sales Has Plateaued",
+            "situation": "Performance is broadly steady. 2 strategic metrics moved materially this period.",
+            "complication": "With no acute downside, the key watch-item is Marketing Spend \u2014 monitor it for any reversal of the current trend.",
+            "outlook": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+            "priorities": [
+                "Reinforce the top contributors to Revenue Inr and protect the conditions enabling this 5.3% performance.",
+                "Hold the Marketing Spend trajectory and use this stable window to invest in the next growth lever.",
+                "Reinforce the top contributors to Sales Liters and protect the conditions enabling this 5.2% performance."
+            ],
+            "autonomous": false
+        },
+        "autonomous": false
+    },
+    "unavailable": [],
+    "decisionLayer": {
+        "briefing": {
+            "summary": "Revenue Inr is growing, with clear contributing drivers. Revenue Inr growth is concentrated \u2014 0 alone drove 102% of the change MoM. A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth.",
+            "keyTakeaways": [
+                "Revenue Inr is growing, with clear contributing drivers.",
+                "Revenue Inr growth is concentrated \u2014 0 alone drove 102% of the change MoM.",
+                "A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth."
+            ],
+            "confidence": 0.914
+        },
+        "drivers": [
+            {
+                "title": "0 \u2014 Revenue Inr growth driver",
+                "type": "concentration",
+                "contributionPct": 101.9,
+                "direction": "positive",
+                "confidence": 0.95,
+                "evidence": "Revenue Inr growth is concentrated \u2014 0 alone drove 102% of the change MoM.",
+                "metric": "Revenue Inr",
+                "dimensionValue": "0"
+            },
+            {
+                "title": "0 \u2014 Revenue Inr growth driver",
+                "type": "growth",
+                "contributionPct": 101.9,
+                "direction": "positive",
+                "confidence": 0.95,
+                "evidence": "Revenue Inr growth was primarily driven by 0, which contributed 102% of total Revenue Inr growth MoM.",
+                "metric": "Revenue Inr",
+                "dimensionValue": "0"
+            },
+            {
+                "title": "",
+                "type": "volume",
+                "contributionPct": 97.8,
+                "direction": "positive",
+                "confidence": 0.9,
+                "evidence": "Revenue Inr growth was driven primarily by volume (Sales Liters), which accounts for 98% of the change MoM.",
+                "metric": "Revenue Inr",
+                "dimensionValue": null
+            }
+        ],
+        "risks": [
+            {
+                "title": "Revenue Inr growth concentrated in 0",
+                "type": "concentration",
+                "severity": 0.869,
+                "severityLabel": "high",
+                "confidence": 0.95,
+                "impact": "A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth.",
+                "timeframe": "over the next 12 months",
+                "evidence": [
+                    "Revenue Inr growth is concentrated \u2014 0 alone drove 102% of the change MoM.",
+                    "0 contributed 102% of Revenue Inr growth MoM."
+                ],
+                "metric": "Revenue Inr"
+            },
+            {
+                "title": "",
+                "type": "dependency",
+                "severity": 0.789,
+                "severityLabel": "high",
+                "confidence": 0.9,
+                "impact": "",
+                "timeframe": "over the next 12 months",
+                "evidence": [
+                    "Revenue Inr growth was driven primarily by volume (Sales Liters), which accounts for 98% of the change MoM.",
+                    ""
+                ],
+                "metric": "Revenue Inr"
+            }
+        ],
+        "recommendations": [
+            {
+                "title": "Diversify Revenue Inr beyond 0",
+                "type": "diversification",
+                "action": "",
+                "rationale": "A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth.",
+                "expectedImpact": "Reduces the exposure of projected Revenue Inr performance to a single point of failure, narrowing downside risk.",
+                "urgency": "high",
+                "confidence": 0.95,
+                "metric": "Revenue Inr",
+                "supportingDrivers": [],
+                "supportingRisks": [
+                    "Revenue Inr growth concentrated in 0"
+                ],
+                "supportingForecasts": [
+                    ""
+                ]
+            },
+            {
+                "title": "Mitigate fading Revenue Inr momentum",
+                "type": "mitigation",
+                "action": "",
+                "rationale": "",
+                "expectedImpact": "Moves Revenue Inr toward the best case (~2,714,544,763) and away from the worst (~2,173,179,166).",
+                "urgency": "high",
+                "confidence": 0.6,
+                "metric": "Revenue Inr",
+                "supportingDrivers": [],
+                "supportingRisks": [
+                    ""
+                ],
+                "supportingForecasts": [
+                    ""
+                ]
+            }
+        ],
+        "forecastOutlook": {
+            "metric": "Revenue Inr",
+            "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+            "growthPct": -13.6,
+            "horizon": 12,
+            "confidence": 0.806,
+            "confidenceLabel": "high",
+            "scenarioRange": {
+                "best": 2714544763.04,
+                "worst": 2173179165.71,
+                "text": "Best case 2,714,544,763, worst case 2,173,179,166."
+            }
+        },
+        "fallback": null,
+        "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "forecast"
+        ],
+        "leadershipDecision": {
+            "recommendedAction": "Build a new growth engine",
+            "why": "No organic growth signal exists in the current portfolio.",
+            "expectedImpact": "Reduces the exposure of projected Revenue Inr performance to a single point of failure, narrowing downside risk.",
+            "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+            "costOfInaction": "",
+            "confidence": 45.0,
+            "confidenceLabel": "Low",
+            "impact": "High",
+            "urgency": "high",
+            "supportingEvidence": [
+                "A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth."
+            ],
+            "alternativeAction": "Continue optimising the existing base",
+            "sufficient": true,
+            "score": 6.53,
+            "opportunities": [],
+            "evidenceCount": 3,
+            "evidenceChain": [
+                "Cost of inaction",
+                "",
+                "Leadership Decision"
+            ],
+            "evidenceItems": [
+                "Cost of inaction",
+                "Revenue Inr growth concentrated in 0"
+            ],
+            "traceabilityScore": 100,
+            "confidenceTraceability": {
+                "available": true,
+                "score": 45.0,
+                "label": "Low",
+                "sources": [
+                    {
+                        "source": "Forecast Confidence",
+                        "value": 80.6
+                    },
+                    {
+                        "source": "Entity Confidence",
+                        "value": 35.0
+                    },
+                    {
+                        "source": "Risk Confidence",
+                        "value": 95.0
+                    },
+                    {
+                        "source": "Opportunity Confidence",
+                        "value": 30.0
+                    }
+                ],
+                "reasons": [
+                    "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                    "Forecast confidence is available (81/100), used only to corroborate.",
+                    "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                    "Confidence label held at the diagnosis: no reliable cause caps it below High."
+                ]
+            },
+            "challenge": {
+                "whyThis": "Recommended: Build a new growth engine. Across outlets, products and customers, sales has held broadly flat over the period. Revenue Inr moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+                "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+                "whatWouldChange": [
+                    "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+                    "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+                ],
+                "evidence": [
+                    "",
+                    "A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth."
+                ]
+            },
+            "expectedOutcome": "Revenue Inr growth resumes slowly; the flat trajectory begins to lift.",
+            "timeHorizon": "12\u201324 months",
+            "outcomeScenarios": {
+                "best": "Revenue Inr growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+                "base": "Revenue Inr growth resumes slowly; the flat trajectory begins to lift.",
+                "worst": "No measurable improvement \u2014 Revenue Inr remains flat.",
+                "uncertain": true
+            },
+            "inactionExpansion": [
+                "The business remains flat \u2014 Revenue Inr does not grow.",
+                "No durable growth engine forms."
+            ],
+            "executiveQuestions": {
+                "whyThis": "Recommended: Build a new growth engine. Across outlets, products and customers, sales has held broadly flat over the period. Revenue Inr moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+                "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside.",
+                "whatIfWeWait": "If we wait: The business remains flat \u2014 Revenue Inr does not grow. No durable growth engine forms.",
+                "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+                "whatToExpect": "Realistically: Revenue Inr growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12\u201324 months)."
+            },
+            "actionPlan": {
+                "nextStep": "Launch a growth-engine validation experiment",
+                "owner": "Marketing",
+                "review": "30-day",
+                "validationFirst": true,
+                "actions": [
+                    {
+                        "title": "Launch a growth-engine validation experiment",
+                        "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+                        "priority": "high",
+                        "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+                        "owner": "Marketing",
+                        "phase": "0\u201330",
+                        "linkedEvidence": [
+                            "",
+                            "Cost of inaction",
+                            "Revenue Inr growth concentrated in 0"
+                        ]
+                    },
+                    {
+                        "title": "Run a pilot and instrument leading indicators",
+                        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+                        "priority": "high",
+                        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+                        "owner": "Strategy",
+                        "phase": "30\u201360",
+                        "linkedEvidence": [
+                            "",
+                            "Cost of inaction",
+                            "Revenue Inr growth concentrated in 0"
+                        ]
+                    },
+                    {
+                        "title": "Define leading and lagging success metrics",
+                        "description": "Agree the KPIs the pilot will be judged on.",
+                        "priority": "medium",
+                        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                        "owner": "Operations",
+                        "phase": "0\u201330",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Review pilot results before committing further investment",
+                        "description": "Make an evidence-based go / no-go call after the pilot.",
+                        "priority": "medium",
+                        "rationale": "Investing ahead of evidence risks misallocating capital.",
+                        "owner": "Leadership",
+                        "phase": "60\u201390",
+                        "linkedEvidence": [
+                            "",
+                            "Cost of inaction",
+                            "Revenue Inr growth concentrated in 0"
+                        ]
+                    }
+                ],
+                "successMetrics": {
+                    "leading": [
+                        "New customer acquisition"
+                    ],
+                    "lagging": [
+                        "Revenue Inr growth"
+                    ],
+                    "note": ""
+                }
+            }
+        }
+    },
+    "bundleId": "25473a48659a",
+    "consistency": {
+        "alignedToBundle": true,
+        "archetype": "growth_story",
+        "insightMetrics": [
+            "Revenue Inr",
+            "Marketing Spend",
+            "Sales Liters"
+        ],
+        "recommendationMetrics": [
+            "Revenue Inr",
+            "Marketing Spend",
+            "Sales Liters"
+        ],
+        "forecast": {
+            "metric": "Revenue Inr",
+            "growthPct": -13.6,
+            "horizon": 12
+        },
+        "narrative": "Growth Story"
+    },
+    "analyticsConsistency": {
+        "metrics_analyzed": [
+            "Record Count",
+            "Revenue Inr"
+        ],
+        "forecast_source": "ForecastOrchestrator (single, cached)",
+        "artifact_ids": {
+            "Revenue Inr": "artifact-revenue_inr",
+            "Record Count": "artifact-record_count"
+        },
+        "surfaces_checked": [
+            "dashboard",
+            "memo",
+            "presentation"
+        ],
+        "checks": 2,
+        "mismatches": [],
+        "passed": true,
+        "consistency_score": 1.0
+    },
+    "crossDatasetAudit": {
+        "consistent": true,
+        "datasets": [
+            "csv:/app/data/hpcl_retail_huge.csv"
+        ],
+        "bundles": [
+            "25473a48659a"
+        ],
+        "artifacts": [
+            {
+                "artifact_id": "sem-hpcl51d-detailed",
+                "kind": "dashboard",
+                "datasetId": "csv:/app/data/hpcl_retail_huge.csv",
+                "bundleId": "25473a48659a"
+            },
+            {
+                "artifact_id": "pres-hpcl51d-5b84ef-detailed",
+                "kind": "presentation",
+                "datasetId": "csv:/app/data/hpcl_retail_huge.csv",
+                "bundleId": "25473a48659a"
+            },
+            {
+                "artifact_id": "memo-hpcl51d-5b84ef-detailed",
+                "kind": "memo",
+                "datasetId": "csv:/app/data/hpcl_retail_huge.csv",
+                "bundleId": "25473a48659a"
+            }
+        ]
+    },
+    "narrativeAuthority": {
+        "archetype": "strategic_stagnation",
+        "legacyArchetype": "steady_state",
+        "headline": "Sales Has Plateaued",
+        "executivePosition": "Across outlets, products and customers, sales has held broadly flat over the period. Revenue Inr moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "rootCauseSummary": "Revenue Inr: insufficient dimensional data for an entity-level explanation.",
+        "decision": {
+            "optionA": "Build a new growth engine",
+            "optionB": "Continue optimising the existing base",
+            "chosen": "A",
+            "reason": "No organic growth signal exists in the current portfolio.",
+            "supporting": []
+        },
+        "confidence": 0.6,
+        "rationale": [
+            "Movement below noise \u2192 strategic_stagnation (broadly unchanged)."
+        ]
+    },
+    "canonicalDecision": {
+        "optionA": "Build a new growth engine",
+        "optionB": "Continue optimising the existing base",
+        "chosen": "A",
+        "reason": "No organic growth signal exists in the current portfolio.",
+        "supporting": []
+    },
+    "headline": "Sales Has Plateaued",
+    "narrativeConsistency": {
+        "archetype_consistent": true,
+        "headline_consistent": true,
+        "decision_consistent": true,
+        "root_cause_consistent": true,
+        "narrative_consistency_score": 100,
+        "surfaces": 3,
+        "passed": true,
+        "detail": []
+    },
+    "executiveRelevance": {
+        "executiveRelevanceScore": 0.649,
+        "signalDensity": 0.909,
+        "removedMetrics": [
+            "Record Count"
+        ],
+        "removedSlides": [
+            "What This Means",
+            "The Situation",
+            "The Complication",
+            "Key Business Insights",
+            "The Resolution",
+            "Strategic Recommendations",
+            "Key Takeaways"
+        ],
+        "removedCharts": [],
+        "keptKpis": [
+            "Revenue Inr",
+            "Marketing Spend",
+            "Sales Liters"
+        ],
+        "finalSlideCount": 8
+    },
+    "decisionIntelligence": {
+        "metric": "Revenue Inr",
+        "sufficient": true,
+        "recommendedAction": "Build a new growth engine",
+        "alternativeAction": "Continue optimising the existing base",
+        "costOfInaction": {
+            "metric": "Revenue Inr",
+            "expectedErosion": "",
+            "forecastSupport": "",
+            "riskSupport": "A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth.",
+            "severity": "high",
+            "summary": ""
+        },
+        "decisionConfidence": {
+            "score": 45.0,
+            "label": "Low",
+            "forecastConfidence": 80.6,
+            "entityConfidence": 35.0,
+            "riskCertainty": 95.0,
+            "opportunityQuality": 30.0,
+            "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (81/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ]
+        },
+        "decisionScore": {
+            "impact": 7.34,
+            "confidence": 4.5,
+            "urgency": 7.5,
+            "reversibility": 4.0,
+            "executionDifficulty": 4.0,
+            "strategicAlignment": 10.0,
+            "overall": 6.53
+        },
+        "expectedOutcome": "Reduces the exposure of projected Revenue Inr performance to a single point of failure, narrowing downside risk.",
+        "supportingEvidence": [
+            "",
+            "A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth."
+        ],
+        "recommendedOption": {
+            "title": "Build a new growth engine",
+            "description": "No organic growth signal exists in the current portfolio.",
+            "expectedImpact": "Reduces the exposure of projected Revenue Inr performance to a single point of failure, narrowing downside risk.",
+            "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+            "confidence": 0.45,
+            "urgency": "high",
+            "supportingEvidence": [
+                "",
+                "A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth."
+            ],
+            "score": 6.53,
+            "rationale": "Across outlets, products and customers, sales has held broadly flat over the period. Revenue Inr moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+        },
+        "alternativeOption": {
+            "title": "Continue optimising the existing base",
+            "description": "The path not taken on current evidence.",
+            "expectedImpact": "",
+            "expectedDownside": "Defers acting on: build a new growth engine.",
+            "confidence": 0.25,
+            "urgency": "low",
+            "supportingEvidence": [],
+            "score": 0.0,
+            "rationale": "No organic growth signal exists in the current portfolio."
+        },
+        "opportunities": [],
+        "archetype": "strategic_stagnation",
+        "headline": "Sales Has Plateaued",
+        "insufficientReason": ""
+    },
+    "leadershipDecision": {
+        "recommendedAction": "Build a new growth engine",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "expectedImpact": "Reduces the exposure of projected Revenue Inr performance to a single point of failure, narrowing downside risk.",
+        "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "",
+        "confidence": 45.0,
+        "confidenceLabel": "Low",
+        "impact": "High",
+        "urgency": "high",
+        "supportingEvidence": [
+            "A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth."
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": true,
+        "score": 6.53,
+        "opportunities": [],
+        "evidenceCount": 3,
+        "evidenceChain": [
+            "Cost of inaction",
+            "",
+            "Leadership Decision"
+        ],
+        "evidenceItems": [
+            "Cost of inaction",
+            "Revenue Inr growth concentrated in 0"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+            "available": true,
+            "score": 45.0,
+            "label": "Low",
+            "sources": [
+                {
+                    "source": "Forecast Confidence",
+                    "value": 80.6
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 35.0
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 95.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 30.0
+                }
+            ],
+            "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (81/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ]
+        },
+        "challenge": {
+            "whyThis": "Recommended: Build a new growth engine. Across outlets, products and customers, sales has held broadly flat over the period. Revenue Inr moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+            "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+            "whatWouldChange": [
+                "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+                "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+            ],
+            "evidence": [
+                "",
+                "A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth."
+            ]
+        },
+        "expectedOutcome": "Revenue Inr growth resumes slowly; the flat trajectory begins to lift.",
+        "timeHorizon": "12\u201324 months",
+        "outcomeScenarios": {
+            "best": "Revenue Inr growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+            "base": "Revenue Inr growth resumes slowly; the flat trajectory begins to lift.",
+            "worst": "No measurable improvement \u2014 Revenue Inr remains flat.",
+            "uncertain": true
+        },
+        "inactionExpansion": [
+            "The business remains flat \u2014 Revenue Inr does not grow.",
+            "No durable growth engine forms."
+        ],
+        "executiveQuestions": {
+            "whyThis": "Recommended: Build a new growth engine. Across outlets, products and customers, sales has held broadly flat over the period. Revenue Inr moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+            "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside.",
+            "whatIfWeWait": "If we wait: The business remains flat \u2014 Revenue Inr does not grow. No durable growth engine forms.",
+            "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+            "whatToExpect": "Realistically: Revenue Inr growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12\u201324 months)."
+        },
+        "actionPlan": {
+            "nextStep": "Launch a growth-engine validation experiment",
+            "owner": "Marketing",
+            "review": "30-day",
+            "validationFirst": true,
+            "actions": [
+                {
+                    "title": "Launch a growth-engine validation experiment",
+                    "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+                    "priority": "high",
+                    "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+                    "owner": "Marketing",
+                    "phase": "0\u201330",
+                    "linkedEvidence": [
+                        "",
+                        "Cost of inaction",
+                        "Revenue Inr growth concentrated in 0"
+                    ]
+                },
+                {
+                    "title": "Run a pilot and instrument leading indicators",
+                    "description": "Stand up the pilot and put leading-indicator tracking in place.",
+                    "priority": "high",
+                    "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+                    "owner": "Strategy",
+                    "phase": "30\u201360",
+                    "linkedEvidence": [
+                        "",
+                        "Cost of inaction",
+                        "Revenue Inr growth concentrated in 0"
+                    ]
+                },
+                {
+                    "title": "Define leading and lagging success metrics",
+                    "description": "Agree the KPIs the pilot will be judged on.",
+                    "priority": "medium",
+                    "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                    "owner": "Operations",
+                    "phase": "0\u201330",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Review pilot results before committing further investment",
+                    "description": "Make an evidence-based go / no-go call after the pilot.",
+                    "priority": "medium",
+                    "rationale": "Investing ahead of evidence risks misallocating capital.",
+                    "owner": "Leadership",
+                    "phase": "60\u201390",
+                    "linkedEvidence": [
+                        "",
+                        "Cost of inaction",
+                        "Revenue Inr growth concentrated in 0"
+                    ]
+                }
+            ],
+            "successMetrics": {
+                "leading": [
+                    "New customer acquisition"
+                ],
+                "lagging": [
+                    "Revenue Inr growth"
+                ],
+                "note": ""
+            }
+        }
+    },
+    "evidenceGraph": {
+        "graph": {
+            "nodes": [
+                {
+                    "id": "decision",
+                    "type": "decision",
+                    "title": "Leadership Decision",
+                    "description": "Sales Has Plateaued",
+                    "confidence": 0.45,
+                    "source": "decision_package"
+                },
+                {
+                    "id": "recommendation",
+                    "type": "recommendation",
+                    "title": "Build a new growth engine",
+                    "description": "No organic growth signal exists in the current portfolio.",
+                    "confidence": 0.45,
+                    "source": "decision_package"
+                },
+                {
+                    "id": "risk_inaction",
+                    "type": "risk",
+                    "title": "Cost of inaction",
+                    "description": "",
+                    "confidence": null,
+                    "source": "cost_of_inaction"
+                },
+                {
+                    "id": "risk_0",
+                    "type": "risk",
+                    "title": "Revenue Inr growth concentrated in 0",
+                    "description": "A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth.",
+                    "confidence": 0.95,
+                    "source": "risk_engine"
+                },
+                {
+                    "id": "confidence",
+                    "type": "confidence",
+                    "title": "Confidence 45/100 (Low)",
+                    "description": "No statistically reliable entity-level cause \u2014 directional confidence is limited.; Forecast confidence is available (81/100), used only to corroborate.; Limited opportunity sample \u2014 no material growth signal to corroborate the action.; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+                    "confidence": 0.45,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_forecast_confidence",
+                    "type": "confidence_source",
+                    "title": "Forecast confidence: 81/100",
+                    "description": "",
+                    "confidence": 0.81,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_entity_confidence",
+                    "type": "confidence_source",
+                    "title": "Entity confidence: 35/100",
+                    "description": "",
+                    "confidence": 0.35,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_risk_certainty",
+                    "type": "confidence_source",
+                    "title": "Risk confidence: 95/100",
+                    "description": "",
+                    "confidence": 0.95,
+                    "source": "decision_confidence"
+                },
+                {
+                    "id": "conf_opportunity_quality",
+                    "type": "confidence_source",
+                    "title": "Opportunity confidence: 30/100",
+                    "description": "",
+                    "confidence": 0.3,
+                    "source": "decision_confidence"
+                }
+            ],
+            "edges": [
+                {
+                    "source": "recommendation",
+                    "target": "decision",
+                    "relationship": "derived_from"
+                },
+                {
+                    "source": "forecast",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "risk_inaction",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "risk_0",
+                    "target": "recommendation",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "confidence",
+                    "target": "decision",
+                    "relationship": "supports"
+                },
+                {
+                    "source": "conf_forecast_confidence",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_entity_confidence",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_risk_certainty",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                },
+                {
+                    "source": "conf_opportunity_quality",
+                    "target": "confidence",
+                    "relationship": "contributes_to"
+                }
+            ],
+            "chain": {
+                "finding": null,
+                "driver": null,
+                "risk": "risk_inaction",
+                "forecast": "forecast",
+                "opportunity": null,
+                "decision": "decision",
+                "order": [
+                    "risk_inaction",
+                    "forecast",
+                    "decision"
+                ]
+            },
+            "sufficient": true,
+            "note": "",
+            "evidenceCount": 3,
+            "traceabilityScore": 100
+        },
+        "traceability": {
+            "overall": 100,
+            "recommendationCoverage": 1.0,
+            "forecastCoverage": 1.0,
+            "riskCoverage": 1.0,
+            "decisionCoverage": 1.0,
+            "evidenceCompleteness": 1.0,
+            "components": {
+                "recommendation": 1.0,
+                "evidence": 1.0,
+                "decision": 1.0,
+                "forecast": 1.0,
+                "risk": 1.0
+            }
+        },
+        "challenge": {
+            "whyThis": "Recommended: Build a new growth engine. Across outlets, products and customers, sales has held broadly flat over the period. Revenue Inr moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+            "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+            "whatWouldChange": [
+                "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+                "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+            ],
+            "evidence": [
+                "",
+                "A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth."
+            ]
+        },
+        "confidenceTraceability": {
+            "available": true,
+            "score": 45.0,
+            "label": "Low",
+            "sources": [
+                {
+                    "source": "Forecast Confidence",
+                    "value": 80.6
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 35.0
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 95.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 30.0
+                }
+            ],
+            "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (81/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ]
+        },
+        "evidenceItems": [
+            "Cost of inaction",
+            "Revenue Inr growth concentrated in 0"
+        ],
+        "chain": {
+            "finding": null,
+            "driver": null,
+            "risk": "risk_inaction",
+            "forecast": "forecast",
+            "opportunity": null,
+            "decision": "decision",
+            "order": [
+                "risk_inaction",
+                "forecast",
+                "decision"
+            ]
+        },
+        "sufficient": true,
+        "note": ""
+    },
+    "outcomeModel": {
+        "metric": "Revenue Inr",
+        "scenario": {
+            "name": "Build a new growth engine",
+            "description": "Sales Has Plateaued",
+            "expectedOutcome": "Revenue Inr growth resumes slowly; the flat trajectory begins to lift.",
+            "bestCase": "Revenue Inr growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+            "baseCase": "Revenue Inr growth resumes slowly; the flat trajectory begins to lift.",
+            "worstCase": "No measurable improvement \u2014 Revenue Inr remains flat.",
+            "confidence": "Low",
+            "timeHorizon": "12\u201324 months"
+        },
+        "cases": [
+            {
+                "label": "best",
+                "narrative": "Revenue Inr growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+                "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+                "downside": "The investment produces no measurable lift.",
+                "riskDrivers": [
+                    "Confidence is low \u2014 treat these scenarios as directional only.",
+                    "The Revenue Inr growth signal is early and unproven.",
+                    "Building a new engine takes time before any lift appears."
+                ],
+                "likelihood": "uncertain"
+            },
+            {
+                "label": "base",
+                "narrative": "Revenue Inr growth resumes slowly; the flat trajectory begins to lift.",
+                "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+                "downside": "The investment produces no measurable lift.",
+                "riskDrivers": [
+                    "Confidence is low \u2014 treat these scenarios as directional only.",
+                    "The Revenue Inr growth signal is early and unproven.",
+                    "Building a new engine takes time before any lift appears."
+                ],
+                "likelihood": "uncertain"
+            },
+            {
+                "label": "worst",
+                "narrative": "No measurable improvement \u2014 Revenue Inr remains flat.",
+                "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+                "downside": "The investment produces no measurable lift.",
+                "riskDrivers": [
+                    "Confidence is low \u2014 treat these scenarios as directional only.",
+                    "The Revenue Inr growth signal is early and unproven.",
+                    "Building a new engine takes time before any lift appears."
+                ],
+                "likelihood": "uncertain"
+            }
+        ],
+        "impact": {
+            "recommendedAction": "Build a new growth engine",
+            "expectedBenefit": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+            "costOfInaction": "",
+            "expectedTimeToEffect": "12\u201324 months",
+            "confidence": "Low",
+            "evidenceLinks": [
+                "",
+                "Cost of inaction",
+                "Revenue Inr growth concentrated in 0"
+            ]
+        },
+        "inactionExpansion": [
+            "The business remains flat \u2014 Revenue Inr does not grow.",
+            "No durable growth engine forms."
+        ],
+        "questions": {
+            "whyThis": "Recommended: Build a new growth engine. Across outlets, products and customers, sales has held broadly flat over the period. Revenue Inr moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+            "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside.",
+            "whatIfWeWait": "If we wait: The business remains flat \u2014 Revenue Inr does not grow. No durable growth engine forms.",
+            "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+            "whatToExpect": "Realistically: Revenue Inr growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12\u201324 months)."
+        },
+        "uncertain": true,
+        "insufficient": false,
+        "card": {
+            "recommendedAction": "Build a new growth engine",
+            "expectedOutcome": "Revenue Inr growth resumes slowly; the flat trajectory begins to lift.",
+            "confidence": "Low",
+            "timeHorizon": "12\u201324 months",
+            "uncertain": true,
+            "insufficient": false
+        }
+    },
+    "expectedOutcome": {
+        "recommendedAction": "Build a new growth engine",
+        "expectedOutcome": "Revenue Inr growth resumes slowly; the flat trajectory begins to lift.",
+        "confidence": "Low",
+        "timeHorizon": "12\u201324 months",
+        "uncertain": true,
+        "insufficient": false
+    },
+    "executionPlan": {
+        "decision": "Build a new growth engine",
+        "objective": "Build a new growth engine \u2014 Revenue Inr growth resumes slowly; the flat trajectory begins to lift.",
+        "ownerType": "Marketing",
+        "timeHorizon": "12\u201324 months",
+        "actions": [
+            {
+                "title": "Launch a growth-engine validation experiment",
+                "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+                "priority": "high",
+                "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+                "owner": "Marketing",
+                "phase": "0\u201330",
+                "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Revenue Inr growth concentrated in 0"
+                ]
+            },
+            {
+                "title": "Run a pilot and instrument leading indicators",
+                "description": "Stand up the pilot and put leading-indicator tracking in place.",
+                "priority": "high",
+                "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+                "owner": "Strategy",
+                "phase": "30\u201360",
+                "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Revenue Inr growth concentrated in 0"
+                ]
+            },
+            {
+                "title": "Define leading and lagging success metrics",
+                "description": "Agree the KPIs the pilot will be judged on.",
+                "priority": "medium",
+                "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                "owner": "Operations",
+                "phase": "0\u201330",
+                "linkedEvidence": []
+            },
+            {
+                "title": "Review pilot results before committing further investment",
+                "description": "Make an evidence-based go / no-go call after the pilot.",
+                "priority": "medium",
+                "rationale": "Investing ahead of evidence risks misallocating capital.",
+                "owner": "Leadership",
+                "phase": "60\u201390",
+                "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Revenue Inr growth concentrated in 0"
+                ]
+            }
+        ],
+        "milestones": [
+            {
+                "window": "Days 0\u201330",
+                "focus": "Validate the opportunity",
+                "actions": [
+                    "Launch a growth-engine validation experiment",
+                    "Define leading and lagging success metrics"
+                ],
+                "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+            },
+            {
+                "window": "Days 30\u201360",
+                "focus": "Launch a pilot",
+                "actions": [
+                    "Run a pilot and instrument leading indicators"
+                ],
+                "exitCriteria": "Pilot is live with leading indicators instrumented."
+            },
+            {
+                "window": "Days 60\u201390",
+                "focus": "Measure results",
+                "actions": [
+                    "Review pilot results before committing further investment"
+                ],
+                "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+            }
+        ],
+        "successMetrics": {
+            "leading": [
+                "New customer acquisition"
+            ],
+            "lagging": [
+                "Revenue Inr growth"
+            ],
+            "note": ""
+        },
+        "reviewSchedule": [
+            {
+                "at": "30-day",
+                "focus": "Execution check",
+                "questions": [
+                    "Is execution actually happening?",
+                    "Are the milestones on schedule?"
+                ]
+            },
+            {
+                "at": "90-day",
+                "focus": "Early outcome check",
+                "questions": [
+                    "Is execution actually happening?",
+                    "Is the expected outcome starting to appear?"
+                ]
+            },
+            {
+                "at": "180-day",
+                "focus": "Strategy review",
+                "questions": [
+                    "Is the expected outcome starting to appear?",
+                    "Should the strategy change based on what we've learned?"
+                ]
+            }
+        ],
+        "health": {
+            "status": "unknown",
+            "note": "Execution has not started \u2014 status will update from the first review as milestones report progress."
+        },
+        "validationFirst": true,
+        "sufficient": true,
+        "card": {
+            "recommendedAction": "Build a new growth engine",
+            "nextStep": "Launch a growth-engine validation experiment",
+            "owner": "Marketing",
+            "review": "30-day",
+            "validationFirst": true,
+            "sufficient": true
+        }
+    },
+    "actionPlan": {
+        "recommendedAction": "Build a new growth engine",
+        "nextStep": "Launch a growth-engine validation experiment",
+        "owner": "Marketing",
+        "review": "30-day",
+        "validationFirst": true,
+        "sufficient": true
+    },
+    "canonicalConfidence": {
+        "score": 45.0,
+        "label": "Low"
+    },
+    "traceabilityReport": {
+        "checked": 6,
+        "supported": 3,
+        "suppressed": 3,
+        "traceabilityScore": 50
+    },
+    "governanceVerdict": {
+        "direction": "flat",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 87,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+            "memo": [
+                "forecast confidence capped to decision (Low)",
+                "neutralised contradictory/banned legacy prose"
+            ],
+            "presentation": [
+                "collapsed 1 empty scaffold slide(s)",
+                "neutralised contradictory/banned legacy prose",
+                "removed manufactured 'Number to Watch' stat slide",
+                "reconciled hero subtitle/description to the headline"
+            ],
+            "dashboard": [
+                "neutralised contradictory/banned legacy prose",
+                "traceability: -3 unsupported rec(s)"
+            ]
+        }
+    },
+    "storyThesis": {
+        "headline": "Sales Has Plateaued",
+        "situation": {
+            "currentState": "Revenue Inr is growing, with clear contributing drivers.",
+            "trendState": "stable",
+            "confidence": 0.914
+        },
+        "supportingPoints": [
+            "Revenue Inr growth is concentrated \u2014 0 alone drove 102% of the change MoM.",
+            "A slowdown in 0 would materially reduce Revenue Inr over the next 12 months, since it accounts for 102% of the growth.",
+            "Revenue Inr is projected to decline 14% over the next 12 months."
+        ],
+        "businessConsequence": "Revenue Inr growth is concentrated \u2014 0 alone drove 102% of the change MoM.",
+        "confidence": 0.95,
+        "whatIsHappening": "Revenue Inr is growing, with clear contributing drivers.",
+        "whyItMatters": "Revenue Inr growth is concentrated \u2014 0 alone drove 102% of the change MoM.",
+        "whatToDo": "Diversify Revenue Inr beyond 0.",
+        "lead": "whatIsHappening"
+    }
+}

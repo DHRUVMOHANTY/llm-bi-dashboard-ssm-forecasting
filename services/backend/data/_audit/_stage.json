@@ -1,0 +1,12 @@
+{
+  "source_type": "<class 'data_connectors.models.SourceDescriptor'>",
+  "introspect_tables": [],
+  "profiles_type": "<class 'list'>",
+  "profiles_len": 0,
+  "profile_keys": [],
+  "after_dropviews_tables": [],
+  "graph_type": "<class 'relationship_engine.models.RelationshipGraph'>",
+  "model_entities": [],
+  "model_measures": [],
+  "model_dims": []
+}

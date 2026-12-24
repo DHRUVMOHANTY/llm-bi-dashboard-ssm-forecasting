@@ -1,0 +1,18 @@
+{
+  "domain": "finance",
+  "label": "Finance / Accounting",
+  "inherits": ["core/time", "core/geography", "core/finance"],
+  "table_tokens": ["account", "accounts", "ledger", "transaction", "gl", "journal", "balance"],
+  "concepts": [
+    { "id": "account_balance", "name": "Account Balance",
+      "aliases": ["balance", "closing_balance", "ending balance", "bal"],
+      "meaning": "Monetary balance of an account at a point in time (semi-additive).",
+      "entity_type": "measure", "aggregation": "avg", "unit": "currency",
+      "polarity": "neutral", "importance": 0.7, "concept_role": "inventory", "related": ["cost", "revenue"] },
+    { "id": "ledger_account", "name": "Ledger Account",
+      "aliases": ["gl account", "account_code", "chart of accounts", "gl_code"],
+      "meaning": "A general-ledger account a transaction posts to.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.5, "concept_role": "category", "related": ["cost_centre"] }
+  ]
+}

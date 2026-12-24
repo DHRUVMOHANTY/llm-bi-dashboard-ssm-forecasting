@@ -1,0 +1,1901 @@
+{
+  "presentationId": "pres-chinook-186460-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "The Business Is Standing Still",
+  "theme": {
+    "themeId": "executive_dark",
+    "accentOverride": "#ef4444"
+  },
+  "archetype": "steady_state",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 8,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "The Business Is Standing Still",
+      "description": "",
+      "backgroundVisual": "executive_gradient",
+      "date": "June 20, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "urgent",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "The Business Is Standing Still"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "insight",
+      "title": "Standing Still, Not Declining",
+      "insights": [
+        {
+          "text": "The business is not declining \u2014 it is standing still.",
+          "severity": "info"
+        },
+        {
+          "text": "Revenue has remained effectively unchanged across 5 periods (mean 466, \u00b13%, net +0.2%).",
+          "severity": "info"
+        },
+        {
+          "text": "The challenge is creating growth, not stopping a decline.",
+          "severity": "info"
+        }
+      ],
+      "text": "The business is not declining \u2014 it is standing still. Revenue has remained effectively unchanged across 5 periods (mean 466, \u00b13%, net +0.2%). The challenge is creating growth, not stopping a decline.",
+      "highlights": [
+        "The business is not declining \u2014 it is standing still.",
+        "Revenue has remained effectively unchanged across 5 periods (mean 466, \u00b13%, net +0.2%).",
+        "The challenge is creating growth, not stopping a decline."
+      ],
+      "speakerNotes": ""
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "grid",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "",
+      "kpis": [
+        {
+          "label": "Revenue",
+          "value": "$2.3K",
+          "trend": "negative",
+          "unit": "USD",
+          "changePercent": -3.7,
+          "timeframe": "YoY",
+          "figureId": "revenue"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.53,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "kpi_grid",
+        "cinematicLevel": 0.3
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Total Analysis",
+      "chartType": "line",
+      "summary": "Total trend over time",
+      "computedData": {
+        "categories": [
+          "2021-01",
+          "2021-02",
+          "2021-03",
+          "2021-04",
+          "2021-05",
+          "2021-06",
+          "2021-07",
+          "2021-08",
+          "2021-09",
+          "2021-10",
+          "2021-11",
+          "2021-12",
+          "2022-01",
+          "2022-02",
+          "2022-03",
+          "2022-04",
+          "2022-05",
+          "2022-06",
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2022-11",
+          "2022-12",
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-11",
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12"
+        ],
+        "series": [
+          {
+            "name": "Total",
+            "data": [
+              333.63,
+              447.48,
+              437.58,
+              672.21,
+              533.61,
+              573.21,
+              471.24,
+              625.68,
+              358.38,
+              416.79,
+              618.75,
+              450.45,
+              877.6,
+              783.96,
+              870.44,
+              327.69,
+              434.61,
+              498.96,
+              310.86,
+              229.68,
+              621.72,
+              418.77,
+              465.3,
+              537.57,
+              128.7,
+              523.71,
+              467.28,
+              1399.51,
+              854.98,
+              787.17,
+              509.85,
+              580.14,
+              758.34,
+              491.04,
+              294.03,
+              521.73,
+              626.67,
+              313.83,
+              221.76,
+              217.8,
+              39.6,
+              37.62,
+              50.53,
+              71.48,
+              63.57,
+              71.38,
+              68.31,
+              37.62,
+              37.62,
+              27.72,
+              37.62,
+              33.66,
+              37.62,
+              37.62,
+              37.62,
+              37.62,
+              37.62,
+              37.62,
+              75.48,
+              38.62
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "urgent",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "What Total Analysis tells us",
+        "evidence": "Total trend over time",
+        "implication": "",
+        "action": ""
+      },
+      "transitionSubtitle": "The Risk"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Quantity Analysis",
+      "chartType": "bar",
+      "summary": "Quantity comparison by Billing Country",
+      "computedData": {
+        "categories": [
+          "USA",
+          "Canada",
+          "Germany",
+          "Brazil",
+          "France",
+          "United Kingdom",
+          "Portugal",
+          "India",
+          "Czech Republic",
+          "Netherlands",
+          "Australia",
+          "Ireland"
+        ],
+        "series": [
+          {
+            "name": "Quantity",
+            "data": [
+              775.0,
+              466.0,
+              333.0,
+              294.0,
+              292.0,
+              239.0,
+              156.0,
+              139.0,
+              98.0,
+              87.0,
+              78.0,
+              70.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.57,
+        "mood": "urgent",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.56
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "What Quantity Analysis tells us",
+        "evidence": "Quantity comparison by Billing Country",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Build a new growth engine",
+      "leadershipDecision": {
+        "recommendedAction": "Build a new growth engine",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "expectedImpact": "Establishing a durable growth engine is the only path out of the flat trajectory; without it the business stays where it is.",
+        "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "If no action is taken, the business remains flat: stagnation continues and the absent growth engine stays absent.",
+        "confidence": 74.7,
+        "confidenceLabel": "Moderate",
+        "impact": "Moderate",
+        "urgency": "critical",
+        "supportingEvidence": [
+          "largest base USA",
+          "emerging United Kingdom",
+          "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.",
+          "Lead opportunity: United Kingdom (Billing Country) \u2014 Fastest sustained growth; low concentration risk."
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": true,
+        "score": 7.0,
+        "opportunities": [
+          {
+            "entity": "United Kingdom",
+            "dimension": "Billing Country",
+            "opportunityScore": 5.01,
+            "growthScore": 10.0,
+            "sizeScore": 3.37,
+            "durabilityScore": 5.1,
+            "riskScore": 3.5,
+            "confidence": 0.35,
+            "ranking": 1,
+            "reason": "Fastest sustained growth; low concentration risk"
+          }
+        ],
+        "evidenceCount": 3,
+        "evidenceChain": [
+          "Revenue has been effectively flat",
+          "No durable growth engine",
+          "United Kingdom opportunity",
+          "Cost of inaction",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "No durable growth engine",
+          "United Kingdom opportunity",
+          "Cost of inaction"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 74.7,
+          "label": "Moderate",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 96.9
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 72.1
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 90.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 35.0
+            }
+          ],
+          "reasons": [
+            "Strong evidence: stasis verdict (72/100).",
+            "Forecast confidence is available (97/100), used only to corroborate.",
+            "Confidence label held at the diagnosis: building a new growth engine is an unproven move, so confidence is capped at Moderate."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Build a new growth engine. Revenue has remained effectively flat for 5 periods. The business is not experiencing a downturn \u2014 it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.",
+          "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatWouldChange": [
+            "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+            "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+          ],
+          "evidence": [
+            "largest base USA",
+            "emerging United Kingdom",
+            "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.",
+            "Lead opportunity: United Kingdom (Billing Country) \u2014 Fastest sustained growth; low concentration risk."
+          ]
+        },
+        "expectedOutcome": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+        "timeHorizon": "12\u201324 months",
+        "outcomeScenarios": {
+          "best": "Revenue growth momentum is restored as new channels take hold.",
+          "base": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+          "worst": "No measurable improvement \u2014 Revenue remains flat.",
+          "uncertain": false
+        },
+        "inactionExpansion": [
+          "The business remains flat \u2014 Revenue does not grow.",
+          "No durable growth engine forms.",
+          "The emerging United Kingdom opportunity may weaken if it is not resourced."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Build a new growth engine. Revenue has remained effectively flat for 5 periods. The business is not experiencing a downturn \u2014 it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.",
+          "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned. The emerging United Kingdom opportunity is time-sensitive.",
+          "whatIfWeWait": "If we wait: The business remains flat \u2014 Revenue does not grow. No durable growth engine forms. The emerging United Kingdom opportunity may weaken if it is not resourced.",
+          "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatToExpect": "Realistically: Revenue growth resumes slowly; the flat trajectory begins to lift. (confidence Moderate, horizon 12\u201324 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Launch United Kingdom acquisition experiment",
+          "owner": "Marketing",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Launch United Kingdom acquisition experiment",
+              "description": "Run a time-boxed, low-cost experiment to test the United Kingdom growth hypothesis.",
+              "priority": "high",
+              "rationale": "United Kingdom identified as the strongest emerging opportunity.",
+              "owner": "Marketing",
+              "phase": "0\u201330",
+              "linkedEvidence": [
+                "No durable growth engine",
+                "United Kingdom opportunity",
+                "Cost of inaction"
+              ]
+            },
+            {
+              "title": "Run a pilot and instrument leading indicators",
+              "description": "Stand up the pilot and put leading-indicator tracking in place.",
+              "priority": "high",
+              "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+              "owner": "Strategy",
+              "phase": "30\u201360",
+              "linkedEvidence": [
+                "No durable growth engine",
+                "United Kingdom opportunity",
+                "Cost of inaction"
+              ]
+            },
+            {
+              "title": "Define leading and lagging success metrics",
+              "description": "Agree the KPIs the pilot will be judged on.",
+              "priority": "medium",
+              "rationale": "A plan without measurable success criteria cannot be reviewed.",
+              "owner": "Operations",
+              "phase": "0\u201330",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Review pilot results before committing further investment",
+              "description": "Make an evidence-based go / no-go call after the pilot.",
+              "priority": "medium",
+              "rationale": "Investing ahead of evidence risks misallocating capital.",
+              "owner": "Leadership",
+              "phase": "60\u201390",
+              "linkedEvidence": [
+                "No durable growth engine",
+                "United Kingdom opportunity",
+                "Cost of inaction"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "New customer acquisition",
+              "Qualified pipeline in United Kingdom"
+            ],
+            "lagging": [
+              "Revenue growth"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "If no action is taken, the business remains flat: stagnation continues and the absent growth engine stays absent."
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Build a new growth engine \u00b7 Moderate confidence \u00b7 12\u201324 months",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Revenue growth momentum is restored as new channels take hold.",
+          "upside": "New growth channels (e.g. United Kingdom) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "The Revenue growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears.",
+            "The opportunity signal is weak and may not materialise."
+          ],
+          "likelihood": "plausible"
+        },
+        {
+          "label": "base",
+          "narrative": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+          "upside": "New growth channels (e.g. United Kingdom) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "The Revenue growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears.",
+            "The opportunity signal is weak and may not materialise."
+          ],
+          "likelihood": "plausible"
+        },
+        {
+          "label": "worst",
+          "narrative": "No measurable improvement \u2014 Revenue remains flat.",
+          "upside": "New growth channels (e.g. United Kingdom) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "The Revenue growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears.",
+            "The opportunity signal is weak and may not materialise."
+          ],
+          "likelihood": "plausible"
+        }
+      ],
+      "expectedOutcome": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+      "inactionExpansion": [
+        "The business remains flat \u2014 Revenue does not grow.",
+        "No durable growth engine forms.",
+        "The emerging United Kingdom opportunity may weaken if it is not resourced."
+      ],
+      "uncertain": false,
+      "insufficient": false,
+      "speakerNotes": "Realistically: Revenue growth resumes slowly; the flat trajectory begins to lift. (confidence Moderate, horizon 12\u201324 months)."
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap \u2014 The First 90 Days",
+      "subtitle": "Build a new growth engine \u00b7 Owner: Marketing \u00b7 12\u201324 months",
+      "objective": "Build a new growth engine \u2014 Revenue growth resumes slowly; the flat trajectory begins to lift.",
+      "owner": "Marketing",
+      "validationFirst": true,
+      "milestones": [
+        {
+          "window": "Days 0\u201330",
+          "focus": "Validate the opportunity",
+          "actions": [
+            "Launch United Kingdom acquisition experiment",
+            "Define leading and lagging success metrics"
+          ],
+          "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+        },
+        {
+          "window": "Days 30\u201360",
+          "focus": "Launch a pilot",
+          "actions": [
+            "Run a pilot and instrument leading indicators"
+          ],
+          "exitCriteria": "Pilot is live with leading indicators instrumented."
+        },
+        {
+          "window": "Days 60\u201390",
+          "focus": "Measure results",
+          "actions": [
+            "Review pilot results before committing further investment"
+          ],
+          "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "New customer acquisition",
+          "Qualified pipeline in United Kingdom"
+        ],
+        "lagging": [
+          "Revenue growth"
+        ],
+        "note": ""
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Build a new growth engine \u2014 Revenue growth resumes slowly; the flat trajectory begins to lift."
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "risk_alert",
+    "title": "Risk Briefing",
+    "total_insights": 2,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Context",
+        "headline": "The baseline \u2014 where things stood before the risk emerged.",
+        "insights": [],
+        "narrative_hook": "Here is what changed."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Risk",
+        "headline": "This is the pattern that requires immediate leadership attention.",
+        "insights": [],
+        "narrative_hook": "The window for response is narrowing."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Path Forward",
+        "headline": "Forecast and recommended actions to contain the risk.",
+        "insights": [],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [],
+  "recommendations": [
+    {
+      "title": "The priority is not defending a Revenue wiggle but building",
+      "detail": "The priority is not defending a Revenue wiggle but building a durable growth engine \u2014 five periods of flat performance show no segment is compounding. The largest current base is USA (Billing Country); build a repeatable acquisition motion around it rather than defending a noise-level dip."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "The Business Is Standing Still. The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "keyTakeaways": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "confidence": 0.917
+    },
+    "drivers": [
+      {
+        "title": "",
+        "type": "volume",
+        "contributionPct": 100.0,
+        "direction": "negative",
+        "confidence": 0.9,
+        "evidence": "",
+        "metric": "Revenue",
+        "dimensionValue": null
+      }
+    ],
+    "risks": [
+      {
+        "title": "",
+        "type": "dependency",
+        "severity": 0.8,
+        "severityLabel": "high",
+        "confidence": 0.9,
+        "impact": "",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "",
+          ""
+        ],
+        "metric": "Revenue"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "",
+        "type": "diversification",
+        "action": "",
+        "rationale": "",
+        "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.9,
+        "metric": "Revenue",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          ""
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      },
+      {
+        "title": "Mitigate fading Revenue momentum",
+        "type": "mitigation",
+        "action": "",
+        "rationale": "",
+        "expectedImpact": "Moves Revenue toward the best case (~35) and away from the worst (~34).",
+        "urgency": "critical",
+        "confidence": 0.6,
+        "metric": "Revenue",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          ""
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Revenue",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": -10.7,
+      "horizon": 12,
+      "confidence": 0.969,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 34.56,
+        "worst": 34.4,
+        "text": "Best case 35, worst case 34."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Build a new growth engine",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Establishing a durable growth engine is the only path out of the flat trajectory; without it the business stays where it is.",
+      "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "If no action is taken, the business remains flat: stagnation continues and the absent growth engine stays absent.",
+      "confidence": 74.7,
+      "confidenceLabel": "Moderate",
+      "impact": "Moderate",
+      "urgency": "critical",
+      "supportingEvidence": [
+        "largest base USA",
+        "emerging United Kingdom",
+        "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.",
+        "Lead opportunity: United Kingdom (Billing Country) \u2014 Fastest sustained growth; low concentration risk."
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 7.0,
+      "opportunities": [
+        {
+          "entity": "United Kingdom",
+          "dimension": "Billing Country",
+          "opportunityScore": 5.01,
+          "growthScore": 10.0,
+          "sizeScore": 3.37,
+          "durabilityScore": 5.1,
+          "riskScore": 3.5,
+          "confidence": 0.35,
+          "ranking": 1,
+          "reason": "Fastest sustained growth; low concentration risk"
+        }
+      ],
+      "evidenceCount": 3,
+      "evidenceChain": [
+        "Revenue has been effectively flat",
+        "No durable growth engine",
+        "United Kingdom opportunity",
+        "Cost of inaction",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "No durable growth engine",
+        "United Kingdom opportunity",
+        "Cost of inaction"
+      ],
+      "traceabilityScore": 100,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 74.7,
+        "label": "Moderate",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 96.9
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 72.1
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 90.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 35.0
+          }
+        ],
+        "reasons": [
+          "Strong evidence: stasis verdict (72/100).",
+          "Forecast confidence is available (97/100), used only to corroborate.",
+          "Confidence label held at the diagnosis: building a new growth engine is an unproven move, so confidence is capped at Moderate."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Build a new growth engine. Revenue has remained effectively flat for 5 periods. The business is not experiencing a downturn \u2014 it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "largest base USA",
+          "emerging United Kingdom",
+          "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.",
+          "Lead opportunity: United Kingdom (Billing Country) \u2014 Fastest sustained growth; low concentration risk."
+        ]
+      },
+      "expectedOutcome": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "12\u201324 months",
+      "outcomeScenarios": {
+        "best": "Revenue growth momentum is restored as new channels take hold.",
+        "base": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement \u2014 Revenue remains flat.",
+        "uncertain": false
+      },
+      "inactionExpansion": [
+        "The business remains flat \u2014 Revenue does not grow.",
+        "No durable growth engine forms.",
+        "The emerging United Kingdom opportunity may weaken if it is not resourced."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Build a new growth engine. Revenue has remained effectively flat for 5 periods. The business is not experiencing a downturn \u2014 it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.",
+        "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned. The emerging United Kingdom opportunity is time-sensitive.",
+        "whatIfWeWait": "If we wait: The business remains flat \u2014 Revenue does not grow. No durable growth engine forms. The emerging United Kingdom opportunity may weaken if it is not resourced.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Revenue growth resumes slowly; the flat trajectory begins to lift. (confidence Moderate, horizon 12\u201324 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch United Kingdom acquisition experiment",
+        "owner": "Marketing",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch United Kingdom acquisition experiment",
+            "description": "Run a time-boxed, low-cost experiment to test the United Kingdom growth hypothesis.",
+            "priority": "high",
+            "rationale": "United Kingdom identified as the strongest emerging opportunity.",
+            "owner": "Marketing",
+            "phase": "0\u201330",
+            "linkedEvidence": [
+              "No durable growth engine",
+              "United Kingdom opportunity",
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30\u201360",
+            "linkedEvidence": [
+              "No durable growth engine",
+              "United Kingdom opportunity",
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0\u201330",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60\u201390",
+            "linkedEvidence": [
+              "No durable growth engine",
+              "United Kingdom opportunity",
+              "Cost of inaction"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New customer acquisition",
+            "Qualified pipeline in United Kingdom"
+          ],
+          "lagging": [
+            "Revenue growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 5,
+    "diagnostic": 2,
+    "predictive": 0,
+    "prescriptive": 3,
+    "quality_score": 0.5,
+    "valid_slides": 5,
+    "total_slides": 10,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 2240.0,
+      "delta_pct": null,
+      "forecast_value": 35.28,
+      "forecast_growth": -7.2,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 2328.6,
+      "delta_pct": -3.7,
+      "forecast_value": 34.48,
+      "forecast_growth": -10.7,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 2328.6,
+      "delta_pct": -3.7,
+      "forecast_value": 34.48,
+      "forecast_growth": -10.7,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "9ae39e4cc9aa",
+  "datasetId": "sqlite:/app/data/chinook.db",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "risk_alert",
+    "insightMetrics": [
+      "Revenue",
+      "Average Value Per Unit"
+    ],
+    "recommendationMetrics": [
+      "Revenue",
+      "Average Value Per Unit"
+    ],
+    "forecast": {
+      "metric": "Revenue",
+      "growthPct": -10.7,
+      "horizon": 12
+    },
+    "narrative": "Risk Briefing"
+  },
+  "entityRootCause": {
+    "metric": "Revenue",
+    "headline": "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.",
+    "stasis": {
+      "periods": 5,
+      "mean": 465.72,
+      "cv": 0.029,
+      "net_growth_pct": 0.2,
+      "is_stasis": true,
+      "headline": "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.",
+      "confidence": 0.72
+    },
+    "attributions": [
+      {
+        "dimension": "Billing Country",
+        "stability": "below_noise",
+        "net_delta": -26.95,
+        "gross_movement": 324.09,
+        "confidence": 0.2,
+        "note": "Net Revenue change (-26.95) is 6% of the base \u2014 within normal period-to-period variation. No entity is reported as a cause; the movement is churn, not a concentrated, addressable shift.",
+        "top_movers": [
+          {
+            "member": "USA",
+            "delta": -42.84,
+            "pct_change": -33.5,
+            "share_of_gross": 0.132,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Canada",
+            "delta": 29.7,
+            "pct_change": 69.8,
+            "share_of_gross": 0.092,
+            "direction": "improving"
+          },
+          {
+            "member": "Argentina",
+            "delta": 24.75,
+            "pct_change": null,
+            "share_of_gross": 0.076,
+            "direction": "new"
+          },
+          {
+            "member": "Sweden",
+            "delta": -24.75,
+            "pct_change": -100.0,
+            "share_of_gross": 0.076,
+            "direction": "lost"
+          },
+          {
+            "member": "Australia",
+            "delta": -22.77,
+            "pct_change": -100.0,
+            "share_of_gross": 0.07,
+            "direction": "lost"
+          }
+        ]
+      },
+      {
+        "dimension": "Billing State",
+        "stability": "offsetting",
+        "net_delta": -37.89,
+        "gross_movement": 275.49,
+        "confidence": 0.35,
+        "note": "Gross member movement (275.49) is 7.3\u00d7 the net change (-37.89) \u2014 large offsetting swings. Share-of-net-change is unstable here and is NOT reported; only the largest gross movers are named, as facts.",
+        "top_movers": [
+          {
+            "member": "DF",
+            "delta": -24.75,
+            "pct_change": -100.0,
+            "share_of_gross": 0.09,
+            "direction": "lost"
+          },
+          {
+            "member": "NSW",
+            "delta": -22.77,
+            "pct_change": -100.0,
+            "share_of_gross": 0.083,
+            "direction": "lost"
+          },
+          {
+            "member": "NY",
+            "delta": 20.79,
+            "pct_change": 1050.0,
+            "share_of_gross": 0.075,
+            "direction": "improving"
+          },
+          {
+            "member": "TX",
+            "delta": -16.93,
+            "pct_change": -65.5,
+            "share_of_gross": 0.061,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "UT",
+            "delta": -16.89,
+            "pct_change": -94.5,
+            "share_of_gross": 0.061,
+            "direction": "deteriorating"
+          }
+        ]
+      }
+    ],
+    "chain": {
+      "observation": "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.",
+      "causes": [],
+      "business_impact": "The forecast extends a plateau, not a decline \u2014 the strategic gap is the absence of a compounding growth driver, not a single failing segment.",
+      "confidence": 0.72,
+      "evidence_sufficient": true
+    },
+    "opportunities": [
+      {
+        "kind": "fastest_growing",
+        "entity": "United Kingdom",
+        "dimension": "Billing Country",
+        "evidence": "United Kingdom grew +190% (10\u219229), but this is rapid growth from a small base (2% of the prior Billing Country total) \u2014 promising to watch, not yet a material opportunity.",
+        "confidence": 0.35
+      }
+    ],
+    "recommendations": [
+      "The priority is not defending a Revenue wiggle but building a durable growth engine \u2014 five periods of flat performance show no segment is compounding. The largest current base is USA (Billing Country); build a repeatable acquisition motion around it rather than defending a noise-level dip.",
+      "Monitor and validate United Kingdom (Billing Country) with a small pilot before any investment \u2014 United Kingdom grew +190% (10\u219229), but this is rapid growth from a small base (2% of the prior Billing Country total) \u2014 promising to watch, not yet a material opportunity."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "The Business Is Standing Still",
+    "executivePosition": "Revenue has remained effectively flat for 5 periods. The business is not experiencing a downturn \u2014 it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.",
+    "rootCauseSummary": "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.",
+    "decision": {
+      "optionA": "Build a new growth engine",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": [
+        "largest base USA",
+        "emerging United Kingdom"
+      ]
+    },
+    "confidence": 0.72,
+    "rationale": [
+      "Stasis confidence 0.72 \u2265 0.55: a flat business cannot be a turnaround/risk story. Archetype forced to strategic_stagnation."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Build a new growth engine",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": [
+      "largest base USA",
+      "emerging United Kingdom"
+    ]
+  },
+  "headline": "The Business Is Standing Still",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.631,
+    "signalDensity": 0.909,
+    "removedMetrics": [
+      "Album Count",
+      "Artist Count",
+      "Genre Count"
+    ],
+    "removedSlides": [
+      "What This Means",
+      "The Context",
+      "The Risk",
+      "Key Business Insights",
+      "The Path Forward",
+      "Strategic Recommendations",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Revenue",
+      "Customer Count",
+      "Invoice Count"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Revenue",
+    "sufficient": true,
+    "recommendedAction": "Build a new growth engine",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Revenue",
+      "expectedErosion": "Continued stagnation \u2014 no growth engine emerges and the flat trajectory persists, compounding the opportunity cost each period.",
+      "forecastSupport": "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.",
+      "riskSupport": "",
+      "severity": "moderate",
+      "summary": "If no action is taken, the business remains flat: stagnation continues and the absent growth engine stays absent."
+    },
+    "decisionConfidence": {
+      "score": 74.7,
+      "label": "Moderate",
+      "forecastConfidence": 96.9,
+      "entityConfidence": 72.1,
+      "riskCertainty": 90.0,
+      "opportunityQuality": 35.0,
+      "reasons": [
+        "Strong evidence: stasis verdict (72/100).",
+        "Forecast confidence is available (97/100), used only to corroborate.",
+        "Confidence label held at the diagnosis: building a new growth engine is an unproven move, so confidence is capped at Moderate."
+      ]
+    },
+    "decisionScore": {
+      "impact": 6.03,
+      "confidence": 7.47,
+      "urgency": 9.5,
+      "reversibility": 4.0,
+      "executionDifficulty": 4.0,
+      "strategicAlignment": 9.8,
+      "overall": 7.0
+    },
+    "expectedOutcome": "Establishing a durable growth engine is the only path out of the flat trajectory; without it the business stays where it is.",
+    "supportingEvidence": [
+      "largest base USA",
+      "emerging United Kingdom",
+      "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.",
+      "Lead opportunity: United Kingdom (Billing Country) \u2014 Fastest sustained growth; low concentration risk."
+    ],
+    "recommendedOption": {
+      "title": "Build a new growth engine",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Establishing a durable growth engine is the only path out of the flat trajectory; without it the business stays where it is.",
+      "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.75,
+      "urgency": "critical",
+      "supportingEvidence": [
+        "largest base USA",
+        "emerging United Kingdom",
+        "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.",
+        "Lead opportunity: United Kingdom (Billing Country) \u2014 Fastest sustained growth; low concentration risk."
+      ],
+      "score": 7.0,
+      "rationale": "Revenue has remained effectively flat for 5 periods. The business is not experiencing a downturn \u2014 it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: build a new growth engine.",
+      "confidence": 0.55,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [
+      {
+        "entity": "United Kingdom",
+        "dimension": "Billing Country",
+        "opportunityScore": 5.01,
+        "growthScore": 10.0,
+        "sizeScore": 3.37,
+        "durabilityScore": 5.1,
+        "riskScore": 3.5,
+        "confidence": 0.35,
+        "ranking": 1,
+        "reason": "Fastest sustained growth; low concentration risk"
+      }
+    ],
+    "archetype": "strategic_stagnation",
+    "headline": "The Business Is Standing Still",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "The Business Is Standing Still",
+          "confidence": 0.75,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Build a new growth engine",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.75,
+          "source": "decision_package"
+        },
+        {
+          "id": "finding_flat",
+          "type": "finding",
+          "title": "Revenue has been effectively flat",
+          "description": "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.",
+          "confidence": 0.72,
+          "source": "stasis"
+        },
+        {
+          "id": "finding_no_engine",
+          "type": "finding",
+          "title": "No durable growth engine",
+          "description": "A flat multi-year trajectory means no organic growth engine has formed.",
+          "confidence": 0.72,
+          "source": "stasis"
+        },
+        {
+          "id": "opportunity_0",
+          "type": "opportunity",
+          "title": "United Kingdom opportunity",
+          "description": "Fastest sustained growth; low concentration risk",
+          "confidence": 0.35,
+          "source": "entity_opportunity"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "If no action is taken, the business remains flat: stagnation continues and the absent growth engine stays absent.",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 75/100 (Moderate)",
+          "description": "Strong evidence: stasis verdict (72/100).; Forecast confidence is available (97/100), used only to corroborate.; Confidence label held at the diagnosis: building a new growth engine is an unproven move, so confidence is capped at Moderate.",
+          "confidence": 0.75,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 97/100",
+          "description": "",
+          "confidence": 0.97,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 72/100",
+          "description": "",
+          "confidence": 0.72,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 90/100",
+          "description": "",
+          "confidence": 0.9,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "finding_flat",
+          "target": "finding_no_engine",
+          "relationship": "supports"
+        },
+        {
+          "source": "finding_no_engine",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "opportunity_0",
+          "target": "recommendation",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": "finding_flat",
+        "driver": "finding_no_engine",
+        "risk": "risk_inaction",
+        "forecast": null,
+        "opportunity": "opportunity_0",
+        "decision": "decision",
+        "order": [
+          "finding_flat",
+          "finding_no_engine",
+          "opportunity_0",
+          "risk_inaction",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 3,
+      "traceabilityScore": 100
+    },
+    "traceability": {
+      "overall": 100,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": null,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 1.0,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 1.0,
+        "decision": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Build a new growth engine. Revenue has remained effectively flat for 5 periods. The business is not experiencing a downturn \u2014 it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": [
+        "largest base USA",
+        "emerging United Kingdom",
+        "Revenue has been effectively flat for 5 periods (mean 466, \u00b13%, net +0.2% start-to-finish). The business is stable but has not established a durable growth engine.",
+        "Lead opportunity: United Kingdom (Billing Country) \u2014 Fastest sustained growth; low concentration risk."
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 74.7,
+      "label": "Moderate",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 96.9
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 72.1
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 90.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 35.0
+        }
+      ],
+      "reasons": [
+        "Strong evidence: stasis verdict (72/100).",
+        "Forecast confidence is available (97/100), used only to corroborate.",
+        "Confidence label held at the diagnosis: building a new growth engine is an unproven move, so confidence is capped at Moderate."
+      ]
+    },
+    "evidenceItems": [
+      "No durable growth engine",
+      "United Kingdom opportunity",
+      "Cost of inaction"
+    ],
+    "chain": {
+      "finding": "finding_flat",
+      "driver": "finding_no_engine",
+      "risk": "risk_inaction",
+      "forecast": null,
+      "opportunity": "opportunity_0",
+      "decision": "decision",
+      "order": [
+        "finding_flat",
+        "finding_no_engine",
+        "opportunity_0",
+        "risk_inaction",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Revenue",
+    "scenario": {
+      "name": "Build a new growth engine",
+      "description": "The Business Is Standing Still",
+      "expectedOutcome": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Revenue growth momentum is restored as new channels take hold.",
+      "baseCase": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement \u2014 Revenue remains flat.",
+      "confidence": "Moderate",
+      "timeHorizon": "12\u201324 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Revenue growth momentum is restored as new channels take hold.",
+        "upside": "New growth channels (e.g. United Kingdom) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "The Revenue growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears.",
+          "The opportunity signal is weak and may not materialise."
+        ],
+        "likelihood": "plausible"
+      },
+      {
+        "label": "base",
+        "narrative": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. United Kingdom) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "The Revenue growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears.",
+          "The opportunity signal is weak and may not materialise."
+        ],
+        "likelihood": "plausible"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement \u2014 Revenue remains flat.",
+        "upside": "New growth channels (e.g. United Kingdom) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "The Revenue growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears.",
+          "The opportunity signal is weak and may not materialise."
+        ],
+        "likelihood": "plausible"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Build a new growth engine",
+      "expectedBenefit": "New growth channels (e.g. United Kingdom) emerge and start to compound.",
+      "costOfInaction": "If no action is taken, the business remains flat: stagnation continues and the absent growth engine stays absent.",
+      "expectedTimeToEffect": "12\u201324 months",
+      "confidence": "Moderate",
+      "evidenceLinks": [
+        "No durable growth engine",
+        "United Kingdom opportunity",
+        "Cost of inaction"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat \u2014 Revenue does not grow.",
+      "No durable growth engine forms.",
+      "The emerging United Kingdom opportunity may weaken if it is not resourced."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Build a new growth engine. Revenue has remained effectively flat for 5 periods. The business is not experiencing a downturn \u2014 it has not established a durable growth engine. The strategic task is creating growth, not arresting a decline.",
+      "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned. The emerging United Kingdom opportunity is time-sensitive.",
+      "whatIfWeWait": "If we wait: The business remains flat \u2014 Revenue does not grow. No durable growth engine forms. The emerging United Kingdom opportunity may weaken if it is not resourced.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Revenue growth resumes slowly; the flat trajectory begins to lift. (confidence Moderate, horizon 12\u201324 months)."
+    },
+    "uncertain": false,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Build a new growth engine",
+      "expectedOutcome": "Revenue growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Moderate",
+      "timeHorizon": "12\u201324 months",
+      "uncertain": false,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Build a new growth engine",
+    "objective": "Build a new growth engine \u2014 Revenue growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Marketing",
+    "timeHorizon": "12\u201324 months",
+    "actions": [
+      {
+        "title": "Launch United Kingdom acquisition experiment",
+        "description": "Run a time-boxed, low-cost experiment to test the United Kingdom growth hypothesis.",
+        "priority": "high",
+        "rationale": "United Kingdom identified as the strongest emerging opportunity.",
+        "owner": "Marketing",
+        "phase": "0\u201330",
+        "linkedEvidence": [
+          "No durable growth engine",
+          "United Kingdom opportunity",
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30\u201360",
+        "linkedEvidence": [
+          "No durable growth engine",
+          "United Kingdom opportunity",
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0\u201330",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60\u201390",
+        "linkedEvidence": [
+          "No durable growth engine",
+          "United Kingdom opportunity",
+          "Cost of inaction"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0\u201330",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch United Kingdom acquisition experiment",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30\u201360",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60\u201390",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "New customer acquisition",
+        "Qualified pipeline in United Kingdom"
+      ],
+      "lagging": [
+        "Revenue growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started \u2014 status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Build a new growth engine",
+      "nextStep": "Launch United Kingdom acquisition experiment",
+      "owner": "Marketing",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "canonicalConfidence": {
+    "score": 74.7,
+    "label": "Moderate"
+  },
+  "traceabilityReport": {
+    "checked": 4,
+    "supported": 3,
+    "suppressed": 1,
+    "traceabilityScore": 75
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 72,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "memo": [
+        "forecast confidence capped to decision (Moderate)",
+        "neutralised contradictory/banned legacy prose"
+      ],
+      "dashboard": [
+        "removed 1 non-renderable forecast block(s)",
+        "neutralised contradictory/banned legacy prose",
+        "traceability: -1 unsupported rec(s)",
+        "factGate: 1 rewrite(s)"
+      ],
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "pruned 3 vanity KPI tile(s)",
+        "reconciled hero subtitle/description to the headline",
+        "traceability: -1 unsupported rec(s)"
+      ]
+    }
+  }
+}

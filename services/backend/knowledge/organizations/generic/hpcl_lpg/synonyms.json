@@ -1,0 +1,20 @@
+{
+  "domain": "hpcl_lpg",
+  "synonyms": {
+    "cylinder_fill_rate": "cylinders_filled",
+    "bottling_rate": "cylinders_filled",
+    "otd": "on_time_delivery",
+    "otif": "on_time_delivery",
+    "ltifr": "safety_incidents",
+    "fpy": "quality_pass_rate",
+
+    "lpg_sales_value": "revenue",
+    "cylinder_revenue": "revenue",
+    "refill_revenue": "revenue",
+
+    "distribution_cost": "cost",
+    "delivery_cost": "cost",
+    "bottling_cost": "cost",
+    "opex": "cost"
+  }
+}

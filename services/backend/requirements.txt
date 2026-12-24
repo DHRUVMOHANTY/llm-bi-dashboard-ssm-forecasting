@@ -1,0 +1,19 @@
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+sqlalchemy==2.0.25
+asyncpg==0.29.0
+psycopg2-binary==2.9.9
+redis==5.0.1
+python-multipart==0.0.9
+aiofiles==23.2.1
+pydantic==2.5.3
+pydantic-settings==2.1.0
+httpx==0.26.0
+celery==5.3.6
+python-dotenv==1.0.1
+pandas==2.2.0
+numpy==1.26.4
+openpyxl==3.1.2
+# Phase 53 — Enterprise Knowledge semantic embedding retrieval (model-agnostic; default
+# all-MiniLM-L6-v2). Only the EKL uses it; the fallback stays fully deterministic if absent.
+sentence-transformers>=2.2,<4

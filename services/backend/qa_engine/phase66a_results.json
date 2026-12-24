@@ -1,0 +1,2874 @@
+[
+  {
+    "name": "HPCL Retail",
+    "tier": "full",
+    "resolved_domain": "hpcl_retail",
+    "resolved_confidence": 1.0,
+    "metric": "Revenue",
+    "error": null,
+    "notes": [],
+    "sample_recommendation": "Revenue is projected to decline 45% \u2014 momentum is deteriorating. Revenue is projected to decline 45% over the next 12 months (high confidence); best case 129,292,390, worst case 74,043,241. In business terms, The top line the retail network generates from dispensing fuel and shop sales. Recommended action \u2014 Where to add capacity or outlets.",
+    "sample_risk": "A slowdown in Festive Offer would materially reduce Revenue over the next 12 months, since it accounts for 180% of the decline. In business terms, The top line the retail network generates from dispensing fuel and shop sales.",
+    "sample_briefing": "Performance is broadly steady. 2 strategic metrics moved materially this period. In business terms, The top line the retail network generates from dispensing fuel and shop sales.",
+    "plausibility_confidence": 35.3,
+    "plausibility_reasons": [
+      "Decision confidence base: Moderate (45/100) \u2014 No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+      "\u2713 Forecast uncertainty \u2014 1 large forecast(s) lack full supporting evidence"
+    ],
+    "metric_class": "executive",
+    "business_importance_score": 83.75,
+    "checks": {
+      "driver_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 5,
+        "failures": []
+      },
+      "recommendation_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "risk_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "narrative_completeness": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 8,
+        "failures": []
+      },
+      "consistency": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "traceability": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 5,
+        "failures": []
+      },
+      "metric_ranges": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 5,
+        "failures": []
+      },
+      "derived_kpis": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 5,
+        "failures": []
+      },
+      "business_semantics": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 13,
+        "failures": []
+      },
+      "forecast_plausibility": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "Record Count's forecast projects a large move (-36.0%) but is missing: no named driver explaining the move."
+          }
+        ]
+      },
+      "narrative_duplication": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      },
+      "domain_constraints": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "headline_priority": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_class": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "business_importance": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "structural_metric_usage": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "forecasted metric classified structural"
+          }
+        ]
+      },
+      "recommendation_domain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "prompt_dataset_alignment": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_explanation": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "business_language": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "structural_metric_visibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "executive_evidence_chain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "causal_validity": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 13,
+        "failures": []
+      },
+      "executive_reasoning": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      }
+    }
+  },
+  {
+    "name": "HPCL Marketing",
+    "tier": "full",
+    "resolved_domain": "marketing",
+    "resolved_confidence": 1.0,
+    "metric": "Customer Acquisition Cost",
+    "error": null,
+    "notes": [],
+    "sample_recommendation": "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it. Ad Spend is projected to decline 40% over the next 12 months (high confidence); best case 7,015,180, worst case 4,094,093.",
+    "sample_risk": "Ad Spend growth relies on rate (price per unit); a reversal in rate (price per unit) would directly erode Ad Spend over the next 12 months with no second lever to absorb it.",
+    "sample_briefing": "Performance is broadly steady. 3 strategic metrics moved materially this period.",
+    "plausibility_confidence": 31.0,
+    "plausibility_reasons": [
+      "Decision confidence base: Low (41/100) \u2014 No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+      "\u2713 Forecast uncertainty \u2014 1 large forecast(s) lack full supporting evidence"
+    ],
+    "metric_class": "executive",
+    "business_importance_score": 65.79,
+    "checks": {
+      "driver_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "recommendation_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "risk_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "forecast_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "narrative_completeness": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 8,
+        "failures": []
+      },
+      "consistency": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "traceability": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_ranges": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "derived_kpis": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "business_semantics": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "forecast_plausibility": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "Record Count's forecast projects a large move (-36.0%) but is missing: no named driver explaining the move."
+          }
+        ]
+      },
+      "narrative_duplication": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 6,
+        "failures": []
+      },
+      "domain_constraints": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "headline_priority": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_class": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "business_importance": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "structural_metric_usage": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "forecasted metric classified structural"
+          }
+        ]
+      },
+      "recommendation_domain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "prompt_dataset_alignment": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_explanation": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "business_language": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "structural_metric_visibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "executive_evidence_chain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "causal_validity": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "executive_reasoning": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      }
+    }
+  },
+  {
+    "name": "HPCL Pipeline",
+    "tier": "full",
+    "resolved_domain": "hpcl_pipeline",
+    "resolved_confidence": 1.0,
+    "metric": "Pipeline Throughput",
+    "error": null,
+    "notes": [],
+    "sample_recommendation": "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth. In business terms, What upkeep of the network cost. Maintenance Cost is projected to decline 29% over the next 12 months (high confidence); best case 22,422,762, worst case 15,737,072. Recommended action \u2014 Schedule maintenance.",
+    "sample_risk": "A slowdown in ATF would materially reduce Maintenance Cost over the next 12 months, since it accounts for 136% of the growth. In business terms, What upkeep of the network cost.",
+    "sample_briefing": "Performance is broadly steady. 1 strategic metric moved materially this period. In business terms, What upkeep of the network cost.",
+    "plausibility_confidence": 31.2,
+    "plausibility_reasons": [
+      "Decision confidence base: Low (41/100) \u2014 No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+      "\u2713 Forecast uncertainty \u2014 1 large forecast(s) lack full supporting evidence"
+    ],
+    "metric_class": "executive",
+    "business_importance_score": 50.92,
+    "checks": {
+      "driver_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 5,
+        "failures": []
+      },
+      "recommendation_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "risk_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "narrative_completeness": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 8,
+        "failures": []
+      },
+      "consistency": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "traceability": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 5,
+        "failures": []
+      },
+      "metric_ranges": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "derived_kpis": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "business_semantics": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 13,
+        "failures": []
+      },
+      "forecast_plausibility": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "Record Count's forecast projects a large move (-36.0%) but is missing: no named driver explaining the move."
+          }
+        ]
+      },
+      "narrative_duplication": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      },
+      "domain_constraints": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "headline_priority": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_class": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "business_importance": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "structural_metric_usage": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "forecasted metric classified structural"
+          }
+        ]
+      },
+      "recommendation_domain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "prompt_dataset_alignment": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_explanation": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "business_language": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "structural_metric_visibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "executive_evidence_chain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "causal_validity": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 13,
+        "failures": []
+      },
+      "executive_reasoning": {
+        "status": "partial",
+        "score": 0.667,
+        "applicable": true,
+        "n_items": 3,
+        "failures": [
+          {
+            "ref": "inverse_kpi_same_direction",
+            "reason": "Energy Consumption and Pipeline Throughput are authored as related, inversely-oriented KPIs, but both moved up in the same period \u2014 check whether one is miscomputed or the narrative conflates them."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "HPCL LPG",
+    "tier": "full",
+    "resolved_domain": "hpcl_lpg",
+    "resolved_confidence": 1.0,
+    "metric": "Dispatch Volume",
+    "error": null,
+    "notes": [],
+    "sample_recommendation": "Record Count growth relies on volume; a reversal in volume would directly erode Record Count over the next 12 months with no second lever to absorb it. Record Count is projected to decline 36% over the next 12 months (high confidence); best case 72, worst case 47.",
+    "sample_risk": "Record Count growth relies on volume; a reversal in volume would directly erode Record Count over the next 12 months with no second lever to absorb it.",
+    "sample_briefing": "Performance is broadly steady. No metric moved sharply enough this period to demand immediate action.",
+    "plausibility_confidence": 41.0,
+    "plausibility_reasons": [
+      "Decision confidence base: Low (41/100) \u2014 No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+      "\u2713 No plausibility issues found across metric ranges, derived KPIs, semantic claims, forecasts, or narrative text"
+    ],
+    "metric_class": "executive",
+    "business_importance_score": 47.59,
+    "checks": {
+      "driver_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "recommendation_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "risk_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "forecast_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "narrative_completeness": {
+        "status": "partial",
+        "score": 0.875,
+        "applicable": true,
+        "n_items": 8,
+        "failures": [
+          {
+            "ref": "decision.supporting_evidence",
+            "reason": "no supporting evidence"
+          }
+        ]
+      },
+      "consistency": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "traceability": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_ranges": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "derived_kpis": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "business_semantics": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "forecast_plausibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "narrative_duplication": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 6,
+        "failures": []
+      },
+      "domain_constraints": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "headline_priority": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_class": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "business_importance": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "structural_metric_usage": {
+        "status": "fail",
+        "score": 0.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "forecasted metric classified structural"
+          }
+        ]
+      },
+      "recommendation_domain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "prompt_dataset_alignment": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_explanation": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "business_language": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "structural_metric_visibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "executive_evidence_chain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "causal_validity": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "executive_reasoning": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      }
+    }
+  },
+  {
+    "name": "Supply Chain",
+    "tier": "full",
+    "resolved_domain": "hpcl_supply_chain",
+    "resolved_confidence": 1.0,
+    "metric": "Otif",
+    "error": null,
+    "notes": [],
+    "sample_recommendation": "Carrying Cost is projected to decline 29% \u2014 momentum is deteriorating. Carrying Cost is projected to decline 29% over the next 12 months (high confidence); best case 13,251,256, worst case 9,060,965. In business terms, Cost of holding stock. Typically driven by Excess stock, slow movers, storage rates. Recommended action \u2014 Reduce excess on slow SKUs.",
+    "sample_risk": "",
+    "sample_briefing": "Performance is broadly steady. 1 strategic metric moved materially this period. In business terms, Cost of holding stock. Typically driven by Excess stock, slow movers, storage rates.",
+    "plausibility_confidence": 29.0,
+    "plausibility_reasons": [
+      "Decision confidence base: Low (39/100) \u2014 No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+      "\u2713 Forecast uncertainty \u2014 1 large forecast(s) lack full supporting evidence"
+    ],
+    "metric_class": "executive",
+    "business_importance_score": 53.65,
+    "checks": {
+      "driver_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "recommendation_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "risk_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "forecast_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "narrative_completeness": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 8,
+        "failures": []
+      },
+      "consistency": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "traceability": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "metric_ranges": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "derived_kpis": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "business_semantics": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      },
+      "forecast_plausibility": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "Record Count's forecast projects a large move (-36.0%) but is missing: no named driver explaining the move."
+          }
+        ]
+      },
+      "narrative_duplication": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "domain_constraints": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "headline_priority": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_class": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "business_importance": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "structural_metric_usage": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "forecasted metric classified structural"
+          }
+        ]
+      },
+      "recommendation_domain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "prompt_dataset_alignment": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_explanation": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "business_language": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "structural_metric_visibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "executive_evidence_chain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "causal_validity": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      },
+      "executive_reasoning": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      }
+    }
+  },
+  {
+    "name": "CRM",
+    "tier": "full",
+    "resolved_domain": "crm",
+    "resolved_confidence": 1.0,
+    "metric": "Customer Lifetime Value",
+    "error": null,
+    "notes": [],
+    "sample_recommendation": "Record Count growth relies on volume; a reversal in volume would directly erode Record Count over the next 12 months with no second lever to absorb it. Record Count is projected to decline 36% over the next 12 months (high confidence); best case 72, worst case 47.",
+    "sample_risk": "Record Count growth relies on volume; a reversal in volume would directly erode Record Count over the next 12 months with no second lever to absorb it.",
+    "sample_briefing": "Performance is broadly steady. 1 strategic metric moved materially this period.",
+    "plausibility_confidence": 41.0,
+    "plausibility_reasons": [
+      "Decision confidence base: Low (41/100) \u2014 No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+      "\u2713 No plausibility issues found across metric ranges, derived KPIs, semantic claims, forecasts, or narrative text"
+    ],
+    "metric_class": "executive",
+    "business_importance_score": 73.71,
+    "checks": {
+      "driver_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "recommendation_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "risk_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "forecast_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "narrative_completeness": {
+        "status": "partial",
+        "score": 0.875,
+        "applicable": true,
+        "n_items": 8,
+        "failures": [
+          {
+            "ref": "decision.supporting_evidence",
+            "reason": "no supporting evidence"
+          }
+        ]
+      },
+      "consistency": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "traceability": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_ranges": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "derived_kpis": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "business_semantics": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "forecast_plausibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "narrative_duplication": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 6,
+        "failures": []
+      },
+      "domain_constraints": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "headline_priority": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_class": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "business_importance": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "structural_metric_usage": {
+        "status": "fail",
+        "score": 0.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "forecasted metric classified structural"
+          }
+        ]
+      },
+      "recommendation_domain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "prompt_dataset_alignment": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_explanation": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "business_language": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "structural_metric_visibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "executive_evidence_chain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "causal_validity": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "executive_reasoning": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      }
+    }
+  },
+  {
+    "name": "Finance",
+    "tier": "full",
+    "resolved_domain": "hpcl_finance",
+    "resolved_confidence": 1.0,
+    "metric": "Operating Profit",
+    "error": null,
+    "notes": [],
+    "sample_recommendation": "Revenue is projected to decline 39% \u2014 momentum is deteriorating. Revenue is projected to decline 39% over the next 12 months (high confidence); best case 86,034,704,080, worst case 53,589,779,242.",
+    "sample_risk": "",
+    "sample_briefing": "Performance is broadly steady. 3 strategic metrics moved materially this period.",
+    "plausibility_confidence": 19.0,
+    "plausibility_reasons": [
+      "Decision confidence base: Low (39/100) \u2014 No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+      "\u2713 Forecast uncertainty \u2014 2 large forecast(s) lack full supporting evidence"
+    ],
+    "metric_class": "executive",
+    "business_importance_score": 76.75,
+    "checks": {
+      "driver_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "recommendation_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "risk_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "forecast_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "narrative_completeness": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 8,
+        "failures": []
+      },
+      "consistency": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "traceability": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_ranges": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 5,
+        "failures": []
+      },
+      "derived_kpis": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 5,
+        "failures": []
+      },
+      "business_semantics": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      },
+      "forecast_plausibility": {
+        "status": "fail",
+        "score": 0.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Revenue",
+            "reason": "Revenue's forecast projects a large move (-39.2%) but is missing: no named driver explaining the move."
+          },
+          {
+            "ref": "Record Count",
+            "reason": "Record Count's forecast projects a large move (-36.0%) but is missing: no named driver explaining the move."
+          }
+        ]
+      },
+      "narrative_duplication": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "domain_constraints": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "headline_priority": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_class": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "business_importance": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "structural_metric_usage": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "forecasted metric classified structural"
+          }
+        ]
+      },
+      "recommendation_domain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "prompt_dataset_alignment": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_explanation": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "business_language": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "structural_metric_visibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "executive_evidence_chain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "causal_validity": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      },
+      "executive_reasoning": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      }
+    }
+  },
+  {
+    "name": "HR",
+    "tier": "full",
+    "resolved_domain": "hr",
+    "resolved_confidence": 1.0,
+    "metric": "Employee Attrition Rate",
+    "error": null,
+    "notes": [],
+    "sample_recommendation": "Momentum is fading: the 56-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months. Payroll Cost is projected to decline 44% over the next 12 months (high confidence); best case 492,077,247, worst case 284,030,592.",
+    "sample_risk": "Momentum is fading: the 56-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months.",
+    "sample_briefing": "Performance is broadly steady. 1 strategic metric moved materially this period.",
+    "plausibility_confidence": 30.6,
+    "plausibility_reasons": [
+      "Decision confidence base: Low (41/100) \u2014 No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+      "\u2713 Forecast uncertainty \u2014 1 large forecast(s) lack full supporting evidence"
+    ],
+    "metric_class": "executive",
+    "business_importance_score": 63.49,
+    "checks": {
+      "driver_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "recommendation_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "risk_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "narrative_completeness": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 8,
+        "failures": []
+      },
+      "consistency": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "traceability": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_ranges": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "derived_kpis": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "business_semantics": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 13,
+        "failures": []
+      },
+      "forecast_plausibility": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "Record Count's forecast projects a large move (-36.0%) but is missing: no named driver explaining the move."
+          }
+        ]
+      },
+      "narrative_duplication": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      },
+      "domain_constraints": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "headline_priority": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_class": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "business_importance": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "structural_metric_usage": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "forecasted metric classified structural"
+          }
+        ]
+      },
+      "recommendation_domain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "prompt_dataset_alignment": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_explanation": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "business_language": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "structural_metric_visibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "executive_evidence_chain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "causal_validity": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 13,
+        "failures": []
+      },
+      "executive_reasoning": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      }
+    }
+  },
+  {
+    "name": "Northwind",
+    "tier": "full",
+    "resolved_domain": "retail",
+    "resolved_confidence": 1.0,
+    "metric": "Revenue",
+    "error": null,
+    "notes": [],
+    "sample_recommendation": "",
+    "sample_risk": "",
+    "sample_briefing": "Performance is broadly steady. 1 strategic metric moved materially this period.",
+    "plausibility_confidence": 43.1,
+    "plausibility_reasons": [
+      "Decision confidence base: Low (43/100) \u2014 No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+      "\u2713 No plausibility issues found across metric ranges, derived KPIs, semantic claims, forecasts, or narrative text"
+    ],
+    "metric_class": "executive",
+    "business_importance_score": 71.75,
+    "checks": {
+      "driver_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "recommendation_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "risk_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "forecast_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "narrative_completeness": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 8,
+        "failures": []
+      },
+      "consistency": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "traceability": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_ranges": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 6,
+        "failures": []
+      },
+      "derived_kpis": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 6,
+        "failures": []
+      },
+      "business_semantics": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 5,
+        "failures": []
+      },
+      "forecast_plausibility": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "narrative_duplication": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "domain_constraints": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "headline_priority": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_class": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "business_importance": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "structural_metric_usage": {
+        "status": "partial",
+        "score": 0.75,
+        "applicable": true,
+        "n_items": 4,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "forecasted metric classified structural"
+          }
+        ]
+      },
+      "recommendation_domain": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "prompt_dataset_alignment": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_explanation": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "business_language": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "structural_metric_visibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "executive_evidence_chain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "causal_validity": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 5,
+        "failures": []
+      },
+      "executive_reasoning": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      }
+    }
+  },
+  {
+    "name": "Chinook",
+    "tier": "full",
+    "resolved_domain": "saas",
+    "resolved_confidence": 1.0,
+    "metric": "Customer Count",
+    "error": null,
+    "notes": [],
+    "sample_recommendation": "Customer Count is projected to decline 5% \u2014 momentum is deteriorating. Customer Count is projected to decline 5% over the next 12 months (high confidence); best case 7, worst case 6. In business terms, The count of unique accounts with at least one active, paying subscription \u2014 the base count from which ARR, NRR, churn rate and LTV are all derived. Growth in active customers combined with stable or rising ACV is the healthiest ARR growth profile. Typically driven by Customer count growth: new logo acquisition outpacing churn. Customer count decline: churn exceeding new bookings. Flat count: balanced acquisition and churn (can mask both healthy or unhealthy dynamics). Recommended action \u2014 Track the ratio of ARR growth to customer count growth monthly \u2014 it reveals whether growth is being driven by new logos (scaling the motion) or expansion (deepening the existing base).",
+    "sample_risk": "",
+    "sample_briefing": "Performance is broadly steady. 1 strategic metric moved materially this period. In business terms, The count of unique accounts with at least one active, paying subscription \u2014 the base count from which ARR, NRR, churn rate and LTV are all derived. Growth in active customers combined with stable or rising ACV is the healthiest ARR growth profile. Typically driven by Customer count growth: new logo acquisition outpacing churn. Customer count decline: churn exceeding new bookings. Flat count: balanced acquisition and churn (can mask both healthy or unhealthy dynamics).",
+    "plausibility_confidence": 72.5,
+    "plausibility_reasons": [
+      "Decision confidence base: Moderate (72/100) \u2014 Strong evidence: stasis verdict (74/100).",
+      "\u2713 No plausibility issues found across metric ranges, derived KPIs, semantic claims, forecasts, or narrative text"
+    ],
+    "metric_class": "executive",
+    "business_importance_score": 76.69,
+    "checks": {
+      "driver_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "recommendation_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "risk_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "forecast_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "narrative_completeness": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 8,
+        "failures": []
+      },
+      "consistency": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "traceability": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "metric_ranges": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "derived_kpis": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "business_semantics": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      },
+      "forecast_plausibility": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "narrative_duplication": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "domain_constraints": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "headline_priority": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_class": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "business_importance": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "structural_metric_usage": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "forecasted metric classified structural"
+          }
+        ]
+      },
+      "recommendation_domain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "prompt_dataset_alignment": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_explanation": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "business_language": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "structural_metric_visibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "executive_evidence_chain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "causal_validity": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      },
+      "executive_reasoning": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      }
+    }
+  },
+  {
+    "name": "Superstore",
+    "tier": "full",
+    "resolved_domain": "retail",
+    "resolved_confidence": 1.0,
+    "metric": "Sales",
+    "error": null,
+    "notes": [],
+    "sample_recommendation": "",
+    "sample_risk": "Decisions anchored to the Sales forecast carry elevated risk \u2014 the projection is not well-supported by the available history.",
+    "sample_briefing": "Performance is broadly steady. 2 strategic metrics moved materially this period.",
+    "plausibility_confidence": 35.1,
+    "plausibility_reasons": [
+      "Decision confidence base: Low (35/100) \u2014 No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+      "\u2713 No plausibility issues found across metric ranges, derived KPIs, semantic claims, forecasts, or narrative text"
+    ],
+    "metric_class": "executive",
+    "business_importance_score": 53.75,
+    "checks": {
+      "driver_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "recommendation_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "risk_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "forecast_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "narrative_completeness": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      },
+      "consistency": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "traceability": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "metric_ranges": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "derived_kpis": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "business_semantics": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      },
+      "forecast_plausibility": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "narrative_duplication": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "domain_constraints": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "headline_priority": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_class": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "business_importance": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "structural_metric_usage": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "recommendation_domain": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "prompt_dataset_alignment": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_explanation": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "business_language": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "structural_metric_visibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "executive_evidence_chain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "causal_validity": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      },
+      "executive_reasoning": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      }
+    }
+  },
+  {
+    "name": "Manufacturing",
+    "tier": "full",
+    "resolved_domain": "manufacturing",
+    "resolved_confidence": 1.0,
+    "metric": "Oee",
+    "error": null,
+    "notes": [],
+    "sample_recommendation": "A slowdown in Night would materially reduce Record Count over the next 12 months, since it accounts for 333% of the growth. Record Count is projected to decline 36% over the next 12 months (high confidence); best case 72, worst case 47.",
+    "sample_risk": "A slowdown in Night would materially reduce Record Count over the next 12 months, since it accounts for 333% of the growth.",
+    "sample_briefing": "Performance is broadly steady. 1 strategic metric moved materially this period.",
+    "plausibility_confidence": 41.2,
+    "plausibility_reasons": [
+      "Decision confidence base: Low (41/100) \u2014 No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+      "\u2713 No plausibility issues found across metric ranges, derived KPIs, semantic claims, forecasts, or narrative text"
+    ],
+    "metric_class": "executive",
+    "business_importance_score": 56.15,
+    "checks": {
+      "driver_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "recommendation_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "risk_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "forecast_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "narrative_completeness": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 8,
+        "failures": []
+      },
+      "consistency": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "traceability": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_ranges": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "derived_kpis": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "business_semantics": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "forecast_plausibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "narrative_duplication": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 6,
+        "failures": []
+      },
+      "domain_constraints": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "headline_priority": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_class": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "business_importance": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "structural_metric_usage": {
+        "status": "fail",
+        "score": 0.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "forecasted metric classified structural"
+          }
+        ]
+      },
+      "recommendation_domain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "prompt_dataset_alignment": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_explanation": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "business_language": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "structural_metric_visibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "executive_evidence_chain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "causal_validity": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "executive_reasoning": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      }
+    }
+  },
+  {
+    "name": "Logistics",
+    "tier": "full",
+    "resolved_domain": "logistics",
+    "resolved_confidence": 1.0,
+    "metric": "Shipment On Time Rate",
+    "error": null,
+    "notes": [],
+    "sample_recommendation": "Freight Spend is projected to decline 40% \u2014 momentum is deteriorating. Freight Spend is projected to decline 40% over the next 12 months (high confidence); best case 31,810,251, worst case 17,645,557. In business terms, Total spend on carrier services for moving freight. Typically driven by Volume, fuel surcharges, spot-rate vs contract-rate mix, carrier selection. Recommended action \u2014 Renegotiate carrier contracts on the highest-spend lanes and increase consolidation to shift more volume to contract rates.",
+    "sample_risk": "",
+    "sample_briefing": "Performance is broadly steady. 1 strategic metric moved materially this period. In business terms, Total spend on carrier services for moving freight. Typically driven by Volume, fuel surcharges, spot-rate vs contract-rate mix, carrier selection.",
+    "plausibility_confidence": 19.0,
+    "plausibility_reasons": [
+      "Decision confidence base: Low (39/100) \u2014 No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+      "\u2713 Forecast uncertainty \u2014 2 large forecast(s) lack full supporting evidence"
+    ],
+    "metric_class": "executive",
+    "business_importance_score": 54.74,
+    "checks": {
+      "driver_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "recommendation_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "risk_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "forecast_quality": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "narrative_completeness": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 8,
+        "failures": []
+      },
+      "consistency": {
+        "status": "n/a",
+        "score": 1.0,
+        "applicable": false,
+        "n_items": 0,
+        "failures": []
+      },
+      "traceability": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "metric_ranges": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "derived_kpis": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "business_semantics": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      },
+      "forecast_plausibility": {
+        "status": "fail",
+        "score": 0.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "Record Count's forecast projects a large move (-36.0%) but is missing: no named driver explaining the move."
+          },
+          {
+            "ref": "Freight Spend",
+            "reason": "Freight Spend's forecast projects a large move (-40.4%) but is missing: no named driver explaining the move."
+          }
+        ]
+      },
+      "narrative_duplication": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "domain_constraints": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "headline_priority": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_class": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "business_importance": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "structural_metric_usage": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "forecasted metric classified structural"
+          }
+        ]
+      },
+      "recommendation_domain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "prompt_dataset_alignment": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_explanation": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "business_language": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "structural_metric_visibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "executive_evidence_chain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "causal_validity": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 7,
+        "failures": []
+      },
+      "executive_reasoning": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      }
+    }
+  },
+  {
+    "name": "SaaS",
+    "tier": "full",
+    "resolved_domain": "saas",
+    "resolved_confidence": 1.0,
+    "metric": "Mrr",
+    "error": null,
+    "notes": [],
+    "sample_recommendation": "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth. In business terms, The most fundamental SaaS health metric \u2014 predictable monthly subscription revenue from all active accounts. MRR is the source of truth for revenue trajectory and the input to ARR, NRR, and churn. Typically driven by MRR growth: new logo acquisition, expansion (upsells/seat adds), reactivations. MRR decline: logo churn, contraction (downgrades/seat reductions). Mrr is projected to decline 33% over the next 12 months (high confidence); best case 48,699,007, worst case 31,390,619. Recommended action \u2014 If MRR growth rate is decelerating, decompose into new logo MRR versus expansion MRR versus churn drag \u2014 the remedies are fundamentally different (sales hiring vs. CS investment vs. product retention work).",
+    "sample_risk": "A slowdown in Referral would materially reduce Mrr over the next 12 months, since it accounts for 132% of the growth. In business terms, The most fundamental SaaS health metric \u2014 predictable monthly subscription revenue from all active accounts. MRR is the source of truth for revenue trajectory and the input to ARR, NRR, and churn. Typically driven by MRR growth: new logo acquisition, expansion (upsells/seat adds), reactivations. MRR decline: logo churn, contraction (downgrades/seat reductions).",
+    "sample_briefing": "Performance is broadly steady. 3 strategic metrics moved materially this period. In business terms, The most fundamental SaaS health metric \u2014 predictable monthly subscription revenue from all active accounts. MRR is the source of truth for revenue trajectory and the input to ARR, NRR, and churn. Typically driven by MRR growth: new logo acquisition, expansion (upsells/seat adds), reactivations. MRR decline: logo churn, contraction (downgrades/seat reductions).",
+    "plausibility_confidence": 35.4,
+    "plausibility_reasons": [
+      "Decision confidence base: Moderate (45/100) \u2014 No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+      "\u2713 Forecast uncertainty \u2014 1 large forecast(s) lack full supporting evidence"
+    ],
+    "metric_class": "executive",
+    "business_importance_score": 99.5,
+    "checks": {
+      "driver_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 5,
+        "failures": []
+      },
+      "recommendation_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "risk_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "forecast_quality": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 4,
+        "failures": []
+      },
+      "narrative_completeness": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 8,
+        "failures": []
+      },
+      "consistency": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "traceability": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 6,
+        "failures": []
+      },
+      "metric_ranges": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 5,
+        "failures": []
+      },
+      "derived_kpis": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 5,
+        "failures": []
+      },
+      "business_semantics": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 15,
+        "failures": []
+      },
+      "forecast_plausibility": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "Record Count's forecast projects a large move (-36.0%) but is missing: no named driver explaining the move."
+          }
+        ]
+      },
+      "narrative_duplication": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 8,
+        "failures": []
+      },
+      "domain_constraints": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "headline_priority": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "metric_class": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 5,
+        "failures": []
+      },
+      "business_importance": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "structural_metric_usage": {
+        "status": "partial",
+        "score": 0.5,
+        "applicable": true,
+        "n_items": 2,
+        "failures": [
+          {
+            "ref": "Record Count",
+            "reason": "forecasted metric classified structural"
+          }
+        ]
+      },
+      "recommendation_domain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "prompt_dataset_alignment": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "forecast_explanation": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 2,
+        "failures": []
+      },
+      "business_language": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 3,
+        "failures": []
+      },
+      "structural_metric_visibility": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 1,
+        "failures": []
+      },
+      "executive_evidence_chain": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 11,
+        "failures": []
+      },
+      "causal_validity": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 15,
+        "failures": []
+      },
+      "executive_reasoning": {
+        "status": "pass",
+        "score": 1.0,
+        "applicable": true,
+        "n_items": 9,
+        "failures": []
+      }
+    }
+  }
+]

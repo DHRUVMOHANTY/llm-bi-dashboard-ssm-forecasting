@@ -1,0 +1,265 @@
+{
+  "domain": "logistics",
+  "label": "Logistics & Transportation (Enterprise)",
+  "inherits": ["core/time", "core/geography", "core/finance", "core/assets"],
+  "table_tokens": ["shipment", "shipments", "consignment", "consignments", "carrier", "carriers", "fleet", "delivery", "deliveries", "route", "routes", "freight", "freighter", "parcel", "parcels", "courier", "logistics", "transport", "hub", "hubs", "depot", "depots", "dock", "docks", "manifest", "manifests", "waybill", "waybills", "pod", "tracking", "dispatch_note", "load", "loads", "trip", "trips", "last_mile", "first_mile"],
+  "concepts": [
+    {
+      "id": "shipment_on_time_rate",
+      "name": "On-Time Delivery Rate",
+      "aliases": ["shipment_on_time_rate", "consignment_on_time_rate", "carrier_on_time_pct", "delivery_timeliness_rate", "shipment_punctuality", "carrier_punctuality_rate", "carrier_otd_rate", "on_time_shipment_pct", "scheduled_delivery_compliance", "delivery_schedule_adherence"],
+      "meaning": "Share of shipments or consignments delivered on or before the promised delivery date — the carrier-side reliability measure. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.9, "concept_role": "performance", "related": ["delivery_success_rate", "carrier_performance_score", "average_delivery_time"]
+    },
+    {
+      "id": "delivery_success_rate",
+      "name": "Delivery Success Rate",
+      "aliases": ["delivery_success_rate", "first_attempt_delivery_rate", "successful_delivery_rate", "delivery_completion_rate", "pod_success_rate", "proof_of_delivery_rate", "first_delivery_success", "first_attempt_success", "fadr", "delivery_attempt_success_rate"],
+      "meaning": "Share of deliveries successfully completed — typically at the first attempt. Captures misses due to no one home, wrong address, access issues or refusal. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.85, "concept_role": "performance", "related": ["shipment_on_time_rate", "return_rate", "carrier_performance_score"]
+    },
+    {
+      "id": "vehicle_utilization_rate",
+      "name": "Fleet / Vehicle Utilization",
+      "aliases": ["vehicle_utilization_rate", "fleet_capacity_utilization", "vehicle_load_utilization", "trailer_utilization", "fleet_capacity_fill", "vehicle_productive_hours", "fleet_efficiency_rate", "vehicle_productivity", "fleet_utilisation_rate", "vehicle_capacity_utilization"],
+      "meaning": "Share of available vehicle capacity (payload or cubic volume) or available operating hours actually used for freight movement — the productivity of the transport fleet. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.8, "concept_role": "utilization", "related": ["load_fill_rate", "cost_per_shipment", "route_efficiency"]
+    },
+    {
+      "id": "route_efficiency",
+      "name": "Route Efficiency",
+      "aliases": ["route_efficiency", "route_optimization_score", "route_adherence", "planned_vs_actual_distance", "routing_efficiency", "route_deviation_rate", "route_compliance_rate", "path_optimality", "routing_score", "lane_efficiency"],
+      "meaning": "How closely actual routes match the optimal planned path, measured as planned distance / actual distance or by cost-per-km versus benchmark. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.75, "concept_role": "performance", "related": ["vehicle_utilization_rate", "cost_per_shipment", "route"]
+    },
+    {
+      "id": "shipment_volume",
+      "name": "Shipment Volume",
+      "aliases": ["shipment_volume", "shipments_dispatched", "consignments_dispatched", "total_shipments", "parcels_shipped", "freight_units_dispatched", "loads_dispatched", "shipment_count", "parcel_volume", "consignment_count", "delivery_volume", "total_deliveries"],
+      "meaning": "Total count of shipments, consignments or parcels dispatched in the period — the headline throughput measure of the logistics operation. Higher is better.",
+      "entity_type": "measure", "aggregation": "sum", "unit": "count",
+      "polarity": "higher_is_better", "importance": 0.8, "concept_role": "quantity", "related": ["throughput_volume", "cost_per_shipment"]
+    },
+    {
+      "id": "cost_per_shipment",
+      "name": "Cost Per Shipment",
+      "aliases": ["cost_per_shipment", "cost_per_consignment", "cost_per_delivery", "shipment_unit_cost", "delivery_unit_cost", "per_shipment_cost", "cost_per_parcel", "freight_unit_cost", "cost_per_dispatch", "carrier_unit_cost"],
+      "meaning": "Average freight cost per shipment or consignment — the unit-economics measure that drives carrier contract negotiations and network-design decisions. Lower is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "currency",
+      "polarity": "lower_is_better", "importance": 0.8, "concept_role": "cost", "related": ["freight_spend", "vehicle_utilization_rate", "route_efficiency"]
+    },
+    {
+      "id": "transit_time",
+      "name": "Transit Time",
+      "aliases": ["transit_time", "in_transit_time", "shipment_transit_time", "time_in_transit", "transport_duration", "transit_days", "carrier_transit_time", "freight_transit_days", "hub_to_hub_time", "leg_transit_time"],
+      "meaning": "Time elapsed from carrier pickup of a shipment to arrival at the destination hub or recipient. The speed dimension of carrier performance. Lower is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "days",
+      "polarity": "lower_is_better", "importance": 0.75, "concept_role": "tenure", "related": ["average_delivery_time", "pickup_to_delivery_time", "carrier_performance_score"]
+    },
+    {
+      "id": "average_delivery_time",
+      "name": "Average Delivery Time",
+      "aliases": ["average_delivery_time", "avg_delivery_time", "mean_delivery_time", "delivery_cycle_time", "average_time_to_deliver", "door_to_door_time", "end_to_end_delivery_time_avg", "mean_time_to_deliver", "delivery_duration_avg", "shipment_duration_avg"],
+      "meaning": "Average door-to-door elapsed time from order dispatch to final recipient delivery — the customer-facing speed metric covering all legs and any intermediate hubs. Lower is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "hours",
+      "polarity": "lower_is_better", "importance": 0.75, "concept_role": "tenure", "related": ["transit_time", "pickup_to_delivery_time", "shipment_on_time_rate"]
+    },
+    {
+      "id": "hub_utilization",
+      "name": "Hub / Sort-Center Utilization",
+      "aliases": ["hub_utilization", "sort_center_utilization", "sorting_hub_utilization", "cross_dock_utilization_rate", "hub_capacity_utilization", "transit_hub_utilization", "sorting_center_utilization", "hub_throughput_utilization", "logistics_hub_utilization", "sortation_utilization"],
+      "meaning": "Share of a hub or sort-center's operational capacity (sort lines, conveyor capacity, floor space) in active use during a shift or period. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.7, "concept_role": "utilization", "related": ["hub", "dock_throughput", "throughput_volume"]
+    },
+    {
+      "id": "dock_throughput",
+      "name": "Dock Throughput",
+      "aliases": ["dock_throughput", "dock_efficiency", "loading_dock_throughput", "vehicle_loading_rate", "dock_ops_rate", "bay_throughput_rate", "dock_handling_rate", "dock_processing_rate", "loading_rate", "unloading_rate"],
+      "meaning": "Rate at which vehicles are loaded or unloaded at carrier docks — governs vehicle dwell time, turnaround efficiency and overall hub throughput capacity. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "units_per_hour",
+      "polarity": "higher_is_better", "importance": 0.65, "concept_role": "throughput", "related": ["hub_utilization", "vehicle_utilization_rate", "dock"]
+    },
+    {
+      "id": "carrier_performance_score",
+      "name": "Carrier Performance Score",
+      "aliases": ["carrier_performance_score", "3pl_performance_score", "carrier_scorecard", "carrier_rating", "logistics_provider_score", "carrier_compliance_score", "freight_partner_score", "3pl_rating", "carrier_kpi_score", "provider_performance_index"],
+      "meaning": "Composite score of a carrier's or 3PL's performance across on-time delivery, damage rate, compliance and responsiveness — the metric that governs carrier selection and contract renewal. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "index",
+      "polarity": "higher_is_better", "importance": 0.8, "concept_role": "rating", "related": ["carrier", "shipment_on_time_rate", "damage_rate"]
+    },
+    {
+      "id": "damage_rate",
+      "name": "Damage Rate",
+      "aliases": ["damage_rate", "freight_damage_rate", "damaged_shipments_rate", "claims_rate", "damage_claims_rate", "cargo_damage_rate", "shipment_damage_pct", "damaged_goods_rate", "damage_claims_pct", "freight_damage_pct"],
+      "meaning": "Share of shipments delivered with physical damage — a quality and liability measure that drives claims cost, customer satisfaction and carrier scoring. Lower is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "lower_is_better", "importance": 0.75, "concept_role": "outcome", "related": ["carrier_performance_score", "shipment_loss_rate", "return_rate"]
+    },
+    {
+      "id": "shipment_loss_rate",
+      "name": "Loss Rate",
+      "aliases": ["shipment_loss_rate", "lost_parcel_rate", "cargo_loss_rate", "missing_consignment_rate", "lost_in_transit_rate", "freight_shrinkage_rate", "missing_shipment_rate", "lost_freight_rate", "parcel_loss_rate", "undelivered_loss_rate"],
+      "meaning": "Share of shipments or parcels lost or unaccounted for in transit — a critical risk metric that drives claims liability and carrier contract penalties. Lower is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "lower_is_better", "importance": 0.8, "concept_role": "outcome", "related": ["damage_rate", "carrier_performance_score", "transit_time"]
+    },
+    {
+      "id": "return_rate",
+      "name": "Return Rate",
+      "aliases": ["return_rate", "return_to_origin_rate", "rto_rate", "reverse_logistics_rate", "failed_delivery_returns", "return_shipment_rate", "rto_pct", "undelivered_returns_rate", "returns_pct", "return_consignment_rate"],
+      "meaning": "Share of shipments returned — due to failed delivery, recipient refusal, wrong address or reverse logistics request. Drives re-delivery cost and reverse network load. Lower is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "lower_is_better", "importance": 0.75, "concept_role": "outcome", "related": ["delivery_success_rate", "shipment_loss_rate", "reverse_logistics"]
+    },
+    {
+      "id": "goods_turnover_rate",
+      "name": "Goods Throughput Velocity",
+      "aliases": ["goods_turnover_rate", "throughput_velocity", "shipment_velocity", "freight_throughput_velocity", "goods_flow_rate", "consignment_turnover", "freight_velocity", "logistics_throughput_rate", "goods_movement_rate", "network_throughput_rate"],
+      "meaning": "How quickly goods cycle through the logistics network — the ratio of volume moved to average dwell time in the network. Higher velocity means lower dwell cost and faster revenue recognition. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "ratio",
+      "polarity": "higher_is_better", "importance": 0.65, "concept_role": "throughput", "related": ["throughput_volume", "hub_utilization", "transit_time"]
+    },
+    {
+      "id": "perfect_delivery_rate",
+      "name": "Perfect Delivery Rate",
+      "aliases": ["perfect_delivery_rate", "flawless_delivery_rate", "error_free_delivery_rate", "perfect_shipment_rate", "delivery_accuracy_rate", "error_free_shipment_rate", "perfect_consignment_rate", "zero_defect_delivery", "accurate_delivery_rate", "right_time_right_place_right_condition"],
+      "meaning": "Share of deliveries that are on time, complete, undamaged and correctly documented — the logistics equivalent of perfect order that the carrier controls end-to-end. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.85, "concept_role": "performance", "related": ["shipment_on_time_rate", "damage_rate", "shipment_loss_rate"]
+    },
+    {
+      "id": "load_fill_rate",
+      "name": "Load Fill Rate",
+      "aliases": ["load_fill_rate", "vehicle_load_factor", "truck_fill_rate", "capacity_fill_rate", "load_utilization_rate", "payload_fill_rate", "trailer_fill_rate", "load_factor_pct", "cargo_fill_rate", "shipment_fill_rate"],
+      "meaning": "Share of a vehicle's payload or cubic capacity utilised per trip — the efficiency measure of how full each load runs, directly driving freight cost per unit. Higher is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "percent",
+      "polarity": "higher_is_better", "importance": 0.75, "concept_role": "utilization", "related": ["vehicle_utilization_rate", "cost_per_shipment", "route_efficiency"]
+    },
+    {
+      "id": "pickup_to_delivery_time",
+      "name": "Order Cycle Time (Logistics)",
+      "aliases": ["pickup_to_delivery_time", "p2d_time", "dispatch_to_delivery_time", "collection_to_delivery_time", "shipment_cycle_time", "consignment_cycle_time", "cargo_cycle_time", "pickup_delivery_duration", "shipper_cycle_time", "freight_cycle_time"],
+      "meaning": "Elapsed time from carrier pickup (first-mile collection) to final recipient delivery — the full carrier-side cycle encompassing transit, hub handling and last-mile. Lower is better.",
+      "entity_type": "measure", "aggregation": "avg", "unit": "hours",
+      "polarity": "lower_is_better", "importance": 0.75, "concept_role": "tenure", "related": ["transit_time", "average_delivery_time", "shipment_on_time_rate"]
+    },
+    {
+      "id": "freight_spend",
+      "name": "Total Freight Spend",
+      "aliases": ["freight_spend", "carrier_spend", "3pl_spend", "outbound_freight_spend", "inbound_freight_spend", "freight_billing_total", "total_carrier_cost", "freight_invoice_total", "logistics_spend", "carrier_billing"],
+      "meaning": "Total monetary cost paid to carriers and logistics providers for moving freight — the top-line logistics cost that is decomposed into cost per shipment and cost per kg/km. Lower is better (for a given volume).",
+      "entity_type": "measure", "aggregation": "sum", "unit": "currency",
+      "polarity": "lower_is_better", "importance": 0.75, "concept_role": "cost", "related": ["cost_per_shipment", "shipment_volume", "carrier"]
+    },
+    {
+      "id": "throughput_volume",
+      "name": "Network Throughput Volume",
+      "aliases": ["throughput_volume", "volume_handled", "freight_volume_handled", "logistics_throughput", "units_moved", "tons_handled", "network_volume", "total_volume_dispatched", "freight_handled", "shipment_throughput"],
+      "meaning": "Total volume of freight (units, tonnes or CBM) handled through the logistics network in the period — the gross capacity consumption measure that sizes infrastructure needs. Higher is better.",
+      "entity_type": "measure", "aggregation": "sum", "unit": "units",
+      "polarity": "higher_is_better", "importance": 0.75, "concept_role": "throughput", "related": ["shipment_volume", "hub_utilization", "vehicle_utilization_rate"]
+    },
+
+    {
+      "id": "carrier",
+      "name": "Carrier / 3PL",
+      "aliases": ["carrier", "carrier_name", "3pl", "logistics_provider", "freight_carrier", "transport_provider", "haulier", "haulage_company", "carrier_code", "freight_partner", "courier_company", "last_mile_carrier"],
+      "meaning": "The organisation (carrier, 3PL or courier) contracted to move freight — the primary vendor dimension in logistics performance management.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.8, "concept_role": "category", "related": ["carrier_performance_score", "route"]
+    },
+    {
+      "id": "route",
+      "name": "Route / Lane",
+      "aliases": ["route", "lane", "route_name", "origin_destination", "od_pair", "trade_lane", "freight_lane", "service_lane", "delivery_lane", "corridor", "route_code"],
+      "meaning": "An origin-to-destination path or lane along which freight moves — the network dimension that governs carrier assignment, rate negotiation and lead-time promise.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.75, "concept_role": "location", "related": ["carrier", "route_efficiency"]
+    },
+    {
+      "id": "vehicle",
+      "name": "Vehicle / Asset",
+      "aliases": ["vehicle", "vehicle_id", "truck", "truck_number", "vehicle_number", "fleet_asset", "vehicle_type", "trailer", "trailer_id", "transport_asset", "van", "lorry"],
+      "meaning": "An individual vehicle or fleet asset used to move freight — the asset dimension for utilisation, maintenance and route assignment.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.65, "concept_role": "category", "related": ["vehicle_utilization_rate", "load_fill_rate"]
+    },
+    {
+      "id": "shipment",
+      "name": "Shipment",
+      "aliases": ["shipment", "shipment_id", "consignment_id", "freight_consignment", "shipment_record", "shipment_number", "dispatch_id", "load_id", "freight_order", "outbound_shipment"],
+      "meaning": "An individual shipment or consignment — the discrete unit of freight that is tracked, costed and delivered. The grain at which on-time, damage and loss are measured.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.7, "concept_role": "category", "related": ["consignment", "shipment_on_time_rate"]
+    },
+    {
+      "id": "consignment",
+      "name": "Consignment / Load",
+      "aliases": ["consignment", "consignment_note", "load", "load_number", "freight_load", "manifest_number", "consignment_number", "bulk_shipment", "cargo_load", "freight_manifest"],
+      "meaning": "A consolidated load or consignment combining multiple shipments or parcels from one or more shippers moving on the same vehicle trip.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.65, "concept_role": "category", "related": ["shipment", "vehicle"]
+    },
+    {
+      "id": "hub",
+      "name": "Hub / Sort Center",
+      "aliases": ["hub", "sorting_hub", "sort_center", "sortation_center", "gateway_hub", "regional_hub", "logistics_hub", "cross_dock_hub", "hub_name", "hub_code", "transit_hub"],
+      "meaning": "A central node in the logistics network where shipments from multiple origins are sorted, consolidated and re-routed to destination-area depots or recipients.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.7, "concept_role": "location", "related": ["hub_utilization", "delivery_station", "route"]
+    },
+    {
+      "id": "delivery_station",
+      "name": "Depot / Delivery Station",
+      "aliases": ["delivery_station", "local_depot", "last_mile_depot", "branch_depot", "service_centre", "delivery_hub", "dispatch_centre", "courier_depot", "branch_office", "local_hub"],
+      "meaning": "A local delivery-area node where inbound freight from the hub is sorted to delivery rounds and handed to last-mile drivers — the leaf node of the logistics network.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.65, "concept_role": "location", "related": ["hub", "delivery_success_rate"]
+    },
+    {
+      "id": "delivery_zone",
+      "name": "Delivery Zone",
+      "aliases": ["delivery_zone", "service_zone", "pincode", "zip_code_zone", "postal_zone", "delivery_area", "coverage_zone", "delivery_territory", "service_area", "catchment_area"],
+      "meaning": "A geographic delivery area or postal zone assigned to a depot — the geographic grain at which delivery success, attempt rate and last-mile cost are measured.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.6, "concept_role": "location", "related": ["delivery_station", "delivery_success_rate"]
+    },
+    {
+      "id": "service_type",
+      "name": "Service Type",
+      "aliases": ["service_type", "service_level", "delivery_service", "service_tier", "shipment_mode", "express_service", "economy_service", "same_day", "next_day", "standard_delivery", "priority_delivery"],
+      "meaning": "The delivery service tier (express, next-day, standard, economy, same-day) that sets the transit-time commitment and pricing for a shipment.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.65, "concept_role": "category", "related": ["shipment_on_time_rate", "cost_per_shipment"]
+    },
+    {
+      "id": "shipment_status",
+      "name": "Shipment Status",
+      "aliases": ["shipment_status", "delivery_status", "tracking_status", "consignment_status", "parcel_status", "freight_status", "status_code", "pod_status", "manifest_status", "event_status"],
+      "meaning": "The current lifecycle state of a shipment (picked up, in-transit, out-for-delivery, delivered, failed, returned) — the tracking dimension that feeds customer-facing visibility.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.6, "concept_role": "status", "related": ["shipment", "return_rate"]
+    },
+    {
+      "id": "reverse_logistics",
+      "name": "Reverse Logistics / Returns Network",
+      "aliases": ["reverse_logistics", "returns_network", "rto_network", "reverse_flow", "returns_management", "reverse_delivery", "return_pickup", "pickup_return", "backward_logistics"],
+      "meaning": "The network and process for moving shipments back from recipient to origin — the returns infrastructure that serves e-commerce, refusals and product recalls.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.6, "concept_role": "category", "related": ["return_rate", "delivery_station"]
+    },
+    {
+      "id": "dock",
+      "name": "Loading Dock / Bay",
+      "aliases": ["dock", "loading_dock", "dock_door", "bay", "loading_bay", "dock_bay", "dock_slot", "berth", "loading_berth", "unloading_bay"],
+      "meaning": "A physical dock door or bay where vehicles are loaded or unloaded — the resource unit whose utilisation governs vehicle dwell time and hub throughput.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.55, "concept_role": "category", "related": ["dock_throughput", "hub"]
+    }
+  ]
+}

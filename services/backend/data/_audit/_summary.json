@@ -1,0 +1,106 @@
+{
+  "chinook": {
+    "reply": "Built the full package (dashboard, presentation, memo) \u2014 one analysis, three surfaces, same story.",
+    "artifacts": [
+      {
+        "kind": "dashboard",
+        "id": "sem-chinook-detailed",
+        "title": "Chinook Analytics",
+        "file": "/app/data/_audit/chinook_dashboard.json",
+        "quarantined": false
+      },
+      {
+        "kind": "presentation",
+        "id": "pres-chinook-186460-detailed",
+        "title": "Business Analytics Report",
+        "file": "/app/data/_audit/chinook_presentation.json",
+        "quarantined": false
+      },
+      {
+        "kind": "memo",
+        "id": "memo-chinook-186460-detailed",
+        "title": "Business: What Needs Attention",
+        "file": "/app/data/_audit/chinook_memo.json",
+        "quarantined": false
+      }
+    ]
+  },
+  "northwind": {
+    "reply": "Built the full package (dashboard, presentation, memo) \u2014 one analysis, three surfaces, same story.",
+    "artifacts": [
+      {
+        "kind": "dashboard",
+        "id": "sem-northwind-detailed",
+        "title": "Northwind Analytics",
+        "file": "/app/data/_audit/northwind_dashboard.json",
+        "quarantined": false
+      },
+      {
+        "kind": "presentation",
+        "id": "pres-northwind-12f9db-detailed",
+        "title": "Business Analytics Report",
+        "file": "/app/data/_audit/northwind_presentation.json",
+        "quarantined": false
+      },
+      {
+        "kind": "memo",
+        "id": "memo-northwind-12f9db-detailed",
+        "title": "Business: Holding Steady",
+        "file": "/app/data/_audit/northwind_memo.json",
+        "quarantined": false
+      }
+    ]
+  },
+  "superstore": {
+    "reply": "Built the full package (dashboard, presentation, memo) \u2014 one analysis, three surfaces, same story.",
+    "artifacts": [
+      {
+        "kind": "dashboard",
+        "id": "sem-superstore-detailed",
+        "title": "Superstore Analytics",
+        "file": "/app/data/_audit/superstore_dashboard.json",
+        "quarantined": false
+      },
+      {
+        "kind": "presentation",
+        "id": "pres-superstore-6fc47f-detailed",
+        "title": "Business Analytics Report",
+        "file": "/app/data/_audit/superstore_presentation.json",
+        "quarantined": false
+      },
+      {
+        "kind": "memo",
+        "id": "memo-superstore-6fc47f-detailed",
+        "title": "Business: What Needs Attention",
+        "file": "/app/data/_audit/superstore_memo.json",
+        "quarantined": false
+      }
+    ]
+  },
+  "formula1": {
+    "reply": "Built the full package (dashboard, presentation, memo) \u2014 one analysis, three surfaces, same story.",
+    "artifacts": [
+      {
+        "kind": "dashboard",
+        "id": "sem-formula_1-detailed",
+        "title": "Formula 1 Analytics",
+        "file": "/app/data/_audit/formula1_dashboard.json",
+        "quarantined": false
+      },
+      {
+        "kind": "presentation",
+        "id": "pres-formula-1-5969e8-detailed",
+        "title": "Business Analytics Report",
+        "file": "/app/data/_audit/formula1_presentation.json",
+        "quarantined": false
+      },
+      {
+        "kind": "memo",
+        "id": "memo-formula-1-5969e8-detailed",
+        "title": "Business: Holding Steady",
+        "file": "/app/data/_audit/formula1_memo.json",
+        "quarantined": false
+      }
+    ]
+  }
+}

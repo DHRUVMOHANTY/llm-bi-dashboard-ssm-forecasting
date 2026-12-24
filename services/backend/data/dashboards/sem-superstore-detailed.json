@@ -1,0 +1,1378 @@
+{
+    "dashboardId": "sem-superstore-detailed",
+    "title": "superstore Analytics",
+    "description": "Semantic dashboard generated from 1 business entities via the analytical runtime.",
+    "industry": "Business",
+    "datasetId": "csv:/app/data/superstore.csv",
+    "source": {
+        "semantic": true,
+        "entities": [
+            "Superstore"
+        ]
+    },
+    "theme": {
+        "themeId": "customer"
+    },
+    "verbosity": "detailed",
+    "density": "compact",
+    "gridRowHeight": 72,
+    "gridMargin": 10,
+    "filters": [
+        {
+            "id": "flt_region",
+            "field": "Region",
+            "label": "Region",
+            "type": "multiselect",
+            "options": [
+                "West",
+                "East",
+                "Central",
+                "South"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "drill hierarchy level",
+                "ideal cardinality"
+            ],
+            "score": 0.72,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_state",
+            "field": "State",
+            "label": "State",
+            "type": "multiselect",
+            "options": [
+                "California",
+                "New York",
+                "Texas",
+                "Washington",
+                "Pennsylvania",
+                "Florida",
+                "Illinois",
+                "Ohio",
+                "Michigan",
+                "Virginia",
+                "North Carolina",
+                "Indiana",
+                "Georgia",
+                "Kentucky",
+                "New Jersey",
+                "Arizona",
+                "Wisconsin",
+                "Colorado",
+                "Tennessee",
+                "Minnesota",
+                "Massachusetts",
+                "Delaware",
+                "Maryland",
+                "Rhode Island",
+                "Missouri",
+                "Oklahoma",
+                "Alabama",
+                "Oregon",
+                "Nevada",
+                "Connecticut",
+                "Arkansas",
+                "Utah",
+                "Mississippi",
+                "Louisiana",
+                "Vermont",
+                "South Carolina",
+                "Nebraska",
+                "New Hampshire",
+                "Montana",
+                "New Mexico"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "drill hierarchy level",
+                "ideal cardinality"
+            ],
+            "score": 0.69,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_city",
+            "field": "City",
+            "label": "City",
+            "type": "multiselect",
+            "options": [
+                "New York City",
+                "Los Angeles",
+                "Seattle",
+                "San Francisco",
+                "Philadelphia",
+                "Houston",
+                "Chicago",
+                "San Diego",
+                "Jacksonville",
+                "Springfield",
+                "Detroit",
+                "Columbus",
+                "Newark",
+                "Columbia",
+                "Lafayette",
+                "Jackson",
+                "San Antonio",
+                "Burlington",
+                "Arlington",
+                "Dallas",
+                "Lakewood",
+                "Richmond",
+                "Henderson",
+                "Atlanta",
+                "Minneapolis",
+                "Providence",
+                "Charlotte",
+                "Long Beach",
+                "Louisville",
+                "Denver",
+                "Aurora",
+                "Milwaukee",
+                "Franklin",
+                "Phoenix",
+                "Concord",
+                "Lancaster",
+                "North Las Vegas",
+                "Fairfield",
+                "Indianapolis",
+                "Huntsville"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "ideal cardinality"
+            ],
+            "score": 0.66,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_category",
+            "field": "Category",
+            "label": "Category",
+            "type": "multiselect",
+            "options": [
+                "Technology",
+                "Furniture",
+                "Office Supplies"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "ideal cardinality"
+            ],
+            "score": 0.53,
+            "tier": "primary"
+        },
+        {
+            "id": "flt_segment",
+            "field": "Segment",
+            "label": "Segment",
+            "type": "multiselect",
+            "options": [
+                "Consumer",
+                "Corporate",
+                "Home Office"
+            ],
+            "reasons": [
+                "high-quality slice-by",
+                "ideal cardinality"
+            ],
+            "score": 0.53,
+            "tier": "primary"
+        }
+    ],
+    "filterSet": {
+        "primary": [
+            {
+                "id": "flt_region",
+                "field": "Region",
+                "label": "Region",
+                "type": "multiselect",
+                "options": [
+                    "West",
+                    "East",
+                    "Central",
+                    "South"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level",
+                    "ideal cardinality"
+                ],
+                "score": 0.72,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_state",
+                "field": "State",
+                "label": "State",
+                "type": "multiselect",
+                "options": [
+                    "California",
+                    "New York",
+                    "Texas",
+                    "Washington",
+                    "Pennsylvania",
+                    "Florida",
+                    "Illinois",
+                    "Ohio",
+                    "Michigan",
+                    "Virginia",
+                    "North Carolina",
+                    "Indiana",
+                    "Georgia",
+                    "Kentucky",
+                    "New Jersey",
+                    "Arizona",
+                    "Wisconsin",
+                    "Colorado",
+                    "Tennessee",
+                    "Minnesota",
+                    "Massachusetts",
+                    "Delaware",
+                    "Maryland",
+                    "Rhode Island",
+                    "Missouri",
+                    "Oklahoma",
+                    "Alabama",
+                    "Oregon",
+                    "Nevada",
+                    "Connecticut",
+                    "Arkansas",
+                    "Utah",
+                    "Mississippi",
+                    "Louisiana",
+                    "Vermont",
+                    "South Carolina",
+                    "Nebraska",
+                    "New Hampshire",
+                    "Montana",
+                    "New Mexico"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level",
+                    "ideal cardinality"
+                ],
+                "score": 0.69,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_city",
+                "field": "City",
+                "label": "City",
+                "type": "multiselect",
+                "options": [
+                    "New York City",
+                    "Los Angeles",
+                    "Seattle",
+                    "San Francisco",
+                    "Philadelphia",
+                    "Houston",
+                    "Chicago",
+                    "San Diego",
+                    "Jacksonville",
+                    "Springfield",
+                    "Detroit",
+                    "Columbus",
+                    "Newark",
+                    "Columbia",
+                    "Lafayette",
+                    "Jackson",
+                    "San Antonio",
+                    "Burlington",
+                    "Arlington",
+                    "Dallas",
+                    "Lakewood",
+                    "Richmond",
+                    "Henderson",
+                    "Atlanta",
+                    "Minneapolis",
+                    "Providence",
+                    "Charlotte",
+                    "Long Beach",
+                    "Louisville",
+                    "Denver",
+                    "Aurora",
+                    "Milwaukee",
+                    "Franklin",
+                    "Phoenix",
+                    "Concord",
+                    "Lancaster",
+                    "North Las Vegas",
+                    "Fairfield",
+                    "Indianapolis",
+                    "Huntsville"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.66,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_category",
+                "field": "Category",
+                "label": "Category",
+                "type": "multiselect",
+                "options": [
+                    "Technology",
+                    "Furniture",
+                    "Office Supplies"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.53,
+                "tier": "primary"
+            },
+            {
+                "id": "flt_segment",
+                "field": "Segment",
+                "label": "Segment",
+                "type": "multiselect",
+                "options": [
+                    "Consumer",
+                    "Corporate",
+                    "Home Office"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.53,
+                "tier": "primary"
+            }
+        ],
+        "secondary": [
+            {
+                "id": "flt_sub_category",
+                "field": "Sub Category",
+                "label": "Sub Category",
+                "type": "multiselect",
+                "options": [
+                    "Phones",
+                    "Chairs",
+                    "Storage",
+                    "Tables",
+                    "Binders",
+                    "Machines",
+                    "Accessories",
+                    "Copiers",
+                    "Bookcases",
+                    "Appliances",
+                    "Furnishings",
+                    "Paper",
+                    "Supplies",
+                    "Art",
+                    "Envelopes",
+                    "Labels",
+                    "Fasteners"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.53,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_country",
+                "field": "Country",
+                "label": "Country",
+                "type": "multiselect",
+                "options": [
+                    "United States"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "drill hierarchy level"
+                ],
+                "score": 0.52,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_ship_mode",
+                "field": "Ship Mode",
+                "label": "Ship Mode",
+                "type": "multiselect",
+                "options": [
+                    "Standard Class",
+                    "Second Class",
+                    "First Class",
+                    "Same Day"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.47,
+                "tier": "secondary"
+            }
+        ]
+    },
+    "sections": [
+        {
+            "id": "kpi_overview",
+            "title": "Key Metrics",
+            "description": "Strategic top-line metrics"
+        },
+        {
+            "id": "executive_summary",
+            "title": "Executive Summary",
+            "description": "At-a-glance briefing"
+        },
+        {
+            "id": "customer_analysis",
+            "title": "Customer Analysis",
+            "description": "Contribution and segments"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "kpi_sales",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "Sales",
+            "metric": "Sales",
+            "aggregation": "SUM",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "vs previous period"
+            },
+            "computedData": {
+                "value": 2297200.86
+            }
+        },
+        {
+            "id": "kpi_profit",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "Profit",
+            "metric": "Profit",
+            "aggregation": "SUM",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "vs previous period"
+            },
+            "computedData": {
+                "value": 286397.02
+            }
+        },
+        {
+            "id": "kpi_margin",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "Margin %",
+            "metric": "Margin %",
+            "aggregation": "AVG",
+            "format": "percent",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "vs previous period"
+            },
+            "computedData": {
+                "value": 12.47
+            }
+        },
+        {
+            "id": "exec_summary",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Executive Summary",
+            "text": "Sales stands at $2.3M. West accounts for 32% of Sales ($725,458 of $2,297,201); lowest is South ($391,722). Overall, the business is in a steady posture.",
+            "severity": "info",
+            "tags": []
+        },
+        {
+            "id": "exec_insight_0",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Sales led by West (32%)",
+            "text": "West accounts for 32% of Sales ($725,458 of $2,297,201); lowest is South ($391,722).",
+            "severity": "info",
+            "tags": [
+                "Sales",
+                "Region"
+            ]
+        },
+        {
+            "id": "exec_insight_1",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Profit led by West (38%)",
+            "text": "West accounts for 38% of Profit ($108,418 of $286,397); lowest is Central ($39,706).",
+            "severity": "info",
+            "tags": [
+                "Profit",
+                "Region"
+            ]
+        },
+        {
+            "id": "customer_analysis_chart_1",
+            "type": "chart",
+            "section": "customer_analysis",
+            "title": "Customer Contribution \u00b7 Sales by Segment",
+            "chartType": "bar",
+            "aggregation": "SUM",
+            "filters": [],
+            "style": {
+                "showLegend": true,
+                "smoothLines": false
+            },
+            "xAxis": "Segment",
+            "yAxis": "Sales",
+            "computedData": {
+                "categories": [
+                    "Consumer",
+                    "Corporate",
+                    "Home Office"
+                ],
+                "series": [
+                    {
+                        "name": "Sales",
+                        "data": [
+                            1161401.34,
+                            706146.37,
+                            429653.15
+                        ]
+                    }
+                ]
+            }
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_kpi_overview",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_sales",
+            "x": 0,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_profit",
+            "x": 3,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_margin",
+            "x": 6,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_record_count",
+            "x": 9,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "exec_summary",
+            "x": 0,
+            "y": 5,
+            "w": 12,
+            "h": 3,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "exec_insight_0",
+            "x": 0,
+            "y": 8,
+            "w": 6,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_1",
+            "x": 6,
+            "y": 8,
+            "w": 6,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_customer_analysis",
+            "x": 0,
+            "y": 11,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "customer_analysis_chart_1",
+            "x": 0,
+            "y": 12,
+            "w": 12,
+            "h": 5,
+            "minW": 4,
+            "minH": 3
+        }
+    ],
+    "archetype": "steady_state",
+    "intent": {
+        "themes": [
+            "revenue",
+            "growth",
+            "customer",
+            "outlook"
+        ],
+        "focus": [],
+        "promptDriven": false,
+        "confidence": 0.0,
+        "matched": {},
+        "prompt": "Create a full executive package with dashboard, presentation and memo. detailed"
+    },
+    "sectionPlan": {
+        "sections": [
+            {
+                "id": "kpi_overview",
+                "title": "KPI Overview",
+                "description": "Strategic top-line metrics",
+                "theme": "revenue",
+                "intentPriority": 0.55,
+                "modelSupport": 1.0,
+                "score": 0.55,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "growth_analysis",
+                "title": "Growth Analysis",
+                "description": "structure across segments",
+                "theme": "growth",
+                "intentPriority": 0.495,
+                "modelSupport": 0.0,
+                "score": 0.0,
+                "supported": false,
+                "matchedToken": null
+            },
+            {
+                "id": "customer_analysis",
+                "title": "Customer Analysis",
+                "description": "Contribution and segments",
+                "theme": "customer",
+                "intentPriority": 0.451,
+                "modelSupport": 1.0,
+                "score": 0.451,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "forecast_outlook",
+                "title": "outlook & Outlook",
+                "description": "Demand projection and confidence",
+                "theme": "outlook",
+                "intentPriority": 0.4675,
+                "modelSupport": 0.0,
+                "score": 0.0,
+                "supported": false,
+                "matchedToken": null
+            }
+        ],
+        "requestedThemes": [
+            "revenue",
+            "growth",
+            "customer",
+            "outlook"
+        ],
+        "coveredThemes": [
+            "customer",
+            "revenue"
+        ],
+        "promptCoverage": 0.5
+    },
+    "drillPaths": [
+        {
+            "name": "Superstore Geography",
+            "kind": "geographic",
+            "levels": [
+                "Country",
+                "Region",
+                "State",
+                "City"
+            ],
+            "confidence": 0.9
+        }
+    ],
+    "validation": {
+        "accepted": [
+            "Sales by Segment \u2014 accepted (score 1.07)"
+        ],
+        "repaired": [],
+        "rejected": []
+    },
+    "sectionWidgets": [
+        {
+            "section": "customer_analysis",
+            "support_score": 0.451,
+            "selected_widgets": [
+                "Customer Contribution"
+            ],
+            "rejected_widgets": [
+                {
+                    "label": "Customer Growth",
+                    "reason": "no customer count measure"
+                }
+            ],
+            "reason": "1 widget(s) selected from customer intent map"
+        }
+    ],
+    "forecast": [],
+    "executiveSummary": {
+        "summary": "Across outlets, products and customers, sales has held broadly flat over the period. Sales is distributed across segments; no statistically reliable root cause dominates the structure \u2014 the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause. Sales stands at $2.3M. West accounts for 32% of Sales ($725,458 of $2,297,201); lowest is South ($391,722). The business is in a steady posture.",
+        "summaryReason": "summary from performance, driver, posture; polarity=neutral",
+        "selectedFindings": [
+            {
+                "category": "geography",
+                "title": "Sales led by West (32%)",
+                "detail": "West accounts for 32% of Sales ($725,458 of $2,297,201); lowest is South ($391,722).",
+                "severity": "info",
+                "score": 91.422,
+                "column": "Sales",
+                "dimension": "Region"
+            },
+            {
+                "category": "geography",
+                "title": "Profit led by West (38%)",
+                "detail": "West accounts for 38% of Profit ($108,418 of $286,397); lowest is Central ($39,706).",
+                "severity": "info",
+                "score": 83.5367,
+                "column": "Profit",
+                "dimension": "Region"
+            }
+        ],
+        "excludedFindings": [
+            {
+                "category": "geography",
+                "title": "Sales led by California (20%)",
+                "detail": "California accounts for 20% of Sales ($457,688 of $2,297,201); lowest is North Dakota ($920).",
+                "severity": "info",
+                "score": 80.928,
+                "column": "Sales",
+                "dimension": "State"
+            },
+            {
+                "category": "geography",
+                "title": "Profit led by California (27%)",
+                "detail": "California accounts for 27% of Profit ($76,381 of $286,397); lowest is Texas ($-25,729).",
+                "severity": "info",
+                "score": 74.0727,
+                "column": "Profit",
+                "dimension": "State"
+            }
+        ],
+        "diversityScore": 0.5,
+        "polarity": "neutral",
+        "headline": "Sales Has Plateaued"
+    },
+    "quality": {
+        "overall_score": 0.744,
+        "component_scores": {
+            "prompt_coverage": 0.5,
+            "metric_quality": 1.0,
+            "insight_diversity": 0.5,
+            "filter_coverage": 0.813,
+            "layout_quality": 0.94
+        },
+        "strengths": [
+            "metric_quality",
+            "filter_coverage",
+            "layout_quality"
+        ],
+        "weaknesses": [],
+        "recommendations": [],
+        "renderable": true,
+        "repairs_applied": []
+    },
+    "executiveInsights": [
+        {
+            "metric": "Sales",
+            "observation": "A reliable across segments change could not be established for Sales in this dataset \u2014 the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Sales as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.914,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "growth_story",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+        },
+        {
+            "metric": "Profit",
+            "observation": "A reliable across segments change could not be established for Profit in this dataset \u2014 the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Profit as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.835,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "growth_story",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+        }
+    ],
+    "forecastNarrative": {
+        "metric": "Sales",
+        "headline": "Sales outlook data is insufficient for a reliable projection.",
+        "baseCase": "Insufficient historical data to generate a reliable base-case projection.",
+        "bestCase": "Best-case scenario unavailable \u2014 data quality is below the projection threshold.",
+        "worstCase": "Worst-case scenario unavailable \u2014 data quality is below the projection threshold.",
+        "confidence": "outlook confidence is low \u2014 this projection should not drive planning decisions."
+    },
+    "renderedFigures": [
+        {
+            "figure_id": "sales",
+            "metric": "Sales",
+            "value": 2297200.8603000003,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": 12,
+            "role": "value"
+        },
+        {
+            "figure_id": "profit",
+            "metric": "Profit",
+            "value": 286397.0217,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null,
+            "role": "value"
+        },
+        {
+            "figure_id": "sales",
+            "metric": "Sales",
+            "value": 2297200.8603000003,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": 12,
+            "role": "forecast"
+        }
+    ],
+    "recommendations": [
+        {
+            "metric": "Sales",
+            "action": "Monitor Sales for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+            "rationale": "",
+            "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Sales.",
+            "urgency": "high",
+            "confidence": 0.69,
+            "confidence_label": "moderate",
+            "category": "stable",
+            "polarity": "neutral"
+        }
+    ],
+    "analysis": {
+        "objective": "Monitor revenue performance and flag what leadership must act on.",
+        "mode": "monitor",
+        "briefing": {
+            "headline": "Sales is the period's defining movement \u2014 the movement leadership should focus on first.",
+            "situation": "Performance is broadly steady. 2 strategic metrics is distributed materially in this dataset.",
+            "complication": "With no acute downside, the key watch-item is Profit \u2014 monitor it for any reversal of the current patterns.",
+            "outlook": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Sales.",
+            "priorities": [
+                "Monitor Sales for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+                "Monitor Profit for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on."
+            ],
+            "autonomous": false
+        },
+        "autonomous": false
+    },
+    "unavailable": [],
+    "decisionLayer": {
+        "briefing": {
+            "summary": "The business is broadly stable. Decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+            "keyTakeaways": [
+                "The business is broadly stable.",
+                "Decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history."
+            ],
+            "confidence": 0.6
+        },
+        "drivers": [],
+        "risks": [
+            {
+                "title": "Sales outlook rests on weak evidence",
+                "type": "confidence",
+                "severity": 0.35,
+                "severityLabel": "low",
+                "confidence": 0.6,
+                "impact": "Decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+                "timeframe": "over the next 12 months",
+                "evidence": [
+                    "outlook confidence for Sales is low (1.00)."
+                ],
+                "metric": "Sales"
+            }
+        ],
+        "recommendations": [],
+        "forecastOutlook": null,
+        "fallback": null,
+        "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "outlook"
+        ],
+        "leadershipDecision": {
+            "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+            "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+            "expectedImpact": "Gather more data before committing capital.",
+            "expectedDownside": "Acting without evidence risks misallocating resources.",
+            "costOfInaction": "If no action is taken, decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+            "confidence": 32.2,
+            "confidenceLabel": "Low",
+            "impact": "Low",
+            "urgency": "low",
+            "supportingEvidence": [],
+            "alternativeAction": "Commission additional data before deciding",
+            "sufficient": false,
+            "score": 4.05,
+            "opportunities": [],
+            "evidenceCount": 0,
+            "evidenceChain": [
+                "Leadership Decision"
+            ],
+            "evidenceItems": [],
+            "traceabilityScore": 0,
+            "confidenceTraceability": {
+                "available": true,
+                "score": 32.2,
+                "label": "Low",
+                "sources": [
+                    {
+                        "source": "outlook Confidence",
+                        "value": 0.0
+                    },
+                    {
+                        "source": "Entity Confidence",
+                        "value": 35.0
+                    },
+                    {
+                        "source": "Risk Confidence",
+                        "value": 60.0
+                    },
+                    {
+                        "source": "Opportunity Confidence",
+                        "value": 30.0
+                    }
+                ],
+                "reasons": [
+                    "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                    "outlook confidence is available (0/100), used only to corroborate.",
+                    "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                    "Confidence label held at the diagnosis: no reliable cause caps it below High."
+                ]
+            },
+            "challenge": {
+                "whyThis": "Insufficient evidence available.",
+                "whyNotAlternative": "No evidence supports preferring either path.",
+                "whatWouldChange": [
+                    "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+                ],
+                "evidence": []
+            },
+            "expectedOutcome": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "timeHorizon": "Unknown",
+            "outcomeScenarios": {
+                "best": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "base": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "worst": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "uncertain": true
+            },
+            "inactionExpansion": [
+                "Outcome uncertain \u2014 the cost of inaction cannot be estimated on current evidence."
+            ],
+            "executiveQuestions": {
+                "whyThis": "Insufficient evidence available to answer with confidence.",
+                "whyNow": "Insufficient evidence available to answer with confidence.",
+                "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+                "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+                "whatToExpect": "Insufficient evidence available to answer with confidence."
+            },
+            "actionPlan": {
+                "nextStep": "Gather more evidence before committing to a strategic action",
+                "owner": "Strategy",
+                "review": "30-day",
+                "validationFirst": true,
+                "actions": [
+                    {
+                        "title": "Gather more evidence before committing to a strategic action",
+                        "description": "Collect more history or a clearer signal before allocating capital.",
+                        "priority": "high",
+                        "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+                        "owner": "Strategy",
+                        "phase": "0\u201330",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Re-run the analysis once a clearer signal is available",
+                        "description": "Repeat the decision analysis when more data exists.",
+                        "priority": "medium",
+                        "rationale": "Avoids acting on noise.",
+                        "owner": "Leadership",
+                        "phase": "30\u201360",
+                        "linkedEvidence": []
+                    }
+                ],
+                "successMetrics": {
+                    "leading": [],
+                    "lagging": [],
+                    "note": "No reliable KPI identified \u2014 validate the signal before setting targets."
+                }
+            }
+        }
+    },
+    "bundleId": "a928ca6aa297",
+    "consistency": {
+        "alignedToBundle": true,
+        "archetype": "steady_state",
+        "insightMetrics": [
+            "Sales",
+            "Profit"
+        ],
+        "recommendationMetrics": [
+            "Sales",
+            "Profit"
+        ],
+        "forecast": {
+            "metric": "Sales",
+            "growthPct": null,
+            "horizon": 12
+        },
+        "narrative": "Performance Review"
+    },
+    "analyticsConsistency": {
+        "metrics_analyzed": [
+            "Record Count",
+            "Sales"
+        ],
+        "forecast_source": "ForecastOrchestrator (single, cached)",
+        "artifact_ids": {
+            "Sales": "artifact-sales",
+            "Record Count": "artifact-record_count"
+        },
+        "surfaces_checked": [
+            "dashboard",
+            "memo",
+            "presentation"
+        ],
+        "checks": 0,
+        "mismatches": [],
+        "passed": true,
+        "consistency_score": 1.0
+    },
+    "crossDatasetAudit": {
+        "consistent": true,
+        "datasets": [
+            "csv:/app/data/superstore.csv"
+        ],
+        "bundles": [
+            "a928ca6aa297"
+        ],
+        "artifacts": [
+            {
+                "artifact_id": "sem-superstore-detailed",
+                "kind": "dashboard",
+                "datasetId": "csv:/app/data/superstore.csv",
+                "bundleId": "a928ca6aa297"
+            },
+            {
+                "artifact_id": "pres-superstore-1f1c47-detailed",
+                "kind": "presentation",
+                "datasetId": "csv:/app/data/superstore.csv",
+                "bundleId": "a928ca6aa297"
+            },
+            {
+                "artifact_id": "memo-superstore-1f1c47-detailed",
+                "kind": "memo",
+                "datasetId": "csv:/app/data/superstore.csv",
+                "bundleId": "a928ca6aa297"
+            }
+        ]
+    },
+    "narrativeAuthority": {
+        "archetype": "strategic_stagnation",
+        "legacyArchetype": "steady_state",
+        "headline": "Sales Has Plateaued",
+        "executivePosition": "Across outlets, products and customers, sales has held broadly flat over the period. Sales is distributed across segments; no statistically reliable root cause dominates the structure \u2014 the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause.",
+        "rootCauseSummary": "Sales: insufficient dimensional data for an entity-level explanation.",
+        "decision": {
+            "optionA": "Insufficient evidence for a forward-looking recommendation \u2014 review the current business structure",
+            "optionB": "Continue optimising the existing base",
+            "chosen": "A",
+            "reason": "No organic growth signal exists in the current portfolio.",
+            "supporting": []
+        },
+        "confidence": 0.6,
+        "rationale": [
+            "Movement below noise \u2192 strategic_stagnation (broadly unchanged)."
+        ]
+    },
+    "canonicalDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "chosen": null,
+        "reason": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "sufficient": false,
+        "confidence": 32.2,
+        "confidenceLabel": "Low"
+    },
+    "headline": "Sales Has Plateaued",
+    "narrativeConsistency": {
+        "archetype_consistent": true,
+        "headline_consistent": true,
+        "decision_consistent": true,
+        "root_cause_consistent": true,
+        "narrative_consistency_score": 100,
+        "surfaces": 3,
+        "passed": true,
+        "detail": []
+    },
+    "executiveRelevance": {
+        "executiveRelevanceScore": 0.603,
+        "signalDensity": 0.727,
+        "removedMetrics": [
+            "Record Count"
+        ],
+        "removedSlides": [
+            "What This Means",
+            "The Current State",
+            "The Horizon",
+            "Key Business Insights",
+            "The Opportunity"
+        ],
+        "removedCharts": [],
+        "keptKpis": [
+            "Sales",
+            "Profit",
+            "Margin %"
+        ],
+        "finalSlideCount": 8
+    },
+    "decisionIntelligence": null,
+    "leadershipDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "expectedImpact": "Gather more data before committing capital.",
+        "expectedDownside": "Acting without evidence risks misallocating resources.",
+        "costOfInaction": "If no action is taken, decisions anchored to the Sales outlook carry elevated risk \u2014 the projection is not well-supported by the available history.",
+        "confidence": 32.2,
+        "confidenceLabel": "Low",
+        "impact": "Low",
+        "urgency": "low",
+        "supportingEvidence": [],
+        "alternativeAction": "Commission additional data before deciding",
+        "sufficient": false,
+        "score": 4.05,
+        "opportunities": [],
+        "evidenceCount": 0,
+        "evidenceChain": [
+            "Leadership Decision"
+        ],
+        "evidenceItems": [],
+        "traceabilityScore": 0,
+        "confidenceTraceability": {
+            "available": true,
+            "score": 32.2,
+            "label": "Low",
+            "sources": [
+                {
+                    "source": "outlook Confidence",
+                    "value": 0.0
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 35.0
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 60.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 30.0
+                }
+            ],
+            "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "outlook confidence is available (0/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ]
+        },
+        "challenge": {
+            "whyThis": "Insufficient evidence available.",
+            "whyNotAlternative": "No evidence supports preferring either path.",
+            "whatWouldChange": [
+                "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+            ],
+            "evidence": []
+        },
+        "expectedOutcome": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+        "timeHorizon": "Unknown",
+        "outcomeScenarios": {
+            "best": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "base": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "worst": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "uncertain": true
+        },
+        "inactionExpansion": [
+            "Outcome uncertain \u2014 the cost of inaction cannot be estimated on current evidence."
+        ],
+        "executiveQuestions": {
+            "whyThis": "Insufficient evidence available to answer with confidence.",
+            "whyNow": "Insufficient evidence available to answer with confidence.",
+            "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+            "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+            "whatToExpect": "Insufficient evidence available to answer with confidence."
+        },
+        "actionPlan": {
+            "nextStep": "Gather more evidence before committing to a strategic action",
+            "owner": "Strategy",
+            "review": "30-day",
+            "validationFirst": true,
+            "actions": [
+                {
+                    "title": "Gather more evidence before committing to a strategic action",
+                    "description": "Collect more history or a clearer signal before allocating capital.",
+                    "priority": "high",
+                    "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+                    "owner": "Strategy",
+                    "phase": "0\u201330",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Re-run the analysis once a clearer signal is available",
+                    "description": "Repeat the decision analysis when more data exists.",
+                    "priority": "medium",
+                    "rationale": "Avoids acting on noise.",
+                    "owner": "Leadership",
+                    "phase": "30\u201360",
+                    "linkedEvidence": []
+                }
+            ],
+            "successMetrics": {
+                "leading": [],
+                "lagging": [],
+                "note": "No reliable KPI identified \u2014 validate the signal before setting targets."
+            }
+        }
+    },
+    "evidenceGraph": null,
+    "outcomeModel": null,
+    "expectedOutcome": null,
+    "executionPlan": null,
+    "actionPlan": null,
+    "trendAnalysisUnavailable": "Trend analysis is unavailable \u2014 this dataset has no reliable time dimension, so findings describe the current cross-sectional structure, not a trajectory.",
+    "canonicalConfidence": {
+        "score": 32.2,
+        "label": "Low"
+    },
+    "traceabilityReport": {
+        "checked": 2,
+        "supported": 1,
+        "suppressed": 1,
+        "traceabilityScore": 50
+    },
+    "governanceVerdict": {
+        "direction": "none",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 99,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+            "dashboard": [
+                "reframed to cross-sectional (no time dimension)",
+                "nulled empty elaboration blocks",
+                "neutralised contradictory/banned legacy prose",
+                "traceability: -1 unsupported rec(s)"
+            ],
+            "presentation": [
+                "reframed to cross-sectional (no time dimension)",
+                "recommendations reconciled to decision",
+                "collapsed 3 empty scaffold slide(s)",
+                "neutralised contradictory/banned legacy prose",
+                "pruned 2 vanity KPI tile(s)",
+                "reconciled hero subtitle/description to the headline"
+            ],
+            "memo": [
+                "reframed to cross-sectional (no time dimension)",
+                "nulled empty elaboration blocks",
+                "neutralised contradictory/banned legacy prose"
+            ]
+        }
+    },
+    "storyThesis": {
+        "headline": "Sales Has Plateaued",
+        "situation": {
+            "currentState": "The business is broadly stable.",
+            "trendState": "stable",
+            "confidence": 0.6
+        },
+        "supportingPoints": [
+            "Decisions anchored to the Sales forecast carry elevated risk \u2014 the projection is not well-supported by the available history."
+        ],
+        "businessConsequence": "Decisions anchored to the Sales forecast carry elevated risk \u2014 the projection is not well-supported by the available history.",
+        "confidence": 0.6,
+        "whatIsHappening": "The business is broadly stable.",
+        "whyItMatters": "Decisions anchored to the Sales forecast carry elevated risk \u2014 the projection is not well-supported by the available history.",
+        "whatToDo": "Confront: Sales outlook rests on weak evidence.",
+        "lead": "whatIsHappening"
+    }
+}

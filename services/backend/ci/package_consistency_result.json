@@ -1,0 +1,3672 @@
+{
+  "dashboard_only": {
+    "label": "dashboard_only",
+    "message": "build a dashboard on payroll cost",
+    "canonical_analysis": {
+      "metric": "Payroll Cost",
+      "ranking_top5": [
+        {
+          "name": "Payroll Cost",
+          "tier": 1,
+          "score": 88.0
+        },
+        {
+          "name": "Record Count",
+          "tier": 2,
+          "score": 68.0
+        },
+        {
+          "name": "Cost Per Hire",
+          "tier": 4,
+          "score": 30.0
+        },
+        {
+          "name": "Employee Engagement Score",
+          "tier": 4,
+          "score": 30.0
+        },
+        {
+          "name": "Performance Rating",
+          "tier": 4,
+          "score": 30.0
+        }
+      ],
+      "forecasts": {
+        "Payroll Cost": {
+          "model": "damped_trend_fallback",
+          "forecast": [
+            666988163.0118258,
+            664780717.8796349,
+            662794017.2606629
+          ],
+          "horizon": 12
+        },
+        "Record Count": {
+          "model": "damped_trend_fallback",
+          "forecast": [
+            91.11841703032812,
+            91.20219138424982,
+            91.27758830277934
+          ],
+          "horizon": 12
+        }
+      },
+      "narrative_authority": {
+        "archetype": "strategic_stagnation",
+        "headline": "Payroll Cost Has Plateaued"
+      },
+      "decision_package": {
+        "recommended_action": "Conduct a Compensation Review",
+        "sufficient": true,
+        "confidence": null
+      },
+      "evidence_graph": {
+        "nodes": 11,
+        "edges": 10,
+        "traceability_score": 100
+      },
+      "outcome_model": {
+        "expected_outcome": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+        "confidence": "Low",
+        "uncertain": true
+      },
+      "execution_plan": {
+        "owner_type": "Strategy",
+        "validation_first": true,
+        "n_actions": 4
+      },
+      "plausibility": {
+        "score": null
+      },
+      "reasoning": {
+        "objective": null,
+        "n_contradictions": 0
+      },
+      "story_thesis_headline": "Payroll Cost Has Plateaued"
+    },
+    "surfaces": {
+      "dashboard": {
+        "title": "HR \u2014 Executive Dashboard",
+        "archetype": "steady_state",
+        "kpis": {
+          "Payroll Cost": {
+            "value": null,
+            "displayValue": null,
+            "delta": null,
+            "semanticType": "currency"
+          },
+          "Cost Per Hire": {
+            "value": null,
+            "displayValue": null,
+            "delta": null,
+            "semanticType": "currency"
+          }
+        },
+        "renderedFigures": [
+          {
+            "figure_id": "payroll_cost",
+            "metric": "Payroll Cost",
+            "role": "value",
+            "value": 9077772916.0,
+            "delta_pct": 11.9,
+            "forecast_value": 651840908.42,
+            "forecast_growth": -6.3,
+            "forecast_horizon": 12
+          },
+          {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "role": "value",
+            "value": 1200.0,
+            "delta_pct": 3.3,
+            "forecast_value": 91.69,
+            "forecast_growth": -1.4,
+            "forecast_horizon": 12
+          },
+          {
+            "figure_id": "cost_per_hire",
+            "metric": "Cost Per Hire",
+            "role": "value",
+            "value": 85372.30333333333,
+            "delta_pct": 1.2,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null
+          },
+          {
+            "figure_id": "payroll_cost",
+            "metric": "Payroll Cost",
+            "role": "forecast",
+            "value": 9077772916.0,
+            "delta_pct": 11.9,
+            "forecast_value": 651840908.42,
+            "forecast_growth": -6.3,
+            "forecast_horizon": 12
+          }
+        ],
+        "forecastNarrative": null,
+        "recommendations": [],
+        "risks": [],
+        "drivers": [],
+        "decisionLayer": {
+          "fallback": null,
+          "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+          },
+          "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "forecast"
+          ],
+          "leadershipDecision": {
+            "recommendedAction": "Conduct a Compensation Review",
+            "why": "No organic growth signal exists in the current portfolio.",
+            "expectedImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+            "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+            "costOfInaction": "",
+            "confidence": 43.2,
+            "confidenceLabel": "Low",
+            "confidenceExplanation": {
+              "score": 43.2,
+              "label": "Low",
+              "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (77/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Driver reliability from the driver engine's own confidence (78/100).",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+              ],
+              "evidenceStrength": [
+                {
+                  "factor": "Causal evidence",
+                  "score": 35.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Forecast evidence",
+                  "score": 76.9,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Risk evidence",
+                  "score": 83.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Opportunity evidence",
+                  "score": 30.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Driver reliability",
+                  "score": 78.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Business traceability",
+                  "score": 40.0,
+                  "level": "Weak"
+                }
+              ],
+              "howToImprove": [
+                "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+                "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+                "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+              ]
+            },
+            "impact": "Moderate",
+            "urgency": "high",
+            "supportingEvidence": [
+              "",
+              "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+            ],
+            "alternativeAction": "Continue optimising the existing base",
+            "sufficient": true,
+            "score": 6.36,
+            "opportunities": [],
+            "explainabilityCard": {
+              "whatHappened": "Payroll Cost Has Plateaued",
+              "why": "No organic growth signal exists in the current portfolio.",
+              "evidence": [
+                "",
+                "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+              ],
+              "confidence": {
+                "score": 43.2,
+                "label": "Low",
+                "reasons": [
+                  "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                  "Forecast confidence is available (77/100), used only to corroborate.",
+                  "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                  "Driver reliability from the driver engine's own confidence (78/100).",
+                  "Confidence label held at the diagnosis: no reliable cause caps it below High."
+                ],
+                "evidenceStrength": [
+                  {
+                    "factor": "Causal evidence",
+                    "score": 35.0,
+                    "level": "Weak"
+                  },
+                  {
+                    "factor": "Forecast evidence",
+                    "score": 76.9,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Risk evidence",
+                    "score": 83.0,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Opportunity evidence",
+                    "score": 30.0,
+                    "level": "Weak"
+                  },
+                  {
+                    "factor": "Driver reliability",
+                    "score": 78.0,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Business traceability",
+                    "score": 40.0,
+                    "level": "Weak"
+                  }
+                ],
+                "howToImprove": [
+                  "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+                  "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+                  "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+                ]
+              },
+              "businessImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+              "recommendedAction": "Conduct a Compensation Review",
+              "expectedOutcome": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+              "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+              "dataLimitations": "No material data limitations identified for this decision.",
+              "missingEvidence": [
+                "Causal evidence is weak (35.0/100).",
+                "Opportunity evidence is weak (30.0/100).",
+                "Business traceability is weak (40.0/100)."
+              ]
+            },
+            "evidenceCount": 4,
+            "evidenceChain": [
+              "Cost of inaction",
+              "",
+              "Leadership Decision"
+            ],
+            "evidenceItems": [
+              "Cost of inaction",
+              "Payroll Cost growth concentrated in IT",
+              "Payroll Cost growth is decelerating"
+            ],
+            "traceabilityScore": 100,
+            "confidenceTraceability": {
+              "available": true,
+              "score": 43.2,
+              "label": "Low",
+              "sources": [
+                {
+                  "source": "Forecast Confidence",
+                  "value": 76.9
+                },
+                {
+                  "source": "Entity Confidence",
+                  "value": 35.0
+                },
+                {
+                  "source": "Risk Confidence",
+                  "value": 83.0
+                },
+                {
+                  "source": "Opportunity Confidence",
+                  "value": 30.0
+                }
+              ],
+              "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (77/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Driver reliability from the driver engine's own confidence (78/100).",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+              ]
+            },
+            "challenge": {
+              "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+              "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+              "whatWouldChange": [
+                "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+                "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+              ],
+              "evidence": [
+                "",
+                "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+              ]
+            },
+            "expectedOutcome": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+            "timeHorizon": "6\u201318 months",
+            "outcomeScenarios": {
+              "best": "Payroll Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+              "base": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+              "worst": "No measurable improvement \u2014 Payroll Cost remains flat.",
+              "uncertain": true
+            },
+            "inactionExpansion": [
+              "The business remains flat \u2014 Payroll Cost does not grow.",
+              "No durable growth engine forms."
+            ],
+            "executiveQuestions": {
+              "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+              "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside.",
+              "whatIfWeWait": "If we wait: The business remains flat \u2014 Payroll Cost does not grow. No durable growth engine forms.",
+              "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+              "whatToExpect": "Realistically: Payroll Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6\u201318 months)."
+            },
+            "actionPlan": {
+              "nextStep": "Conduct a Compensation Review",
+              "owner": "Strategy",
+              "review": "30-day",
+              "validationFirst": true,
+              "actions": [
+                {
+                  "title": "Conduct a Compensation Review",
+                  "description": "Run a time-boxed pilot before committing further investment in Payroll Cost.",
+                  "priority": "high",
+                  "rationale": "No single emerging segment identified \u2014 validate payroll cost improvement directly.",
+                  "owner": "Strategy",
+                  "phase": "0\u201330",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                },
+                {
+                  "title": "Run a pilot and instrument leading indicators",
+                  "description": "Stand up the pilot and put leading-indicator tracking in place.",
+                  "priority": "high",
+                  "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+                  "owner": "Strategy",
+                  "phase": "30\u201360",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                },
+                {
+                  "title": "Define leading and lagging success metrics",
+                  "description": "Agree the KPIs the pilot will be judged on.",
+                  "priority": "medium",
+                  "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                  "owner": "Operations",
+                  "phase": "0\u201330",
+                  "linkedEvidence": []
+                },
+                {
+                  "title": "Review pilot results before committing further investment",
+                  "description": "Make an evidence-based go / no-go call after the pilot.",
+                  "priority": "medium",
+                  "rationale": "Investing ahead of evidence risks misallocating capital.",
+                  "owner": "Leadership",
+                  "phase": "60\u201390",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                }
+              ],
+              "successMetrics": {
+                "leading": [
+                  "New hires / vacancy fill rate"
+                ],
+                "lagging": [
+                  "Payroll Cost growth"
+                ],
+                "note": ""
+              }
+            }
+          }
+        },
+        "leadershipDecision": {
+          "recommendedAction": "Conduct a Compensation Review",
+          "why": "No organic growth signal exists in the current portfolio.",
+          "expectedImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+          "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+          "costOfInaction": "",
+          "confidence": 43.2,
+          "confidenceLabel": "Low",
+          "confidenceExplanation": {
+            "score": 43.2,
+            "label": "Low",
+            "reasons": [
+              "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+              "Forecast confidence is available (77/100), used only to corroborate.",
+              "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+              "Driver reliability from the driver engine's own confidence (78/100).",
+              "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ],
+            "evidenceStrength": [
+              {
+                "factor": "Causal evidence",
+                "score": 35.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Forecast evidence",
+                "score": 76.9,
+                "level": "Strong"
+              },
+              {
+                "factor": "Risk evidence",
+                "score": 83.0,
+                "level": "Strong"
+              },
+              {
+                "factor": "Opportunity evidence",
+                "score": 30.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Driver reliability",
+                "score": 78.0,
+                "level": "Strong"
+              },
+              {
+                "factor": "Business traceability",
+                "score": 40.0,
+                "level": "Weak"
+              }
+            ],
+            "howToImprove": [
+              "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+              "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+              "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+            ]
+          },
+          "impact": "Moderate",
+          "urgency": "high",
+          "supportingEvidence": [
+            "",
+            "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+          ],
+          "alternativeAction": "Continue optimising the existing base",
+          "sufficient": true,
+          "score": 6.36,
+          "opportunities": [],
+          "explainabilityCard": {
+            "whatHappened": "Payroll Cost Has Plateaued",
+            "why": "No organic growth signal exists in the current portfolio.",
+            "evidence": [
+              "",
+              "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+            ],
+            "confidence": {
+              "score": 43.2,
+              "label": "Low",
+              "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (77/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Driver reliability from the driver engine's own confidence (78/100).",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+              ],
+              "evidenceStrength": [
+                {
+                  "factor": "Causal evidence",
+                  "score": 35.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Forecast evidence",
+                  "score": 76.9,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Risk evidence",
+                  "score": 83.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Opportunity evidence",
+                  "score": 30.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Driver reliability",
+                  "score": 78.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Business traceability",
+                  "score": 40.0,
+                  "level": "Weak"
+                }
+              ],
+              "howToImprove": [
+                "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+                "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+                "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+              ]
+            },
+            "businessImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+            "recommendedAction": "Conduct a Compensation Review",
+            "expectedOutcome": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+            "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+            "dataLimitations": "No material data limitations identified for this decision.",
+            "missingEvidence": [
+              "Causal evidence is weak (35.0/100).",
+              "Opportunity evidence is weak (30.0/100).",
+              "Business traceability is weak (40.0/100)."
+            ]
+          },
+          "evidenceCount": 4,
+          "evidenceChain": [
+            "Cost of inaction",
+            "",
+            "Leadership Decision"
+          ],
+          "evidenceItems": [
+            "Cost of inaction",
+            "Payroll Cost growth concentrated in IT",
+            "Payroll Cost growth is decelerating"
+          ],
+          "traceabilityScore": 100,
+          "confidenceTraceability": {
+            "available": true,
+            "score": 43.2,
+            "label": "Low",
+            "sources": [
+              {
+                "source": "Forecast Confidence",
+                "value": 76.9
+              },
+              {
+                "source": "Entity Confidence",
+                "value": 35.0
+              },
+              {
+                "source": "Risk Confidence",
+                "value": 83.0
+              },
+              {
+                "source": "Opportunity Confidence",
+                "value": 30.0
+              }
+            ],
+            "reasons": [
+              "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+              "Forecast confidence is available (77/100), used only to corroborate.",
+              "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+              "Driver reliability from the driver engine's own confidence (78/100).",
+              "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ]
+          },
+          "challenge": {
+            "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+            "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+            "whatWouldChange": [
+              "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+              "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+            ],
+            "evidence": [
+              "",
+              "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+            ]
+          },
+          "expectedOutcome": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+          "timeHorizon": "6\u201318 months",
+          "outcomeScenarios": {
+            "best": "Payroll Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+            "base": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+            "worst": "No measurable improvement \u2014 Payroll Cost remains flat.",
+            "uncertain": true
+          },
+          "inactionExpansion": [
+            "The business remains flat \u2014 Payroll Cost does not grow.",
+            "No durable growth engine forms."
+          ],
+          "executiveQuestions": {
+            "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+            "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside.",
+            "whatIfWeWait": "If we wait: The business remains flat \u2014 Payroll Cost does not grow. No durable growth engine forms.",
+            "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+            "whatToExpect": "Realistically: Payroll Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6\u201318 months)."
+          },
+          "actionPlan": {
+            "nextStep": "Conduct a Compensation Review",
+            "owner": "Strategy",
+            "review": "30-day",
+            "validationFirst": true,
+            "actions": [
+              {
+                "title": "Conduct a Compensation Review",
+                "description": "Run a time-boxed pilot before committing further investment in Payroll Cost.",
+                "priority": "high",
+                "rationale": "No single emerging segment identified \u2014 validate payroll cost improvement directly.",
+                "owner": "Strategy",
+                "phase": "0\u201330",
+                "linkedEvidence": [
+                  "",
+                  "Cost of inaction",
+                  "Payroll Cost growth concentrated in IT"
+                ]
+              },
+              {
+                "title": "Run a pilot and instrument leading indicators",
+                "description": "Stand up the pilot and put leading-indicator tracking in place.",
+                "priority": "high",
+                "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+                "owner": "Strategy",
+                "phase": "30\u201360",
+                "linkedEvidence": [
+                  "",
+                  "Cost of inaction",
+                  "Payroll Cost growth concentrated in IT"
+                ]
+              },
+              {
+                "title": "Define leading and lagging success metrics",
+                "description": "Agree the KPIs the pilot will be judged on.",
+                "priority": "medium",
+                "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                "owner": "Operations",
+                "phase": "0\u201330",
+                "linkedEvidence": []
+              },
+              {
+                "title": "Review pilot results before committing further investment",
+                "description": "Make an evidence-based go / no-go call after the pilot.",
+                "priority": "medium",
+                "rationale": "Investing ahead of evidence risks misallocating capital.",
+                "owner": "Leadership",
+                "phase": "60\u201390",
+                "linkedEvidence": [
+                  "",
+                  "Cost of inaction",
+                  "Payroll Cost growth concentrated in IT"
+                ]
+              }
+            ],
+            "successMetrics": {
+              "leading": [
+                "New hires / vacancy fill rate"
+              ],
+              "lagging": [
+                "Payroll Cost growth"
+              ],
+              "note": ""
+            }
+          }
+        },
+        "governanceVerdict": {
+          "direction": "flat",
+          "passed": false,
+          "quarantined": true,
+          "consistencyScore": 58,
+          "criticalContradictions": 1,
+          "reason": "1 critical contradiction(s); consistency 58/100 (floor 80).",
+          "changes": {
+            "dashboard": [
+              "neutralised contradictory/banned legacy prose",
+              "traceability: -1 unsupported rec(s)",
+              "stripped executiveInsights",
+              "stripped forecastNarrative",
+              "stripped recommendations",
+              "stripped analysis",
+              "stripped executiveSummary",
+              "stripped 2 insight widget(s)",
+              "stamped governance quarantine notice"
+            ]
+          }
+        },
+        "consistency": null,
+        "analyticsConsistency": null,
+        "crossDatasetAudit": null,
+        "storyThesis": {
+          "headline": "Payroll Cost Has Plateaued",
+          "situation": {
+            "currentState": "Payroll Cost is growing, with clear contributing drivers.",
+            "trendState": "stable",
+            "confidence": 0.815
+          },
+          "supportingPoints": [
+            "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+            "A slowdown in IT would materially reduce Payroll Cost over the next 12 months, since it accounts for 67% of the growth.",
+            "Payroll Cost is projected to decline 6% over the next 12 months."
+          ],
+          "businessConsequence": "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+          "confidence": 0.432,
+          "whatIsHappening": "Payroll Cost is growing, with clear contributing drivers.",
+          "whyItMatters": "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+          "whatToDo": "Conduct a Compensation Review.",
+          "lead": "whatIsHappening"
+        },
+        "bundleId": "5de0babbca4e",
+        "datasetId": "csv:/app/data/hr_data.csv",
+        "executiveInsights": null
+      }
+    }
+  },
+  "memo_only": {
+    "label": "memo_only",
+    "message": "build a memo on payroll cost",
+    "canonical_analysis": {
+      "metric": "Payroll Cost",
+      "ranking_top5": [
+        {
+          "name": "Payroll Cost",
+          "tier": 1,
+          "score": 88.0
+        },
+        {
+          "name": "Record Count",
+          "tier": 2,
+          "score": 68.0
+        },
+        {
+          "name": "Cost Per Hire",
+          "tier": 4,
+          "score": 30.0
+        },
+        {
+          "name": "Employee Engagement Score",
+          "tier": 4,
+          "score": 30.0
+        },
+        {
+          "name": "Performance Rating",
+          "tier": 4,
+          "score": 30.0
+        }
+      ],
+      "forecasts": {
+        "Payroll Cost": {
+          "model": "damped_trend_fallback",
+          "forecast": [
+            666988163.0118258,
+            664780717.8796349,
+            662794017.2606629
+          ],
+          "horizon": 12
+        },
+        "Record Count": {
+          "model": "damped_trend_fallback",
+          "forecast": [
+            91.11841703032812,
+            91.20219138424982,
+            91.27758830277934
+          ],
+          "horizon": 12
+        }
+      },
+      "narrative_authority": {
+        "archetype": "strategic_stagnation",
+        "headline": "Payroll Cost Has Plateaued"
+      },
+      "decision_package": {
+        "recommended_action": "Conduct a Compensation Review",
+        "sufficient": true,
+        "confidence": null
+      },
+      "evidence_graph": {
+        "nodes": 11,
+        "edges": 10,
+        "traceability_score": 100
+      },
+      "outcome_model": {
+        "expected_outcome": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+        "confidence": "Low",
+        "uncertain": true
+      },
+      "execution_plan": {
+        "owner_type": "Strategy",
+        "validation_first": true,
+        "n_actions": 4
+      },
+      "plausibility": {
+        "score": null
+      },
+      "reasoning": {
+        "objective": null,
+        "n_contradictions": 0
+      },
+      "story_thesis_headline": "Payroll Cost Has Plateaued"
+    },
+    "surfaces": {
+      "memo": {
+        "title": "Payroll Cost Has Plateaued",
+        "archetype": "steady_state",
+        "kpis": {
+          "Payroll Cost": {
+            "value": "$9.1B",
+            "delta": null
+          },
+          "Record Count": {
+            "value": "1.2K",
+            "delta": null
+          },
+          "Cost Per Hire": {
+            "value": "$85.4K",
+            "delta": null
+          }
+        },
+        "renderedFigures": [
+          {
+            "figure_id": "cost_per_hire",
+            "metric": "Cost Per Hire",
+            "role": "value",
+            "value": 85372.30333333333,
+            "delta_pct": 1.2,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null
+          },
+          {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "role": "value",
+            "value": 1200.0,
+            "delta_pct": 3.3,
+            "forecast_value": 91.69,
+            "forecast_growth": -1.4,
+            "forecast_horizon": 12
+          },
+          {
+            "figure_id": "payroll_cost",
+            "metric": "Payroll Cost",
+            "role": "value",
+            "value": 9077772916.0,
+            "delta_pct": 11.9,
+            "forecast_value": 651840908.42,
+            "forecast_growth": -6.3,
+            "forecast_horizon": 12
+          },
+          {
+            "figure_id": "payroll_cost",
+            "metric": "Payroll Cost",
+            "role": "forecast",
+            "value": 9077772916.0,
+            "delta_pct": 11.9,
+            "forecast_value": 651840908.42,
+            "forecast_growth": -6.3,
+            "forecast_horizon": 12
+          }
+        ],
+        "forecastNarrative": null,
+        "recommendations": [],
+        "risks": [],
+        "drivers": [],
+        "decisionLayer": {
+          "briefing": {
+            "summary": "Payroll Cost is growing, with clear contributing drivers. Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM. A slowdown in IT would materially reduce Payroll Cost over the next 12 months, since it accounts for 67% of the growth.",
+            "keyTakeaways": [
+              "Payroll Cost is growing, with clear contributing drivers.",
+              "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+              "A slowdown in IT would materially reduce Payroll Cost over the next 12 months, since it accounts for 67% of the growth.",
+              "",
+              ""
+            ],
+            "confidence": 0.815
+          },
+          "drivers": [
+            {
+              "title": "IT \u2014 Payroll Cost growth driver",
+              "type": "concentration",
+              "contributionPct": 66.9,
+              "direction": "positive",
+              "confidence": 0.83,
+              "evidence": "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+              "metric": "Payroll Cost",
+              "dimensionValue": "IT"
+            },
+            {
+              "title": "IT \u2014 Payroll Cost growth driver",
+              "type": "growth",
+              "contributionPct": 66.9,
+              "direction": "positive",
+              "confidence": 0.83,
+              "evidence": "Payroll Cost growth was primarily driven by IT, which contributed 67% of total Payroll Cost growth MoM.",
+              "metric": "Payroll Cost",
+              "dimensionValue": "IT"
+            },
+            {
+              "title": "LPG \u2014 Payroll Cost growth driver",
+              "type": "growth",
+              "contributionPct": 56.8,
+              "direction": "positive",
+              "confidence": 0.78,
+              "evidence": "Restates the same evidence already covered under \"IT \u2014 Payroll Cost growth driver\" \u2014 see that section for detail.",
+              "metric": "Payroll Cost",
+              "dimensionValue": "LPG"
+            },
+            {
+              "title": "Refinery \u2014 Payroll Cost growth driver",
+              "type": "growth",
+              "contributionPct": 35.1,
+              "direction": "positive",
+              "confidence": 0.68,
+              "evidence": "Restates the same evidence already covered under \"IT \u2014 Payroll Cost growth driver\" \u2014 see that section for detail.",
+              "metric": "Payroll Cost",
+              "dimensionValue": "Refinery"
+            }
+          ],
+          "risks": [
+            {
+              "title": "Payroll Cost growth concentrated in IT",
+              "type": "concentration",
+              "severity": 0.519,
+              "severityLabel": "moderate",
+              "confidence": 0.83,
+              "impact": "A slowdown in IT would materially reduce Payroll Cost over the next 12 months, since it accounts for 67% of the growth.",
+              "timeframe": "over the next 12 months",
+              "evidence": [
+                "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+                "IT contributed 67% of Payroll Cost growth MoM."
+              ],
+              "metric": "Payroll Cost"
+            },
+            {
+              "title": "Payroll Cost growth is decelerating",
+              "type": "deceleration",
+              "severity": 0.482,
+              "severityLabel": "moderate",
+              "confidence": 0.769,
+              "impact": "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months.",
+              "timeframe": "over the next 12 months",
+              "evidence": [
+                "",
+                "That is a 18-point slowdown in momentum."
+              ],
+              "metric": "Payroll Cost"
+            }
+          ],
+          "recommendations": [
+            {
+              "title": "Diversify Payroll Cost beyond IT",
+              "type": "diversification",
+              "action": "Build secondary Payroll Cost drivers so the outlook does not rest on IT.",
+              "rationale": "A slowdown in IT would materially reduce Payroll Cost over the next 12 months, since it accounts for 67% of the growth.",
+              "expectedImpact": "Reduces the exposure of projected Payroll Cost performance to a single point of failure, narrowing downside risk.",
+              "urgency": "moderate",
+              "confidence": 0.83,
+              "metric": "Payroll Cost",
+              "supportingDrivers": [],
+              "supportingRisks": [
+                "Payroll Cost growth concentrated in IT"
+              ],
+              "supportingForecasts": [
+                ""
+              ]
+            },
+            {
+              "title": "Mitigate fading Payroll Cost momentum",
+              "type": "mitigation",
+              "action": "Investigate what powered recent Payroll Cost performance and reinforce the repeatable drivers before the trajectory cools further.",
+              "rationale": "Restates the same evidence already covered under \"Payroll Cost growth is decelerating\" \u2014 see that section for detail.",
+              "expectedImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+              "urgency": "high",
+              "confidence": 0.769,
+              "metric": "Payroll Cost",
+              "supportingDrivers": [],
+              "supportingRisks": [
+                "Payroll Cost growth is decelerating"
+              ],
+              "supportingForecasts": [
+                ""
+              ]
+            }
+          ],
+          "forecastOutlook": {
+            "metric": "Payroll Cost",
+            "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+            "growthPct": -6.3,
+            "horizon": 12,
+            "confidence": 0.769,
+            "confidenceLabel": "high",
+            "scenarioRange": {
+              "best": 755864236.05,
+              "worst": 547817580.78,
+              "text": "Best case 755,864,236, worst case 547,817,581."
+            }
+          },
+          "fallback": null,
+          "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+          },
+          "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "forecast"
+          ],
+          "leadershipDecision": {
+            "recommendedAction": "Conduct a Compensation Review",
+            "why": "No organic growth signal exists in the current portfolio.",
+            "expectedImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+            "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+            "costOfInaction": "",
+            "confidence": 43.2,
+            "confidenceLabel": "Low",
+            "confidenceExplanation": {
+              "score": 43.2,
+              "label": "Low",
+              "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (77/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Driver reliability from the driver engine's own confidence (78/100).",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+              ],
+              "evidenceStrength": [
+                {
+                  "factor": "Causal evidence",
+                  "score": 35.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Forecast evidence",
+                  "score": 76.9,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Risk evidence",
+                  "score": 83.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Opportunity evidence",
+                  "score": 30.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Driver reliability",
+                  "score": 78.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Business traceability",
+                  "score": 40.0,
+                  "level": "Weak"
+                }
+              ],
+              "howToImprove": [
+                "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+                "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+                "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+              ]
+            },
+            "impact": "Moderate",
+            "urgency": "high",
+            "supportingEvidence": [
+              "",
+              "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+            ],
+            "alternativeAction": "Continue optimising the existing base",
+            "sufficient": true,
+            "score": 6.36,
+            "opportunities": [],
+            "explainabilityCard": {
+              "whatHappened": "Payroll Cost Has Plateaued",
+              "why": "No organic growth signal exists in the current portfolio.",
+              "evidence": [
+                "",
+                "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+              ],
+              "confidence": {
+                "score": 43.2,
+                "label": "Low",
+                "reasons": [
+                  "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                  "Forecast confidence is available (77/100), used only to corroborate.",
+                  "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                  "Driver reliability from the driver engine's own confidence (78/100).",
+                  "Confidence label held at the diagnosis: no reliable cause caps it below High."
+                ],
+                "evidenceStrength": [
+                  {
+                    "factor": "Causal evidence",
+                    "score": 35.0,
+                    "level": "Weak"
+                  },
+                  {
+                    "factor": "Forecast evidence",
+                    "score": 76.9,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Risk evidence",
+                    "score": 83.0,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Opportunity evidence",
+                    "score": 30.0,
+                    "level": "Weak"
+                  },
+                  {
+                    "factor": "Driver reliability",
+                    "score": 78.0,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Business traceability",
+                    "score": 40.0,
+                    "level": "Weak"
+                  }
+                ],
+                "howToImprove": [
+                  "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+                  "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+                  "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+                ]
+              },
+              "businessImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+              "recommendedAction": "Conduct a Compensation Review",
+              "expectedOutcome": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+              "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+              "dataLimitations": "No material data limitations identified for this decision.",
+              "missingEvidence": [
+                "Causal evidence is weak (35.0/100).",
+                "Opportunity evidence is weak (30.0/100).",
+                "Business traceability is weak (40.0/100)."
+              ]
+            },
+            "evidenceCount": 4,
+            "evidenceChain": [
+              "Cost of inaction",
+              "",
+              "Leadership Decision"
+            ],
+            "evidenceItems": [
+              "Cost of inaction",
+              "Payroll Cost growth concentrated in IT",
+              "Payroll Cost growth is decelerating"
+            ],
+            "traceabilityScore": 100,
+            "confidenceTraceability": {
+              "available": true,
+              "score": 43.2,
+              "label": "Low",
+              "sources": [
+                {
+                  "source": "Forecast Confidence",
+                  "value": 76.9
+                },
+                {
+                  "source": "Entity Confidence",
+                  "value": 35.0
+                },
+                {
+                  "source": "Risk Confidence",
+                  "value": 83.0
+                },
+                {
+                  "source": "Opportunity Confidence",
+                  "value": 30.0
+                }
+              ],
+              "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (77/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Driver reliability from the driver engine's own confidence (78/100).",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+              ]
+            },
+            "challenge": {
+              "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+              "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+              "whatWouldChange": [
+                "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+                "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+              ],
+              "evidence": [
+                "",
+                "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+              ]
+            },
+            "expectedOutcome": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+            "timeHorizon": "6\u201318 months",
+            "outcomeScenarios": {
+              "best": "Payroll Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+              "base": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+              "worst": "No measurable improvement \u2014 Payroll Cost remains flat.",
+              "uncertain": true
+            },
+            "inactionExpansion": [
+              "The business remains flat \u2014 Payroll Cost does not grow.",
+              "No durable growth engine forms."
+            ],
+            "executiveQuestions": {
+              "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+              "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside.",
+              "whatIfWeWait": "If we wait: The business remains flat \u2014 Payroll Cost does not grow. No durable growth engine forms.",
+              "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+              "whatToExpect": "Realistically: Payroll Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6\u201318 months)."
+            },
+            "actionPlan": {
+              "nextStep": "Conduct a Compensation Review",
+              "owner": "Strategy",
+              "review": "30-day",
+              "validationFirst": true,
+              "actions": [
+                {
+                  "title": "Conduct a Compensation Review",
+                  "description": "Run a time-boxed pilot before committing further investment in Payroll Cost.",
+                  "priority": "high",
+                  "rationale": "No single emerging segment identified \u2014 validate payroll cost improvement directly.",
+                  "owner": "Strategy",
+                  "phase": "0\u201330",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                },
+                {
+                  "title": "Run a pilot and instrument leading indicators",
+                  "description": "Stand up the pilot and put leading-indicator tracking in place.",
+                  "priority": "high",
+                  "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+                  "owner": "Strategy",
+                  "phase": "30\u201360",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                },
+                {
+                  "title": "Define leading and lagging success metrics",
+                  "description": "Agree the KPIs the pilot will be judged on.",
+                  "priority": "medium",
+                  "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                  "owner": "Operations",
+                  "phase": "0\u201330",
+                  "linkedEvidence": []
+                },
+                {
+                  "title": "Review pilot results before committing further investment",
+                  "description": "Make an evidence-based go / no-go call after the pilot.",
+                  "priority": "medium",
+                  "rationale": "Investing ahead of evidence risks misallocating capital.",
+                  "owner": "Leadership",
+                  "phase": "60\u201390",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                }
+              ],
+              "successMetrics": {
+                "leading": [
+                  "New hires / vacancy fill rate"
+                ],
+                "lagging": [
+                  "Payroll Cost growth"
+                ],
+                "note": ""
+              }
+            }
+          }
+        },
+        "leadershipDecision": null,
+        "governanceVerdict": {
+          "direction": "flat",
+          "passed": true,
+          "quarantined": false,
+          "consistencyScore": 98,
+          "criticalContradictions": 0,
+          "reason": "",
+          "changes": {
+            "memo": [
+              "forecast confidence capped to decision (Low)",
+              "neutralised contradictory/banned legacy prose"
+            ]
+          }
+        },
+        "consistency": null,
+        "analyticsConsistency": null,
+        "crossDatasetAudit": null,
+        "storyThesis": {
+          "headline": "Payroll Cost Has Plateaued",
+          "situation": {
+            "currentState": "Payroll Cost is growing, with clear contributing drivers.",
+            "trendState": "stable",
+            "confidence": 0.815
+          },
+          "supportingPoints": [
+            "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+            "A slowdown in IT would materially reduce Payroll Cost over the next 12 months, since it accounts for 67% of the growth.",
+            "Payroll Cost is projected to decline 6% over the next 12 months."
+          ],
+          "businessConsequence": "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+          "confidence": 0.83,
+          "whatIsHappening": "Payroll Cost is growing, with clear contributing drivers.",
+          "whyItMatters": "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+          "whatToDo": "Build secondary Payroll Cost drivers so the outlook does not rest on IT.",
+          "lead": "whyItMatters"
+        },
+        "bundleId": "240b245c0adb",
+        "datasetId": "csv:/app/data/hr_data.csv",
+        "executiveInsights": null
+      }
+    }
+  },
+  "presentation_only": {
+    "label": "presentation_only",
+    "message": "build a presentation on payroll cost",
+    "canonical_analysis": {
+      "metric": "Payroll Cost",
+      "ranking_top5": [
+        {
+          "name": "Payroll Cost",
+          "tier": 1,
+          "score": 88.0
+        },
+        {
+          "name": "Record Count",
+          "tier": 2,
+          "score": 68.0
+        },
+        {
+          "name": "Cost Per Hire",
+          "tier": 4,
+          "score": 30.0
+        },
+        {
+          "name": "Employee Engagement Score",
+          "tier": 4,
+          "score": 30.0
+        },
+        {
+          "name": "Performance Rating",
+          "tier": 4,
+          "score": 30.0
+        }
+      ],
+      "forecasts": {
+        "Payroll Cost": {
+          "model": "damped_trend_fallback",
+          "forecast": [
+            666988163.0118258,
+            664780717.8796349,
+            662794017.2606629
+          ],
+          "horizon": 12
+        },
+        "Record Count": {
+          "model": "damped_trend_fallback",
+          "forecast": [
+            91.11841703032812,
+            91.20219138424982,
+            91.27758830277934
+          ],
+          "horizon": 12
+        }
+      },
+      "narrative_authority": {
+        "archetype": "strategic_stagnation",
+        "headline": "Payroll Cost Has Plateaued"
+      },
+      "decision_package": {
+        "recommended_action": "Conduct a Compensation Review",
+        "sufficient": true,
+        "confidence": null
+      },
+      "evidence_graph": {
+        "nodes": 11,
+        "edges": 10,
+        "traceability_score": 100
+      },
+      "outcome_model": {
+        "expected_outcome": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+        "confidence": "Low",
+        "uncertain": true
+      },
+      "execution_plan": {
+        "owner_type": "Strategy",
+        "validation_first": true,
+        "n_actions": 4
+      },
+      "plausibility": {
+        "score": null
+      },
+      "reasoning": {
+        "objective": null,
+        "n_contradictions": 0
+      },
+      "story_thesis_headline": "Payroll Cost Has Plateaued"
+    },
+    "surfaces": {
+      "presentation": {
+        "title": "Business Analytics Report",
+        "archetype": "steady_state",
+        "kpis": {},
+        "renderedFigures": [
+          {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "role": "value",
+            "value": 1200.0,
+            "delta_pct": 3.3,
+            "forecast_value": 91.69,
+            "forecast_growth": -1.4,
+            "forecast_horizon": 12
+          },
+          {
+            "figure_id": "payroll_cost",
+            "metric": "Payroll Cost",
+            "role": "value",
+            "value": 9077772916.0,
+            "delta_pct": 11.9,
+            "forecast_value": 651840908.42,
+            "forecast_growth": -6.3,
+            "forecast_horizon": 12
+          },
+          {
+            "figure_id": "payroll_cost",
+            "metric": "Payroll Cost",
+            "role": "forecast",
+            "value": 9077772916.0,
+            "delta_pct": 11.9,
+            "forecast_value": 651840908.42,
+            "forecast_growth": -6.3,
+            "forecast_horizon": 12
+          }
+        ],
+        "forecastNarrative": null,
+        "recommendations": [
+          {
+            "action": null,
+            "rationale_len": 0
+          }
+        ],
+        "risks": [],
+        "drivers": [],
+        "decisionLayer": {
+          "briefing": {
+            "summary": "Payroll Cost is growing, with clear contributing drivers. Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM. A slowdown in IT would materially reduce Payroll Cost over the next 12 months, since it accounts for 67% of the growth.",
+            "keyTakeaways": [
+              "Payroll Cost is growing, with clear contributing drivers.",
+              "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+              "A slowdown in IT would materially reduce Payroll Cost over the next 12 months, since it accounts for 67% of the growth.",
+              "",
+              ""
+            ],
+            "confidence": 0.815
+          },
+          "drivers": [
+            {
+              "title": "IT \u2014 Payroll Cost growth driver",
+              "type": "concentration",
+              "contributionPct": 66.9,
+              "direction": "positive",
+              "confidence": 0.83,
+              "evidence": "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+              "metric": "Payroll Cost",
+              "dimensionValue": "IT"
+            },
+            {
+              "title": "IT \u2014 Payroll Cost growth driver",
+              "type": "growth",
+              "contributionPct": 66.9,
+              "direction": "positive",
+              "confidence": 0.83,
+              "evidence": "Payroll Cost growth was primarily driven by IT, which contributed 67% of total Payroll Cost growth MoM.",
+              "metric": "Payroll Cost",
+              "dimensionValue": "IT"
+            },
+            {
+              "title": "LPG \u2014 Payroll Cost growth driver",
+              "type": "growth",
+              "contributionPct": 56.8,
+              "direction": "positive",
+              "confidence": 0.78,
+              "evidence": "Restates the same evidence already covered under \"IT \u2014 Payroll Cost growth driver\" \u2014 see that section for detail.",
+              "metric": "Payroll Cost",
+              "dimensionValue": "LPG"
+            },
+            {
+              "title": "Refinery \u2014 Payroll Cost growth driver",
+              "type": "growth",
+              "contributionPct": 35.1,
+              "direction": "positive",
+              "confidence": 0.68,
+              "evidence": "Restates the same evidence already covered under \"IT \u2014 Payroll Cost growth driver\" \u2014 see that section for detail.",
+              "metric": "Payroll Cost",
+              "dimensionValue": "Refinery"
+            }
+          ],
+          "risks": [
+            {
+              "title": "Payroll Cost growth concentrated in IT",
+              "type": "concentration",
+              "severity": 0.519,
+              "severityLabel": "moderate",
+              "confidence": 0.83,
+              "impact": "A slowdown in IT would materially reduce Payroll Cost over the next 12 months, since it accounts for 67% of the growth.",
+              "timeframe": "over the next 12 months",
+              "evidence": [
+                "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+                "IT contributed 67% of Payroll Cost growth MoM."
+              ],
+              "metric": "Payroll Cost"
+            },
+            {
+              "title": "Payroll Cost growth is decelerating",
+              "type": "deceleration",
+              "severity": 0.482,
+              "severityLabel": "moderate",
+              "confidence": 0.769,
+              "impact": "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months.",
+              "timeframe": "over the next 12 months",
+              "evidence": [
+                "",
+                "That is a 18-point slowdown in momentum."
+              ],
+              "metric": "Payroll Cost"
+            }
+          ],
+          "recommendations": [
+            {
+              "title": "Diversify Payroll Cost beyond IT",
+              "type": "diversification",
+              "action": "Build secondary Payroll Cost drivers so the outlook does not rest on IT.",
+              "rationale": "A slowdown in IT would materially reduce Payroll Cost over the next 12 months, since it accounts for 67% of the growth.",
+              "expectedImpact": "Reduces the exposure of projected Payroll Cost performance to a single point of failure, narrowing downside risk.",
+              "urgency": "moderate",
+              "confidence": 0.83,
+              "metric": "Payroll Cost",
+              "supportingDrivers": [],
+              "supportingRisks": [
+                "Payroll Cost growth concentrated in IT"
+              ],
+              "supportingForecasts": [
+                ""
+              ]
+            },
+            {
+              "title": "Mitigate fading Payroll Cost momentum",
+              "type": "mitigation",
+              "action": "Investigate what powered recent Payroll Cost performance and reinforce the repeatable drivers before the trajectory cools further.",
+              "rationale": "Restates the same evidence already covered under \"Payroll Cost growth is decelerating\" \u2014 see that section for detail.",
+              "expectedImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+              "urgency": "high",
+              "confidence": 0.769,
+              "metric": "Payroll Cost",
+              "supportingDrivers": [],
+              "supportingRisks": [
+                "Payroll Cost growth is decelerating"
+              ],
+              "supportingForecasts": [
+                ""
+              ]
+            }
+          ],
+          "forecastOutlook": {
+            "metric": "Payroll Cost",
+            "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+            "growthPct": -6.3,
+            "horizon": 12,
+            "confidence": 0.769,
+            "confidenceLabel": "high",
+            "scenarioRange": {
+              "best": 755864236.05,
+              "worst": 547817580.78,
+              "text": "Best case 755,864,236, worst case 547,817,581."
+            }
+          },
+          "fallback": null,
+          "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+          },
+          "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "forecast"
+          ],
+          "leadershipDecision": {
+            "recommendedAction": "Conduct a Compensation Review",
+            "why": "No organic growth signal exists in the current portfolio.",
+            "expectedImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+            "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+            "costOfInaction": "",
+            "confidence": 43.2,
+            "confidenceLabel": "Low",
+            "confidenceExplanation": {
+              "score": 43.2,
+              "label": "Low",
+              "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (77/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Driver reliability from the driver engine's own confidence (78/100).",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+              ],
+              "evidenceStrength": [
+                {
+                  "factor": "Causal evidence",
+                  "score": 35.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Forecast evidence",
+                  "score": 76.9,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Risk evidence",
+                  "score": 83.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Opportunity evidence",
+                  "score": 30.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Driver reliability",
+                  "score": 78.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Business traceability",
+                  "score": 40.0,
+                  "level": "Weak"
+                }
+              ],
+              "howToImprove": [
+                "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+                "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+                "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+              ]
+            },
+            "impact": "Moderate",
+            "urgency": "high",
+            "supportingEvidence": [
+              "",
+              "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+            ],
+            "alternativeAction": "Continue optimising the existing base",
+            "sufficient": true,
+            "score": 6.36,
+            "opportunities": [],
+            "explainabilityCard": {
+              "whatHappened": "Payroll Cost Has Plateaued",
+              "why": "No organic growth signal exists in the current portfolio.",
+              "evidence": [
+                "",
+                "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+              ],
+              "confidence": {
+                "score": 43.2,
+                "label": "Low",
+                "reasons": [
+                  "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                  "Forecast confidence is available (77/100), used only to corroborate.",
+                  "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                  "Driver reliability from the driver engine's own confidence (78/100).",
+                  "Confidence label held at the diagnosis: no reliable cause caps it below High."
+                ],
+                "evidenceStrength": [
+                  {
+                    "factor": "Causal evidence",
+                    "score": 35.0,
+                    "level": "Weak"
+                  },
+                  {
+                    "factor": "Forecast evidence",
+                    "score": 76.9,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Risk evidence",
+                    "score": 83.0,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Opportunity evidence",
+                    "score": 30.0,
+                    "level": "Weak"
+                  },
+                  {
+                    "factor": "Driver reliability",
+                    "score": 78.0,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Business traceability",
+                    "score": 40.0,
+                    "level": "Weak"
+                  }
+                ],
+                "howToImprove": [
+                  "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+                  "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+                  "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+                ]
+              },
+              "businessImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+              "recommendedAction": "Conduct a Compensation Review",
+              "expectedOutcome": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+              "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+              "dataLimitations": "No material data limitations identified for this decision.",
+              "missingEvidence": [
+                "Causal evidence is weak (35.0/100).",
+                "Opportunity evidence is weak (30.0/100).",
+                "Business traceability is weak (40.0/100)."
+              ]
+            },
+            "evidenceCount": 4,
+            "evidenceChain": [
+              "Cost of inaction",
+              "",
+              "Leadership Decision"
+            ],
+            "evidenceItems": [
+              "Cost of inaction",
+              "Payroll Cost growth concentrated in IT",
+              "Payroll Cost growth is decelerating"
+            ],
+            "traceabilityScore": 100,
+            "confidenceTraceability": {
+              "available": true,
+              "score": 43.2,
+              "label": "Low",
+              "sources": [
+                {
+                  "source": "Forecast Confidence",
+                  "value": 76.9
+                },
+                {
+                  "source": "Entity Confidence",
+                  "value": 35.0
+                },
+                {
+                  "source": "Risk Confidence",
+                  "value": 83.0
+                },
+                {
+                  "source": "Opportunity Confidence",
+                  "value": 30.0
+                }
+              ],
+              "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (77/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Driver reliability from the driver engine's own confidence (78/100).",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+              ]
+            },
+            "challenge": {
+              "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+              "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+              "whatWouldChange": [
+                "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+                "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+              ],
+              "evidence": [
+                "",
+                "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+              ]
+            },
+            "expectedOutcome": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+            "timeHorizon": "6\u201318 months",
+            "outcomeScenarios": {
+              "best": "Payroll Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+              "base": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+              "worst": "No measurable improvement \u2014 Payroll Cost remains flat.",
+              "uncertain": true
+            },
+            "inactionExpansion": [
+              "The business remains flat \u2014 Payroll Cost does not grow.",
+              "No durable growth engine forms."
+            ],
+            "executiveQuestions": {
+              "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+              "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside.",
+              "whatIfWeWait": "If we wait: The business remains flat \u2014 Payroll Cost does not grow. No durable growth engine forms.",
+              "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+              "whatToExpect": "Realistically: Payroll Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6\u201318 months)."
+            },
+            "actionPlan": {
+              "nextStep": "Conduct a Compensation Review",
+              "owner": "Strategy",
+              "review": "30-day",
+              "validationFirst": true,
+              "actions": [
+                {
+                  "title": "Conduct a Compensation Review",
+                  "description": "Run a time-boxed pilot before committing further investment in Payroll Cost.",
+                  "priority": "high",
+                  "rationale": "No single emerging segment identified \u2014 validate payroll cost improvement directly.",
+                  "owner": "Strategy",
+                  "phase": "0\u201330",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                },
+                {
+                  "title": "Run a pilot and instrument leading indicators",
+                  "description": "Stand up the pilot and put leading-indicator tracking in place.",
+                  "priority": "high",
+                  "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+                  "owner": "Strategy",
+                  "phase": "30\u201360",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                },
+                {
+                  "title": "Define leading and lagging success metrics",
+                  "description": "Agree the KPIs the pilot will be judged on.",
+                  "priority": "medium",
+                  "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                  "owner": "Operations",
+                  "phase": "0\u201330",
+                  "linkedEvidence": []
+                },
+                {
+                  "title": "Review pilot results before committing further investment",
+                  "description": "Make an evidence-based go / no-go call after the pilot.",
+                  "priority": "medium",
+                  "rationale": "Investing ahead of evidence risks misallocating capital.",
+                  "owner": "Leadership",
+                  "phase": "60\u201390",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                }
+              ],
+              "successMetrics": {
+                "leading": [
+                  "New hires / vacancy fill rate"
+                ],
+                "lagging": [
+                  "Payroll Cost growth"
+                ],
+                "note": ""
+              }
+            }
+          }
+        },
+        "leadershipDecision": null,
+        "governanceVerdict": {
+          "direction": "flat",
+          "passed": true,
+          "quarantined": false,
+          "consistencyScore": 99,
+          "criticalContradictions": 0,
+          "reason": "",
+          "changes": {
+            "presentation": [
+              "collapsed 1 empty scaffold slide(s)",
+              "neutralised contradictory/banned legacy prose",
+              "pruned 1 vanity KPI tile(s)",
+              "removed manufactured 'Number to Watch' stat slide",
+              "reconciled hero subtitle/description to the headline"
+            ]
+          }
+        },
+        "consistency": null,
+        "analyticsConsistency": null,
+        "crossDatasetAudit": null,
+        "storyThesis": {
+          "headline": "Payroll Cost Has Plateaued",
+          "situation": {
+            "currentState": "Payroll Cost is growing, with clear contributing drivers.",
+            "trendState": "stable",
+            "confidence": 0.815
+          },
+          "supportingPoints": [
+            "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+            "A slowdown in IT would materially reduce Payroll Cost over the next 12 months, since it accounts for 67% of the growth.",
+            "Payroll Cost is projected to decline 6% over the next 12 months."
+          ],
+          "businessConsequence": "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+          "confidence": 0.83,
+          "whatIsHappening": "Payroll Cost is growing, with clear contributing drivers.",
+          "whyItMatters": "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+          "whatToDo": "Build secondary Payroll Cost drivers so the outlook does not rest on IT.",
+          "lead": "whatToDo"
+        },
+        "bundleId": "a82aa7371c4a",
+        "datasetId": "csv:/app/data/hr_data.csv",
+        "executiveInsights": [
+          {
+            "metric": "Cost Per Hire",
+            "observation": "Cost Per Hire held broadly flat year-over-year (+1.2%), essentially level with the prior period.",
+            "driver": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-trends that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Cost Per Hire as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "low",
+            "confidence": 0.277,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+              "steady_state",
+              "growth_story"
+            ],
+            "magnitude_pct": 1.2,
+            "source_kind": "signal"
+          }
+        ]
+      }
+    }
+  },
+  "full_package": {
+    "label": "full_package",
+    "message": "build the full package on payroll cost",
+    "canonical_analysis": {
+      "metric": "Payroll Cost",
+      "ranking_top5": [
+        {
+          "name": "Payroll Cost",
+          "tier": 1,
+          "score": 88.0
+        },
+        {
+          "name": "Record Count",
+          "tier": 2,
+          "score": 68.0
+        },
+        {
+          "name": "Cost Per Hire",
+          "tier": 4,
+          "score": 30.0
+        },
+        {
+          "name": "Employee Engagement Score",
+          "tier": 4,
+          "score": 30.0
+        },
+        {
+          "name": "Performance Rating",
+          "tier": 4,
+          "score": 30.0
+        }
+      ],
+      "forecasts": {
+        "Payroll Cost": {
+          "model": "damped_trend_fallback",
+          "forecast": [
+            666988163.0118258,
+            664780717.8796349,
+            662794017.2606629
+          ],
+          "horizon": 12
+        },
+        "Record Count": {
+          "model": "damped_trend_fallback",
+          "forecast": [
+            91.11841703032812,
+            91.20219138424982,
+            91.27758830277934
+          ],
+          "horizon": 12
+        }
+      },
+      "narrative_authority": {
+        "archetype": "strategic_stagnation",
+        "headline": "Payroll Cost Has Plateaued"
+      },
+      "decision_package": {
+        "recommended_action": "Conduct a Compensation Review",
+        "sufficient": true,
+        "confidence": null
+      },
+      "evidence_graph": {
+        "nodes": 11,
+        "edges": 10,
+        "traceability_score": 100
+      },
+      "outcome_model": {
+        "expected_outcome": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+        "confidence": "Low",
+        "uncertain": true
+      },
+      "execution_plan": {
+        "owner_type": "Strategy",
+        "validation_first": true,
+        "n_actions": 4
+      },
+      "plausibility": {
+        "score": null
+      },
+      "reasoning": {
+        "objective": null,
+        "n_contradictions": 0
+      },
+      "story_thesis_headline": "Payroll Cost Has Plateaued"
+    },
+    "surfaces": {
+      "dashboard": {
+        "title": "HR \u2014 Executive Dashboard",
+        "archetype": "steady_state",
+        "kpis": {
+          "Payroll Cost": {
+            "value": null,
+            "displayValue": null,
+            "delta": null,
+            "semanticType": "currency"
+          },
+          "Cost Per Hire": {
+            "value": null,
+            "displayValue": null,
+            "delta": null,
+            "semanticType": "currency"
+          }
+        },
+        "renderedFigures": [
+          {
+            "figure_id": "payroll_cost",
+            "metric": "Payroll Cost",
+            "role": "value",
+            "value": 9077772916.0,
+            "delta_pct": 11.9,
+            "forecast_value": 651840908.42,
+            "forecast_growth": -6.3,
+            "forecast_horizon": 12
+          },
+          {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "role": "value",
+            "value": 1200.0,
+            "delta_pct": 3.3,
+            "forecast_value": 91.69,
+            "forecast_growth": -1.4,
+            "forecast_horizon": 12
+          },
+          {
+            "figure_id": "cost_per_hire",
+            "metric": "Cost Per Hire",
+            "role": "value",
+            "value": 85372.30333333333,
+            "delta_pct": 1.2,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null
+          },
+          {
+            "figure_id": "payroll_cost",
+            "metric": "Payroll Cost",
+            "role": "forecast",
+            "value": 9077772916.0,
+            "delta_pct": 11.9,
+            "forecast_value": 651840908.42,
+            "forecast_growth": -6.3,
+            "forecast_horizon": 12
+          }
+        ],
+        "forecastNarrative": null,
+        "recommendations": [],
+        "risks": [],
+        "drivers": [],
+        "decisionLayer": {
+          "fallback": null,
+          "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+          },
+          "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "forecast"
+          ],
+          "leadershipDecision": {
+            "recommendedAction": "Conduct a Compensation Review",
+            "why": "No organic growth signal exists in the current portfolio.",
+            "expectedImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+            "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+            "costOfInaction": "",
+            "confidence": 43.2,
+            "confidenceLabel": "Low",
+            "confidenceExplanation": {
+              "score": 43.2,
+              "label": "Low",
+              "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (77/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Driver reliability from the driver engine's own confidence (78/100).",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+              ],
+              "evidenceStrength": [
+                {
+                  "factor": "Causal evidence",
+                  "score": 35.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Forecast evidence",
+                  "score": 76.9,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Risk evidence",
+                  "score": 83.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Opportunity evidence",
+                  "score": 30.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Driver reliability",
+                  "score": 78.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Business traceability",
+                  "score": 40.0,
+                  "level": "Weak"
+                }
+              ],
+              "howToImprove": [
+                "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+                "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+                "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+              ]
+            },
+            "impact": "Moderate",
+            "urgency": "high",
+            "supportingEvidence": [
+              "",
+              "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+            ],
+            "alternativeAction": "Continue optimising the existing base",
+            "sufficient": true,
+            "score": 6.36,
+            "opportunities": [],
+            "explainabilityCard": {
+              "whatHappened": "Payroll Cost Has Plateaued",
+              "why": "No organic growth signal exists in the current portfolio.",
+              "evidence": [
+                "",
+                "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+              ],
+              "confidence": {
+                "score": 43.2,
+                "label": "Low",
+                "reasons": [
+                  "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                  "Forecast confidence is available (77/100), used only to corroborate.",
+                  "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                  "Driver reliability from the driver engine's own confidence (78/100).",
+                  "Confidence label held at the diagnosis: no reliable cause caps it below High."
+                ],
+                "evidenceStrength": [
+                  {
+                    "factor": "Causal evidence",
+                    "score": 35.0,
+                    "level": "Weak"
+                  },
+                  {
+                    "factor": "Forecast evidence",
+                    "score": 76.9,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Risk evidence",
+                    "score": 83.0,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Opportunity evidence",
+                    "score": 30.0,
+                    "level": "Weak"
+                  },
+                  {
+                    "factor": "Driver reliability",
+                    "score": 78.0,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Business traceability",
+                    "score": 40.0,
+                    "level": "Weak"
+                  }
+                ],
+                "howToImprove": [
+                  "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+                  "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+                  "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+                ]
+              },
+              "businessImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+              "recommendedAction": "Conduct a Compensation Review",
+              "expectedOutcome": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+              "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+              "dataLimitations": "No material data limitations identified for this decision.",
+              "missingEvidence": [
+                "Causal evidence is weak (35.0/100).",
+                "Opportunity evidence is weak (30.0/100).",
+                "Business traceability is weak (40.0/100)."
+              ]
+            },
+            "evidenceCount": 4,
+            "evidenceChain": [
+              "Cost of inaction",
+              "",
+              "Leadership Decision"
+            ],
+            "evidenceItems": [
+              "Cost of inaction",
+              "Payroll Cost growth concentrated in IT",
+              "Payroll Cost growth is decelerating"
+            ],
+            "traceabilityScore": 100,
+            "confidenceTraceability": {
+              "available": true,
+              "score": 43.2,
+              "label": "Low",
+              "sources": [
+                {
+                  "source": "Forecast Confidence",
+                  "value": 76.9
+                },
+                {
+                  "source": "Entity Confidence",
+                  "value": 35.0
+                },
+                {
+                  "source": "Risk Confidence",
+                  "value": 83.0
+                },
+                {
+                  "source": "Opportunity Confidence",
+                  "value": 30.0
+                }
+              ],
+              "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (77/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Driver reliability from the driver engine's own confidence (78/100).",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+              ]
+            },
+            "challenge": {
+              "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+              "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+              "whatWouldChange": [
+                "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+                "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+              ],
+              "evidence": [
+                "",
+                "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+              ]
+            },
+            "expectedOutcome": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+            "timeHorizon": "6\u201318 months",
+            "outcomeScenarios": {
+              "best": "Payroll Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+              "base": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+              "worst": "No measurable improvement \u2014 Payroll Cost remains flat.",
+              "uncertain": true
+            },
+            "inactionExpansion": [
+              "The business remains flat \u2014 Payroll Cost does not grow.",
+              "No durable growth engine forms."
+            ],
+            "executiveQuestions": {
+              "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+              "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside.",
+              "whatIfWeWait": "If we wait: The business remains flat \u2014 Payroll Cost does not grow. No durable growth engine forms.",
+              "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+              "whatToExpect": "Realistically: Payroll Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6\u201318 months)."
+            },
+            "actionPlan": {
+              "nextStep": "Conduct a Compensation Review",
+              "owner": "Strategy",
+              "review": "30-day",
+              "validationFirst": true,
+              "actions": [
+                {
+                  "title": "Conduct a Compensation Review",
+                  "description": "Run a time-boxed pilot before committing further investment in Payroll Cost.",
+                  "priority": "high",
+                  "rationale": "No single emerging segment identified \u2014 validate payroll cost improvement directly.",
+                  "owner": "Strategy",
+                  "phase": "0\u201330",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                },
+                {
+                  "title": "Run a pilot and instrument leading indicators",
+                  "description": "Stand up the pilot and put leading-indicator tracking in place.",
+                  "priority": "high",
+                  "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+                  "owner": "Strategy",
+                  "phase": "30\u201360",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                },
+                {
+                  "title": "Define leading and lagging success metrics",
+                  "description": "Agree the KPIs the pilot will be judged on.",
+                  "priority": "medium",
+                  "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                  "owner": "Operations",
+                  "phase": "0\u201330",
+                  "linkedEvidence": []
+                },
+                {
+                  "title": "Review pilot results before committing further investment",
+                  "description": "Make an evidence-based go / no-go call after the pilot.",
+                  "priority": "medium",
+                  "rationale": "Investing ahead of evidence risks misallocating capital.",
+                  "owner": "Leadership",
+                  "phase": "60\u201390",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                }
+              ],
+              "successMetrics": {
+                "leading": [
+                  "New hires / vacancy fill rate"
+                ],
+                "lagging": [
+                  "Payroll Cost growth"
+                ],
+                "note": ""
+              }
+            }
+          }
+        },
+        "leadershipDecision": {
+          "recommendedAction": "Conduct a Compensation Review",
+          "why": "No organic growth signal exists in the current portfolio.",
+          "expectedImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+          "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+          "costOfInaction": "",
+          "confidence": 43.2,
+          "confidenceLabel": "Low",
+          "confidenceExplanation": {
+            "score": 43.2,
+            "label": "Low",
+            "reasons": [
+              "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+              "Forecast confidence is available (77/100), used only to corroborate.",
+              "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+              "Driver reliability from the driver engine's own confidence (78/100).",
+              "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ],
+            "evidenceStrength": [
+              {
+                "factor": "Causal evidence",
+                "score": 35.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Forecast evidence",
+                "score": 76.9,
+                "level": "Strong"
+              },
+              {
+                "factor": "Risk evidence",
+                "score": 83.0,
+                "level": "Strong"
+              },
+              {
+                "factor": "Opportunity evidence",
+                "score": 30.0,
+                "level": "Weak"
+              },
+              {
+                "factor": "Driver reliability",
+                "score": 78.0,
+                "level": "Strong"
+              },
+              {
+                "factor": "Business traceability",
+                "score": 40.0,
+                "level": "Weak"
+              }
+            ],
+            "howToImprove": [
+              "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+              "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+              "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+            ]
+          },
+          "impact": "Moderate",
+          "urgency": "high",
+          "supportingEvidence": [
+            "",
+            "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+          ],
+          "alternativeAction": "Continue optimising the existing base",
+          "sufficient": true,
+          "score": 6.36,
+          "opportunities": [],
+          "explainabilityCard": {
+            "whatHappened": "Payroll Cost Has Plateaued",
+            "why": "No organic growth signal exists in the current portfolio.",
+            "evidence": [
+              "",
+              "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+            ],
+            "confidence": {
+              "score": 43.2,
+              "label": "Low",
+              "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (77/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Driver reliability from the driver engine's own confidence (78/100).",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+              ],
+              "evidenceStrength": [
+                {
+                  "factor": "Causal evidence",
+                  "score": 35.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Forecast evidence",
+                  "score": 76.9,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Risk evidence",
+                  "score": 83.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Opportunity evidence",
+                  "score": 30.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Driver reliability",
+                  "score": 78.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Business traceability",
+                  "score": 40.0,
+                  "level": "Weak"
+                }
+              ],
+              "howToImprove": [
+                "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+                "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+                "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+              ]
+            },
+            "businessImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+            "recommendedAction": "Conduct a Compensation Review",
+            "expectedOutcome": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+            "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+            "dataLimitations": "No material data limitations identified for this decision.",
+            "missingEvidence": [
+              "Causal evidence is weak (35.0/100).",
+              "Opportunity evidence is weak (30.0/100).",
+              "Business traceability is weak (40.0/100)."
+            ]
+          },
+          "evidenceCount": 4,
+          "evidenceChain": [
+            "Cost of inaction",
+            "",
+            "Leadership Decision"
+          ],
+          "evidenceItems": [
+            "Cost of inaction",
+            "Payroll Cost growth concentrated in IT",
+            "Payroll Cost growth is decelerating"
+          ],
+          "traceabilityScore": 100,
+          "confidenceTraceability": {
+            "available": true,
+            "score": 43.2,
+            "label": "Low",
+            "sources": [
+              {
+                "source": "Forecast Confidence",
+                "value": 76.9
+              },
+              {
+                "source": "Entity Confidence",
+                "value": 35.0
+              },
+              {
+                "source": "Risk Confidence",
+                "value": 83.0
+              },
+              {
+                "source": "Opportunity Confidence",
+                "value": 30.0
+              }
+            ],
+            "reasons": [
+              "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+              "Forecast confidence is available (77/100), used only to corroborate.",
+              "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+              "Driver reliability from the driver engine's own confidence (78/100).",
+              "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ]
+          },
+          "challenge": {
+            "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+            "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+            "whatWouldChange": [
+              "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+              "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+            ],
+            "evidence": [
+              "",
+              "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+            ]
+          },
+          "expectedOutcome": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+          "timeHorizon": "6\u201318 months",
+          "outcomeScenarios": {
+            "best": "Payroll Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+            "base": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+            "worst": "No measurable improvement \u2014 Payroll Cost remains flat.",
+            "uncertain": true
+          },
+          "inactionExpansion": [
+            "The business remains flat \u2014 Payroll Cost does not grow.",
+            "No durable growth engine forms."
+          ],
+          "executiveQuestions": {
+            "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+            "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside.",
+            "whatIfWeWait": "If we wait: The business remains flat \u2014 Payroll Cost does not grow. No durable growth engine forms.",
+            "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+            "whatToExpect": "Realistically: Payroll Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6\u201318 months)."
+          },
+          "actionPlan": {
+            "nextStep": "Conduct a Compensation Review",
+            "owner": "Strategy",
+            "review": "30-day",
+            "validationFirst": true,
+            "actions": [
+              {
+                "title": "Conduct a Compensation Review",
+                "description": "Run a time-boxed pilot before committing further investment in Payroll Cost.",
+                "priority": "high",
+                "rationale": "No single emerging segment identified \u2014 validate payroll cost improvement directly.",
+                "owner": "Strategy",
+                "phase": "0\u201330",
+                "linkedEvidence": [
+                  "",
+                  "Cost of inaction",
+                  "Payroll Cost growth concentrated in IT"
+                ]
+              },
+              {
+                "title": "Run a pilot and instrument leading indicators",
+                "description": "Stand up the pilot and put leading-indicator tracking in place.",
+                "priority": "high",
+                "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+                "owner": "Strategy",
+                "phase": "30\u201360",
+                "linkedEvidence": [
+                  "",
+                  "Cost of inaction",
+                  "Payroll Cost growth concentrated in IT"
+                ]
+              },
+              {
+                "title": "Define leading and lagging success metrics",
+                "description": "Agree the KPIs the pilot will be judged on.",
+                "priority": "medium",
+                "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                "owner": "Operations",
+                "phase": "0\u201330",
+                "linkedEvidence": []
+              },
+              {
+                "title": "Review pilot results before committing further investment",
+                "description": "Make an evidence-based go / no-go call after the pilot.",
+                "priority": "medium",
+                "rationale": "Investing ahead of evidence risks misallocating capital.",
+                "owner": "Leadership",
+                "phase": "60\u201390",
+                "linkedEvidence": [
+                  "",
+                  "Cost of inaction",
+                  "Payroll Cost growth concentrated in IT"
+                ]
+              }
+            ],
+            "successMetrics": {
+              "leading": [
+                "New hires / vacancy fill rate"
+              ],
+              "lagging": [
+                "Payroll Cost growth"
+              ],
+              "note": ""
+            }
+          }
+        },
+        "governanceVerdict": {
+          "direction": "flat",
+          "passed": false,
+          "quarantined": true,
+          "consistencyScore": 19,
+          "criticalContradictions": 2,
+          "reason": "2 critical contradiction(s); consistency 19/100 (floor 80).",
+          "changes": {
+            "memo": [
+              "forecast confidence capped to decision (Low)",
+              "neutralised contradictory/banned legacy prose",
+              "stripped recommendations",
+              "stripped outlook",
+              "stripped highlights",
+              "stripped 7 narrative memo section(s)",
+              "stamped governance quarantine notice"
+            ],
+            "presentation": [
+              "collapsed 1 empty scaffold slide(s)",
+              "neutralised contradictory/banned legacy prose",
+              "pruned 1 vanity KPI tile(s)",
+              "removed manufactured 'Number to Watch' stat slide",
+              "reconciled hero subtitle/description to the headline",
+              "stripped executiveInsights",
+              "stripped narrativeArc",
+              "stripped recommendations",
+              "removed 4 narrative slide(s)",
+              "stamped governance quarantine notice"
+            ],
+            "dashboard": [
+              "neutralised contradictory/banned legacy prose",
+              "traceability: -1 unsupported rec(s)",
+              "stripped executiveInsights",
+              "stripped forecastNarrative",
+              "stripped recommendations",
+              "stripped analysis",
+              "stripped executiveSummary",
+              "stripped 2 insight widget(s)",
+              "stamped governance quarantine notice"
+            ]
+          }
+        },
+        "consistency": {
+          "alignedToBundle": true,
+          "archetype": "steady_state",
+          "insightMetrics": [
+            "Payroll Cost",
+            "Record Count",
+            "Cost Per Hire"
+          ],
+          "recommendationMetrics": [
+            "Payroll Cost",
+            "Record Count"
+          ],
+          "forecast": {
+            "metric": "Payroll Cost",
+            "growthPct": -6.3,
+            "horizon": 12
+          },
+          "narrative": "Performance Review"
+        },
+        "analyticsConsistency": {
+          "metrics_analyzed": [
+            "Payroll Cost",
+            "Record Count"
+          ],
+          "forecast_source": "ForecastOrchestrator (single, cached)",
+          "artifact_ids": {
+            "Payroll Cost": "artifact-payroll_cost",
+            "Record Count": "artifact-record_count"
+          },
+          "surfaces_checked": [
+            "dashboard",
+            "memo",
+            "presentation"
+          ],
+          "checks": 1,
+          "mismatches": [],
+          "passed": true,
+          "consistency_score": 1.0
+        },
+        "crossDatasetAudit": {
+          "consistent": true,
+          "datasets": [
+            "csv:/app/data/hr_data.csv"
+          ],
+          "bundles": [
+            "957048a64584"
+          ],
+          "artifacts": [
+            {
+              "artifact_id": "sem-hr-f18792-detailed",
+              "kind": "dashboard",
+              "datasetId": "csv:/app/data/hr_data.csv",
+              "bundleId": "957048a64584"
+            },
+            {
+              "artifact_id": "pres-hr-f18792-detailed",
+              "kind": "presentation",
+              "datasetId": "csv:/app/data/hr_data.csv",
+              "bundleId": "957048a64584"
+            },
+            {
+              "artifact_id": "memo-hr-f18792-detailed",
+              "kind": "memo",
+              "datasetId": "csv:/app/data/hr_data.csv",
+              "bundleId": "957048a64584"
+            }
+          ]
+        },
+        "storyThesis": {
+          "headline": "Payroll Cost Has Plateaued",
+          "situation": {
+            "currentState": "Payroll Cost is growing, with clear contributing drivers.",
+            "trendState": "stable",
+            "confidence": 0.815
+          },
+          "supportingPoints": [
+            "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+            "A slowdown in IT would materially reduce Payroll Cost over the next 12 months, since it accounts for 67% of the growth.",
+            "Payroll Cost is projected to decline 6% over the next 12 months."
+          ],
+          "businessConsequence": "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+          "confidence": 0.83,
+          "whatIsHappening": "Payroll Cost is growing, with clear contributing drivers.",
+          "whyItMatters": "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+          "whatToDo": "Build secondary Payroll Cost drivers so the outlook does not rest on IT.",
+          "lead": "whatIsHappening"
+        },
+        "bundleId": "957048a64584",
+        "datasetId": "csv:/app/data/hr_data.csv",
+        "executiveInsights": null
+      },
+      "presentation": {
+        "title": "Business Analytics Report",
+        "archetype": "steady_state",
+        "kpis": {},
+        "renderedFigures": [
+          {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "role": "value",
+            "value": 1200.0,
+            "delta_pct": 3.3,
+            "forecast_value": 91.69,
+            "forecast_growth": -1.4,
+            "forecast_horizon": 12
+          },
+          {
+            "figure_id": "payroll_cost",
+            "metric": "Payroll Cost",
+            "role": "value",
+            "value": 9077772916.0,
+            "delta_pct": 11.9,
+            "forecast_value": 651840908.42,
+            "forecast_growth": -6.3,
+            "forecast_horizon": 12
+          },
+          {
+            "figure_id": "payroll_cost",
+            "metric": "Payroll Cost",
+            "role": "forecast",
+            "value": 9077772916.0,
+            "delta_pct": 11.9,
+            "forecast_value": 651840908.42,
+            "forecast_growth": -6.3,
+            "forecast_horizon": 12
+          }
+        ],
+        "forecastNarrative": null,
+        "recommendations": [],
+        "risks": [],
+        "drivers": [],
+        "decisionLayer": {
+          "fallback": null,
+          "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+          },
+          "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "forecast"
+          ],
+          "leadershipDecision": {
+            "recommendedAction": "Conduct a Compensation Review",
+            "why": "No organic growth signal exists in the current portfolio.",
+            "expectedImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+            "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+            "costOfInaction": "",
+            "confidence": 43.2,
+            "confidenceLabel": "Low",
+            "confidenceExplanation": {
+              "score": 43.2,
+              "label": "Low",
+              "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (77/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Driver reliability from the driver engine's own confidence (78/100).",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+              ],
+              "evidenceStrength": [
+                {
+                  "factor": "Causal evidence",
+                  "score": 35.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Forecast evidence",
+                  "score": 76.9,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Risk evidence",
+                  "score": 83.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Opportunity evidence",
+                  "score": 30.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Driver reliability",
+                  "score": 78.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Business traceability",
+                  "score": 40.0,
+                  "level": "Weak"
+                }
+              ],
+              "howToImprove": [
+                "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+                "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+                "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+              ]
+            },
+            "impact": "Moderate",
+            "urgency": "high",
+            "supportingEvidence": [
+              "",
+              "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+            ],
+            "alternativeAction": "Continue optimising the existing base",
+            "sufficient": true,
+            "score": 6.36,
+            "opportunities": [],
+            "explainabilityCard": {
+              "whatHappened": "Payroll Cost Has Plateaued",
+              "why": "No organic growth signal exists in the current portfolio.",
+              "evidence": [
+                "",
+                "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+              ],
+              "confidence": {
+                "score": 43.2,
+                "label": "Low",
+                "reasons": [
+                  "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                  "Forecast confidence is available (77/100), used only to corroborate.",
+                  "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                  "Driver reliability from the driver engine's own confidence (78/100).",
+                  "Confidence label held at the diagnosis: no reliable cause caps it below High."
+                ],
+                "evidenceStrength": [
+                  {
+                    "factor": "Causal evidence",
+                    "score": 35.0,
+                    "level": "Weak"
+                  },
+                  {
+                    "factor": "Forecast evidence",
+                    "score": 76.9,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Risk evidence",
+                    "score": 83.0,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Opportunity evidence",
+                    "score": 30.0,
+                    "level": "Weak"
+                  },
+                  {
+                    "factor": "Driver reliability",
+                    "score": 78.0,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Business traceability",
+                    "score": 40.0,
+                    "level": "Weak"
+                  }
+                ],
+                "howToImprove": [
+                  "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+                  "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+                  "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+                ]
+              },
+              "businessImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+              "recommendedAction": "Conduct a Compensation Review",
+              "expectedOutcome": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+              "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+              "dataLimitations": "No material data limitations identified for this decision.",
+              "missingEvidence": [
+                "Causal evidence is weak (35.0/100).",
+                "Opportunity evidence is weak (30.0/100).",
+                "Business traceability is weak (40.0/100)."
+              ]
+            },
+            "evidenceCount": 4,
+            "evidenceChain": [
+              "Cost of inaction",
+              "",
+              "Leadership Decision"
+            ],
+            "evidenceItems": [
+              "Cost of inaction",
+              "Payroll Cost growth concentrated in IT",
+              "Payroll Cost growth is decelerating"
+            ],
+            "traceabilityScore": 100,
+            "confidenceTraceability": {
+              "available": true,
+              "score": 43.2,
+              "label": "Low",
+              "sources": [
+                {
+                  "source": "Forecast Confidence",
+                  "value": 76.9
+                },
+                {
+                  "source": "Entity Confidence",
+                  "value": 35.0
+                },
+                {
+                  "source": "Risk Confidence",
+                  "value": 83.0
+                },
+                {
+                  "source": "Opportunity Confidence",
+                  "value": 30.0
+                }
+              ],
+              "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (77/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Driver reliability from the driver engine's own confidence (78/100).",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+              ]
+            },
+            "challenge": {
+              "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+              "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+              "whatWouldChange": [
+                "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+                "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+              ],
+              "evidence": [
+                "",
+                "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+              ]
+            },
+            "expectedOutcome": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+            "timeHorizon": "6\u201318 months",
+            "outcomeScenarios": {
+              "best": "Payroll Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+              "base": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+              "worst": "No measurable improvement \u2014 Payroll Cost remains flat.",
+              "uncertain": true
+            },
+            "inactionExpansion": [
+              "The business remains flat \u2014 Payroll Cost does not grow.",
+              "No durable growth engine forms."
+            ],
+            "executiveQuestions": {
+              "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+              "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside.",
+              "whatIfWeWait": "If we wait: The business remains flat \u2014 Payroll Cost does not grow. No durable growth engine forms.",
+              "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+              "whatToExpect": "Realistically: Payroll Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6\u201318 months)."
+            },
+            "actionPlan": {
+              "nextStep": "Conduct a Compensation Review",
+              "owner": "Strategy",
+              "review": "30-day",
+              "validationFirst": true,
+              "actions": [
+                {
+                  "title": "Conduct a Compensation Review",
+                  "description": "Run a time-boxed pilot before committing further investment in Payroll Cost.",
+                  "priority": "high",
+                  "rationale": "No single emerging segment identified \u2014 validate payroll cost improvement directly.",
+                  "owner": "Strategy",
+                  "phase": "0\u201330",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                },
+                {
+                  "title": "Run a pilot and instrument leading indicators",
+                  "description": "Stand up the pilot and put leading-indicator tracking in place.",
+                  "priority": "high",
+                  "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+                  "owner": "Strategy",
+                  "phase": "30\u201360",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                },
+                {
+                  "title": "Define leading and lagging success metrics",
+                  "description": "Agree the KPIs the pilot will be judged on.",
+                  "priority": "medium",
+                  "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                  "owner": "Operations",
+                  "phase": "0\u201330",
+                  "linkedEvidence": []
+                },
+                {
+                  "title": "Review pilot results before committing further investment",
+                  "description": "Make an evidence-based go / no-go call after the pilot.",
+                  "priority": "medium",
+                  "rationale": "Investing ahead of evidence risks misallocating capital.",
+                  "owner": "Leadership",
+                  "phase": "60\u201390",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                }
+              ],
+              "successMetrics": {
+                "leading": [
+                  "New hires / vacancy fill rate"
+                ],
+                "lagging": [
+                  "Payroll Cost growth"
+                ],
+                "note": ""
+              }
+            }
+          }
+        },
+        "leadershipDecision": null,
+        "governanceVerdict": {
+          "direction": "flat",
+          "passed": false,
+          "quarantined": true,
+          "consistencyScore": 19,
+          "criticalContradictions": 2,
+          "reason": "2 critical contradiction(s); consistency 19/100 (floor 80).",
+          "changes": {
+            "memo": [
+              "forecast confidence capped to decision (Low)",
+              "neutralised contradictory/banned legacy prose",
+              "stripped recommendations",
+              "stripped outlook",
+              "stripped highlights",
+              "stripped 7 narrative memo section(s)",
+              "stamped governance quarantine notice"
+            ],
+            "presentation": [
+              "collapsed 1 empty scaffold slide(s)",
+              "neutralised contradictory/banned legacy prose",
+              "pruned 1 vanity KPI tile(s)",
+              "removed manufactured 'Number to Watch' stat slide",
+              "reconciled hero subtitle/description to the headline",
+              "stripped executiveInsights",
+              "stripped narrativeArc",
+              "stripped recommendations",
+              "removed 4 narrative slide(s)",
+              "stamped governance quarantine notice"
+            ],
+            "dashboard": [
+              "neutralised contradictory/banned legacy prose",
+              "traceability: -1 unsupported rec(s)",
+              "stripped executiveInsights",
+              "stripped forecastNarrative",
+              "stripped recommendations",
+              "stripped analysis",
+              "stripped executiveSummary",
+              "stripped 2 insight widget(s)",
+              "stamped governance quarantine notice"
+            ]
+          }
+        },
+        "consistency": {
+          "alignedToBundle": true,
+          "archetype": "steady_state",
+          "insightMetrics": [
+            "Payroll Cost",
+            "Record Count",
+            "Cost Per Hire"
+          ],
+          "recommendationMetrics": [
+            "Payroll Cost",
+            "Record Count"
+          ],
+          "forecast": {
+            "metric": "Payroll Cost",
+            "growthPct": -6.3,
+            "horizon": 12
+          },
+          "narrative": "Performance Review"
+        },
+        "analyticsConsistency": null,
+        "crossDatasetAudit": null,
+        "storyThesis": {
+          "headline": "Payroll Cost Has Plateaued",
+          "situation": {
+            "currentState": "Payroll Cost is growing, with clear contributing drivers.",
+            "trendState": "stable",
+            "confidence": 0.815
+          },
+          "supportingPoints": [
+            "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+            "A slowdown in IT would materially reduce Payroll Cost over the next 12 months, since it accounts for 67% of the growth.",
+            "Payroll Cost is projected to decline 6% over the next 12 months."
+          ],
+          "businessConsequence": "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+          "confidence": 0.83,
+          "whatIsHappening": "Payroll Cost is growing, with clear contributing drivers.",
+          "whyItMatters": "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+          "whatToDo": "Build secondary Payroll Cost drivers so the outlook does not rest on IT.",
+          "lead": "whatToDo"
+        },
+        "bundleId": "957048a64584",
+        "datasetId": "csv:/app/data/hr_data.csv",
+        "executiveInsights": null
+      },
+      "memo": {
+        "title": "Payroll Cost Has Plateaued",
+        "archetype": "steady_state",
+        "kpis": {
+          "Payroll Cost": {
+            "value": "$9.1B",
+            "delta": null
+          },
+          "Record Count": {
+            "value": "1.2K",
+            "delta": null
+          },
+          "Cost Per Hire": {
+            "value": "$85.4K",
+            "delta": null
+          }
+        },
+        "renderedFigures": [
+          {
+            "figure_id": "cost_per_hire",
+            "metric": "Cost Per Hire",
+            "role": "value",
+            "value": 85372.30333333333,
+            "delta_pct": 1.2,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null
+          },
+          {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "role": "value",
+            "value": 1200.0,
+            "delta_pct": 3.3,
+            "forecast_value": 91.69,
+            "forecast_growth": -1.4,
+            "forecast_horizon": 12
+          },
+          {
+            "figure_id": "payroll_cost",
+            "metric": "Payroll Cost",
+            "role": "value",
+            "value": 9077772916.0,
+            "delta_pct": 11.9,
+            "forecast_value": 651840908.42,
+            "forecast_growth": -6.3,
+            "forecast_horizon": 12
+          },
+          {
+            "figure_id": "payroll_cost",
+            "metric": "Payroll Cost",
+            "role": "forecast",
+            "value": 9077772916.0,
+            "delta_pct": 11.9,
+            "forecast_value": 651840908.42,
+            "forecast_growth": -6.3,
+            "forecast_horizon": 12
+          }
+        ],
+        "forecastNarrative": null,
+        "recommendations": [],
+        "risks": [],
+        "drivers": [],
+        "decisionLayer": {
+          "fallback": null,
+          "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+          },
+          "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "forecast"
+          ],
+          "leadershipDecision": {
+            "recommendedAction": "Conduct a Compensation Review",
+            "why": "No organic growth signal exists in the current portfolio.",
+            "expectedImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+            "expectedDownside": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+            "costOfInaction": "",
+            "confidence": 43.2,
+            "confidenceLabel": "Low",
+            "confidenceExplanation": {
+              "score": 43.2,
+              "label": "Low",
+              "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (77/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Driver reliability from the driver engine's own confidence (78/100).",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+              ],
+              "evidenceStrength": [
+                {
+                  "factor": "Causal evidence",
+                  "score": 35.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Forecast evidence",
+                  "score": 76.9,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Risk evidence",
+                  "score": 83.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Opportunity evidence",
+                  "score": 30.0,
+                  "level": "Weak"
+                },
+                {
+                  "factor": "Driver reliability",
+                  "score": 78.0,
+                  "level": "Strong"
+                },
+                {
+                  "factor": "Business traceability",
+                  "score": 40.0,
+                  "level": "Weak"
+                }
+              ],
+              "howToImprove": [
+                "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+                "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+                "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+              ]
+            },
+            "impact": "Moderate",
+            "urgency": "high",
+            "supportingEvidence": [
+              "",
+              "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+            ],
+            "alternativeAction": "Continue optimising the existing base",
+            "sufficient": true,
+            "score": 6.36,
+            "opportunities": [],
+            "explainabilityCard": {
+              "whatHappened": "Payroll Cost Has Plateaued",
+              "why": "No organic growth signal exists in the current portfolio.",
+              "evidence": [
+                "",
+                "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+              ],
+              "confidence": {
+                "score": 43.2,
+                "label": "Low",
+                "reasons": [
+                  "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                  "Forecast confidence is available (77/100), used only to corroborate.",
+                  "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                  "Driver reliability from the driver engine's own confidence (78/100).",
+                  "Confidence label held at the diagnosis: no reliable cause caps it below High."
+                ],
+                "evidenceStrength": [
+                  {
+                    "factor": "Causal evidence",
+                    "score": 35.0,
+                    "level": "Weak"
+                  },
+                  {
+                    "factor": "Forecast evidence",
+                    "score": 76.9,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Risk evidence",
+                    "score": 83.0,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Opportunity evidence",
+                    "score": 30.0,
+                    "level": "Weak"
+                  },
+                  {
+                    "factor": "Driver reliability",
+                    "score": 78.0,
+                    "level": "Strong"
+                  },
+                  {
+                    "factor": "Business traceability",
+                    "score": 40.0,
+                    "level": "Weak"
+                  }
+                ],
+                "howToImprove": [
+                  "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+                  "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+                  "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+                ]
+              },
+              "businessImpact": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+              "recommendedAction": "Conduct a Compensation Review",
+              "expectedOutcome": "Moves Payroll Cost toward the best case (~755,864,236) and away from the worst (~547,817,581).",
+              "risk": "Carries the usual execution risk of any strategic shift. Forgoes the alternative: continue optimising the existing base.",
+              "dataLimitations": "No material data limitations identified for this decision.",
+              "missingEvidence": [
+                "Causal evidence is weak (35.0/100).",
+                "Opportunity evidence is weak (30.0/100).",
+                "Business traceability is weak (40.0/100)."
+              ]
+            },
+            "evidenceCount": 4,
+            "evidenceChain": [
+              "Cost of inaction",
+              "",
+              "Leadership Decision"
+            ],
+            "evidenceItems": [
+              "Cost of inaction",
+              "Payroll Cost growth concentrated in IT",
+              "Payroll Cost growth is decelerating"
+            ],
+            "traceabilityScore": 100,
+            "confidenceTraceability": {
+              "available": true,
+              "score": 43.2,
+              "label": "Low",
+              "sources": [
+                {
+                  "source": "Forecast Confidence",
+                  "value": 76.9
+                },
+                {
+                  "source": "Entity Confidence",
+                  "value": 35.0
+                },
+                {
+                  "source": "Risk Confidence",
+                  "value": 83.0
+                },
+                {
+                  "source": "Opportunity Confidence",
+                  "value": 30.0
+                }
+              ],
+              "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "Forecast confidence is available (77/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Driver reliability from the driver engine's own confidence (78/100).",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+              ]
+            },
+            "challenge": {
+              "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+              "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+              "whatWouldChange": [
+                "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+                "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+              ],
+              "evidence": [
+                "",
+                "Momentum is fading: the 18-point gap between realised and projected Payroll Cost growth signals the current trajectory is cooling over the next 12 months."
+              ]
+            },
+            "expectedOutcome": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+            "timeHorizon": "6\u201318 months",
+            "outcomeScenarios": {
+              "best": "Payroll Cost growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+              "base": "Payroll Cost growth resumes slowly; the flat trajectory begins to lift.",
+              "worst": "No measurable improvement \u2014 Payroll Cost remains flat.",
+              "uncertain": true
+            },
+            "inactionExpansion": [
+              "The business remains flat \u2014 Payroll Cost does not grow.",
+              "No durable growth engine forms."
+            ],
+            "executiveQuestions": {
+              "whyThis": "Recommended: Conduct a Compensation Review. Payroll Cost has held broadly flat over the period. Evidence supports a change in Payroll Cost; current data cannot determine whether this reflects capability \u2014 that would require additional driver-level evidence. Payroll Cost moved within recent ranges; no statistically reliable root cause explains the change \u2014 the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+              "whyNow": "Now, because the cost of waiting is material and rising \u2014 delay compounds the downside.",
+              "whatIfWeWait": "If we wait: The business remains flat \u2014 Payroll Cost does not grow. No durable growth engine forms.",
+              "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+              "whatToExpect": "Realistically: Payroll Cost growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 6\u201318 months)."
+            },
+            "actionPlan": {
+              "nextStep": "Conduct a Compensation Review",
+              "owner": "Strategy",
+              "review": "30-day",
+              "validationFirst": true,
+              "actions": [
+                {
+                  "title": "Conduct a Compensation Review",
+                  "description": "Run a time-boxed pilot before committing further investment in Payroll Cost.",
+                  "priority": "high",
+                  "rationale": "No single emerging segment identified \u2014 validate payroll cost improvement directly.",
+                  "owner": "Strategy",
+                  "phase": "0\u201330",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                },
+                {
+                  "title": "Run a pilot and instrument leading indicators",
+                  "description": "Stand up the pilot and put leading-indicator tracking in place.",
+                  "priority": "high",
+                  "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+                  "owner": "Strategy",
+                  "phase": "30\u201360",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                },
+                {
+                  "title": "Define leading and lagging success metrics",
+                  "description": "Agree the KPIs the pilot will be judged on.",
+                  "priority": "medium",
+                  "rationale": "A plan without measurable success criteria cannot be reviewed.",
+                  "owner": "Operations",
+                  "phase": "0\u201330",
+                  "linkedEvidence": []
+                },
+                {
+                  "title": "Review pilot results before committing further investment",
+                  "description": "Make an evidence-based go / no-go call after the pilot.",
+                  "priority": "medium",
+                  "rationale": "Investing ahead of evidence risks misallocating capital.",
+                  "owner": "Leadership",
+                  "phase": "60\u201390",
+                  "linkedEvidence": [
+                    "",
+                    "Cost of inaction",
+                    "Payroll Cost growth concentrated in IT"
+                  ]
+                }
+              ],
+              "successMetrics": {
+                "leading": [
+                  "New hires / vacancy fill rate"
+                ],
+                "lagging": [
+                  "Payroll Cost growth"
+                ],
+                "note": ""
+              }
+            }
+          }
+        },
+        "leadershipDecision": null,
+        "governanceVerdict": {
+          "direction": "flat",
+          "passed": false,
+          "quarantined": true,
+          "consistencyScore": 19,
+          "criticalContradictions": 2,
+          "reason": "2 critical contradiction(s); consistency 19/100 (floor 80).",
+          "changes": {
+            "memo": [
+              "forecast confidence capped to decision (Low)",
+              "neutralised contradictory/banned legacy prose",
+              "stripped recommendations",
+              "stripped outlook",
+              "stripped highlights",
+              "stripped 7 narrative memo section(s)",
+              "stamped governance quarantine notice"
+            ],
+            "presentation": [
+              "collapsed 1 empty scaffold slide(s)",
+              "neutralised contradictory/banned legacy prose",
+              "pruned 1 vanity KPI tile(s)",
+              "removed manufactured 'Number to Watch' stat slide",
+              "reconciled hero subtitle/description to the headline",
+              "stripped executiveInsights",
+              "stripped narrativeArc",
+              "stripped recommendations",
+              "removed 4 narrative slide(s)",
+              "stamped governance quarantine notice"
+            ],
+            "dashboard": [
+              "neutralised contradictory/banned legacy prose",
+              "traceability: -1 unsupported rec(s)",
+              "stripped executiveInsights",
+              "stripped forecastNarrative",
+              "stripped recommendations",
+              "stripped analysis",
+              "stripped executiveSummary",
+              "stripped 2 insight widget(s)",
+              "stamped governance quarantine notice"
+            ]
+          }
+        },
+        "consistency": {
+          "alignedToBundle": true,
+          "archetype": "steady_state",
+          "insightMetrics": [
+            "Payroll Cost",
+            "Record Count",
+            "Cost Per Hire"
+          ],
+          "recommendationMetrics": [
+            "Payroll Cost",
+            "Record Count"
+          ],
+          "forecast": {
+            "metric": "Payroll Cost",
+            "growthPct": -6.3,
+            "horizon": 12
+          },
+          "narrative": "Performance Review"
+        },
+        "analyticsConsistency": null,
+        "crossDatasetAudit": null,
+        "storyThesis": {
+          "headline": "Payroll Cost Has Plateaued",
+          "situation": {
+            "currentState": "Payroll Cost is growing, with clear contributing drivers.",
+            "trendState": "stable",
+            "confidence": 0.815
+          },
+          "supportingPoints": [
+            "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+            "A slowdown in IT would materially reduce Payroll Cost over the next 12 months, since it accounts for 67% of the growth.",
+            "Payroll Cost is projected to decline 6% over the next 12 months."
+          ],
+          "businessConsequence": "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+          "confidence": 0.83,
+          "whatIsHappening": "Payroll Cost is growing, with clear contributing drivers.",
+          "whyItMatters": "Payroll Cost growth is concentrated \u2014 IT alone drove 67% of the change MoM.",
+          "whatToDo": "Build secondary Payroll Cost drivers so the outlook does not rest on IT.",
+          "lead": "whyItMatters"
+        },
+        "bundleId": "957048a64584",
+        "datasetId": "csv:/app/data/hr_data.csv",
+        "executiveInsights": null
+      }
+    }
+  }
+}

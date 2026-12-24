@@ -1,0 +1,1146 @@
+{
+    "dashboardId": "sem-app_data_aud-medium",
+    "title": "/app/data/audit/telco_churn.csv Analytics",
+    "description": "Semantic dashboard generated from 1 business entities via the analytical runtime.",
+    "industry": "Business",
+    "datasetId": "csv:/app/data/audit/telco_churn.csv",
+    "source": {
+        "semantic": true,
+        "entities": [
+            "Churn"
+        ]
+    },
+    "theme": {
+        "themeId": "customer"
+    },
+    "verbosity": "medium",
+    "density": "standard",
+    "gridRowHeight": 80,
+    "gridMargin": 14,
+    "filters": [],
+    "filterSet": {
+        "primary": [],
+        "secondary": [
+            {
+                "id": "flt_payment_method",
+                "field": "Payment Method",
+                "label": "Payment Method",
+                "type": "multiselect",
+                "options": [
+                    "Electronic check",
+                    "Bank transfer (automatic)",
+                    "Credit card (automatic)",
+                    "Mailed check"
+                ],
+                "reasons": [
+                    "high-quality slice-by",
+                    "ideal cardinality"
+                ],
+                "score": 0.47,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_churn",
+                "field": "Churn",
+                "label": "Churn",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_contract",
+                "field": "Contract",
+                "label": "Contract",
+                "type": "multiselect",
+                "options": [
+                    "Month-to-month",
+                    "Two year",
+                    "One year"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_dependents",
+                "field": "Dependents",
+                "label": "Dependents",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_device_protection",
+                "field": "Device Protection",
+                "label": "Device Protection",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes",
+                    "No internet service"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_gender",
+                "field": "Gender",
+                "label": "Gender",
+                "type": "multiselect",
+                "options": [
+                    "Male",
+                    "Female"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_internet_service",
+                "field": "Internet Service",
+                "label": "Internet Service",
+                "type": "multiselect",
+                "options": [
+                    "Fiber optic",
+                    "DSL",
+                    "No"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_multiple_lines",
+                "field": "Multiple Lines",
+                "label": "Multiple Lines",
+                "type": "multiselect",
+                "options": [
+                    "Yes",
+                    "No",
+                    "No phone service"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_online_backup",
+                "field": "Online Backup",
+                "label": "Online Backup",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes",
+                    "No internet service"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            },
+            {
+                "id": "flt_online_security",
+                "field": "Online Security",
+                "label": "Online Security",
+                "type": "multiselect",
+                "options": [
+                    "No",
+                    "Yes",
+                    "No internet service"
+                ],
+                "reasons": [
+                    "ideal cardinality"
+                ],
+                "score": 0.41,
+                "tier": "secondary"
+            }
+        ]
+    },
+    "sections": [
+        {
+            "id": "kpi_overview",
+            "title": "Key Metrics",
+            "description": "Strategic top-line metrics"
+        },
+        {
+            "id": "executive_summary",
+            "title": "Executive Summary",
+            "description": "At-a-glance briefing"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "kpi_monthly_charges",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "Monthly Charges",
+            "metric": "Monthly Charges",
+            "aggregation": "SUM",
+            "format": "number",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "vs previous period"
+            },
+            "computedData": {
+                "value": 456116.6
+            }
+        },
+        {
+            "id": "kpi_arpu",
+            "type": "kpi",
+            "section": "kpi_overview",
+            "title": "ARPU",
+            "metric": "ARPU",
+            "aggregation": "AVG",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "label": "vs previous period"
+            },
+            "computedData": {
+                "value": 64.76
+            }
+        },
+        {
+            "id": "exec_summary",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Executive Summary",
+            "text": "No accounts for 69% of Monthly Charges (316,986 of 456,117); lowest is Yes (139,131). Overall, the business is in a growth posture.",
+            "severity": "positive",
+            "tags": []
+        },
+        {
+            "id": "exec_insight_0",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Monthly Charges led by No (69%)",
+            "text": "No accounts for 69% of Monthly Charges (316,986 of 456,117); lowest is Yes (139,131).",
+            "severity": "positive",
+            "tags": [
+                "Monthly Charges",
+                "Churn"
+            ]
+        },
+        {
+            "id": "exec_insight_1",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "ARPU varies across Churn",
+            "text": "ARPU ranges from $74.44 in Yes to $61.27 in No \u2014 a 18% spread worth investigating.",
+            "severity": "info",
+            "tags": [
+                "ARPU",
+                "Churn"
+            ]
+        },
+        {
+            "id": "exec_insight_2",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "Record Count led by No (73%)",
+            "text": "No accounts for 73% of Record Count (5,174 of 7,043); lowest is Yes (1,869).",
+            "severity": "positive",
+            "tags": [
+                "Record Count",
+                "Churn"
+            ]
+        },
+        {
+            "id": "exec_insight_3",
+            "type": "insight",
+            "section": "executive_summary",
+            "title": "ARPU varies across Payment Method",
+            "text": "ARPU ranges from $76.26 in Electronic check to $43.92 in Mailed check \u2014 a 42% spread worth investigating.",
+            "severity": "warning",
+            "tags": [
+                "ARPU",
+                "Payment Method"
+            ]
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_kpi_overview",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_monthly_charges",
+            "x": 0,
+            "y": 1,
+            "w": 4,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_arpu",
+            "x": 4,
+            "y": 1,
+            "w": 4,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_record_count",
+            "x": 8,
+            "y": 1,
+            "w": 4,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "exec_summary",
+            "x": 0,
+            "y": 5,
+            "w": 12,
+            "h": 3,
+            "minW": 6,
+            "minH": 4
+        },
+        {
+            "widgetId": "exec_insight_0",
+            "x": 0,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_1",
+            "x": 4,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_2",
+            "x": 8,
+            "y": 8,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "exec_insight_3",
+            "x": 0,
+            "y": 11,
+            "w": 12,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        }
+    ],
+    "archetype": "steady_state",
+    "intent": {
+        "themes": [
+            "revenue",
+            "growth",
+            "customer",
+            "outlook"
+        ],
+        "focus": [],
+        "promptDriven": false,
+        "confidence": 0.0,
+        "matched": {},
+        "prompt": "build a complete executive package: dashboard, presentation and memo"
+    },
+    "sectionPlan": {
+        "sections": [
+            {
+                "id": "kpi_overview",
+                "title": "KPI Overview",
+                "description": "Strategic top-line metrics",
+                "theme": "revenue",
+                "intentPriority": 0.55,
+                "modelSupport": 0.6,
+                "score": 0.33,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "growth_analysis",
+                "title": "Growth Analysis",
+                "description": "structure across segments",
+                "theme": "growth",
+                "intentPriority": 0.495,
+                "modelSupport": 0.0,
+                "score": 0.0,
+                "supported": false,
+                "matchedToken": null
+            },
+            {
+                "id": "customer_analysis",
+                "title": "Customer Analysis",
+                "description": "Contribution and segments",
+                "theme": "customer",
+                "intentPriority": 0.451,
+                "modelSupport": 1.0,
+                "score": 0.451,
+                "supported": true,
+                "matchedToken": null
+            },
+            {
+                "id": "forecast_outlook",
+                "title": "outlook & Outlook",
+                "description": "Demand projection and confidence",
+                "theme": "outlook",
+                "intentPriority": 0.4675,
+                "modelSupport": 0.0,
+                "score": 0.0,
+                "supported": false,
+                "matchedToken": null
+            }
+        ],
+        "requestedThemes": [
+            "revenue",
+            "growth",
+            "customer",
+            "outlook"
+        ],
+        "coveredThemes": [
+            "customer",
+            "revenue"
+        ],
+        "promptCoverage": 0.5
+    },
+    "drillPaths": [],
+    "validation": {
+        "accepted": [],
+        "repaired": [],
+        "rejected": []
+    },
+    "sectionWidgets": [
+        {
+            "section": "customer_analysis",
+            "support_score": 0.451,
+            "selected_widgets": [],
+            "rejected_widgets": [
+                {
+                    "label": "Customer Contribution",
+                    "reason": "no customer dimension reachable"
+                },
+                {
+                    "label": "Customer Growth",
+                    "reason": "no customer count measure"
+                }
+            ],
+            "reason": "no supportable customer widgets"
+        }
+    ],
+    "forecast": [],
+    "executiveSummary": {
+        "summary": "Across subscribers, customers and accounts, recurring revenue has held broadly flat over the period. Monthly Charges is distributed across segments; no statistically reliable root cause dominates the structure \u2014 the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause. No accounts for 69% of Monthly Charges (316,986 of 456,117); lowest is Yes (139,131). Overall, the business is in a growth posture.",
+        "summaryReason": "summary from driver, posture; polarity=positive",
+        "selectedFindings": [
+            {
+                "category": "growth",
+                "title": "Monthly Charges led by No (69%)",
+                "detail": "No accounts for 69% of Monthly Charges (316,986 of 456,117); lowest is Yes (139,131).",
+                "severity": "positive",
+                "score": 96.95250000000001,
+                "column": "Monthly Charges",
+                "dimension": "Churn"
+            },
+            {
+                "category": "opportunity",
+                "title": "ARPU varies across Churn",
+                "detail": "ARPU ranges from $74.44 in Yes to $61.27 in No \u2014 a 18% spread worth investigating.",
+                "severity": "info",
+                "score": 46.863,
+                "column": "ARPU",
+                "dimension": "Churn"
+            },
+            {
+                "category": "growth",
+                "title": "Record Count led by No (73%)",
+                "detail": "No accounts for 73% of Record Count (5,174 of 7,043); lowest is Yes (1,869).",
+                "severity": "positive",
+                "score": 76.4337,
+                "column": "Record Count",
+                "dimension": "Churn"
+            },
+            {
+                "category": "risk",
+                "title": "ARPU varies across Payment Method",
+                "detail": "ARPU ranges from $76.26 in Electronic check to $43.92 in Mailed check \u2014 a 42% spread worth investigating.",
+                "severity": "warning",
+                "score": 62.0535,
+                "column": "ARPU",
+                "dimension": "Payment Method"
+            }
+        ],
+        "excludedFindings": [
+            {
+                "category": "growth",
+                "title": "Monthly Charges led by Month-to-month (56%)",
+                "detail": "Month-to-month accounts for 56% of Monthly Charges (257,294 of 456,117); lowest is One year (95,817).",
+                "severity": "positive",
+                "score": 87.84800000000001,
+                "column": "Monthly Charges",
+                "dimension": "Contract"
+            },
+            {
+                "category": "growth",
+                "title": "Monthly Charges led by Electronic check (40%)",
+                "detail": "Electronic check accounts for 40% of Monthly Charges (180,345 of 456,117); lowest is Mailed check (70,794).",
+                "severity": "info",
+                "score": 76.1303,
+                "column": "Monthly Charges",
+                "dimension": "Payment Method"
+            },
+            {
+                "category": "growth",
+                "title": "Record Count led by Month-to-month (55%)",
+                "detail": "Month-to-month accounts for 55% of Record Count (3,875 of 7,043); lowest is One year (1,473).",
+                "severity": "positive",
+                "score": 65.4619,
+                "column": "Record Count",
+                "dimension": "Contract"
+            },
+            {
+                "category": "growth",
+                "title": "Record Count led by Electronic check (34%)",
+                "detail": "Electronic check accounts for 34% of Record Count (2,365 of 7,043); lowest is Credit card (automatic) (1,522).",
+                "severity": "info",
+                "score": 52.705099999999995,
+                "column": "Record Count",
+                "dimension": "Payment Method"
+            },
+            {
+                "category": "opportunity",
+                "title": "ARPU varies across Contract",
+                "detail": "ARPU ranges from $66.40 in Month-to-month to $60.77 in Two year \u2014 a 8% spread worth investigating.",
+                "severity": "info",
+                "score": 41.1927,
+                "column": "ARPU",
+                "dimension": "Contract"
+            }
+        ],
+        "diversityScore": 0.75,
+        "polarity": "positive",
+        "headline": "Recurring Revenue Has Plateaued"
+    },
+    "quality": {
+        "overall_score": 0.633,
+        "component_scores": {
+            "prompt_coverage": 0.5,
+            "metric_quality": 0.91,
+            "insight_diversity": 0.75,
+            "filter_coverage": 0.0,
+            "layout_quality": 0.75
+        },
+        "strengths": [
+            "metric_quality",
+            "insight_diversity",
+            "layout_quality"
+        ],
+        "weaknesses": [
+            "filter_coverage"
+        ],
+        "recommendations": [
+            "Offer a few more high-quality executive filters."
+        ],
+        "renderable": true,
+        "repairs_applied": []
+    },
+    "executiveInsights": [
+        {
+            "metric": "Monthly Charges",
+            "observation": "A reliable across segments change could not be established for Monthly Charges in this dataset \u2014 the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Monthly Charges as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.97,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "growth_story",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+        },
+        {
+            "metric": "Record Count",
+            "observation": "A reliable across segments change could not be established for Record Count in this dataset \u2014 the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Record Count as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.764,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "growth_story",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+        },
+        {
+            "metric": "Arpu",
+            "observation": "A reliable across segments change could not be established for Arpu in this dataset \u2014 the current level, not a patterns, is the basis.",
+            "driver": "No single factor is distributed the metric materially; the period reads as steady-state rather than a directional shift.",
+            "impact": "With performance level, the planning baseline is unchanged \u2014 the question is how to create movement, not how to respond to it.",
+            "risk": "The risk is drift: a flat headline can mask offsetting sub-patterns that compound if left unexamined.",
+            "opportunity": "A stable base is a platform \u2014 the opportunity is to place a deliberate growth lever, not to defend the status quo.",
+            "recommendation": "Treat Arpu as steady-state: examine the offsetting segments beneath the flat headline and decide where to commit a growth bet.",
+            "severity": "high",
+            "confidence": 0.621,
+            "polarity": "neutral",
+            "category": "stable",
+            "archetype_hints": [
+                "risk_alert",
+                "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "signal"
+        }
+    ],
+    "forecastNarrative": {
+        "metric": "Record Count",
+        "headline": "Record Count outlook data is insufficient for a reliable projection.",
+        "baseCase": "Insufficient historical data to generate a reliable base-case projection.",
+        "bestCase": "Best-case scenario unavailable \u2014 data quality is below the projection threshold.",
+        "worstCase": "Worst-case scenario unavailable \u2014 data quality is below the projection threshold.",
+        "confidence": "outlook confidence is low \u2014 this projection should not drive planning decisions."
+    },
+    "renderedFigures": [
+        {
+            "figure_id": "monthly_charges",
+            "metric": "Monthly Charges",
+            "value": 456116.6,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": null,
+            "role": "value"
+        },
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 7043.0,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": 12,
+            "role": "value"
+        },
+        {
+            "figure_id": "record_count",
+            "metric": "Record Count",
+            "value": 7043.0,
+            "delta_pct": null,
+            "forecast_value": null,
+            "forecast_growth": null,
+            "forecast_horizon": 12,
+            "role": "forecast"
+        }
+    ],
+    "recommendations": [
+        {
+            "metric": "Monthly Charges",
+            "action": "Monitor Monthly Charges for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+            "rationale": "",
+            "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Monthly Charges.",
+            "urgency": "high",
+            "confidence": 0.97,
+            "confidence_label": "high",
+            "category": "stable",
+            "polarity": "neutral"
+        },
+        {
+            "metric": "Arpu",
+            "action": "Monitor Arpu for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+            "rationale": "",
+            "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Arpu.",
+            "urgency": "high",
+            "confidence": 0.62,
+            "confidence_label": "moderate",
+            "category": "stable",
+            "polarity": "neutral"
+        }
+    ],
+    "analysis": {
+        "objective": "Monitor growth performance and flag what leadership must act on.",
+        "mode": "monitor",
+        "briefing": {
+            "headline": "Monthly Charges is the period's defining movement \u2014 the movement leadership should focus on first.",
+            "situation": "Performance is broadly steady. 3 strategic metrics is distributed materially in this dataset.",
+            "complication": "With no acute downside, the key watch-item is Record Count \u2014 monitor it for any reversal of the current patterns.",
+            "outlook": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Monthly Charges.",
+            "priorities": [
+                "Monitor Monthly Charges for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+                "Monitor Record Count for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on.",
+                "Monitor Arpu for directional confirmation before committing resources \u2014 the signal is not yet decisive enough to act on."
+            ],
+            "autonomous": false
+        },
+        "autonomous": false
+    },
+    "unavailable": [],
+    "decisionLayer": {
+        "briefing": {
+            "summary": "Business performance is stable with no material drivers, risks, or actions identified.",
+            "keyTakeaways": [
+                "Business performance is stable with no material drivers, risks, or actions identified."
+            ],
+            "confidence": 0.4
+        },
+        "drivers": [],
+        "risks": [],
+        "recommendations": [],
+        "forecastOutlook": null,
+        "fallback": "Business performance is stable with no material drivers, risks, or actions identified.",
+        "emptyMessages": {
+            "drivers": "No material drivers identified.",
+            "risks": "No material risks identified.",
+            "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+            "briefing",
+            "drivers",
+            "risks",
+            "recommendations",
+            "outlook"
+        ],
+        "leadershipDecision": {
+            "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+            "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+            "expectedImpact": "Gather more data before committing capital.",
+            "expectedDownside": "Acting without evidence risks misallocating resources.",
+            "costOfInaction": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+            "confidence": 37.8,
+            "confidenceLabel": "Low",
+            "impact": "Low",
+            "urgency": "low",
+            "supportingEvidence": [],
+            "alternativeAction": "Commission additional data before deciding",
+            "sufficient": false,
+            "score": 4.15,
+            "opportunities": [],
+            "evidenceCount": 0,
+            "evidenceChain": [
+                "Leadership Decision"
+            ],
+            "evidenceItems": [],
+            "traceabilityScore": 0,
+            "confidenceTraceability": {
+                "available": true,
+                "score": 37.8,
+                "label": "Low",
+                "sources": [
+                    {
+                        "source": "outlook Confidence",
+                        "value": 50.0
+                    },
+                    {
+                        "source": "Entity Confidence",
+                        "value": 35.0
+                    },
+                    {
+                        "source": "Risk Confidence",
+                        "value": 50.0
+                    },
+                    {
+                        "source": "Opportunity Confidence",
+                        "value": 30.0
+                    }
+                ],
+                "reasons": [
+                    "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                    "outlook confidence is moderate by default (50/100), used only to corroborate.",
+                    "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                    "Evidence is thin; confidence capped \u2014 leadership judgement required.",
+                    "Confidence label held at the diagnosis: no reliable cause caps it below High."
+                ]
+            },
+            "challenge": {
+                "whyThis": "Insufficient evidence available.",
+                "whyNotAlternative": "No evidence supports preferring either path.",
+                "whatWouldChange": [
+                    "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+                ],
+                "evidence": []
+            },
+            "expectedOutcome": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "timeHorizon": "Unknown",
+            "outcomeScenarios": {
+                "best": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "base": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "worst": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+                "uncertain": true
+            },
+            "inactionExpansion": [
+                "Outcome uncertain \u2014 the cost of inaction cannot be estimated on current evidence."
+            ],
+            "executiveQuestions": {
+                "whyThis": "Insufficient evidence available to answer with confidence.",
+                "whyNow": "Insufficient evidence available to answer with confidence.",
+                "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+                "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+                "whatToExpect": "Insufficient evidence available to answer with confidence."
+            },
+            "actionPlan": {
+                "nextStep": "Gather more evidence before committing to a strategic action",
+                "owner": "Strategy",
+                "review": "30-day",
+                "validationFirst": true,
+                "actions": [
+                    {
+                        "title": "Gather more evidence before committing to a strategic action",
+                        "description": "Collect more history or a clearer signal before allocating capital.",
+                        "priority": "high",
+                        "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+                        "owner": "Strategy",
+                        "phase": "0\u201330",
+                        "linkedEvidence": []
+                    },
+                    {
+                        "title": "Re-run the analysis once a clearer signal is available",
+                        "description": "Repeat the decision analysis when more data exists.",
+                        "priority": "medium",
+                        "rationale": "Avoids acting on noise.",
+                        "owner": "Leadership",
+                        "phase": "30\u201360",
+                        "linkedEvidence": []
+                    }
+                ],
+                "successMetrics": {
+                    "leading": [],
+                    "lagging": [],
+                    "note": "No reliable KPI identified \u2014 validate the signal before setting targets."
+                }
+            }
+        }
+    },
+    "bundleId": "ee7851cea13d",
+    "consistency": {
+        "alignedToBundle": true,
+        "archetype": "growth_story",
+        "insightMetrics": [
+            "Monthly Charges",
+            "Record Count",
+            "Arpu"
+        ],
+        "recommendationMetrics": [
+            "Monthly Charges",
+            "Record Count",
+            "Arpu"
+        ],
+        "forecast": {
+            "metric": "Record Count",
+            "growthPct": null,
+            "horizon": 12
+        },
+        "narrative": "Growth Story"
+    },
+    "analyticsConsistency": {
+        "metrics_analyzed": [
+            "Record Count"
+        ],
+        "forecast_source": "ForecastOrchestrator (single, cached)",
+        "artifact_ids": {
+            "Record Count": "artifact-record_count"
+        },
+        "surfaces_checked": [
+            "dashboard",
+            "memo",
+            "presentation"
+        ],
+        "checks": 0,
+        "mismatches": [],
+        "passed": true,
+        "consistency_score": 1.0
+    },
+    "crossDatasetAudit": {
+        "consistent": true,
+        "datasets": [
+            "csv:/app/data/audit/telco_churn.csv"
+        ],
+        "bundles": [
+            "ee7851cea13d"
+        ],
+        "artifacts": [
+            {
+                "artifact_id": "sem-app_data_aud-medium",
+                "kind": "dashboard",
+                "datasetId": "csv:/app/data/audit/telco_churn.csv",
+                "bundleId": "ee7851cea13d"
+            },
+            {
+                "artifact_id": "pres-telco-churn-1a6faa-medium",
+                "kind": "presentation",
+                "datasetId": "csv:/app/data/audit/telco_churn.csv",
+                "bundleId": "ee7851cea13d"
+            },
+            {
+                "artifact_id": "memo-telco-churn-1a6faa-medium",
+                "kind": "memo",
+                "datasetId": "csv:/app/data/audit/telco_churn.csv",
+                "bundleId": "ee7851cea13d"
+            }
+        ]
+    },
+    "narrativeAuthority": {
+        "archetype": "strategic_stagnation",
+        "legacyArchetype": "steady_state",
+        "headline": "Recurring Revenue Has Plateaued",
+        "executivePosition": "Across subscribers, customers and accounts, recurring revenue has held broadly flat over the period. Monthly Charges is distributed across segments; no statistically reliable root cause dominates the structure \u2014 the distribution is within a normal cross-sectional range. Honesty beats certainty here: the data does not support naming a cause.",
+        "rootCauseSummary": "Monthly Charges: insufficient dimensional data for an entity-level explanation.",
+        "decision": {
+            "optionA": "Insufficient evidence for a forward-looking recommendation \u2014 review the current business structure",
+            "optionB": "Continue optimising the existing base",
+            "chosen": "A",
+            "reason": "No organic growth signal exists in the current portfolio.",
+            "supporting": []
+        },
+        "confidence": 0.6,
+        "rationale": [
+            "Movement below noise \u2192 strategic_stagnation (broadly unchanged)."
+        ]
+    },
+    "canonicalDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "chosen": null,
+        "reason": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "sufficient": false,
+        "confidence": 37.8,
+        "confidenceLabel": "Low"
+    },
+    "headline": "Recurring Revenue Has Plateaued",
+    "narrativeConsistency": {
+        "archetype_consistent": true,
+        "headline_consistent": true,
+        "decision_consistent": true,
+        "root_cause_consistent": true,
+        "narrative_consistency_score": 100,
+        "surfaces": 3,
+        "passed": true,
+        "detail": []
+    },
+    "executiveRelevance": {
+        "executiveRelevanceScore": 0.607,
+        "signalDensity": 0.875,
+        "removedMetrics": [
+            "Record Count"
+        ],
+        "removedSlides": [
+            "What This Means",
+            "The Situation",
+            "The Complication",
+            "Key Business Insights",
+            "The Resolution"
+        ],
+        "removedCharts": [],
+        "keptKpis": [
+            "Monthly Charges",
+            "ARPU"
+        ],
+        "finalSlideCount": 6
+    },
+    "decisionIntelligence": null,
+    "leadershipDecision": {
+        "recommendedAction": "Insufficient evidence for a high-confidence recommendation.",
+        "why": "No material driver, risk, stasis verdict or opportunity is present to support a high-confidence strategic action.",
+        "expectedImpact": "Gather more data before committing capital.",
+        "expectedDownside": "Acting without evidence risks misallocating resources.",
+        "costOfInaction": "If no action is taken, performance likely holds in the near term \u2014 the cost is forgone upside rather than decline.",
+        "confidence": 37.8,
+        "confidenceLabel": "Low",
+        "impact": "Low",
+        "urgency": "low",
+        "supportingEvidence": [],
+        "alternativeAction": "Commission additional data before deciding",
+        "sufficient": false,
+        "score": 4.15,
+        "opportunities": [],
+        "evidenceCount": 0,
+        "evidenceChain": [
+            "Leadership Decision"
+        ],
+        "evidenceItems": [],
+        "traceabilityScore": 0,
+        "confidenceTraceability": {
+            "available": true,
+            "score": 37.8,
+            "label": "Low",
+            "sources": [
+                {
+                    "source": "outlook Confidence",
+                    "value": 50.0
+                },
+                {
+                    "source": "Entity Confidence",
+                    "value": 35.0
+                },
+                {
+                    "source": "Risk Confidence",
+                    "value": 50.0
+                },
+                {
+                    "source": "Opportunity Confidence",
+                    "value": 30.0
+                }
+            ],
+            "reasons": [
+                "No statistically reliable entity-level cause \u2014 directional confidence is limited.",
+                "outlook confidence is moderate by default (50/100), used only to corroborate.",
+                "Limited opportunity sample \u2014 no material growth signal to corroborate the action.",
+                "Evidence is thin; confidence capped \u2014 leadership judgement required.",
+                "Confidence label held at the diagnosis: no reliable cause caps it below High."
+            ]
+        },
+        "challenge": {
+            "whyThis": "Insufficient evidence available.",
+            "whyNotAlternative": "No evidence supports preferring either path.",
+            "whatWouldChange": [
+                "More history, a material driver, a clear risk or a growth signal would enable a high-confidence recommendation."
+            ],
+            "evidence": []
+        },
+        "expectedOutcome": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+        "timeHorizon": "Unknown",
+        "outcomeScenarios": {
+            "best": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "base": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "worst": "Outcome uncertain \u2014 insufficient evidence to estimate impact.",
+            "uncertain": true
+        },
+        "inactionExpansion": [
+            "Outcome uncertain \u2014 the cost of inaction cannot be estimated on current evidence."
+        ],
+        "executiveQuestions": {
+            "whyThis": "Insufficient evidence available to answer with confidence.",
+            "whyNow": "Insufficient evidence available to answer with confidence.",
+            "whatIfWeWait": "Insufficient evidence available to answer with confidence.",
+            "whatIfAlternative": "Insufficient evidence available to answer with confidence.",
+            "whatToExpect": "Insufficient evidence available to answer with confidence."
+        },
+        "actionPlan": {
+            "nextStep": "Gather more evidence before committing to a strategic action",
+            "owner": "Strategy",
+            "review": "30-day",
+            "validationFirst": true,
+            "actions": [
+                {
+                    "title": "Gather more evidence before committing to a strategic action",
+                    "description": "Collect more history or a clearer signal before allocating capital.",
+                    "priority": "high",
+                    "rationale": "Evidence is currently insufficient for a high-confidence recommendation.",
+                    "owner": "Strategy",
+                    "phase": "0\u201330",
+                    "linkedEvidence": []
+                },
+                {
+                    "title": "Re-run the analysis once a clearer signal is available",
+                    "description": "Repeat the decision analysis when more data exists.",
+                    "priority": "medium",
+                    "rationale": "Avoids acting on noise.",
+                    "owner": "Leadership",
+                    "phase": "30\u201360",
+                    "linkedEvidence": []
+                }
+            ],
+            "successMetrics": {
+                "leading": [],
+                "lagging": [],
+                "note": "No reliable KPI identified \u2014 validate the signal before setting targets."
+            }
+        }
+    },
+    "evidenceGraph": null,
+    "outcomeModel": null,
+    "expectedOutcome": null,
+    "executionPlan": null,
+    "actionPlan": null,
+    "trendAnalysisUnavailable": "Trend analysis is unavailable \u2014 this dataset has no reliable time dimension, so findings describe the current cross-sectional structure, not a trajectory.",
+    "canonicalConfidence": {
+        "score": 37.8,
+        "label": "Low"
+    },
+    "traceabilityReport": {
+        "checked": 3,
+        "supported": 2,
+        "suppressed": 1,
+        "traceabilityScore": 67
+    },
+    "governanceVerdict": {
+        "direction": "none",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 99,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+            "dashboard": [
+                "reframed to cross-sectional (no time dimension)",
+                "nulled empty elaboration blocks",
+                "neutralised contradictory/banned legacy prose",
+                "traceability: -1 unsupported rec(s)"
+            ],
+            "presentation": [
+                "reframed to cross-sectional (no time dimension)",
+                "collapsed 3 empty scaffold slide(s)",
+                "pruned 1 vanity KPI tile(s)",
+                "removed manufactured 'Number to Watch' stat slide",
+                "reconciled hero subtitle/description to the headline"
+            ],
+            "memo": [
+                "reframed to cross-sectional (no time dimension)",
+                "nulled empty elaboration blocks",
+                "neutralised contradictory/banned legacy prose"
+            ]
+        }
+    }
+}

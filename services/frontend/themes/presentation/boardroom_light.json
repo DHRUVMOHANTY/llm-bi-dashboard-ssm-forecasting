@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "id": "boardroom_light",
+    "label": "Boardroom Light",
+    "description": "Warm paper, ink serif headings, deep teal accent — McKinsey / board register",
+    "isDark": false,
+    "version": "1.0.0",
+    "category": "presentation"
+  },
+  "color": {
+    "background": "#f6f4ef",
+    "foreground": "#1a2230",
+    "card": "#ffffff",
+    "cardForeground": "#1a2230",
+    "primary": "#0c5b52",
+    "primaryForeground": "#ffffff",
+    "secondary": "#eceae3",
+    "secondaryForeground": "#1a2230",
+    "muted": "#edeae3",
+    "mutedForeground": "#4f5867",
+    "accent": "#0c5b52",
+    "accentForeground": "#ffffff",
+    "border": "#e3ded3",
+    "input": "#e3ded3",
+    "ring": "#0c5b52",
+    "destructive": "#b42318",
+    "success": "#15803d",
+    "warning": "#b45309"
+  },
+  "gradient": {
+    "hero": "radial-gradient(ellipse at 78% 18%, rgba(12, 91, 82, 0.08) 0%, transparent 60%)",
+    "card": "none",
+    "primary": "linear-gradient(135deg, #0c5b52 0%, #0a4a43 100%)",
+    "sidebar": "linear-gradient(180deg, #f6f4ef 0%, #efece5 100%)",
+    "chartArea": "linear-gradient(180deg, rgba(12, 91, 82, 0.05) 0%, transparent 100%)"
+  },
+  "glass": {
+    "bg": "#ffffff",
+    "bgHover": "#faf9f6",
+    "border": "rgba(26, 34, 48, 0.08)",
+    "blur": "0px",
+    "shadow": "0 1px 3px rgba(26, 34, 48, 0.08)",
+    "saturate": "100%"
+  },
+  "typography": {
+    "fontSans": "Inter, system-ui, sans-serif",
+    "fontMono": "JetBrains Mono, monospace",
+    "fontDisplay": "Fraunces",
+    "fontHeading": "Fraunces",
+    "fontBody": "Inter, system-ui, sans-serif",
+    "radius": "0.5rem"
+  },
+  "chart": {
+    "palette": ["#0c5b52", "#c08a3e", "#3f6f8f", "#7a6a9c", "#b42318", "#5b8c5a", "#9c6b3c", "#4a5b6b"],
+    "grid": "rgba(26, 34, 48, 0.07)",
+    "axis": "#5c6573",
+    "tooltipBg": "rgba(255, 255, 255, 0.98)",
+    "tooltipBorder": "rgba(12, 91, 82, 0.25)"
+  },
+  "ppt": {
+    "background": "#f6f4ef",
+    "text": "#1a2230",
+    "accent": "#0c5b52",
+    "accentSecondary": "#0a4a43",
+    "fontHeading": "Fraunces",
+    "fontBody": "Inter"
+  }
+}

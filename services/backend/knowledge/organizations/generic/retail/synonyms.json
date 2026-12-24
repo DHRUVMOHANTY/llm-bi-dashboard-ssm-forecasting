@@ -1,0 +1,12 @@
+{
+  "domain": "retail",
+  "synonyms": {
+    "net_sales": "revenue",
+    "gross_sales": "revenue",
+    "sale_amount": "revenue",
+    "qty_sold": "units_sold",
+    "order_qty": "units_sold",
+    "store_id": "outlet",
+    "sku_id": "product"
+  }
+}

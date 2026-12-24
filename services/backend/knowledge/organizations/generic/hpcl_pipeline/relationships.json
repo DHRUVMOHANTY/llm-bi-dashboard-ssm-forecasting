@@ -1,0 +1,31 @@
+{
+  "domain": "hpcl_pipeline",
+  "relationships": [
+    { "from": "pipeline_throughput", "to": "pipeline_utilization", "type": "drives",
+      "description": "More throughput against fixed rated capacity raises utilisation." },
+    { "from": "flow_rate", "to": "pipeline_throughput", "type": "feeds",
+      "description": "Flow rate integrated over time is throughput." },
+    { "from": "pressure", "to": "leak_rate", "type": "affects",
+      "description": "Abnormal pressure (drops or spikes) is a leading signal of leaks or ruptures." },
+    { "from": "leak_rate", "to": "pipeline_loss", "type": "drives",
+      "description": "Leaks and spills are a direct source of unaccounted product loss." },
+    { "from": "pipeline_loss", "to": "revenue", "type": "reduces",
+      "description": "Lost product erodes deliverable volume and revenue." },
+    { "from": "energy_consumption", "to": "cost", "type": "feeds",
+      "description": "Pumping / compression energy rolls up into operating cost." },
+    { "from": "pump_efficiency", "to": "energy_consumption", "type": "reduces",
+      "description": "Higher pump efficiency lowers the energy needed per kilolitre moved." },
+    { "from": "pipeline_downtime", "to": "asset_uptime", "type": "reduces",
+      "description": "Outage hours reduce pipeline availability." },
+    { "from": "pipeline_downtime", "to": "pipeline_throughput", "type": "reduces",
+      "description": "Downtime defers throughput the line would otherwise move." },
+    { "from": "inspection_compliance", "to": "leak_rate", "type": "reduces",
+      "description": "Disciplined inspection / pigging catches defects before they become leaks." },
+    { "from": "leak_rate", "to": "emergency_shutdowns", "type": "drives",
+      "description": "Confirmed leaks trigger emergency shutdowns." },
+    { "from": "repair_time", "to": "pipeline_downtime", "type": "drives",
+      "description": "Slower repairs extend outage duration." },
+    { "from": "maintenance_cost", "to": "cost", "type": "feeds",
+      "description": "Maintenance and inspection spend rolls up into operating cost." }
+  ]
+}

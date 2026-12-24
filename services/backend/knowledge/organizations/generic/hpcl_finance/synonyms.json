@@ -1,0 +1,17 @@
+{
+  "domain": "hpcl_finance",
+  "synonyms": {
+    "profit_before_interest_and_tax": "operating_profit",
+    "earnings_before_interest_and_tax": "operating_profit",
+    "profit_after_tax": "net_profit_pat",
+    "operating_cash_flow": "cash_flow",
+    "free_cash_flow": "cash_flow",
+    "return_on_capital_employed": "roce",
+    "return_on_investment": "roi",
+    "net_working_capital": "working_capital",
+    "days_working_capital": "working_capital_days",
+    "cost_to_income": "operating_cost_ratio",
+    "contribution_margin": "commercial_profitability",
+    "capital_expenditure": "capex"
+  }
+}

@@ -1,0 +1,806 @@
+{
+  "presentationId": "pres-StudioSe-medium",
+  "title": "Business Analytics Report",
+  "subtitle": "Growth Story",
+  "theme": {
+    "themeId": "executive_dark"
+  },
+  "archetype": "growth_story",
+  "verbosity": "medium",
+  "density": "standard",
+  "slideCount": 11,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Growth Story",
+      "description": "This Business review spanning 7 months of monthly data centres on revenue up 144.0%, with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "June 11, 2026",
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation"
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "title": "What This Means",
+      "subtitle": "Drivers, risks and recommended actions",
+      "decision": {
+        "briefing": {
+          "summary": "Business performance is stable with no material drivers, risks, or actions identified. Profit is projected to grow 112% over the next 12 months.",
+          "keyTakeaways": [
+            "Business performance is stable with no material drivers, risks, or actions identified.",
+            "Profit is projected to grow 112% over the next 12 months."
+          ],
+          "confidence": 0.637
+        },
+        "drivers": [],
+        "risks": [],
+        "recommendations": [],
+        "forecastOutlook": {
+          "metric": "Profit",
+          "statement": "Profit is projected to grow 112% over the next 12 months.",
+          "growthPct": 111.6,
+          "horizon": 12,
+          "confidence": 0.637,
+          "confidenceLabel": "high",
+          "scenarioRange": {
+            "best": 1259.01,
+            "worst": 984.05,
+            "text": "Best case 1,259, worst case 984."
+          }
+        },
+        "fallback": "Business performance is stable with no material drivers, risks, or actions identified.",
+        "emptyMessages": {
+          "drivers": "No material drivers identified.",
+          "risks": "No material risks identified.",
+          "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+          "briefing",
+          "drivers",
+          "risks",
+          "recommendations",
+          "forecast"
+        ]
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_situation",
+      "act": "situation",
+      "label": "The Situation",
+      "title": "The Situation",
+      "headline": "Performance is up — here is what is driving it.",
+      "hook": "But every growth story has a complication.",
+      "points": [
+        "Profit grew 140.6% year-over-year, accelerating past the prior-period trajectory — a significant performance gain.",
+        "Revenue grew 94.2% year-over-year, accelerating past the prior-period trajectory — a significant performance gain."
+      ]
+    },
+    {
+      "id": "slide_stat",
+      "type": "stat",
+      "layout": "spotlight",
+      "emphasis": "hero",
+      "title": "The Standout Number",
+      "label": "Revenue",
+      "value": "₹7K",
+      "trend": "positive",
+      "context": "Revenue moved +144.0% across the analysed period.",
+      "supporting": [
+        "Profit (+141%)",
+        "Cost up 160.0%"
+      ],
+      "unit": "INR",
+      "change": 144.0,
+      "timeframe": "YoY",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.95,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "climax",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "stat_reveal",
+        "cinematicLevel": 1.0
+      },
+      "act": "situation"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "grid",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Revenue +13.7%",
+      "kpis": [
+        {
+          "label": "Revenue",
+          "value": "₹7K",
+          "trend": "positive",
+          "unit": "INR",
+          "changePercent": 13.7,
+          "timeframe": "YoY",
+          "figureId": "revenue"
+        },
+        {
+          "label": "Profit",
+          "value": "₹3K",
+          "trend": "positive",
+          "unit": "INR",
+          "changePercent": 12.8,
+          "timeframe": "YoY",
+          "figureId": "profit"
+        },
+        {
+          "label": "Cost",
+          "value": "₹4K",
+          "trend": "positive",
+          "unit": "INR",
+          "changePercent": 14.3,
+          "timeframe": "YoY",
+          "figureId": "cost"
+        },
+        {
+          "label": "Record Count",
+          "value": "24.00",
+          "trend": "neutral",
+          "figureId": "record_count"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.57,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "kpi_grid",
+        "cinematicLevel": 0.31
+      },
+      "act": "situation"
+    },
+    {
+      "type": "section",
+      "id": "section_complication",
+      "act": "complication",
+      "label": "The Complication",
+      "title": "The Complication",
+      "headline": "What could erode this momentum — and what to watch.",
+      "hook": "The data points to a clear path forward.",
+      "points": [
+        "Margin % declined 568.0% year-over-year, a significant decline from the prior period."
+      ],
+      "drivers": [
+        "The 568.0% decline points to demand softness, competitive pressure, or mix deterioration. Segment-level analysis is needed to isolate the primary driver before corrective action."
+      ]
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Revenue Analysis",
+      "chartType": "line",
+      "summary": "Revenue trend over time",
+      "computedData": {
+        "categories": [
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08"
+        ],
+        "series": [
+          {
+            "name": "Revenue",
+            "data": [
+              230.0,
+              410.0,
+              590.0,
+              770.0,
+              950.0,
+              1130.0,
+              1310.0,
+              1490.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Revenue moved +144.0% across the analysed period.",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication"
+    },
+    {
+      "id": "slide_insights",
+      "type": "insight",
+      "title": "Key Business Insights",
+      "insights": [
+        {
+          "text": "North accounts for 141% of Profit ($3,600 of $2,560); lowest is South ($-1,040).",
+          "severity": "positive",
+          "source": "Profit",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "SMB accounts for 141% of Profit ($3,600 of $2,560); lowest is Ent ($-1,040).",
+          "severity": "positive",
+          "source": "Profit",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "North accounts for 94% of Revenue ($6,480 of $6,880); lowest is South ($400).",
+          "severity": "positive",
+          "source": "Revenue",
+          "tags": [
+            "top_performer"
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.49,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "standard",
+        "pacingRole": "close",
+        "layoutStyle": "analytical",
+        "attentionFlow": "card_grid",
+        "cinematicLevel": 0.35
+      },
+      "act": "complication"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Profit Analysis",
+      "chartType": "bar",
+      "summary": "Profit comparison by Region",
+      "computedData": {
+        "categories": [
+          "North",
+          "South"
+        ],
+        "series": [
+          {
+            "name": "Profit",
+            "data": [
+              3600.0,
+              -1040.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "North accounts for 141% of Profit ($3,600 of $2,560); lowest is South ($-1,040).",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.61,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.56
+      },
+      "act": "complication"
+    },
+    {
+      "type": "section",
+      "id": "section_resolution",
+      "act": "resolution",
+      "label": "The Resolution",
+      "title": "The Resolution",
+      "headline": "Where this trajectory leads and what to do to sustain it.",
+      "hook": "",
+      "points": [
+        "Cost grew 66.7% year-over-year, accelerating past the prior-period trajectory — a significant performance gain."
+      ],
+      "forecastOutlook": "Profit is on track to grow 111.6% over the next 12 months, sustaining the year's momentum into the forecast window.",
+      "forecastBase": "The base-case projection confirms the growth trajectory over the next 12 months, with Profit reaching $1K at the horizon. Mamba SSM models sustained historical momentum as the primary driver — this is the most likely outcome absent an exogenous disruption.",
+      "recommendations": [
+        {
+          "action": "Double down on the segments driving Profit's 140.6% gain — fund capacity and lock in the conditions producing it before competitors respond.",
+          "expectedImpact": "Sustaining momentum tracks toward $1K; capturing it converts the 140.6% gain into durable upside in the annual plan.",
+          "urgency": "high"
+        },
+        {
+          "action": "Double down on the segments driving Revenue's 94.2% gain — fund capacity and lock in the conditions producing it before competitors respond.",
+          "expectedImpact": "Sustained, this 94.2% strengthens the performance base heading into the next planning cycle and creates room for strategic investment.",
+          "urgency": "high"
+        },
+        {
+          "action": "Commission a root-cause review of Margin %: segment the 568.0% decline by channel and region, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+          "expectedImpact": "Unaddressed, this 568.0% compounds each period and narrows the window for cost-effective corrective action.",
+          "urgency": "critical"
+        }
+      ]
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Profit Forecast",
+      "model": "Mamba SSM",
+      "metric": "Profit",
+      "forecastDays": 360,
+      "confidenceInterval": true,
+      "artifactId": "artifact-profit",
+      "forecastMeta": {
+        "model": "Mamba SSM",
+        "model_id": "exponential_smoothing_fallback",
+        "horizon_steps": 12,
+        "grain": "month",
+        "horizon_days": 360,
+        "horizon_label": "360 Days",
+        "confidence": 0.637,
+        "confidence_pct": 64,
+        "confidence_label": "high",
+        "interval_pct": 95
+      },
+      "summary": "Mamba SSM projects Profit to grow 111.6% over the next 12 months.",
+      "computedData": {
+        "historical": [
+          110.0,
+          170.0,
+          230.0,
+          290.0,
+          350.0,
+          410.0,
+          470.0,
+          530.0
+        ],
+        "forecast": [
+          461.52960199999995,
+          521.529602,
+          581.529602,
+          641.529602,
+          701.529602,
+          761.529602,
+          821.529602,
+          881.529602,
+          941.529602,
+          1001.529602,
+          1061.529602,
+          1121.529602
+        ],
+        "lower": [
+          324.0523311513248,
+          384.0523311513248,
+          444.0523311513248,
+          504.0523311513248,
+          564.0523311513248,
+          624.0523311513248,
+          684.0523311513248,
+          744.0523311513248,
+          804.0523311513248,
+          864.0523311513248,
+          924.0523311513249,
+          984.0523311513249
+        ],
+        "upper": [
+          599.0068728486751,
+          659.0068728486751,
+          719.0068728486751,
+          779.0068728486751,
+          839.0068728486751,
+          899.0068728486751,
+          959.0068728486751,
+          1019.0068728486751,
+          1079.0068728486751,
+          1139.0068728486751,
+          1199.0068728486754,
+          1259.0068728486754
+        ],
+        "labels": [
+          "2024-01-01",
+          "2024-02-01",
+          "2024-03-01",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-06-01",
+          "2024-07-01",
+          "2024-08-01",
+          "2024-09-01",
+          "2024-10-01",
+          "2024-11-01",
+          "2024-12-01",
+          "2025-01-01",
+          "2025-02-01",
+          "2025-03-01",
+          "2025-04-01",
+          "2025-05-01",
+          "2025-06-01",
+          "2025-07-01",
+          "2025-08-01"
+        ]
+      },
+      "speakerNotes": "",
+      "figureId": "profit",
+      "scenarioBest": 1259.01,
+      "scenarioWorst": 984.05,
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      },
+      "act": "resolution"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": false,
+  "narrativeArc": {
+    "archetype_id": "growth_story",
+    "title": "Growth Story",
+    "total_insights": 4,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Situation",
+        "headline": "Performance is up — here is what is driving it.",
+        "insights": [
+          {
+            "metric": "Profit",
+            "observation": "Profit grew 140.6% year-over-year, accelerating past the prior-period trajectory — a significant performance gain.",
+            "driver": "Accelerating demand across the leading segments drove this 140.6% gain. Identify the primary channel lever and commit resources to compound momentum.",
+            "impact": "At this rate, the business is positioned to outperform full-year targets — momentum sustained through this period translates to material upside in the annual plan.",
+            "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Profit for demand or margin reversals that could erode gains quickly.",
+            "opportunity": "Identifying the top 2–3 segments contributing most to this performance and reinforcing those conditions creates a compounding, durable advantage.",
+            "recommendation": "Commission capacity planning and headcount alignment to sustain Profit's 140.6% momentum. Identify the top 3 segments driving this growth and double down on the winning conditions.",
+            "severity": "high",
+            "confidence": 1.0,
+            "polarity": "positive",
+            "category": "growth",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": 140.625,
+            "source_kind": "signal"
+          },
+          {
+            "metric": "Revenue",
+            "observation": "Revenue grew 94.2% year-over-year, accelerating past the prior-period trajectory — a significant performance gain.",
+            "driver": "Accelerating demand across the leading segments drove this 94.2% gain. Identify the primary channel lever and commit resources to compound momentum.",
+            "impact": "At this rate, the business is positioned to outperform full-year targets — momentum sustained through this period translates to material upside in the annual plan.",
+            "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Revenue for demand or margin reversals that could erode gains quickly.",
+            "opportunity": "Identifying the top 2–3 segments contributing most to this performance and reinforcing those conditions creates a compounding, durable advantage.",
+            "recommendation": "Commission capacity planning and headcount alignment to sustain Revenue's 94.2% momentum. Identify the top 3 segments driving this growth and double down on the winning conditions.",
+            "severity": "high",
+            "confidence": 1.0,
+            "polarity": "positive",
+            "category": "growth",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": 94.18604651162791,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": "But every growth story has a complication."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Complication",
+        "headline": "What could erode this momentum — and what to watch.",
+        "insights": [
+          {
+            "metric": "Margin %",
+            "observation": "Margin % declined 568.0% year-over-year, a significant decline from the prior period.",
+            "driver": "The 568.0% decline points to demand softness, competitive pressure, or mix deterioration. Segment-level analysis is needed to isolate the primary driver before corrective action.",
+            "impact": "At this rate, full-year headwinds are material — financial posture and investment capacity face direct pressure if unaddressed this quarter.",
+            "risk": "Continued deterioration compounds quarterly — financial reserves and investment capacity face direct pressure if the trend is not arrested within the current period.",
+            "opportunity": "Arresting the highest-impact areas of decline first will have outsized effect on overall recovery and restore leadership confidence.",
+            "recommendation": "Initiate a root-cause analysis for Margin % immediately: segment the 568.0% decline by channel and geography, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+            "severity": "critical",
+            "confidence": 0.883,
+            "polarity": "negative",
+            "category": "risk",
+            "archetype_hints": [
+              "risk_alert",
+              "turnaround"
+            ],
+            "magnitude_pct": 568.0000000000001,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": "The data points to a clear path forward."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Resolution",
+        "headline": "Where this trajectory leads and what to do to sustain it.",
+        "insights": [
+          {
+            "metric": "Cost",
+            "observation": "Cost grew 66.7% year-over-year, accelerating past the prior-period trajectory — a significant performance gain.",
+            "driver": "Accelerating demand across the leading segments drove this 66.7% gain. Identify the primary channel lever and commit resources to compound momentum.",
+            "impact": "At this rate, the business is positioned to outperform full-year targets — momentum sustained through this period translates to material upside in the annual plan.",
+            "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Cost for demand or margin reversals that could erode gains quickly.",
+            "opportunity": "Identifying the top 2–3 segments contributing most to this performance and reinforcing those conditions creates a compounding, durable advantage.",
+            "recommendation": "Commission capacity planning and headcount alignment to sustain Cost's 66.7% momentum. Identify the top 3 segments driving this growth and double down on the winning conditions.",
+            "severity": "high",
+            "confidence": 0.846,
+            "polarity": "positive",
+            "category": "growth",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": 66.66666666666666,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Margin %",
+      "observation": "Margin % declined 568.0% year-over-year, a significant decline from the prior period.",
+      "driver": "The 568.0% decline points to demand softness, competitive pressure, or mix deterioration. Segment-level analysis is needed to isolate the primary driver before corrective action.",
+      "impact": "At this rate, full-year headwinds are material — financial posture and investment capacity face direct pressure if unaddressed this quarter.",
+      "risk": "Continued deterioration compounds quarterly — financial reserves and investment capacity face direct pressure if the trend is not arrested within the current period.",
+      "opportunity": "Arresting the highest-impact areas of decline first will have outsized effect on overall recovery and restore leadership confidence.",
+      "recommendation": "Initiate a root-cause analysis for Margin % immediately: segment the 568.0% decline by channel and geography, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+      "severity": "critical",
+      "confidence": 0.883,
+      "polarity": "negative",
+      "category": "risk",
+      "archetype_hints": [
+        "risk_alert",
+        "turnaround"
+      ],
+      "magnitude_pct": 568.0000000000001,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Profit",
+      "observation": "Profit grew 140.6% year-over-year, accelerating past the prior-period trajectory — a significant performance gain.",
+      "driver": "Accelerating demand across the leading segments drove this 140.6% gain. Identify the primary channel lever and commit resources to compound momentum.",
+      "impact": "At this rate, the business is positioned to outperform full-year targets — momentum sustained through this period translates to material upside in the annual plan.",
+      "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Profit for demand or margin reversals that could erode gains quickly.",
+      "opportunity": "Identifying the top 2–3 segments contributing most to this performance and reinforcing those conditions creates a compounding, durable advantage.",
+      "recommendation": "Commission capacity planning and headcount alignment to sustain Profit's 140.6% momentum. Identify the top 3 segments driving this growth and double down on the winning conditions.",
+      "severity": "high",
+      "confidence": 1.0,
+      "polarity": "positive",
+      "category": "growth",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": 140.625,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Revenue",
+      "observation": "Revenue grew 94.2% year-over-year, accelerating past the prior-period trajectory — a significant performance gain.",
+      "driver": "Accelerating demand across the leading segments drove this 94.2% gain. Identify the primary channel lever and commit resources to compound momentum.",
+      "impact": "At this rate, the business is positioned to outperform full-year targets — momentum sustained through this period translates to material upside in the annual plan.",
+      "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Revenue for demand or margin reversals that could erode gains quickly.",
+      "opportunity": "Identifying the top 2–3 segments contributing most to this performance and reinforcing those conditions creates a compounding, durable advantage.",
+      "recommendation": "Commission capacity planning and headcount alignment to sustain Revenue's 94.2% momentum. Identify the top 3 segments driving this growth and double down on the winning conditions.",
+      "severity": "high",
+      "confidence": 1.0,
+      "polarity": "positive",
+      "category": "growth",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": 94.18604651162791,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Cost",
+      "observation": "Cost grew 66.7% year-over-year, accelerating past the prior-period trajectory — a significant performance gain.",
+      "driver": "Accelerating demand across the leading segments drove this 66.7% gain. Identify the primary channel lever and commit resources to compound momentum.",
+      "impact": "At this rate, the business is positioned to outperform full-year targets — momentum sustained through this period translates to material upside in the annual plan.",
+      "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Cost for demand or margin reversals that could erode gains quickly.",
+      "opportunity": "Identifying the top 2–3 segments contributing most to this performance and reinforcing those conditions creates a compounding, durable advantage.",
+      "recommendation": "Commission capacity planning and headcount alignment to sustain Cost's 66.7% momentum. Identify the top 3 segments driving this growth and double down on the winning conditions.",
+      "severity": "high",
+      "confidence": 0.846,
+      "polarity": "positive",
+      "category": "growth",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": 66.66666666666666,
+      "source_kind": "signal"
+    }
+  ],
+  "recommendations": [
+    {
+      "metric": "Profit",
+      "action": "Double down on the segments driving Profit's 140.6% gain — fund capacity and lock in the conditions producing it before competitors respond.",
+      "rationale": "Profit rose 140.6% year-over-year, and the forecast projects continued growth of 111.6% over the next 12 months (high confidence).",
+      "expected_impact": "Sustaining momentum tracks toward $1K; capturing it converts the 140.6% gain into durable upside in the annual plan.",
+      "urgency": "high",
+      "confidence": 0.96,
+      "confidence_label": "high",
+      "category": "growth",
+      "polarity": "positive"
+    },
+    {
+      "metric": "Revenue",
+      "action": "Double down on the segments driving Revenue's 94.2% gain — fund capacity and lock in the conditions producing it before competitors respond.",
+      "rationale": "Revenue rose 94.2% year-over-year — a signal material enough to warrant a decision.",
+      "expected_impact": "Sustained, this 94.2% strengthens the performance base heading into the next planning cycle and creates room for strategic investment.",
+      "urgency": "high",
+      "confidence": 1.0,
+      "confidence_label": "high",
+      "category": "growth",
+      "polarity": "positive"
+    },
+    {
+      "metric": "Margin %",
+      "action": "Commission a root-cause review of Margin %: segment the 568.0% decline by channel and region, identify the top 3 recovery levers, and present a 90-day turnaround plan at the next leadership review.",
+      "rationale": "Margin % rose 568.0% year-over-year — a signal material enough to warrant a decision.",
+      "expected_impact": "Unaddressed, this 568.0% compounds each period and narrows the window for cost-effective corrective action.",
+      "urgency": "critical",
+      "confidence": 0.88,
+      "confidence_label": "high",
+      "category": "risk",
+      "polarity": "negative"
+    },
+    {
+      "metric": "Cost",
+      "action": "Double down on the segments driving Cost's 66.7% gain — fund capacity and lock in the conditions producing it before competitors respond.",
+      "rationale": "Cost rose 66.7% year-over-year — a signal material enough to warrant a decision.",
+      "expected_impact": "Sustained, this 66.7% strengthens the performance base heading into the next planning cycle and creates room for strategic investment.",
+      "urgency": "high",
+      "confidence": 0.85,
+      "confidence_label": "high",
+      "category": "growth",
+      "polarity": "positive"
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Business performance is stable with no material drivers, risks, or actions identified. Profit is projected to grow 112% over the next 12 months.",
+      "keyTakeaways": [
+        "Business performance is stable with no material drivers, risks, or actions identified.",
+        "Profit is projected to grow 112% over the next 12 months."
+      ],
+      "confidence": 0.637
+    },
+    "drivers": [],
+    "risks": [],
+    "recommendations": [],
+    "forecastOutlook": {
+      "metric": "Profit",
+      "statement": "Profit is projected to grow 112% over the next 12 months.",
+      "growthPct": 111.6,
+      "horizon": 12,
+      "confidence": 0.637,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 1259.01,
+        "worst": 984.05,
+        "text": "Best case 1,259, worst case 984."
+      }
+    },
+    "fallback": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 24.0,
+      "delta_pct": null,
+      "forecast_value": 3.0,
+      "forecast_growth": -0.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "cost",
+      "metric": "Cost",
+      "value": 4320.0,
+      "delta_pct": 14.3,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 6880.0,
+      "delta_pct": 13.7,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "profit",
+      "metric": "Profit",
+      "value": 2560.0,
+      "delta_pct": 12.8,
+      "forecast_value": 1121.53,
+      "forecast_growth": 111.6,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "profit",
+      "metric": "Profit",
+      "value": 2560.0,
+      "delta_pct": 12.8,
+      "forecast_value": 1121.53,
+      "forecast_growth": 111.6,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  }
+}

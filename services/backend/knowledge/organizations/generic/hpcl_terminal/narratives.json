@@ -1,0 +1,13 @@
+{
+  "domain": "hpcl_terminal",
+  "subject_singular": "the terminal",
+  "subject_plural": "gates and commodities",
+  "metric_noun": "throughput",
+  "actor_terms": ["gates", "commodities", "customers", "hours"],
+  "motifs": [
+    "peak-hour bottleneck at the gates",
+    "capacity versus demand headroom",
+    "turnaround SLA breach",
+    "demurrage cost from queueing"
+  ]
+}

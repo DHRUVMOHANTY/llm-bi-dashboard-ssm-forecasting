@@ -1,0 +1,20 @@
+{
+  "_comment": "Regression baseline for the CI gate (services/backend/ci/run_gates.py). Seeded from the Executive Platform Certification mission's live-measured, isolated-process capture (FINAL_BENCHMARK.md / EXECUTIVE_PLATFORM_CERTIFICATION.md), captured at PACKAGE-action `detailed` verbosity via CANONICAL_DOMAINS. Update this file deliberately, with a stated reason, whenever a mission intentionally changes one of these numbers — it is a regression FLOOR, not an aspiration, and must never be edited just to make a failing gate pass.",
+  "generation_method": "studio_session PACKAGE action (\"build the full package on the key business story\")",
+  "verbosity": "detailed",
+  "benchmark_version": "1.0.0",
+  "recorded_date": "2026-07-21",
+  "metrics": {
+    "decisionLayerCoherencePct": {"value": 100.0, "min_allowed": 100.0},
+    "evidenceOwnershipPct": {"value": 100.0, "min_allowed": 100.0},
+    "qaVerdictPassRatePct": {"value": 97.7, "min_allowed": 90.0},
+    "qaTraceabilityPassRatePct": {"value": 100.0, "min_allowed": 95.0},
+    "businessPlausibilityAvg": {"value": 91.4, "min_allowed": 75.0},
+    "moneyBiasPct": {"value": 64.3, "max_allowed": 75.0},
+    "executiveReadinessPct": {"value": 65.7, "min_allowed": 50.0}
+  },
+  "notes": [
+    "headlineAccuracyPct and objectiveAlignmentPct are deliberately NOT gated here — REGRESSION_HISTORY.md documents an open, unresolved verbosity-methodology question affecting both, so a CI gate on either would be gating on a number this project does not yet trust for that purpose. Re-add once BENCHMARK_REPRODUCIBILITY.md's recommended medium-verbosity re-measurement resolves this.",
+    "decisionLayerCoherencePct and evidenceOwnershipPct are pinned at 100.0 with no slack: RFC-001/002/003 already brought these to 100% and verified it live three times; any drop below 100% is, by definition, a real regression in evidence-generation correctness, not noise."
+  ]
+}

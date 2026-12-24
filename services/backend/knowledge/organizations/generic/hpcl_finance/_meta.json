@@ -1,0 +1,22 @@
+{
+  "pack_id": "generic/hpcl_finance",
+  "version": "1.0.0",
+  "compatibility_version": "ekl-1",
+  "status": "approved",
+  "owner": "finance-commercial-knowledge",
+  "reviewer": "domain-review-board",
+  "approved_by": "domain-review-board",
+  "created_at": "2026-07-04T00:00:00Z",
+  "updated_at": "2026-07-04T00:00:00Z",
+  "last_review": null,
+  "next_review_due": "2027-07-04T00:00:00Z",
+  "change_note": "Phase 53J: HPCL Finance & Commercial Intelligence pack (EBIT/EBITDA/net profit, margins, revenue growth, budget/forecast, working capital/CCC, cash flow, capex/opex, ROCE/ROI, inventory value/AR/AP, financial health). Executive financial intelligence layer. Inherits core only; REUSES core/finance revenue+cost+gross_profit+gross_margin+budget+budget_variance+cost_centre (does NOT re-author them). Domain-isolated: no account_balance/ledger_account and no ledger/gl/account/sales table-tokens so the finance benchmark stays on generic/finance; inventory_carrying_cost ceded to supply_chain.",
+  "embedding_model": null,
+  "checksum": null,
+  "vectors_checksum": null,
+  "deprecation_status": {
+    "deprecated": false,
+    "superseded_by": null,
+    "sunset_date": null
+  }
+}

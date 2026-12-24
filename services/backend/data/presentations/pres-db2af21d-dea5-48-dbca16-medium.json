@@ -1,0 +1,1920 @@
+{
+  "presentationId": "pres-db2af21d-dea5-48-dbca16-medium",
+  "title": "Business Analytics Report",
+  "subtitle": "Workforce Health And Capability Has Plateaued",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "steady_state",
+  "verbosity": "medium",
+  "density": "standard",
+  "slideCount": 11,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Workforce Health And Capability Has Plateaued.",
+      "description": "This Business review spanning 11 months of monthly data centres on revenue (+14%), with supporting indicators across 2 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 10, 2026",
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation",
+      "narrativeHeadline": "Workforce Health And Capability Has Plateaued",
+      "storyRole": "opening"
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Revenue +3.2% · Payroll Cost -11.2%.",
+      "kpis": [
+        {
+          "label": "Revenue",
+          "value": "$13.9K",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 3.2,
+          "timeframe": "YoY",
+          "figureId": "revenue"
+        },
+        {
+          "label": "Payroll Cost",
+          "value": "$9.1B",
+          "trend": "negative",
+          "unit": "USD",
+          "changePercent": -11.2,
+          "timeframe": "YoY",
+          "sparkline": [
+            977677172.0,
+            842606414.0,
+            934203829.0,
+            781210353.0,
+            711085047.0,
+            685997182.0,
+            738922293.0,
+            685249789.0,
+            677848044.0,
+            724923704.0,
+            622129605.0,
+            695919484.0
+          ]
+        },
+        {
+          "label": "Cost",
+          "value": "$9.1B",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 11.9,
+          "timeframe": "YoY",
+          "figureId": "cost"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.48,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Revenue +3.2% · Payroll Cost -11.2%",
+        "implication": "",
+        "action": "",
+        "confidence": null,
+        "evidenceList": [
+          "Revenue +3.2% · Payroll Cost -11.2%"
+        ]
+      },
+      "transitionSubtitle": "What This Means",
+      "storyRole": "situation"
+    },
+    {
+      "id": "slide_risk",
+      "type": "risk",
+      "title": "What could break this",
+      "subtitle": "The tension to confront.",
+      "risks": [
+        {
+          "title": "Profit decline concentrated in IT",
+          "detail": "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+          "severity": "moderate",
+          "timeframe": "over the next 12 months"
+        }
+      ],
+      "storyRole": "complication"
+    },
+    {
+      "id": "slide_entity_root_cause",
+      "type": "rootCause",
+      "title": "No Reliable Root Cause",
+      "case": "below_noise",
+      "statements": [
+        "No statistically reliable root cause identified.",
+        "Recent Profit movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "rootCause": {
+        "metric": "Profit",
+        "headline": "Profit: insufficient dimensional data for an entity-level explanation.",
+        "stasis": null,
+        "attributions": [],
+        "chain": {
+          "observation": "Profit change is not attributable to a single entity.",
+          "causes": [],
+          "business_impact": "No dimensional attribution available.",
+          "confidence": 0.3,
+          "evidence_sufficient": false
+        },
+        "opportunities": [],
+        "recommendations": [
+          "Evidence does not support a single entity-level intervention for Profit; the movement is broad-based churn (no dominant members). Monitor before acting."
+        ]
+      },
+      "insights": [
+        {
+          "text": "No statistically reliable root cause identified.",
+          "severity": "info"
+        },
+        {
+          "text": "Recent Profit movement falls within normal period-to-period variation.",
+          "severity": "info"
+        },
+        {
+          "text": "No reliable causal attribution is supported.",
+          "severity": "info"
+        }
+      ],
+      "text": "No statistically reliable root cause identified. Recent Profit movement falls within normal period-to-period variation. No reliable causal attribution is supported.",
+      "highlights": [
+        "No statistically reliable root cause identified.",
+        "Recent Profit movement falls within normal period-to-period variation.",
+        "No reliable causal attribution is supported."
+      ],
+      "speakerNotes": "",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Revenue Analysis",
+      "chartType": "line",
+      "summary": "Revenue trend over time",
+      "computedData": {
+        "categories": [
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "series": [
+          {
+            "name": "Revenue",
+            "data": [
+              1397.07,
+              1225.17,
+              1494.84,
+              1312.7,
+              981.46,
+              1062.01,
+              1108.09,
+              1128.0,
+              1032.67,
+              984.0,
+              1047.89,
+              1081.35
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Management accounts for 14% of Revenue ($1,934 of $13,855); lowest is Support ($1,609).",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Growth is being purchased through margin sacrifice",
+        "evidence": "Revenue trend over time",
+        "implication": "Growth is being purchased through margin sacrifice — each incremental unit of Revenue is converting to less Profit.",
+        "action": "",
+        "confidence": 0.626,
+        "evidenceList": [
+          "Revenue trend over time",
+          "Revenue is rising while Profit is falling.",
+          "Revenue is growing steadily."
+        ]
+      },
+      "transitionSubtitle": "What Is Failing",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_comparison",
+      "type": "comparison",
+      "title": "The picture cuts both ways",
+      "left": {
+        "label": "Strength",
+        "points": [],
+        "tone": "positive"
+      },
+      "right": {
+        "label": "Pressure",
+        "points": [
+          "Profit is mixed — strength and weakness coexist.",
+          "Profit decline is concentrated — IT alone drove 67% of the change MoM.",
+          "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline."
+        ],
+        "tone": "negative"
+      },
+      "verdict": null,
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_chart_1",
+      "type": "chart",
+      "layout": "split",
+      "emphasis": "normal",
+      "title": "Record Count Analysis",
+      "chartType": "bar",
+      "summary": "Record Count comparison by Business Unit",
+      "computedData": {
+        "categories": [
+          "Refinery",
+          "Marketing",
+          "Finance",
+          "LPG",
+          "HR",
+          "Aviation",
+          "Pipeline",
+          "Terminal",
+          "IT",
+          "Retail"
+        ],
+        "series": [
+          {
+            "name": "Record Count",
+            "data": [
+              140.0,
+              139.0,
+              127.0,
+              126.0,
+              125.0,
+              112.0,
+              111.0,
+              109.0,
+              108.0,
+              103.0
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Record Count slipped 9.2% over the period.",
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.51,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "standard",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_to_text",
+        "cinematicLevel": 0.55
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Growth is being purchased through margin sacrifice",
+        "evidence": "Record Count comparison by Business Unit",
+        "implication": "Growth is being purchased through margin sacrifice — each incremental unit of Revenue is converting to less Profit.",
+        "action": "",
+        "confidence": 0.626,
+        "evidenceList": [
+          "Record Count comparison by Business Unit",
+          "Revenue is rising while Profit is falling.",
+          "Record Count is holding broadly flat, with the forecast pointing to a downturn of about 36% ahead."
+        ]
+      },
+      "transitionSubtitle": "Key Business Insights",
+      "storyRole": "evidence"
+    },
+    {
+      "id": "slide_leadership_decision",
+      "type": "decisionRecommendation",
+      "title": "The Decision",
+      "subtitle": "Build a new growth engine.",
+      "leadershipDecision": {
+        "recommendedAction": "Build a new growth engine",
+        "why": "No organic growth signal exists in the current portfolio.",
+        "expectedImpact": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+        "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+        "costOfInaction": "If no action is taken, a slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+        "confidence": 42.9,
+        "confidenceLabel": "Low",
+        "impact": "High",
+        "urgency": "moderate",
+        "supportingEvidence": [
+          "",
+          "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline."
+        ],
+        "alternativeAction": "Continue optimising the existing base",
+        "sufficient": true,
+        "score": 6.91,
+        "opportunities": [],
+        "evidenceCount": 3,
+        "evidenceChain": [
+          "Cost of inaction",
+          "",
+          "Leadership Decision"
+        ],
+        "evidenceItems": [
+          "Cost of inaction",
+          "Profit decline concentrated in IT"
+        ],
+        "traceabilityScore": 100,
+        "confidenceTraceability": {
+          "available": true,
+          "score": 42.9,
+          "label": "Low",
+          "sources": [
+            {
+              "source": "Forecast Confidence",
+              "value": 71.5
+            },
+            {
+              "source": "Entity Confidence",
+              "value": 35.0
+            },
+            {
+              "source": "Risk Confidence",
+              "value": 83.0
+            },
+            {
+              "source": "Opportunity Confidence",
+              "value": 30.0
+            }
+          ],
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (72/100), used only to corroborate.",
+            "Limited opportunity sample — no material growth signal to corroborate the action.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ]
+        },
+        "challenge": {
+          "whyThis": "Recommended: Build a new growth engine. Across departments, job families and teams, workforce health and capability has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatWouldChange": [
+            "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+            "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+          ],
+          "evidence": [
+            "",
+            "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline."
+          ]
+        },
+        "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+        "timeHorizon": "12–24 months",
+        "outcomeScenarios": {
+          "best": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "base": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+          "worst": "No measurable improvement — Profit remains flat.",
+          "uncertain": true
+        },
+        "inactionExpansion": [
+          "The business remains flat — Profit does not grow.",
+          "No durable growth engine forms."
+        ],
+        "executiveQuestions": {
+          "whyThis": "Recommended: Build a new growth engine. Across departments, job families and teams, workforce health and capability has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+          "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned.",
+          "whatIfWeWait": "If we wait: The business remains flat — Profit does not grow. No durable growth engine forms.",
+          "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+          "whatToExpect": "Realistically: Profit growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months)."
+        },
+        "actionPlan": {
+          "nextStep": "Launch a growth-engine validation experiment",
+          "owner": "Marketing",
+          "review": "30-day",
+          "validationFirst": true,
+          "actions": [
+            {
+              "title": "Launch a growth-engine validation experiment",
+              "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+              "priority": "high",
+              "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+              "owner": "Marketing",
+              "phase": "0–30",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Profit decline concentrated in IT"
+              ]
+            },
+            {
+              "title": "Run a pilot and instrument leading indicators",
+              "description": "Stand up the pilot and put leading-indicator tracking in place.",
+              "priority": "high",
+              "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+              "owner": "Strategy",
+              "phase": "30–60",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Profit decline concentrated in IT"
+              ]
+            },
+            {
+              "title": "Define leading and lagging success metrics",
+              "description": "Agree the KPIs the pilot will be judged on.",
+              "priority": "medium",
+              "rationale": "A plan without measurable success criteria cannot be reviewed.",
+              "owner": "Operations",
+              "phase": "0–30",
+              "linkedEvidence": []
+            },
+            {
+              "title": "Review pilot results before committing further investment",
+              "description": "Make an evidence-based go / no-go call after the pilot.",
+              "priority": "medium",
+              "rationale": "Investing ahead of evidence risks misallocating capital.",
+              "owner": "Leadership",
+              "phase": "60–90",
+              "linkedEvidence": [
+                "",
+                "Cost of inaction",
+                "Profit decline concentrated in IT"
+              ]
+            }
+          ],
+          "successMetrics": {
+            "leading": [
+              "New customer acquisition"
+            ],
+            "lagging": [
+              "Profit growth"
+            ],
+            "note": ""
+          }
+        }
+      },
+      "speakerNotes": "If no action is taken, a slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+      "storyRole": "decision"
+    },
+    {
+      "id": "slide_outcome_scenarios",
+      "type": "outcomeScenarios",
+      "title": "What To Expect If We Act",
+      "subtitle": "Build a new growth engine · Low confidence · 12–24 months.",
+      "cases": [
+        {
+          "label": "best",
+          "narrative": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Profit growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "base",
+          "narrative": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Profit growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        },
+        {
+          "label": "worst",
+          "narrative": "No measurable improvement — Profit remains flat.",
+          "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+          "downside": "The investment produces no measurable lift.",
+          "riskDrivers": [
+            "Confidence is low — treat these scenarios as directional only.",
+            "The Profit growth signal is early and unproven.",
+            "Building a new engine takes time before any lift appears."
+          ],
+          "likelihood": "uncertain"
+        }
+      ],
+      "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "inactionExpansion": [
+        "The business remains flat — Profit does not grow.",
+        "No durable growth engine forms."
+      ],
+      "uncertain": true,
+      "insufficient": false,
+      "speakerNotes": "Realistically: Profit growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months).",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_execution_roadmap",
+      "type": "executionRoadmap",
+      "title": "Execution Roadmap — The First 90 Days",
+      "subtitle": "Build a new growth engine · Owner: Marketing · 12–24 months.",
+      "objective": "Build a new growth engine — Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "owner": "Marketing",
+      "validationFirst": true,
+      "milestones": [
+        {
+          "window": "Days 0–30",
+          "focus": "Validate the opportunity",
+          "actions": [
+            "Launch a growth-engine validation experiment",
+            "Define leading and lagging success metrics"
+          ],
+          "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+        },
+        {
+          "window": "Days 30–60",
+          "focus": "Launch a pilot",
+          "actions": [
+            "Run a pilot and instrument leading indicators"
+          ],
+          "exitCriteria": "Pilot is live with leading indicators instrumented."
+        },
+        {
+          "window": "Days 60–90",
+          "focus": "Measure results",
+          "actions": [
+            "Review pilot results before committing further investment"
+          ],
+          "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+        }
+      ],
+      "successMetrics": {
+        "leading": [
+          "New customer acquisition"
+        ],
+        "lagging": [
+          "Profit growth"
+        ],
+        "note": ""
+      },
+      "reviewSchedule": [
+        {
+          "at": "30-day",
+          "focus": "Execution check",
+          "questions": [
+            "Is execution actually happening?",
+            "Are the milestones on schedule?"
+          ]
+        },
+        {
+          "at": "90-day",
+          "focus": "Early outcome check",
+          "questions": [
+            "Is execution actually happening?",
+            "Is the expected outcome starting to appear?"
+          ]
+        },
+        {
+          "at": "180-day",
+          "focus": "Strategy review",
+          "questions": [
+            "Is the expected outcome starting to appear?",
+            "Should the strategy change based on what we've learned?"
+          ]
+        }
+      ],
+      "speakerNotes": "Build a new growth engine — Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "storyRole": "action"
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Profit Forecast",
+      "model": "Mamba SSM",
+      "metric": "Profit",
+      "forecastDays": 360,
+      "confidenceInterval": true,
+      "artifactId": "artifact-profit",
+      "forecastMeta": {
+        "model": "Mamba SSM",
+        "model_id": "exponential_smoothing_fallback",
+        "horizon_steps": 12,
+        "grain": "month",
+        "horizon_days": 360,
+        "horizon_label": "360 Days",
+        "confidence": 0.715,
+        "confidence_pct": 72,
+        "confidence_label": "high",
+        "interval_pct": 95
+      },
+      "summary": "Mamba SSM projects Profit to grow 44.2% over the next 12 months.",
+      "computedData": {
+        "historical": [
+          -977675774.93,
+          -842605188.83,
+          -934202334.16,
+          -781209040.3,
+          -711084065.54,
+          -685996119.99,
+          -738921184.91,
+          -685248661.0,
+          -677847011.33,
+          -724922720.0,
+          -622128557.11,
+          -695918402.65
+        ],
+        "forecast": [
+          -669810563.0318168,
+          -644196256.4609078,
+          -618581949.8899987,
+          -592967643.3190897,
+          -567353336.7481805,
+          -541739030.1772715,
+          -516124723.60636234,
+          -490510417.0354533,
+          -464896110.4645442,
+          -439281803.89363515,
+          -413667497.322726,
+          -388053190.7518169
+        ],
+        "lower": [
+          -773833750.5308436,
+          -748219443.9599346,
+          -722605137.3890254,
+          -696990830.8181164,
+          -671376524.2472073,
+          -645762217.6762983,
+          -620147911.1053891,
+          -594533604.5344801,
+          -568919297.963571,
+          -543304991.3926619,
+          -517690684.8217528,
+          -492076378.2508437
+        ],
+        "upper": [
+          -565787375.5327901,
+          -540173068.961881,
+          -514558762.3909719,
+          -488944455.8200629,
+          -463330149.24915373,
+          -437715842.6782447,
+          -412101536.10733557,
+          -386487229.53642654,
+          -360872922.9655174,
+          -335258616.3946084,
+          -309644309.82369924,
+          -284030003.25279015
+        ],
+        "labels": [
+          "2023-01-01",
+          "2023-02-01",
+          "2023-03-01",
+          "2023-04-01",
+          "2023-05-01",
+          "2023-06-01",
+          "2023-07-01",
+          "2023-08-01",
+          "2023-09-01",
+          "2023-10-01",
+          "2023-11-01",
+          "2023-12-01",
+          "2024-01-01",
+          "2024-02-01",
+          "2024-03-01",
+          "2024-04-01",
+          "2024-05-01",
+          "2024-06-01",
+          "2024-07-01",
+          "2024-08-01",
+          "2024-09-01",
+          "2024-10-01",
+          "2024-11-01",
+          "2024-12-01"
+        ]
+      },
+      "speakerNotes": "",
+      "figureId": "profit",
+      "scenarioBest": -284030003.25,
+      "scenarioWorst": -492076378.25,
+      "density": "standard",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "balanced",
+        "hierarchy": "supporting",
+        "density": "standard",
+        "pacingRole": "close",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "Profit growth is becoming increasingly concentrated",
+        "evidence": "Mamba SSM projects Profit to grow 44.2% over the next 12 months.",
+        "implication": "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+        "action": "",
+        "confidence": 0.83,
+        "evidenceList": [
+          "Mamba SSM projects Profit to grow 44.2% over the next 12 months.",
+          "Revenue is rising while Profit is falling.",
+          "",
+          "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline."
+        ]
+      },
+      "transitionSubtitle": "The Recovery Path",
+      "storyRole": "appendix"
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": false,
+  "narrativeArc": {
+    "archetype_id": "turnaround",
+    "title": "Performance Review",
+    "total_insights": 4,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "What Is Working",
+        "headline": "Not everything is in decline — this is the base to build on.",
+        "insights": [],
+        "narrative_hook": "But the full picture is more complicated."
+      },
+      {
+        "act_id": "complication",
+        "label": "What Is Failing",
+        "headline": "These metrics are dragging performance and need priority attention.",
+        "insights": [],
+        "narrative_hook": "A clear recovery path exists."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Recovery Path",
+        "headline": "Forecast and the actions that convert this situation into a turnaround.",
+        "insights": [],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [],
+  "recommendations": [
+    {
+      "title": "Evidence does not support a single entity-level intervention",
+      "detail": "Evidence does not support a single entity-level intervention for Profit; the movement is broad-based churn (no dominant members). Monitor before acting."
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Profit is mixed — strength and weakness coexist. Profit decline is concentrated — IT alone drove 67% of the change MoM. A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+      "keyTakeaways": [
+        "Profit is mixed — strength and weakness coexist.",
+        "Profit decline is concentrated — IT alone drove 67% of the change MoM.",
+        "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+        "",
+        ""
+      ],
+      "confidence": 0.801
+    },
+    "drivers": [
+      {
+        "title": "IT — Profit decline driver",
+        "type": "concentration",
+        "contributionPct": 66.9,
+        "direction": "negative",
+        "confidence": 0.83,
+        "evidence": "Profit decline is concentrated — IT alone drove 67% of the change MoM.",
+        "metric": "Profit",
+        "dimensionValue": "IT"
+      },
+      {
+        "title": "IT — Profit decline driver",
+        "type": "decline",
+        "contributionPct": 66.9,
+        "direction": "negative",
+        "confidence": 0.83,
+        "evidence": "Profit decline was primarily driven by IT, which contributed 67% of total Profit decline MoM.",
+        "metric": "Profit",
+        "dimensionValue": "IT"
+      },
+      {
+        "title": "LPG — Profit decline driver",
+        "type": "decline",
+        "contributionPct": 56.8,
+        "direction": "negative",
+        "confidence": 0.78,
+        "evidence": "Profit decline was also driven by LPG, which contributed 57% of total Profit decline MoM.",
+        "metric": "Profit",
+        "dimensionValue": "LPG"
+      },
+      {
+        "title": "Refinery — Profit decline driver",
+        "type": "decline",
+        "contributionPct": 35.1,
+        "direction": "negative",
+        "confidence": 0.68,
+        "evidence": "Profit decline was also driven by Refinery, which contributed 35% of total Profit decline MoM.",
+        "metric": "Profit",
+        "dimensionValue": "Refinery"
+      }
+    ],
+    "risks": [
+      {
+        "title": "Profit decline concentrated in IT",
+        "type": "concentration",
+        "severity": 0.519,
+        "severityLabel": "moderate",
+        "confidence": 0.83,
+        "impact": "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Profit decline is concentrated — IT alone drove 67% of the change MoM.",
+          "IT contributed 67% of Profit decline MoM."
+        ],
+        "metric": "Profit"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Diversify Profit beyond IT",
+        "type": "diversification",
+        "action": "",
+        "rationale": "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+        "expectedImpact": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+        "urgency": "moderate",
+        "confidence": 0.83,
+        "metric": "Profit",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Profit decline concentrated in IT"
+        ],
+        "supportingForecasts": [
+          ""
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Profit",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": 44.2,
+      "horizon": 12,
+      "confidence": 0.715,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": -284030003.25,
+        "worst": -492076378.25,
+        "text": "Best case -284,030,003, worst case -492,076,378."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Build a new growth engine",
+      "why": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+      "costOfInaction": "If no action is taken, a slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+      "confidence": 42.9,
+      "confidenceLabel": "Low",
+      "impact": "High",
+      "urgency": "moderate",
+      "supportingEvidence": [
+        "",
+        "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline."
+      ],
+      "alternativeAction": "Continue optimising the existing base",
+      "sufficient": true,
+      "score": 6.91,
+      "opportunities": [],
+      "evidenceCount": 3,
+      "evidenceChain": [
+        "Cost of inaction",
+        "",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Cost of inaction",
+        "Profit decline concentrated in IT"
+      ],
+      "traceabilityScore": 100,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 42.9,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 71.5
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 83.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 30.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (72/100), used only to corroborate.",
+          "Limited opportunity sample — no material growth signal to corroborate the action.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Build a new growth engine. Across departments, job families and teams, workforce health and capability has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatWouldChange": [
+          "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+          "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+        ],
+        "evidence": [
+          "",
+          "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline."
+        ]
+      },
+      "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "timeHorizon": "12–24 months",
+      "outcomeScenarios": {
+        "best": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "base": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+        "worst": "No measurable improvement — Profit remains flat.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The business remains flat — Profit does not grow.",
+        "No durable growth engine forms."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Build a new growth engine. Across departments, job families and teams, workforce health and capability has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned.",
+        "whatIfWeWait": "If we wait: The business remains flat — Profit does not grow. No durable growth engine forms.",
+        "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+        "whatToExpect": "Realistically: Profit growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months)."
+      },
+      "actionPlan": {
+        "nextStep": "Launch a growth-engine validation experiment",
+        "owner": "Marketing",
+        "review": "30-day",
+        "validationFirst": true,
+        "actions": [
+          {
+            "title": "Launch a growth-engine validation experiment",
+            "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+            "priority": "high",
+            "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+            "owner": "Marketing",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Profit decline concentrated in IT"
+            ]
+          },
+          {
+            "title": "Run a pilot and instrument leading indicators",
+            "description": "Stand up the pilot and put leading-indicator tracking in place.",
+            "priority": "high",
+            "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+            "owner": "Strategy",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Profit decline concentrated in IT"
+            ]
+          },
+          {
+            "title": "Define leading and lagging success metrics",
+            "description": "Agree the KPIs the pilot will be judged on.",
+            "priority": "medium",
+            "rationale": "A plan without measurable success criteria cannot be reviewed.",
+            "owner": "Operations",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Review pilot results before committing further investment",
+            "description": "Make an evidence-based go / no-go call after the pilot.",
+            "priority": "medium",
+            "rationale": "Investing ahead of evidence risks misallocating capital.",
+            "owner": "Leadership",
+            "phase": "60–90",
+            "linkedEvidence": [
+              "",
+              "Cost of inaction",
+              "Profit decline concentrated in IT"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "New customer acquisition"
+          ],
+          "lagging": [
+            "Profit growth"
+          ],
+          "note": ""
+        }
+      }
+    }
+  },
+  "presentationQualityAudit": {
+    "descriptive": 2,
+    "diagnostic": 3,
+    "predictive": 0,
+    "prescriptive": 2,
+    "quality_score": 0.714,
+    "valid_slides": 5,
+    "total_slides": 7,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_chart_1",
+        "type": "chart",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 1200.0,
+      "delta_pct": null,
+      "forecast_value": 59.49,
+      "forecast_growth": -36.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 13855.25,
+      "delta_pct": 3.2,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "cost",
+      "metric": "Cost",
+      "value": 9077772916.0,
+      "delta_pct": 11.9,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "profit",
+      "metric": "Profit",
+      "value": -9077759060.75,
+      "delta_pct": -11.9,
+      "forecast_value": -388053190.75,
+      "forecast_growth": 44.2,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "profit",
+      "metric": "Profit",
+      "value": -9077759060.75,
+      "delta_pct": -11.9,
+      "forecast_value": -388053190.75,
+      "forecast_growth": 44.2,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  },
+  "bundleId": "af7f63db18b9",
+  "datasetId": "csv:/app/uploads/db2af21d-dea5-48f5-83c7-f800ac991a7a_hr_data.csv",
+  "entityRootCause": {
+    "metric": "Profit",
+    "headline": "Profit: insufficient dimensional data for an entity-level explanation.",
+    "stasis": null,
+    "attributions": [],
+    "chain": {
+      "observation": "Profit change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "No dimensional attribution available.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [],
+    "recommendations": [
+      "Evidence does not support a single entity-level intervention for Profit; the movement is broad-based churn (no dominant members). Monitor before acting."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "strategic_stagnation",
+    "legacyArchetype": "steady_state",
+    "headline": "Workforce Health And Capability Has Plateaued",
+    "executivePosition": "Across departments, job families and teams, workforce health and capability has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Profit: insufficient dimensional data for an entity-level explanation.",
+    "decision": {
+      "optionA": "Build a new growth engine",
+      "optionB": "Continue optimising the existing base",
+      "chosen": "A",
+      "reason": "No organic growth signal exists in the current portfolio.",
+      "supporting": []
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "Movement below noise → strategic_stagnation (broadly unchanged)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Build a new growth engine",
+    "optionB": "Continue optimising the existing base",
+    "chosen": "A",
+    "reason": "No organic growth signal exists in the current portfolio.",
+    "supporting": []
+  },
+  "headline": "Workforce Health And Capability Has Plateaued",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 1,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.61,
+    "signalDensity": 0.714,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "What Is Working",
+      "What Is Failing",
+      "Key Business Insights",
+      "The Recovery Path"
+    ],
+    "removedCharts": [],
+    "keptKpis": [],
+    "finalSlideCount": 7
+  },
+  "decisionIntelligence": {
+    "metric": "Profit",
+    "sufficient": true,
+    "recommendedAction": "Build a new growth engine",
+    "alternativeAction": "Continue optimising the existing base",
+    "costOfInaction": {
+      "metric": "Profit",
+      "expectedErosion": "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+      "forecastSupport": "",
+      "riskSupport": "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+      "severity": "moderate",
+      "summary": "If no action is taken, a slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline."
+    },
+    "decisionConfidence": {
+      "score": 42.9,
+      "label": "Low",
+      "forecastConfidence": 71.5,
+      "entityConfidence": 35.0,
+      "riskCertainty": 83.0,
+      "opportunityQuality": 30.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (72/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 10.0,
+      "confidence": 4.29,
+      "urgency": 5.0,
+      "reversibility": 4.0,
+      "executionDifficulty": 4.0,
+      "strategicAlignment": 10.0,
+      "overall": 6.91
+    },
+    "expectedOutcome": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+    "supportingEvidence": [
+      "",
+      "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline."
+    ],
+    "recommendedOption": {
+      "title": "Build a new growth engine",
+      "description": "No organic growth signal exists in the current portfolio.",
+      "expectedImpact": "Reduces the exposure of projected Profit performance to a single point of failure, narrowing downside risk.",
+      "expectedDownside": "Execution risk and near-term resource diversion before the payoff lands. Forgoes the alternative: continue optimising the existing base.",
+      "confidence": 0.43,
+      "urgency": "moderate",
+      "supportingEvidence": [
+        "",
+        "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline."
+      ],
+      "score": 6.91,
+      "rationale": "Across departments, job families and teams, workforce health and capability has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Continue optimising the existing base",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: build a new growth engine.",
+      "confidence": 0.23,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No organic growth signal exists in the current portfolio."
+    },
+    "opportunities": [],
+    "archetype": "strategic_stagnation",
+    "headline": "Workforce Health And Capability Has Plateaued",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "Workforce Health And Capability Has Plateaued",
+          "confidence": 0.43,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Build a new growth engine",
+          "description": "No organic growth signal exists in the current portfolio.",
+          "confidence": 0.43,
+          "source": "decision_package"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "If no action is taken, a slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "risk_0",
+          "type": "risk",
+          "title": "Profit decline concentrated in IT",
+          "description": "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+          "confidence": 0.83,
+          "source": "risk_engine"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 43/100 (Low)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is available (72/100), used only to corroborate.; Limited opportunity sample — no material growth signal to corroborate the action.; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.43,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 72/100",
+          "description": "",
+          "confidence": 0.71,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 83/100",
+          "description": "",
+          "confidence": 0.83,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 30/100",
+          "description": "",
+          "confidence": 0.3,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "forecast",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_0",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": "forecast",
+        "opportunity": null,
+        "decision": "decision",
+        "order": [
+          "risk_inaction",
+          "forecast",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 3,
+      "traceabilityScore": 100
+    },
+    "traceability": {
+      "overall": 100,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": 1.0,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 1.0,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 1.0,
+        "decision": 1.0,
+        "forecast": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Build a new growth engine. Across departments, job families and teams, workforce health and capability has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatWouldChange": [
+        "A sustained decline (rather than a flat trajectory) would shift the priority to defending the base.",
+        "A concentrated, durable growth driver emerging in the existing base would favour doubling down rather than building new."
+      ],
+      "evidence": [
+        "",
+        "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline."
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 42.9,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 71.5
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 83.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 30.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (72/100), used only to corroborate.",
+        "Limited opportunity sample — no material growth signal to corroborate the action.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Cost of inaction",
+      "Profit decline concentrated in IT"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": "forecast",
+      "opportunity": null,
+      "decision": "decision",
+      "order": [
+        "risk_inaction",
+        "forecast",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Profit",
+    "scenario": {
+      "name": "Build a new growth engine",
+      "description": "Workforce Health And Capability Has Plateaued",
+      "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "bestCase": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+      "baseCase": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "worstCase": "No measurable improvement — Profit remains flat.",
+      "confidence": "Low",
+      "timeHorizon": "12–24 months"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Profit growth momentum is restored as new channels take hold. (uncertain on current evidence)",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Profit growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "base",
+        "narrative": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Profit growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "worst",
+        "narrative": "No measurable improvement — Profit remains flat.",
+        "upside": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+        "downside": "The investment produces no measurable lift.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "The Profit growth signal is early and unproven.",
+          "Building a new engine takes time before any lift appears."
+        ],
+        "likelihood": "uncertain"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Build a new growth engine",
+      "expectedBenefit": "New growth channels (e.g. the emerging segment) emerge and start to compound.",
+      "costOfInaction": "If no action is taken, a slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+      "expectedTimeToEffect": "12–24 months",
+      "confidence": "Low",
+      "evidenceLinks": [
+        "",
+        "Cost of inaction",
+        "Profit decline concentrated in IT"
+      ]
+    },
+    "inactionExpansion": [
+      "The business remains flat — Profit does not grow.",
+      "No durable growth engine forms."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Build a new growth engine. Across departments, job families and teams, workforce health and capability has held broadly flat over the period. Profit moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned.",
+      "whatIfWeWait": "If we wait: The business remains flat — Profit does not grow. No durable growth engine forms.",
+      "whatIfAlternative": "Why not continue optimising the existing base? Because no organic growth signal exists, the largest market is flat, and the evidence favours building new growth over optimising a base that is already stable.",
+      "whatToExpect": "Realistically: Profit growth resumes slowly; the flat trajectory begins to lift. (confidence Low, horizon 12–24 months)."
+    },
+    "uncertain": true,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Build a new growth engine",
+      "expectedOutcome": "Profit growth resumes slowly; the flat trajectory begins to lift.",
+      "confidence": "Low",
+      "timeHorizon": "12–24 months",
+      "uncertain": true,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Build a new growth engine",
+    "objective": "Build a new growth engine — Profit growth resumes slowly; the flat trajectory begins to lift.",
+    "ownerType": "Marketing",
+    "timeHorizon": "12–24 months",
+    "actions": [
+      {
+        "title": "Launch a growth-engine validation experiment",
+        "description": "Run a time-boxed, low-cost experiment to test the the strongest segment growth hypothesis.",
+        "priority": "high",
+        "rationale": "the strongest segment identified as the strongest emerging opportunity.",
+        "owner": "Marketing",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Profit decline concentrated in IT"
+        ]
+      },
+      {
+        "title": "Run a pilot and instrument leading indicators",
+        "description": "Stand up the pilot and put leading-indicator tracking in place.",
+        "priority": "high",
+        "rationale": "Leading indicators reveal traction before lagging revenue moves.",
+        "owner": "Strategy",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Profit decline concentrated in IT"
+        ]
+      },
+      {
+        "title": "Define leading and lagging success metrics",
+        "description": "Agree the KPIs the pilot will be judged on.",
+        "priority": "medium",
+        "rationale": "A plan without measurable success criteria cannot be reviewed.",
+        "owner": "Operations",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Review pilot results before committing further investment",
+        "description": "Make an evidence-based go / no-go call after the pilot.",
+        "priority": "medium",
+        "rationale": "Investing ahead of evidence risks misallocating capital.",
+        "owner": "Leadership",
+        "phase": "60–90",
+        "linkedEvidence": [
+          "",
+          "Cost of inaction",
+          "Profit decline concentrated in IT"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Validate the opportunity",
+        "actions": [
+          "Launch a growth-engine validation experiment",
+          "Define leading and lagging success metrics"
+        ],
+        "exitCriteria": "Hypothesis and success metrics agreed; a low-cost experiment is scoped."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Launch a pilot",
+        "actions": [
+          "Run a pilot and instrument leading indicators"
+        ],
+        "exitCriteria": "Pilot is live with leading indicators instrumented."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Measure results",
+        "actions": [
+          "Review pilot results before committing further investment"
+        ],
+        "exitCriteria": "An evidence-based go / no-go decision on further investment is made."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "New customer acquisition"
+      ],
+      "lagging": [
+        "Profit growth"
+      ],
+      "note": ""
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": true,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Build a new growth engine",
+      "nextStep": "Launch a growth-engine validation experiment",
+      "owner": "Marketing",
+      "review": "30-day",
+      "validationFirst": true,
+      "sufficient": true
+    }
+  },
+  "storyPlan": {
+    "subject": "Profit",
+    "thesisHeadline": "Workforce Health And Capability Has Plateaued",
+    "archetype": "strategic_stagnation",
+    "beatCount": 6,
+    "beats": [
+      {
+        "role": "opening",
+        "archetype": "hero",
+        "renderType": "hero",
+        "headline": "Workforce Health And Capability Has Plateaued",
+        "support": [
+          "Profit is mixed — strength and weakness coexist."
+        ],
+        "nodeIds": [],
+        "priority": 1.0,
+        "focus": null,
+        "weight": 3
+      },
+      {
+        "role": "situation",
+        "archetype": "big_number",
+        "renderType": "stat",
+        "headline": "Profit decline is concentrated — IT alone drove 67% of the change MoM.",
+        "support": [],
+        "nodeIds": [
+          "fact_1"
+        ],
+        "priority": 0.95,
+        "focus": "67%",
+        "weight": 3
+      },
+      {
+        "role": "complication",
+        "archetype": "risk",
+        "renderType": "risk",
+        "headline": "Profit decline concentrated in IT",
+        "support": [
+          "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline."
+        ],
+        "nodeIds": [
+          "risk_0"
+        ],
+        "priority": 0.85,
+        "focus": "moderate",
+        "weight": 2
+      },
+      {
+        "role": "evidence",
+        "archetype": "comparison",
+        "renderType": "comparison",
+        "headline": "Profit decline is concentrated — IT alone drove 67% of the change MoM.",
+        "support": [],
+        "nodeIds": [
+          "driver_0",
+          "ev_d0"
+        ],
+        "priority": 0.78,
+        "focus": "67%",
+        "weight": 2
+      },
+      {
+        "role": "decision",
+        "archetype": "decision",
+        "renderType": "decision",
+        "headline": "Diversify Profit beyond IT",
+        "support": [
+          "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline."
+        ],
+        "nodeIds": [],
+        "priority": 0.92,
+        "focus": null,
+        "weight": 3
+      }
+    ]
+  },
+  "storyArc": [
+    "opening",
+    "situation",
+    "complication",
+    "evidence",
+    "decision",
+    "appendix"
+  ],
+  "canonicalConfidence": {
+    "score": 42.9,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 2,
+    "supported": 2,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 100,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "presentation": [
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "pruned 1 vanity KPI tile(s)",
+        "removed manufactured 'Number to Watch' stat slide",
+        "reconciled hero subtitle/description to the headline"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "Workforce Health And Capability Has Plateaued",
+    "situation": {
+      "currentState": "Profit is mixed — strength and weakness coexist.",
+      "trendState": "stable",
+      "confidence": 0.801
+    },
+    "supportingPoints": [
+      "Profit decline is concentrated — IT alone drove 67% of the change MoM.",
+      "A slowdown in IT would materially reduce Profit over the next 12 months, since it accounts for 67% of the decline.",
+      "Profit is projected to grow 44% over the next 12 months."
+    ],
+    "businessConsequence": "Profit is mixed — strength and weakness coexist.",
+    "confidence": 0.83,
+    "whatIsHappening": "Profit is mixed — strength and weakness coexist.",
+    "whyItMatters": "Profit is mixed — strength and weakness coexist.",
+    "whatToDo": "Diversify Profit beyond IT.",
+    "lead": "whatToDo"
+  }
+}

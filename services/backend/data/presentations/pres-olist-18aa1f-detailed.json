@@ -1,0 +1,1135 @@
+{
+  "presentationId": "pres-olist-18aa1f-detailed",
+  "title": "Business Analytics Report",
+  "subtitle": "Growth Story",
+  "theme": {
+    "themeId": "boardroom_light"
+  },
+  "archetype": "growth_story",
+  "verbosity": "detailed",
+  "density": "compact",
+  "slideCount": 12,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Growth Story",
+      "description": "This Business review centres on freight value (+238%), with supporting indicators across 0 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "July 01, 2026",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation"
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "title": "What This Means",
+      "subtitle": "Drivers, risks and recommended actions",
+      "decision": {
+        "briefing": {
+          "summary": "Revenue is growing, with clear contributing drivers. Revenue growth is concentrated — delivered alone drove 98% of the change YoY. Revenue growth relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+          "keyTakeaways": [
+            "Revenue is growing, with clear contributing drivers.",
+            "Revenue growth is concentrated — delivered alone drove 98% of the change YoY.",
+            "Revenue growth relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+            "Recommended: Increase investment in delivered to compound its contribution to Revenue growth. Pair the investment with diversification so the 219908% projection does not depend on delivered alone.",
+            "Revenue is projected to grow 219908% over the next 12 months."
+          ],
+          "confidence": 0.899
+        },
+        "drivers": [
+          {
+            "title": "delivered — Revenue growth driver",
+            "type": "concentration",
+            "contributionPct": 98.2,
+            "direction": "positive",
+            "confidence": 0.95,
+            "evidence": "Revenue growth is concentrated — delivered alone drove 98% of the change YoY.",
+            "metric": "Revenue",
+            "dimensionValue": "delivered"
+          },
+          {
+            "title": "Revenue growth driven by volume",
+            "type": "volume",
+            "contributionPct": 108.2,
+            "direction": "positive",
+            "confidence": 0.9,
+            "evidence": "Revenue growth was driven primarily by volume (Freight Value), which accounts for 108% of the change YoY.",
+            "metric": "Revenue",
+            "dimensionValue": null
+          },
+          {
+            "title": "delivered — Revenue growth driver",
+            "type": "growth",
+            "contributionPct": 98.2,
+            "direction": "positive",
+            "confidence": 0.95,
+            "evidence": "Revenue growth was primarily driven by delivered, which contributed 98% of total Revenue growth YoY.",
+            "metric": "Revenue",
+            "dimensionValue": "delivered"
+          }
+        ],
+        "risks": [
+          {
+            "title": "Revenue change depends almost entirely on volume",
+            "type": "dependency",
+            "severity": 0.841,
+            "severityLabel": "high",
+            "confidence": 0.9,
+            "impact": "Revenue growth relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+            "timeframe": "over the next 12 months",
+            "evidence": [
+              "Revenue growth was driven primarily by volume (Freight Value), which accounts for 108% of the change YoY.",
+              "volume accounts for 108% of the Revenue change."
+            ],
+            "metric": "Revenue"
+          },
+          {
+            "title": "Revenue outlook depends on delivered",
+            "type": "forecast",
+            "severity": 0.882,
+            "severityLabel": "high",
+            "confidence": 0.846,
+            "impact": "The projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+            "timeframe": "over the next 12 months",
+            "evidence": [
+              "Revenue growth is concentrated — delivered alone drove 98% of the change YoY.",
+              "delivered contributed 98% of Revenue growth YoY.",
+              "The projected 219908% Revenue growth assumes delivered keeps contributing."
+            ],
+            "metric": "Revenue"
+          }
+        ],
+        "recommendations": [
+          {
+            "title": "Accelerate Revenue growth through delivered",
+            "type": "growth",
+            "action": "Increase investment in delivered to compound its contribution to Revenue growth. Pair the investment with diversification so the 219908% projection does not depend on delivered alone.",
+            "rationale": "delivered contributed 98% of Revenue growth and the outlook is positive — Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936.",
+            "expectedImpact": "Moves Revenue toward the best case (~319,087) and away from the worst (~318,936).",
+            "urgency": "high",
+            "confidence": 0.898,
+            "metric": "Revenue",
+            "supportingDrivers": [
+              "Revenue growth is concentrated — delivered alone drove 98% of the change YoY."
+            ],
+            "supportingRisks": [
+              "Revenue outlook depends on delivered"
+            ],
+            "supportingForecasts": [
+              "Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936."
+            ]
+          },
+          {
+            "title": "Diversify Revenue beyond volume",
+            "type": "diversification",
+            "action": "Build secondary Revenue drivers so the outlook does not rest on volume.",
+            "rationale": "Revenue growth relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it. Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936.",
+            "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+            "urgency": "high",
+            "confidence": 0.9,
+            "metric": "Revenue",
+            "supportingDrivers": [],
+            "supportingRisks": [
+              "Revenue change depends almost entirely on volume"
+            ],
+            "supportingForecasts": [
+              "Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936."
+            ]
+          }
+        ],
+        "forecastOutlook": {
+          "metric": "Revenue",
+          "statement": "Revenue is projected to grow 219908% over the next 12 months.",
+          "growthPct": 219908.2,
+          "horizon": 12,
+          "confidence": 0.846,
+          "confidenceLabel": "high",
+          "scenarioRange": {
+            "best": 319087.41,
+            "worst": 318936.34,
+            "text": "Best case 319,087, worst case 318,936."
+          }
+        },
+        "fallback": null,
+        "emptyMessages": {
+          "drivers": "No material drivers identified.",
+          "risks": "No material risks identified.",
+          "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+          "briefing",
+          "drivers",
+          "risks",
+          "recommendations",
+          "forecast"
+        ]
+      },
+      "narrative": {
+        "headline": "What the numbers mean for the decisions ahead",
+        "evidence": "Revenue growth is concentrated — delivered alone drove 98% of the change YoY.",
+        "implication": "Revenue growth relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+        "action": "Increase investment in delivered to compound its contribution to Revenue growth. Pair the investment with diversification so the 219908% projection does not depend on delivered alone."
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_situation",
+      "act": "situation",
+      "label": "The Situation",
+      "title": "The Situation",
+      "headline": "Performance is up — here is what is driving it.",
+      "hook": "But every growth story has a complication.",
+      "points": []
+    },
+    {
+      "id": "slide_narrative",
+      "type": "narrative",
+      "title": "The Growth Story",
+      "text": "Momentum is the headline. Business performance tells a clear story. Freight Value increased 238.0% YoY. Revenue increased 219.9% YoY.",
+      "highlights": [
+        "Freight Value (+238%)",
+        "Revenue (+220%)",
+        "Record Count (+224%)"
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.43,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "text_to_aside",
+        "cinematicLevel": 0.39
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "The Growth Story",
+        "evidence": "Momentum is the headline. Business performance tells a clear story. Freight Value increased 238.0% YoY. Revenue increased 219.9% YoY.",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "id": "slide_stat",
+      "type": "stat",
+      "layout": "spotlight",
+      "emphasis": "hero",
+      "title": "The Standout Number",
+      "label": "Freight Value",
+      "value": "0.00",
+      "trend": "positive",
+      "context": "Freight Value increased 238.0% YoY.",
+      "supporting": [
+        "Revenue (+220%)",
+        "Record Count (+224%)"
+      ],
+      "change": 238.0,
+      "timeframe": "YoY",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.95,
+        "mood": "optimistic",
+        "hierarchy": "hero",
+        "density": "compact",
+        "pacingRole": "climax",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "stat_reveal",
+        "cinematicLevel": 1.0
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What The Standout Number tells us",
+        "evidence": "Freight Value increased 238.0% YoY.",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Freight Value +238.0%",
+      "kpis": [
+        {
+          "label": "Freight Value",
+          "value": "2.25M",
+          "trend": "positive",
+          "changePercent": 238.0,
+          "timeframe": "YoY",
+          "figureId": "freight_value"
+        },
+        {
+          "label": "Revenue",
+          "value": "$13.6M",
+          "trend": "positive",
+          "unit": "USD",
+          "changePercent": 219.9,
+          "timeframe": "YoY",
+          "figureId": "revenue"
+        },
+        {
+          "label": "Record Count",
+          "value": "112.7K",
+          "trend": "positive",
+          "changePercent": 224.3,
+          "timeframe": "YoY",
+          "figureId": "record_count"
+        },
+        {
+          "label": "Payment Installments",
+          "value": "0.00",
+          "trend": "neutral"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.57,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.56
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Freight Value +238.0%",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_complication",
+      "act": "complication",
+      "label": "The Complication",
+      "title": "The Complication",
+      "headline": "What could erode this momentum — and what to watch.",
+      "hook": "The data points to a clear path forward.",
+      "points": [],
+      "drivers": []
+    },
+    {
+      "id": "slide_insights",
+      "type": "insight",
+      "title": "Key Business Insights",
+      "insights": [
+        {
+          "text": "Revenue increased 219.9% YoY.",
+          "severity": "positive",
+          "source": "Revenue",
+          "tags": [
+            "growth_leader"
+          ]
+        },
+        {
+          "text": "SP accounts for 64% of Revenue ($8,753,396 of $13,591,644); lowest is AC ($267).",
+          "severity": "positive",
+          "source": "Revenue",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "SP accounts for 38% of Revenue ($5,202,955 of $13,591,644); lowest is RR ($7,829).",
+          "severity": "positive",
+          "source": "Revenue",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "Record Count increased 224.3% YoY.",
+          "severity": "positive",
+          "source": "Record Count",
+          "tags": [
+            "growth_leader"
+          ]
+        },
+        {
+          "text": "sao paulo accounts for 20% of Revenue ($2,702,878 of $13,591,644); lowest is palotina ($9.99).",
+          "severity": "positive",
+          "source": "Revenue",
+          "tags": [
+            "top_performer"
+          ]
+        },
+        {
+          "text": "Freight Value increased 238.0% YoY.",
+          "severity": "positive",
+          "source": "Freight Value",
+          "tags": [
+            "growth_leader"
+          ]
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.49,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "breather",
+        "layoutStyle": "analytical",
+        "attentionFlow": "card_grid",
+        "cinematicLevel": 0.35
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "What Key Business Insights tells us",
+        "evidence": "Revenue increased 219.9% YoY.",
+        "implication": "Revenue increased 219.9% YoY.",
+        "action": ""
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_resolution",
+      "act": "resolution",
+      "label": "The Resolution",
+      "title": "The Resolution",
+      "headline": "Where this trajectory leads and what to do to sustain it.",
+      "hook": "",
+      "points": [
+        "Revenue reports a year-over-year change of +220%, which is not a reliable figure: YoY magnitude +220% exceeds ±100% — likely a ratio denominator crossing zero; verify the base before reporting.",
+        "Record Count reports a year-over-year change of +224%, which is not a reliable figure: YoY magnitude +224% exceeds ±100% — likely a ratio denominator crossing zero; verify the base before reporting.",
+        "Freight Value reports a year-over-year change of +238%, which is not a reliable figure: YoY magnitude +238% exceeds ±100% — likely a ratio denominator crossing zero; verify the base before reporting."
+      ],
+      "forecastOutlook": "Revenue is on track to grow 219908.2% over the next 12 months, sustaining the year's momentum into the forecast window.",
+      "forecastBase": "The base-case projection confirms the growth trajectory over the next 12 months, with Revenue reaching $319K at the horizon. Mamba SSM models sustained historical momentum as the primary driver — this is the most likely outcome absent an exogenous disruption.",
+      "recommendations": [
+        {
+          "action": "Monitor Revenue for directional confirmation before committing resources — the signal is not yet decisive enough to act on.",
+          "expectedImpact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Revenue.",
+          "urgency": "high"
+        },
+        {
+          "action": "Monitor Record Count for directional confirmation before committing resources — the signal is not yet decisive enough to act on.",
+          "expectedImpact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Record Count.",
+          "urgency": "high"
+        },
+        {
+          "action": "Monitor Freight Value for directional confirmation before committing resources — the signal is not yet decisive enough to act on.",
+          "expectedImpact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Freight Value.",
+          "urgency": "high"
+        }
+      ]
+    },
+    {
+      "id": "slide_forecast",
+      "type": "forecast",
+      "title": "Revenue Forecast",
+      "model": "Mamba SSM",
+      "metric": "Revenue",
+      "forecastDays": 360,
+      "confidenceInterval": true,
+      "artifactId": "artifact-revenue",
+      "forecastMeta": {
+        "model": "Mamba SSM",
+        "model_id": "mamba",
+        "horizon_steps": 12,
+        "grain": "month",
+        "horizon_days": 360,
+        "horizon_label": "360 Days",
+        "confidence": 0.846,
+        "confidence_pct": 85,
+        "confidence_label": "high",
+        "interval_pct": 95
+      },
+      "summary": "Mamba SSM projects Revenue to grow 219908.2% over the next 12 months.",
+      "computedData": {
+        "historical": [
+          267.36,
+          49507.66,
+          10.9,
+          120312.87,
+          247303.02,
+          374344.3,
+          359927.23,
+          506071.14,
+          433038.6,
+          498031.48,
+          573971.68,
+          624401.6900000001,
+          664219.43,
+          1010271.37,
+          743914.17,
+          950030.36,
+          844178.71,
+          983213.44,
+          996647.75,
+          996517.68,
+          865124.31,
+          895507.22,
+          854686.33,
+          145.0
+        ],
+        "forecast": [
+          213700.15625,
+          667286.0,
+          798948.75,
+          632431.0625,
+          467013.15625,
+          772618.25,
+          687135.125,
+          572310.75,
+          846469.375,
+          707692.0,
+          351277.8125,
+          319011.875
+        ],
+        "lower": [
+          213624.609375,
+          667210.4375,
+          798873.1875,
+          632355.5,
+          466937.625,
+          772542.6875,
+          687059.5625,
+          572235.1875,
+          846393.8125,
+          707616.4375,
+          351202.28125,
+          318936.34375
+        ],
+        "upper": [
+          213775.703125,
+          667361.5625,
+          799024.3125,
+          632506.625,
+          467088.6875,
+          772693.8125,
+          687210.6875,
+          572386.3125,
+          846544.9375,
+          707767.5625,
+          351353.34375,
+          319087.40625
+        ],
+        "labels": [
+          "2016-09-01",
+          "2016-10-01",
+          "2016-12-01",
+          "2017-01-01",
+          "2017-02-01",
+          "2017-03-01",
+          "2017-04-01",
+          "2017-05-01",
+          "2017-06-01",
+          "2017-07-01",
+          "2017-08-01",
+          "2017-09-01",
+          "2017-10-01",
+          "2017-11-01",
+          "2017-12-01",
+          "2018-01-01",
+          "2018-02-01",
+          "2018-03-01",
+          "2018-04-01",
+          "2018-05-01",
+          "2018-06-01",
+          "2018-07-01",
+          "2018-08-01",
+          "2018-09-01",
+          "2018-10-01",
+          "2018-11-01",
+          "2018-12-01",
+          "2019-01-01",
+          "2019-02-01",
+          "2019-03-01",
+          "2019-04-01",
+          "2019-05-01",
+          "2019-06-01",
+          "2019-07-01",
+          "2019-08-01",
+          "2019-09-01"
+        ]
+      },
+      "speakerNotes": "",
+      "figureId": "revenue",
+      "scenarioBest": 319087.41,
+      "scenarioWorst": 318936.34,
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.38,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.54
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "Revenue growth is accelerating, with the forecast pointing to further growth of about 219908% ahead — though period-to-period swings make the path uncertain",
+        "evidence": "Mamba SSM projects Revenue to grow 219908.2% over the next 12 months.",
+        "implication": "The business relies heavily on delivered to drive Revenue, but that driver is now weakening.",
+        "action": "Increase investment in delivered to compound its contribution to Revenue growth. Pair the investment with diversification so the 219908% projection does not depend on delivered alone."
+      }
+    },
+    {
+      "id": "slide_recommendations",
+      "type": "recommendation",
+      "title": "Strategic Recommendations",
+      "recommendations": [
+        {
+          "title": "Accelerate Revenue Growth",
+          "description": "Accelerate Revenue investment to sustain the growth momentum and maximise peak-period returns.",
+          "priority": "high",
+          "impact": "high",
+          "effort": "medium"
+        },
+        {
+          "title": "Accelerate Record Count Growth",
+          "description": "Accelerate Record Count investment to sustain the growth momentum and maximise peak-period returns.",
+          "priority": "medium",
+          "impact": "medium",
+          "effort": "medium"
+        },
+        {
+          "title": "Accelerate Freight Value Growth",
+          "description": "Accelerate Freight Value investment to sustain the growth momentum and maximise peak-period returns.",
+          "priority": "medium",
+          "impact": "medium",
+          "effort": "medium"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.48,
+        "mood": "optimistic",
+        "hierarchy": "supporting",
+        "density": "compact",
+        "pacingRole": "build",
+        "layoutStyle": "analytical",
+        "attentionFlow": "list_flow",
+        "cinematicLevel": 0.35
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "What Strategic Recommendations tells us",
+        "evidence": "Accelerate Revenue Growth",
+        "implication": "Accelerate Revenue investment to sustain the growth momentum and maximise peak-period returns.",
+        "action": "Accelerate Revenue Growth"
+      }
+    },
+    {
+      "id": "slide_summary",
+      "type": "summary",
+      "title": "Key Takeaways",
+      "points": [
+        "Dataset: 112,650 records across 7 fields",
+        "Freight Value",
+        "Revenue",
+        "Record Count"
+      ],
+      "conclusion": "Freight Value increased 238.0% YoY.",
+      "speakerNotes": "",
+      "density": "compact",
+      "visualIntent": {
+        "visualWeight": 0.67,
+        "mood": "optimistic",
+        "hierarchy": "primary",
+        "density": "compact",
+        "pacingRole": "close",
+        "layoutStyle": "editorial",
+        "attentionFlow": "list_centered",
+        "cinematicLevel": 0.64
+      },
+      "act": "resolution",
+      "narrative": {
+        "headline": "What Key Takeaways tells us",
+        "evidence": "Dataset: 112,650 records across 7 fields",
+        "implication": "Freight Value increased 238.0% YoY.",
+        "action": ""
+      }
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": true,
+  "narrativeArc": {
+    "archetype_id": "growth_story",
+    "title": "Growth Story",
+    "total_insights": 3,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Situation",
+        "headline": "Performance is up — here is what is driving it.",
+        "insights": [],
+        "narrative_hook": "But every growth story has a complication."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Complication",
+        "headline": "What could erode this momentum — and what to watch.",
+        "insights": [],
+        "narrative_hook": "The data points to a clear path forward."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Resolution",
+        "headline": "Where this trajectory leads and what to do to sustain it.",
+        "insights": [
+          {
+            "metric": "Revenue",
+            "observation": "Revenue reports a year-over-year change of +220%, which is not a reliable figure: YoY magnitude +220% exceeds ±100% — likely a ratio denominator crossing zero; verify the base before reporting.",
+            "driver": "This is an analytics data-quality issue, not a business movement — a ratio whose denominator approaches or crosses zero produces an unbounded percentage.",
+            "impact": "Any planning impact cannot be assessed until the metric's base is corrected; the figure must not be reported to leadership as-is.",
+            "risk": "Reporting this value unqualified would misstate performance and erode trust in the numbers.",
+            "opportunity": "Fixing the metric definition (a stable, non-zero denominator) restores a usable signal.",
+            "recommendation": "Correct the Revenue calculation (guard the ratio base) before including it in any executive view; do not narrate the raw percentage.",
+            "severity": "high",
+            "confidence": 1.0,
+            "polarity": "neutral",
+            "category": "general",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "kpi_move"
+          },
+          {
+            "metric": "Record Count",
+            "observation": "Record Count reports a year-over-year change of +224%, which is not a reliable figure: YoY magnitude +224% exceeds ±100% — likely a ratio denominator crossing zero; verify the base before reporting.",
+            "driver": "This is an analytics data-quality issue, not a business movement — a ratio whose denominator approaches or crosses zero produces an unbounded percentage.",
+            "impact": "Any planning impact cannot be assessed until the metric's base is corrected; the figure must not be reported to leadership as-is.",
+            "risk": "Reporting this value unqualified would misstate performance and erode trust in the numbers.",
+            "opportunity": "Fixing the metric definition (a stable, non-zero denominator) restores a usable signal.",
+            "recommendation": "Correct the Record Count calculation (guard the ratio base) before including it in any executive view; do not narrate the raw percentage.",
+            "severity": "high",
+            "confidence": 0.979,
+            "polarity": "neutral",
+            "category": "general",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "kpi_move"
+          },
+          {
+            "metric": "Freight Value",
+            "observation": "Freight Value reports a year-over-year change of +238%, which is not a reliable figure: YoY magnitude +238% exceeds ±100% — likely a ratio denominator crossing zero; verify the base before reporting.",
+            "driver": "This is an analytics data-quality issue, not a business movement — a ratio whose denominator approaches or crosses zero produces an unbounded percentage.",
+            "impact": "Any planning impact cannot be assessed until the metric's base is corrected; the figure must not be reported to leadership as-is.",
+            "risk": "Reporting this value unqualified would misstate performance and erode trust in the numbers.",
+            "opportunity": "Fixing the metric definition (a stable, non-zero denominator) restores a usable signal.",
+            "recommendation": "Correct the Freight Value calculation (guard the ratio base) before including it in any executive view; do not narrate the raw percentage.",
+            "severity": "high",
+            "confidence": 0.784,
+            "polarity": "neutral",
+            "category": "general",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": null,
+            "source_kind": "kpi_move"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Revenue",
+      "observation": "Revenue reports a year-over-year change of +220%, which is not a reliable figure: YoY magnitude +220% exceeds ±100% — likely a ratio denominator crossing zero; verify the base before reporting.",
+      "driver": "This is an analytics data-quality issue, not a business movement — a ratio whose denominator approaches or crosses zero produces an unbounded percentage.",
+      "impact": "Any planning impact cannot be assessed until the metric's base is corrected; the figure must not be reported to leadership as-is.",
+      "risk": "Reporting this value unqualified would misstate performance and erode trust in the numbers.",
+      "opportunity": "Fixing the metric definition (a stable, non-zero denominator) restores a usable signal.",
+      "recommendation": "Correct the Revenue calculation (guard the ratio base) before including it in any executive view; do not narrate the raw percentage.",
+      "severity": "high",
+      "confidence": 1.0,
+      "polarity": "neutral",
+      "category": "general",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "kpi_move"
+    },
+    {
+      "metric": "Record Count",
+      "observation": "Record Count reports a year-over-year change of +224%, which is not a reliable figure: YoY magnitude +224% exceeds ±100% — likely a ratio denominator crossing zero; verify the base before reporting.",
+      "driver": "This is an analytics data-quality issue, not a business movement — a ratio whose denominator approaches or crosses zero produces an unbounded percentage.",
+      "impact": "Any planning impact cannot be assessed until the metric's base is corrected; the figure must not be reported to leadership as-is.",
+      "risk": "Reporting this value unqualified would misstate performance and erode trust in the numbers.",
+      "opportunity": "Fixing the metric definition (a stable, non-zero denominator) restores a usable signal.",
+      "recommendation": "Correct the Record Count calculation (guard the ratio base) before including it in any executive view; do not narrate the raw percentage.",
+      "severity": "high",
+      "confidence": 0.979,
+      "polarity": "neutral",
+      "category": "general",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "kpi_move"
+    },
+    {
+      "metric": "Freight Value",
+      "observation": "Freight Value reports a year-over-year change of +238%, which is not a reliable figure: YoY magnitude +238% exceeds ±100% — likely a ratio denominator crossing zero; verify the base before reporting.",
+      "driver": "This is an analytics data-quality issue, not a business movement — a ratio whose denominator approaches or crosses zero produces an unbounded percentage.",
+      "impact": "Any planning impact cannot be assessed until the metric's base is corrected; the figure must not be reported to leadership as-is.",
+      "risk": "Reporting this value unqualified would misstate performance and erode trust in the numbers.",
+      "opportunity": "Fixing the metric definition (a stable, non-zero denominator) restores a usable signal.",
+      "recommendation": "Correct the Freight Value calculation (guard the ratio base) before including it in any executive view; do not narrate the raw percentage.",
+      "severity": "high",
+      "confidence": 0.784,
+      "polarity": "neutral",
+      "category": "general",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": null,
+      "source_kind": "kpi_move"
+    }
+  ],
+  "recommendations": [
+    {
+      "metric": "Revenue",
+      "action": "Monitor Revenue for directional confirmation before committing resources — the signal is not yet decisive enough to act on.",
+      "rationale": "Revenue shows a neutral movement from its baseline, and the forecast projects continued growth of 219908.2% over the next 12 months (high confidence).",
+      "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Revenue.",
+      "urgency": "high",
+      "confidence": 0.96,
+      "confidence_label": "high",
+      "category": "general",
+      "polarity": "neutral"
+    },
+    {
+      "metric": "Record Count",
+      "action": "Monitor Record Count for directional confirmation before committing resources — the signal is not yet decisive enough to act on.",
+      "rationale": "Record Count shows a neutral movement from its baseline, and the forecast projects continued growth of 223936.0% over the next 12 months (high confidence).",
+      "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Record Count.",
+      "urgency": "high",
+      "confidence": 0.95,
+      "confidence_label": "high",
+      "category": "general",
+      "polarity": "neutral"
+    },
+    {
+      "metric": "Freight Value",
+      "action": "Monitor Freight Value for directional confirmation before committing resources — the signal is not yet decisive enough to act on.",
+      "rationale": "Freight Value shows a neutral movement from its baseline — a signal material enough to warrant a decision.",
+      "expected_impact": "Acting on early confirmation positions the business ahead of the move; waiting cedes the initiative on Freight Value.",
+      "urgency": "high",
+      "confidence": 0.78,
+      "confidence_label": "high",
+      "category": "general",
+      "polarity": "neutral"
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Revenue is growing, with clear contributing drivers. Revenue growth is concentrated — delivered alone drove 98% of the change YoY. Revenue growth relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+      "keyTakeaways": [
+        "Revenue is growing, with clear contributing drivers.",
+        "Revenue growth is concentrated — delivered alone drove 98% of the change YoY.",
+        "Revenue growth relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+        "Recommended: Increase investment in delivered to compound its contribution to Revenue growth. Pair the investment with diversification so the 219908% projection does not depend on delivered alone.",
+        "Revenue is projected to grow 219908% over the next 12 months."
+      ],
+      "confidence": 0.899
+    },
+    "drivers": [
+      {
+        "title": "delivered — Revenue growth driver",
+        "type": "concentration",
+        "contributionPct": 98.2,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Revenue growth is concentrated — delivered alone drove 98% of the change YoY.",
+        "metric": "Revenue",
+        "dimensionValue": "delivered"
+      },
+      {
+        "title": "Revenue growth driven by volume",
+        "type": "volume",
+        "contributionPct": 108.2,
+        "direction": "positive",
+        "confidence": 0.9,
+        "evidence": "Revenue growth was driven primarily by volume (Freight Value), which accounts for 108% of the change YoY.",
+        "metric": "Revenue",
+        "dimensionValue": null
+      },
+      {
+        "title": "delivered — Revenue growth driver",
+        "type": "growth",
+        "contributionPct": 98.2,
+        "direction": "positive",
+        "confidence": 0.95,
+        "evidence": "Revenue growth was primarily driven by delivered, which contributed 98% of total Revenue growth YoY.",
+        "metric": "Revenue",
+        "dimensionValue": "delivered"
+      }
+    ],
+    "risks": [
+      {
+        "title": "Revenue change depends almost entirely on volume",
+        "type": "dependency",
+        "severity": 0.841,
+        "severityLabel": "high",
+        "confidence": 0.9,
+        "impact": "Revenue growth relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Revenue growth was driven primarily by volume (Freight Value), which accounts for 108% of the change YoY.",
+          "volume accounts for 108% of the Revenue change."
+        ],
+        "metric": "Revenue"
+      },
+      {
+        "title": "Revenue outlook depends on delivered",
+        "type": "forecast",
+        "severity": 0.882,
+        "severityLabel": "high",
+        "confidence": 0.846,
+        "impact": "The projected 219908% Revenue growth rests on continued strength in delivered. A slowdown there would materially reduce projected Revenue over the next 12 months.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Revenue growth is concentrated — delivered alone drove 98% of the change YoY.",
+          "delivered contributed 98% of Revenue growth YoY.",
+          "The projected 219908% Revenue growth assumes delivered keeps contributing."
+        ],
+        "metric": "Revenue"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Accelerate Revenue growth through delivered",
+        "type": "growth",
+        "action": "Increase investment in delivered to compound its contribution to Revenue growth. Pair the investment with diversification so the 219908% projection does not depend on delivered alone.",
+        "rationale": "delivered contributed 98% of Revenue growth and the outlook is positive — Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936.",
+        "expectedImpact": "Moves Revenue toward the best case (~319,087) and away from the worst (~318,936).",
+        "urgency": "high",
+        "confidence": 0.898,
+        "metric": "Revenue",
+        "supportingDrivers": [
+          "Revenue growth is concentrated — delivered alone drove 98% of the change YoY."
+        ],
+        "supportingRisks": [
+          "Revenue outlook depends on delivered"
+        ],
+        "supportingForecasts": [
+          "Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936."
+        ]
+      },
+      {
+        "title": "Diversify Revenue beyond volume",
+        "type": "diversification",
+        "action": "Build secondary Revenue drivers so the outlook does not rest on volume.",
+        "rationale": "Revenue growth relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it. Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936.",
+        "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.9,
+        "metric": "Revenue",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Revenue change depends almost entirely on volume"
+        ],
+        "supportingForecasts": [
+          "Revenue is projected to grow 219908% over the next 12 months (high confidence); best case 319,087, worst case 318,936."
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Revenue",
+      "statement": "Revenue is projected to grow 219908% over the next 12 months.",
+      "growthPct": 219908.2,
+      "horizon": 12,
+      "confidence": 0.846,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 319087.41,
+        "worst": 318936.34,
+        "text": "Best case 319,087, worst case 318,936."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ]
+  },
+  "presentationQualityAudit": {
+    "descriptive": 3,
+    "diagnostic": 2,
+    "predictive": 0,
+    "prescriptive": 3,
+    "quality_score": 0.625,
+    "valid_slides": 5,
+    "total_slides": 8,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_narrative",
+        "type": "narrative",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_insights",
+        "type": "insight",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      },
+      {
+        "id": "slide_forecast",
+        "type": "forecast",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_recommendations",
+        "type": "recommendation",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_summary",
+        "type": "summary",
+        "class": "diagnostic",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": false
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 112650.0,
+      "delta_pct": 224.3,
+      "forecast_value": 2240.36,
+      "forecast_growth": 223936.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 13591643.7,
+      "delta_pct": 219.9,
+      "forecast_value": 319011.88,
+      "forecast_growth": 219908.2,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "freight_value",
+      "metric": "Freight Value",
+      "value": 2251909.54,
+      "delta_pct": 238.0,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 13591643.7,
+      "delta_pct": 219.9,
+      "forecast_value": 319011.88,
+      "forecast_growth": 219908.2,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  }
+}

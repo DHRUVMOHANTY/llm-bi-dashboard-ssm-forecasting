@@ -1,0 +1,7 @@
+{
+  "domain": "retail",
+  "subject_singular": "the retail business",
+  "subject_plural": "outlets and products",
+  "metric_noun": "sales",
+  "actor_terms": ["outlets", "products", "customers", "regions"]
+}

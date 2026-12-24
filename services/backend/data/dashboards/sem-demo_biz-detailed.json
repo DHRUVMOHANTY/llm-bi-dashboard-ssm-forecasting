@@ -1,0 +1,623 @@
+{
+    "dashboardId": "sem-demo_biz-detailed",
+    "title": "demo_biz Analytics",
+    "description": "Semantic dashboard generated from 3 business entities via the analytical runtime.",
+    "industry": "Business",
+    "datasetId": "demo_biz",
+    "source": {
+        "semantic": true,
+        "entities": [
+            "Customer",
+            "Order",
+            "Product"
+        ]
+    },
+    "theme": {
+        "themeId": "bloomberg_terminal"
+    },
+    "verbosity": "detailed",
+    "density": "compact",
+    "gridRowHeight": 72,
+    "gridMargin": 10,
+    "filters": [],
+    "sections": [
+        {
+            "id": "executive_summary",
+            "title": "Executive Summary",
+            "description": "Top-line semantic metrics"
+        },
+        {
+            "id": "analytics",
+            "title": "Analytics",
+            "description": "Trend and breakdown analysis"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "kpi_revenue",
+            "type": "kpi",
+            "section": "executive_summary",
+            "title": "Revenue",
+            "metric": "Revenue",
+            "aggregation": "SUM",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "changePercent": 145.16
+            },
+            "computedData": {
+                "value": 25200.0,
+                "changePercent": 145.2,
+                "sparkline": [
+                    800.0,
+                    1300.0,
+                    1800.0,
+                    2300.0,
+                    2800.0,
+                    3300.0,
+                    3800.0,
+                    4300.0,
+                    4800.0
+                ]
+            }
+        },
+        {
+            "id": "kpi_margin",
+            "type": "kpi",
+            "section": "executive_summary",
+            "title": "Margin %",
+            "metric": "Margin %",
+            "aggregation": "AVG",
+            "format": "percent",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "changePercent": -9.94
+            },
+            "computedData": {
+                "value": 59.82,
+                "changePercent": -9.9,
+                "sparkline": [
+                    71.88,
+                    65.38,
+                    62.5,
+                    60.87,
+                    59.82,
+                    59.09,
+                    58.55,
+                    58.14,
+                    57.81
+                ]
+            }
+        },
+        {
+            "id": "kpi_profit",
+            "type": "kpi",
+            "section": "executive_summary",
+            "title": "Profit",
+            "metric": "Profit",
+            "aggregation": "SUM",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true
+            },
+            "computedData": {
+                "value": 15075.0,
+                "sparkline": [
+                    575.0,
+                    850.0,
+                    1125.0,
+                    1400.0,
+                    1675.0,
+                    1950.0,
+                    2225.0,
+                    2500.0,
+                    2775.0
+                ]
+            }
+        },
+        {
+            "id": "kpi_average_value_per_unit",
+            "type": "kpi",
+            "section": "executive_summary",
+            "title": "Average Value per Unit",
+            "metric": "Average Value per Unit",
+            "aggregation": "AVG",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "changePercent": -16.99
+            },
+            "computedData": {
+                "value": 112.0,
+                "changePercent": -17.0,
+                "sparkline": [
+                    160.0,
+                    130.0,
+                    120.0,
+                    115.0,
+                    112.0,
+                    110.0,
+                    108.57,
+                    107.5,
+                    106.67
+                ]
+            }
+        },
+        {
+            "id": "kpi_cost",
+            "type": "kpi",
+            "section": "executive_summary",
+            "title": "Cost",
+            "metric": "Cost",
+            "aggregation": "SUM",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true
+            },
+            "computedData": {
+                "value": 10125.0,
+                "sparkline": [
+                    225.0,
+                    450.0,
+                    675.0,
+                    900.0,
+                    1125.0,
+                    1350.0,
+                    1575.0,
+                    1800.0,
+                    2025.0
+                ]
+            }
+        },
+        {
+            "id": "kpi_quantity",
+            "type": "kpi",
+            "section": "executive_summary",
+            "title": "Quantity",
+            "metric": "Quantity",
+            "aggregation": "SUM",
+            "format": "number",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true
+            },
+            "computedData": {
+                "value": 225.0,
+                "sparkline": [
+                    5.0,
+                    10.0,
+                    15.0,
+                    20.0,
+                    25.0,
+                    30.0,
+                    35.0,
+                    40.0,
+                    45.0
+                ]
+            }
+        },
+        {
+            "id": "chart_0",
+            "type": "chart",
+            "section": "analytics",
+            "title": "Revenue by Order Date",
+            "chartType": "line",
+            "aggregation": "SUM",
+            "filters": [],
+            "style": {
+                "showLegend": true,
+                "smoothLines": true
+            },
+            "xAxis": "Order Date",
+            "yAxis": "Revenue",
+            "computedData": {
+                "categories": [
+                    "2024-01-01",
+                    "2024-02-01",
+                    "2024-03-01",
+                    "2024-04-01",
+                    "2024-05-01",
+                    "2024-06-01",
+                    "2024-07-01",
+                    "2024-08-01",
+                    "2024-09-01"
+                ],
+                "series": [
+                    {
+                        "name": "Revenue",
+                        "data": [
+                            800.0,
+                            1300.0,
+                            1800.0,
+                            2300.0,
+                            2800.0,
+                            3300.0,
+                            3800.0,
+                            4300.0,
+                            4800.0
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "chart_1",
+            "type": "chart",
+            "section": "analytics",
+            "title": "Revenue by Region",
+            "chartType": "bar",
+            "aggregation": "SUM",
+            "filters": [],
+            "style": {
+                "showLegend": true,
+                "smoothLines": false
+            },
+            "xAxis": "Region",
+            "yAxis": "Revenue",
+            "computedData": {
+                "categories": [
+                    "East",
+                    "South",
+                    "North"
+                ],
+                "series": [
+                    {
+                        "name": "Revenue",
+                        "data": [
+                            10260.0,
+                            9900.0,
+                            5040.0
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "chart_2",
+            "type": "chart",
+            "section": "analytics",
+            "title": "Margin % by Region",
+            "chartType": "bar",
+            "aggregation": "SUM",
+            "filters": [],
+            "style": {
+                "showLegend": true,
+                "smoothLines": false
+            },
+            "xAxis": "Region",
+            "yAxis": "Margin %",
+            "computedData": {
+                "categories": [
+                    "East",
+                    "North",
+                    "South"
+                ],
+                "series": [
+                    {
+                        "name": "Margin %",
+                        "data": [
+                            0.61,
+                            0.6,
+                            0.59
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "chart_3",
+            "type": "chart",
+            "section": "analytics",
+            "title": "Revenue by Segment",
+            "chartType": "bar",
+            "aggregation": "SUM",
+            "filters": [],
+            "style": {
+                "showLegend": true,
+                "smoothLines": false
+            },
+            "xAxis": "Segment",
+            "yAxis": "Revenue",
+            "computedData": {
+                "categories": [
+                    "Enterprise",
+                    "SMB"
+                ],
+                "series": [
+                    {
+                        "name": "Revenue",
+                        "data": [
+                            15120.0,
+                            10080.0
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "insight_0",
+            "type": "insight",
+            "section": "analytics",
+            "title": "Revenue up 145.2%",
+            "text": "Revenue moved +145.2% over the period (per-period totals; latest $4,800).",
+            "severity": "positive",
+            "tags": [
+                "Revenue",
+                "Order Date"
+            ]
+        },
+        {
+            "id": "insight_1",
+            "type": "insight",
+            "section": "analytics",
+            "title": "Revenue led by Software (61%)",
+            "text": "Software accounts for 61% of Revenue ($15,480 of $25,200); lowest is Hardware ($9,720).",
+            "severity": "positive",
+            "tags": [
+                "Revenue",
+                "Category"
+            ]
+        },
+        {
+            "id": "insight_2",
+            "type": "insight",
+            "section": "analytics",
+            "title": "Revenue led by Enterprise (60%)",
+            "text": "Enterprise accounts for 60% of Revenue ($15,120 of $25,200); lowest is SMB ($10,080).",
+            "severity": "positive",
+            "tags": [
+                "Revenue",
+                "Segment"
+            ]
+        },
+        {
+            "id": "insight_3",
+            "type": "insight",
+            "section": "analytics",
+            "title": "Revenue led by East (41%)",
+            "text": "East accounts for 41% of Revenue ($10,260 of $25,200); lowest is North ($5,040).",
+            "severity": "info",
+            "tags": [
+                "Revenue",
+                "Region"
+            ]
+        },
+        {
+            "id": "insight_4",
+            "type": "insight",
+            "section": "analytics",
+            "title": "Average Value per Unit down 17.0%",
+            "text": "Average Value per Unit moved -17.0% over the period (average rate; latest $107).",
+            "severity": "negative",
+            "tags": [
+                "Average Value per Unit",
+                "Order Date"
+            ]
+        },
+        {
+            "id": "insight_5",
+            "type": "insight",
+            "section": "analytics",
+            "title": "Margin % down 9.9%",
+            "text": "Margin % moved -9.9% over the period (average rate; latest 57.8%).",
+            "severity": "negative",
+            "tags": [
+                "Margin %",
+                "Order Date"
+            ]
+        },
+        {
+            "id": "table_summary",
+            "type": "table",
+            "section": "analytics",
+            "title": "Region by Performance",
+            "columns": [
+                "Region",
+                "Revenue",
+                "Margin %",
+                "Profit"
+            ],
+            "sortable": true,
+            "pagination": true,
+            "pageSize": 10,
+            "computedData": {
+                "rows": [
+                    {
+                        "Region": "East",
+                        "Revenue": 10260.0,
+                        "Margin %": 0.6052631578947368,
+                        "Profit": 6210.0
+                    },
+                    {
+                        "Region": "South",
+                        "Revenue": 9900.0,
+                        "Margin %": 0.5909090909090909,
+                        "Profit": 5850.0
+                    },
+                    {
+                        "Region": "North",
+                        "Revenue": 5040.0,
+                        "Margin %": 0.5982142857142857,
+                        "Profit": 3015.0
+                    }
+                ],
+                "total": 3
+            }
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_revenue",
+            "x": 0,
+            "y": 1,
+            "w": 2,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_margin",
+            "x": 2,
+            "y": 1,
+            "w": 2,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_profit",
+            "x": 4,
+            "y": 1,
+            "w": 2,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_average_value_per_unit",
+            "x": 6,
+            "y": 1,
+            "w": 2,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_cost",
+            "x": 8,
+            "y": 1,
+            "w": 2,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_quantity",
+            "x": 10,
+            "y": 1,
+            "w": 2,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_analytics",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "chart_0",
+            "x": 0,
+            "y": 5,
+            "w": 8,
+            "h": 5,
+            "minW": 4,
+            "minH": 3
+        },
+        {
+            "widgetId": "chart_1",
+            "x": 8,
+            "y": 5,
+            "w": 4,
+            "h": 5,
+            "minW": 3,
+            "minH": 3
+        },
+        {
+            "widgetId": "chart_2",
+            "x": 0,
+            "y": 10,
+            "w": 6,
+            "h": 5,
+            "minW": 3,
+            "minH": 3
+        },
+        {
+            "widgetId": "chart_3",
+            "x": 6,
+            "y": 10,
+            "w": 6,
+            "h": 5,
+            "minW": 3,
+            "minH": 3
+        },
+        {
+            "widgetId": "insight_0",
+            "x": 0,
+            "y": 15,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "insight_1",
+            "x": 4,
+            "y": 15,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "insight_2",
+            "x": 8,
+            "y": 15,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "insight_3",
+            "x": 0,
+            "y": 18,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "insight_4",
+            "x": 4,
+            "y": 18,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "insight_5",
+            "x": 8,
+            "y": 18,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "table_summary",
+            "x": 0,
+            "y": 21,
+            "w": 12,
+            "h": 7,
+            "minW": 6,
+            "minH": 4
+        }
+    ],
+    "archetype": "turnaround"
+}

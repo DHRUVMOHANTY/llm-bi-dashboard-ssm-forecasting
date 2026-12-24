@@ -1,0 +1,96 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# Phase A hardening — automated validation. Runs the backend test suite plus the same three
+# evaluation suites the Executive Platform Certification mission ran by hand (Executive QA,
+# Business Plausibility, Analytics Evaluation), gated against services/backend/ci/
+# baseline_benchmark.json, and fails the pipeline on regression.
+#
+# GPU-dependent scope note: the `transformer` and `forecasting` microservices require an NVIDIA
+# GPU (see docker-compose.yml's `deploy.resources.reservations.devices`), which standard
+# GitHub-hosted runners do not have. This workflow runs the deterministic reasoning layer
+# (everything services/backend/ci/run_gates.py exercises) against Postgres/Redis service
+# containers only — forecast-dependent checks degrade to "not applicable" exactly as they do
+# today when the forecasting service is unreachable (a pre-existing, non-fatal degradation
+# pattern — see ARCHITECTURE_CERTIFICATION.md / PRODUCTION_READINESS.md), not a CI-specific
+# workaround. A self-hosted GPU runner can be substituted here (`runs-on: [self-hosted, gpu]`)
+# to additionally exercise real Mamba forecasting end-to-end; this workflow does not assume one
+# is available.
+
+jobs:
+  backend-tests:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:15-alpine
+        env:
+          POSTGRES_USER: ci_user
+          POSTGRES_PASSWORD: ci_password
+          POSTGRES_DB: ci_platform
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U ci_user -d ci_platform"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    env:
+      POSTGRES_URL: postgresql://ci_user:ci_password@localhost:5432/ci_platform
+      REDIS_URL: redis://localhost:6379
+      PYTHONPATH: ${{ github.workspace }}/services/backend
+
+    defaults:
+      run:
+        working-directory: services/backend
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Cache pip dependencies
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('services/backend/requirements.txt') }}
+
+      - name: Install dependencies
+        run: pip install --no-cache-dir -r requirements.txt
+
+      - name: Backend test suite
+        run: python -m pytest tests/ -q --junitxml=pytest-results.xml
+
+      - name: Upload pytest results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pytest-results
+          path: services/backend/pytest-results.xml
+
+      - name: Regression gate — Executive QA / Business Plausibility / Analytics Evaluation
+        run: python ci/run_gates.py --out ci_gate_result.json
+
+      - name: Upload gate report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ci-gate-result
+          path: services/backend/ci_gate_result.json

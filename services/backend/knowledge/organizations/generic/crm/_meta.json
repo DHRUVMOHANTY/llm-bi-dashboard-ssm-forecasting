@@ -1,0 +1,22 @@
+{
+  "pack_id": "generic/crm",
+  "version": "1.0.0",
+  "compatibility_version": "ekl-1",
+  "status": "approved",
+  "owner": "customer-crm-knowledge",
+  "reviewer": "domain-review-board",
+  "approved_by": "domain-review-board",
+  "created_at": "2026-07-04T00:00:00Z",
+  "updated_at": "2026-07-04T00:00:00Z",
+  "last_review": null,
+  "next_review_due": "2027-07-04T00:00:00Z",
+  "change_note": "Phase 53K: Enterprise CRM pack (customer analytics, dealer/channel management, sales pipeline, service operations, support, customer intelligence). Generic (not HPCL-specific). Inherits core only; REUSES core/people customer+employee (does NOT re-author customer) and core/finance revenue for value linkage. Domain-isolated: no customer/order/sales/store/product table-tokens (retail), no pipeline table-token (energy/hpcl_pipeline), no account/ledger/gl tokens (finance); sales_representative/support_agent avoid core/people employee aliases (salesperson/rep_name).",
+  "embedding_model": null,
+  "checksum": null,
+  "vectors_checksum": null,
+  "deprecation_status": {
+    "deprecated": false,
+    "superseded_by": null,
+    "sunset_date": null
+  }
+}

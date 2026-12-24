@@ -1,0 +1,21 @@
+{
+  "module": "core/products",
+  "label": "Products & Merchandising",
+  "concepts": [
+    { "id": "product", "name": "Product",
+      "aliases": ["sku", "item", "product_name", "article"],
+      "meaning": "A sellable item / SKU.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.6, "concept_role": "category", "related": ["product_category"] },
+    { "id": "product_category", "name": "Product Category",
+      "aliases": ["merch_category", "product_group", "merchandise_category", "category_name"],
+      "meaning": "A merchandising classification that groups products.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.5, "concept_role": "category", "related": ["product"] },
+    { "id": "brand", "name": "Brand",
+      "aliases": ["brand_name", "manufacturer", "make"],
+      "meaning": "The brand or manufacturer of a product.",
+      "entity_type": "dimension", "aggregation": "none", "unit": "none",
+      "polarity": "neutral", "importance": 0.45, "concept_role": "category", "related": ["product"] }
+  ]
+}

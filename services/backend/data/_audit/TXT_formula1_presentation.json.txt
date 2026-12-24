@@ -1,0 +1,17 @@
+
+==========================================================================================
+### formula1_presentation.json
+==========================================================================================
+TITLE: 'Business Analytics Report'  SUBTITLE: 'The Business Is Standing Still'
+HEADLINE: 'The Business Is Standing Still'
+ARCHETYPE: steady_state  slideCount: 7
+  governanceVerdict: ok=None score=None reason=''
+  narrativeConsistency: score=None archetype=None
+SLIDES:
+   0. (hero) Business Analytics Report | The Business Is Standing Still
+   1. (insight) No Reliable Root Cause || No statistically reliable root cause identified. ; Recent Circuit Count movement falls within normal period-to-period variation. ; No reliable causal attribution is supported.
+   2. (narrative) Holding Steady
+   3. (kpi) Executive KPI Summary | Tracking 3 key performance indicators
+   4. (recommendation) Strategic Recommendations
+   5. (decisionRecommendation) The Decision | Insufficient evidence for a high-confidence recommendation.
+   6. (summary) Key Takeaways || Dataset: 426,633 records across 6 fields ; Circuit Count

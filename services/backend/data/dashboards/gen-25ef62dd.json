@@ -1,0 +1,735 @@
+{
+    "dashboardId": "gen-25ef62dd",
+    "title": "India / Retail Analytics Dashboard",
+    "description": "AI-generated dashboard from 600-row India / Retail dataset.",
+    "industry": "India / Retail",
+    "theme": {
+        "themeId": "bloomberg_terminal"
+    },
+    "filters": [
+        {
+            "id": "date_filter",
+            "type": "date_range",
+            "field": "Date",
+            "label": "Date Range",
+            "value": {
+                "start": "2023-01-01",
+                "end": "2024-12-01"
+            }
+        },
+        {
+            "id": "filter_region",
+            "type": "dropdown",
+            "field": "Region",
+            "label": "Region",
+            "value": "All",
+            "options": [
+                "All",
+                "North",
+                "South",
+                "East",
+                "West",
+                "Central"
+            ]
+        },
+        {
+            "id": "filter_category",
+            "type": "dropdown",
+            "field": "Category",
+            "label": "Category",
+            "value": "All",
+            "options": [
+                "All",
+                "Electronics",
+                "Clothing",
+                "Home & Garden",
+                "Sports",
+                "Others"
+            ]
+        }
+    ],
+    "sections": [
+        {
+            "id": "executive_summary",
+            "title": "Executive Summary",
+            "description": "Top-line performance metrics"
+        },
+        {
+            "id": "sales_section",
+            "title": "Analytics",
+            "description": "Trend and breakdown analysis"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "kpi_revenue_inr",
+            "type": "kpi",
+            "section": "executive_summary",
+            "title": "Revenue",
+            "metric": "Revenue_INR",
+            "aggregation": "SUM",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "changePercent": 117.7
+            },
+            "computedData": {
+                "value": 1191189969.0,
+                "previousValue": 547161496.0,
+                "change": 644028473.0,
+                "changePercent": 117.7,
+                "sparkline": [
+                    33688624.0,
+                    29283752.0,
+                    37836219.0,
+                    46500846.0,
+                    51690503.0,
+                    53150800.0,
+                    58499441.0,
+                    56418964.0,
+                    52619562.0,
+                    48465952.0,
+                    42301714.0,
+                    36705119.0,
+                    37227215.0,
+                    40948822.0,
+                    42080697.0,
+                    53694465.0,
+                    58745674.0,
+                    66756207.0,
+                    70933972.0,
+                    60423594.0,
+                    64051975.0,
+                    51600800.0,
+                    49555708.0,
+                    48009344.0
+                ]
+            }
+        },
+        {
+            "id": "kpi_order_count",
+            "type": "kpi",
+            "section": "executive_summary",
+            "title": "Order Count",
+            "metric": "Order_Count",
+            "aggregation": "SUM",
+            "format": "compact",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "changePercent": 116.5
+            },
+            "computedData": {
+                "value": 1370076.0,
+                "previousValue": 632963.0,
+                "change": 737113.0,
+                "changePercent": 116.5,
+                "sparkline": [
+                    39820.0,
+                    33057.0,
+                    42813.0,
+                    53450.0,
+                    62165.0,
+                    61759.0,
+                    66198.0,
+                    59532.0,
+                    60095.0,
+                    53239.0,
+                    54667.0,
+                    46168.0,
+                    41472.0,
+                    45617.0,
+                    51986.0,
+                    60130.0,
+                    67973.0,
+                    77514.0,
+                    81427.0,
+                    68076.0,
+                    71727.0,
+                    55618.0,
+                    59326.0,
+                    56247.0
+                ]
+            }
+        },
+        {
+            "id": "kpi_gross_margin_pct",
+            "type": "kpi",
+            "section": "executive_summary",
+            "title": "Gross Margin",
+            "metric": "Gross_Margin_Pct",
+            "aggregation": "AVG",
+            "format": "percent",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "changePercent": -0.9
+            },
+            "computedData": {
+                "value": 35.16,
+                "previousValue": 35.46,
+                "change": -0.3,
+                "changePercent": -0.9,
+                "sparkline": [
+                    33.93,
+                    36.18,
+                    33.89,
+                    35.92,
+                    33.89,
+                    35.1,
+                    35.89,
+                    37.46,
+                    35.24,
+                    37.15,
+                    34.36,
+                    36.56,
+                    34.01,
+                    36.27,
+                    37.52,
+                    33.13,
+                    35.74,
+                    35.84,
+                    35.33,
+                    34.7,
+                    33.48,
+                    33.69,
+                    33.41,
+                    35.21
+                ]
+            }
+        },
+        {
+            "id": "kpi_active_customers",
+            "type": "kpi",
+            "section": "executive_summary",
+            "title": "Active Customers",
+            "metric": "Active_Customers",
+            "aggregation": "SUM",
+            "format": "compact",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "changePercent": 117.3
+            },
+            "computedData": {
+                "value": 1036260.0,
+                "previousValue": 476815.0,
+                "change": 559445.0,
+                "changePercent": 117.3,
+                "sparkline": [
+                    28966.0,
+                    24797.0,
+                    32494.0,
+                    40312.0,
+                    47214.0,
+                    47577.0,
+                    46932.0,
+                    43959.0,
+                    46655.0,
+                    41354.0,
+                    41357.0,
+                    35198.0,
+                    31356.0,
+                    32840.0,
+                    40334.0,
+                    46628.0,
+                    50922.0,
+                    59206.0,
+                    60972.0,
+                    50368.0,
+                    57023.0,
+                    42208.0,
+                    45845.0,
+                    41743.0
+                ]
+            }
+        },
+        {
+            "id": "chart_0",
+            "type": "chart",
+            "section": "sales_section",
+            "title": "Revenue Inr Line",
+            "chartType": "line",
+            "aggregation": "SUM",
+            "filters": [
+                "date_filter",
+                "filter_region",
+                "filter_category"
+            ],
+            "style": {
+                "showLegend": true,
+                "smoothLines": true
+            },
+            "computedData": {
+                "categories": [
+                    "2023-01-01",
+                    "2023-02-01",
+                    "2023-03-01",
+                    "2023-04-01",
+                    "2023-05-01",
+                    "2023-06-01",
+                    "2023-07-01",
+                    "2023-08-01",
+                    "2023-09-01",
+                    "2023-10-01",
+                    "2023-11-01",
+                    "2023-12-01",
+                    "2024-01-01",
+                    "2024-02-01",
+                    "2024-03-01",
+                    "2024-04-01",
+                    "2024-05-01",
+                    "2024-06-01",
+                    "2024-07-01",
+                    "2024-08-01",
+                    "2024-09-01",
+                    "2024-10-01",
+                    "2024-11-01",
+                    "2024-12-01"
+                ],
+                "series": [
+                    {
+                        "name": "Revenue Inr",
+                        "data": [
+                            33688624.0,
+                            29283752.0,
+                            37836219.0,
+                            46500846.0,
+                            51690503.0,
+                            53150800.0,
+                            58499441.0,
+                            56418964.0,
+                            52619562.0,
+                            48465952.0,
+                            42301714.0,
+                            36705119.0,
+                            37227215.0,
+                            40948822.0,
+                            42080697.0,
+                            53694465.0,
+                            58745674.0,
+                            66756207.0,
+                            70933972.0,
+                            60423594.0,
+                            64051975.0,
+                            51600800.0,
+                            49555708.0,
+                            48009344.0
+                        ]
+                    }
+                ]
+            },
+            "xAxis": "Date",
+            "yAxis": "Revenue_INR"
+        },
+        {
+            "id": "chart_1",
+            "type": "chart",
+            "section": "sales_section",
+            "title": "Order Count Area",
+            "chartType": "area",
+            "aggregation": "SUM",
+            "filters": [
+                "date_filter",
+                "filter_region",
+                "filter_category"
+            ],
+            "style": {
+                "showLegend": true,
+                "smoothLines": true
+            },
+            "computedData": {
+                "categories": [
+                    "2023-01-01",
+                    "2023-02-01",
+                    "2023-03-01",
+                    "2023-04-01",
+                    "2023-05-01",
+                    "2023-06-01",
+                    "2023-07-01",
+                    "2023-08-01",
+                    "2023-09-01",
+                    "2023-10-01",
+                    "2023-11-01",
+                    "2023-12-01",
+                    "2024-01-01",
+                    "2024-02-01",
+                    "2024-03-01",
+                    "2024-04-01",
+                    "2024-05-01",
+                    "2024-06-01",
+                    "2024-07-01",
+                    "2024-08-01",
+                    "2024-09-01",
+                    "2024-10-01",
+                    "2024-11-01",
+                    "2024-12-01"
+                ],
+                "series": [
+                    {
+                        "name": "Order Count",
+                        "data": [
+                            39820.0,
+                            33057.0,
+                            42813.0,
+                            53450.0,
+                            62165.0,
+                            61759.0,
+                            66198.0,
+                            59532.0,
+                            60095.0,
+                            53239.0,
+                            54667.0,
+                            46168.0,
+                            41472.0,
+                            45617.0,
+                            51986.0,
+                            60130.0,
+                            67973.0,
+                            77514.0,
+                            81427.0,
+                            68076.0,
+                            71727.0,
+                            55618.0,
+                            59326.0,
+                            56247.0
+                        ]
+                    }
+                ]
+            },
+            "xAxis": "Date",
+            "yAxis": "Order_Count"
+        },
+        {
+            "id": "chart_2",
+            "type": "chart",
+            "section": "sales_section",
+            "title": "Revenue Inr Bar",
+            "chartType": "bar",
+            "aggregation": "SUM",
+            "filters": [
+                "date_filter",
+                "filter_region",
+                "filter_category"
+            ],
+            "style": {
+                "showLegend": true,
+                "smoothLines": false
+            },
+            "computedData": {
+                "categories": [
+                    "South",
+                    "East",
+                    "West",
+                    "North",
+                    "Central"
+                ],
+                "series": [
+                    {
+                        "name": "Revenue Inr",
+                        "data": [
+                            244494110.0,
+                            239466804.0,
+                            239326364.0,
+                            235084309.0,
+                            232818382.0
+                        ]
+                    }
+                ]
+            },
+            "xAxis": "Region",
+            "yAxis": "Revenue_INR"
+        },
+        {
+            "id": "chart_3",
+            "type": "chart",
+            "section": "sales_section",
+            "title": "Revenue Inr by Region and Category",
+            "chartType": "stacked_bar",
+            "aggregation": "SUM",
+            "filters": [
+                "date_filter",
+                "filter_region",
+                "filter_category"
+            ],
+            "style": {
+                "showLegend": true,
+                "smoothLines": false
+            },
+            "computedData": {
+                "categories": [
+                    "South",
+                    "East",
+                    "West",
+                    "North",
+                    "Central"
+                ],
+                "series": [
+                    {
+                        "name": "Electronics",
+                        "data": [
+                            50458584.0,
+                            50224992.0,
+                            51520356.0,
+                            49713521.0,
+                            47474418.0
+                        ]
+                    },
+                    {
+                        "name": "Clothing",
+                        "data": [
+                            49433456.0,
+                            51266752.0,
+                            48984737.0,
+                            46790836.0,
+                            42194495.0
+                        ]
+                    },
+                    {
+                        "name": "Home & Garden",
+                        "data": [
+                            48670062.0,
+                            48720724.0,
+                            42927288.0,
+                            41570087.0,
+                            45300411.0
+                        ]
+                    },
+                    {
+                        "name": "Sports",
+                        "data": [
+                            49068426.0,
+                            46508025.0,
+                            47452277.0,
+                            50492486.0,
+                            49581026.0
+                        ]
+                    },
+                    {
+                        "name": "Others",
+                        "data": [
+                            46863582.0,
+                            42746311.0,
+                            48441706.0,
+                            46517379.0,
+                            48268032.0
+                        ]
+                    }
+                ]
+            },
+            "xAxis": "Region",
+            "yAxis": "Revenue_INR",
+            "groupBy": "Category"
+        },
+        {
+            "id": "insight_0",
+            "type": "insight",
+            "section": "sales_section",
+            "title": "Growth Leader",
+            "text": "Revenue grew 17.7% in the second half of the dataset period.",
+            "severity": "positive",
+            "tags": [
+                "Revenue_INR"
+            ]
+        },
+        {
+            "id": "insight_1",
+            "type": "insight",
+            "section": "sales_section",
+            "title": "Top Performer",
+            "text": "Revenue peaked at 3,964,640 in Jul 2024.",
+            "severity": "positive",
+            "tags": [
+                "Revenue_INR",
+                "Jul 2024"
+            ]
+        },
+        {
+            "id": "insight_2",
+            "type": "insight",
+            "section": "sales_section",
+            "title": "Bottom Performer",
+            "text": "Revenue was lowest at 633,833 in Jan 2023.",
+            "severity": "negative",
+            "tags": [
+                "Revenue_INR",
+                "Jan 2023"
+            ]
+        },
+        {
+            "id": "table_summary",
+            "type": "table",
+            "section": "sales_section",
+            "title": "Top Region by Performance",
+            "columns": [
+                "Region",
+                "Revenue_INR",
+                "Order_Count",
+                "Gross_Margin_Pct"
+            ],
+            "sortable": true,
+            "pagination": true,
+            "pageSize": 10,
+            "computedData": {
+                "rows": [
+                    {
+                        "Region": "South",
+                        "Revenue_INR": 244494110.0,
+                        "Order_Count": 283910.0,
+                        "Gross_Margin_Pct": 4209.3
+                    },
+                    {
+                        "Region": "East",
+                        "Revenue_INR": 239466804.0,
+                        "Order_Count": 269965.0,
+                        "Gross_Margin_Pct": 4270.7
+                    },
+                    {
+                        "Region": "West",
+                        "Revenue_INR": 239326364.0,
+                        "Order_Count": 274273.0,
+                        "Gross_Margin_Pct": 4098.0
+                    },
+                    {
+                        "Region": "North",
+                        "Revenue_INR": 235084309.0,
+                        "Order_Count": 272452.0,
+                        "Gross_Margin_Pct": 4204.0
+                    },
+                    {
+                        "Region": "Central",
+                        "Revenue_INR": 232818382.0,
+                        "Order_Count": 269476.0,
+                        "Gross_Margin_Pct": 4315.1
+                    }
+                ],
+                "total": 5
+            }
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_revenue_inr",
+            "x": 0,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_order_count",
+            "x": 3,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_gross_margin_pct",
+            "x": 6,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_active_customers",
+            "x": 9,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_sales_section",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "chart_0",
+            "x": 0,
+            "y": 5,
+            "w": 8,
+            "h": 5,
+            "minW": 4,
+            "minH": 3
+        },
+        {
+            "widgetId": "chart_1",
+            "x": 8,
+            "y": 5,
+            "w": 4,
+            "h": 5,
+            "minW": 3,
+            "minH": 3
+        },
+        {
+            "widgetId": "chart_2",
+            "x": 0,
+            "y": 10,
+            "w": 6,
+            "h": 5,
+            "minW": 3,
+            "minH": 3
+        },
+        {
+            "widgetId": "chart_3",
+            "x": 6,
+            "y": 10,
+            "w": 6,
+            "h": 5,
+            "minW": 3,
+            "minH": 3
+        },
+        {
+            "widgetId": "insight_0",
+            "x": 0,
+            "y": 15,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "insight_1",
+            "x": 4,
+            "y": 15,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "insight_2",
+            "x": 8,
+            "y": 15,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "table_summary",
+            "x": 0,
+            "y": 18,
+            "w": 12,
+            "h": 7,
+            "minW": 6,
+            "minH": 4
+        }
+    ]
+}

@@ -1,0 +1,737 @@
+{
+  "dataset": "adventureworks",
+  "kind": "sqlite",
+  "semantic": {
+    "source_name": "adventureworks",
+    "measures": [
+      "Total Children",
+      "Record Count",
+      "Product Cost",
+      "Product Price"
+    ],
+    "ratios": [],
+    "dimensions": [
+      "Prefix",
+      "First Name",
+      "Last Name",
+      "Marital Status",
+      "Gender",
+      "Email Address",
+      "Annual Income",
+      "Education Level",
+      "Occupation",
+      "Home Owner",
+      "Category Name",
+      "Subcategory Name",
+      "Product Name",
+      "Model Name",
+      "Product Description",
+      "Product Color",
+      "Product Size",
+      "Product Style",
+      "Return Quantity",
+      "Order Number",
+      "Order Line Item",
+      "Order Quantity",
+      "Region",
+      "Country",
+      "Continent"
+    ],
+    "dimension_count": 25,
+    "time_dimension": "Date",
+    "forecastable": true,
+    "entities": [
+      {
+        "name": "Calendar",
+        "table": "Calendar",
+        "role": "unknown",
+        "n_measures": 0,
+        "n_dimensions": 0,
+        "time_dims": [
+          "Date"
+        ]
+      },
+      {
+        "name": "Customer",
+        "table": "Customers",
+        "role": "fact",
+        "n_measures": 2,
+        "n_dimensions": 10,
+        "time_dims": [
+          "Birth Date"
+        ]
+      },
+      {
+        "name": "Category",
+        "table": "Product_Categories",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 1,
+        "time_dims": []
+      },
+      {
+        "name": "Subcategory",
+        "table": "Product_Subcategories",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 1,
+        "time_dims": []
+      },
+      {
+        "name": "Product",
+        "table": "Products",
+        "role": "fact",
+        "n_measures": 2,
+        "n_dimensions": 6,
+        "time_dims": []
+      },
+      {
+        "name": "Return",
+        "table": "Returns",
+        "role": "bridge",
+        "n_measures": 0,
+        "n_dimensions": 1,
+        "time_dims": [
+          "Return Date"
+        ]
+      },
+      {
+        "name": "Sale",
+        "table": "Sales",
+        "role": "bridge",
+        "n_measures": 0,
+        "n_dimensions": 3,
+        "time_dims": [
+          "Order Date",
+          "Stock Date"
+        ]
+      },
+      {
+        "name": "Territory",
+        "table": "Territories",
+        "role": "dimension",
+        "n_measures": 0,
+        "n_dimensions": 3,
+        "time_dims": []
+      }
+    ],
+    "relationships": [
+      {
+        "from": "Subcategory",
+        "fcol": "ProductCategoryKey",
+        "to": "Category",
+        "tcol": "ProductCategoryKey",
+        "card": "N:1"
+      },
+      {
+        "from": "Subcategory",
+        "fcol": "ProductCategoryKey",
+        "to": "Territory",
+        "tcol": "SalesTerritoryKey",
+        "card": "N:1"
+      },
+      {
+        "from": "Product",
+        "fcol": "ProductSubcategoryKey",
+        "to": "Subcategory",
+        "tcol": "ProductSubcategoryKey",
+        "card": "N:1"
+      },
+      {
+        "from": "Return",
+        "fcol": "TerritoryKey",
+        "to": "Subcategory",
+        "tcol": "ProductSubcategoryKey",
+        "card": "N:1"
+      },
+      {
+        "from": "Return",
+        "fcol": "ProductKey",
+        "to": "Product",
+        "tcol": "ProductKey",
+        "card": "N:1"
+      },
+      {
+        "from": "Return",
+        "fcol": "TerritoryKey",
+        "to": "Territory",
+        "tcol": "SalesTerritoryKey",
+        "card": "N:1"
+      },
+      {
+        "from": "Sale",
+        "fcol": "CustomerKey",
+        "to": "Customer",
+        "tcol": "CustomerKey",
+        "card": "N:1"
+      },
+      {
+        "from": "Sale",
+        "fcol": "TerritoryKey",
+        "to": "Subcategory",
+        "tcol": "ProductSubcategoryKey",
+        "card": "N:1"
+      },
+      {
+        "from": "Sale",
+        "fcol": "ProductKey",
+        "to": "Product",
+        "tcol": "ProductKey",
+        "card": "N:1"
+      },
+      {
+        "from": "Sale",
+        "fcol": "TerritoryKey",
+        "to": "Territory",
+        "tcol": "SalesTerritoryKey",
+        "card": "N:1"
+      }
+    ],
+    "relationship_count": 10,
+    "grain": {
+      "primary_fact": "Customer",
+      "grain_label": "Customer",
+      "raw": "primary_fact='Customer' table='Customers' grain_label='Customer' centrality_score=0.48 selection_reason=\"'Customer' chosen as the Customer grain — most measures, own time spine.\" candidates=[FactScore(entity='Customer', table='Customers', grain_label='Customer', score=0.7031, centrality=0.48, measur"
+    },
+    "enrichment": {
+      "domain": "retail",
+      "confidence": 1.0,
+      "isConfident": true,
+      "label": "Retail / Wholesale",
+      "kpiConcepts": [
+        "revenue",
+        "quantity",
+        "profit"
+      ],
+      "measureConcepts": {
+        "Total Children": "other",
+        "Record Count": "quantity",
+        "Product Cost": "cost",
+        "Product Price": "price"
+      },
+      "metricNoun": "sales",
+      "n_annotations": 34,
+      "columns": [
+        {
+          "col": "Date",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "TotalChildren",
+          "role": null,
+          "evidence": "no concept token"
+        },
+        {
+          "col": "CustomerKey",
+          "role": null,
+          "evidence": "name=quantity/units/volume"
+        },
+        {
+          "col": "Prefix",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "FirstName",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "LastName",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "MaritalStatus",
+          "role": null,
+          "evidence": "population attribute → demographic"
+        },
+        {
+          "col": "Gender",
+          "role": null,
+          "evidence": "population attribute → demographic"
+        },
+        {
+          "col": "EmailAddress",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "AnnualIncome",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "EducationLevel",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "Occupation",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "HomeOwner",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "BirthDate",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "CategoryName",
+          "role": null,
+          "evidence": "name=category/segment/genre"
+        },
+        {
+          "col": "SubcategoryName",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "ProductCost",
+          "role": null,
+          "evidence": "name=cost/freight/expense"
+        },
+        {
+          "col": "ProductPrice",
+          "role": null,
+          "evidence": "name=price/rate (per-unit)"
+        },
+        {
+          "col": "ProductName",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "ModelName",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "ProductDescription",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "ProductColor",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "ProductSize",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "ProductStyle",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "ReturnQuantity",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "ReturnDate",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "OrderNumber",
+          "role": null,
+          "evidence": "descriptive label"
+        },
+        {
+          "col": "OrderLineItem",
+          "role": null,
+          "evidence": "name=category/segment/genre"
+        },
+        {
+          "col": "OrderQuantity",
+          "role": null,
+          "evidence": "generic categorical"
+        },
+        {
+          "col": "OrderDate",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "StockDate",
+          "role": null,
+          "evidence": "time dimension"
+        },
+        {
+          "col": "Region",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "Country",
+          "role": null,
+          "evidence": "geographic"
+        },
+        {
+          "col": "Continent",
+          "role": null,
+          "evidence": "geographic"
+        }
+      ]
+    },
+    "ekl_evidence_hits": 0
+  },
+  "reply": "Built the full package (dashboard, presentation, memo) — one analysis, three surfaces, same story.",
+  "artifact_kinds": [
+    "dashboard",
+    "presentation",
+    "memo"
+  ],
+  "story_thesis": {
+    "headline": "Sales Has Plateaued",
+    "situation": {
+      "currentState": "Business performance is stable with no material drivers, risks, or actions identified.",
+      "trendState": "stable",
+      "confidence": 0.4
+    },
+    "supportingPoints": [],
+    "businessConsequence": null,
+    "confidence": 0.4,
+    "whatIsHappening": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "whyItMatters": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "whatToDo": null
+  },
+  "artifacts": {
+    "dashboard": {
+      "present": true,
+      "widget_count": 4,
+      "widget_types": [
+        "insight"
+      ],
+      "kpis": [],
+      "insight_titles": [
+        "Executive Summary",
+        "Record Count led by M (54%)",
+        "Record Count is forecastable",
+        "Total Children led by M (61%)"
+      ],
+      "chart_titles": [],
+      "quality": {
+        "overall_score": 0.652,
+        "component_scores": {
+          "prompt_coverage": 0.75,
+          "metric_quality": 0.56,
+          "insight_diversity": 0.667,
+          "filter_coverage": 0.625,
+          "forecast_coverage": 0.4,
+          "layout_quality": 0.75
+        },
+        "strengths": [
+          "prompt_coverage",
+          "layout_quality"
+        ],
+        "weaknesses": [
+          "forecast_coverage"
+        ],
+        "recommendations": [
+          "Add a forecast section for the requested outlook."
+        ],
+        "renderable": true,
+        "repairs_applied": []
+      },
+      "sections": [
+        "Key Metrics",
+        "Executive Summary"
+      ],
+      "section_supported": [
+        [
+          "kpi_overview",
+          true
+        ],
+        [
+          "growth_analysis",
+          true
+        ],
+        [
+          "customer_analysis",
+          true
+        ],
+        [
+          "forecast_outlook",
+          true
+        ]
+      ],
+      "prompt_coverage": 1.0,
+      "filters": [
+        null
+      ],
+      "executiveSummary": {
+        "summary": "Across customers, products and stores, sales has held broadly flat over the period. Record Count moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause. M accounts for 54% of Record Count (9,817 of 18,148); lowest is S (8,331). The business is in a growth posture.",
+        "summaryReason": "summary from driver, posture; polarity=positive",
+        "selectedFindings": [
+          {
+            "category": "growth",
+            "title": "Record Count led by M (54%)",
+            "detail": "M accounts for 54% of Record Count (9,817 of 18,148); lowest is S (8,331).",
+            "severity": "positive",
+            "score": 73.21900000000001,
+            "column": "Record Count",
+            "dimension": "Marital Status"
+          },
+          {
+            "category": "forecast",
+            "title": "Record Count is forecastable",
+            "detail": "Record Count has a clean time spine (Date) — projectable with the SSM forecaster.",
+            "severity": "info",
+            "score": 35.400000000000006,
+            "column": "Record Count",
+            "dimension": "Date"
+          },
+          {
+            "category": "growth",
+            "title": "Total Children led by M (61%)",
+            "detail": "M accounts for 61% of Total Children (20,412 of 33,458); lowest is S (13,046).",
+            "severity": "positive",
+            "score": 59.78,
+            "column": "Total Children",
+            "dimension": "Marital Status"
+          }
+        ],
+        "excludedFindings": [
+          {
+            "category": "growth",
+            "title": "Record Count led by Bachelors (29%)",
+            "detail": "Bachelors accounts for 29% of Record Count (5,261 of 18,148); lowest is Partial High School (1,555).",
+            "severity": "info",
+            "score": 58.39820000000001,
+            "column": "Record Count",
+            "dimension": "Education Level"
+          },
+          {
+            "category": "growth",
+            "title": "Record Count led by $60,000  (17%)",
+            "detail": "$60,000  accounts for 17% of Record Count (3,072 of 18,148); lowest is $160,000  (91).",
+            "severity": "info",
+            "score": 51.28280000000001,
+            "column": "Record Count",
+            "dimension": "Annual Income"
+          },
+          {
+            "category": "growth",
+            "title": "Total Children led by Bachelors (30%)",
+            "detail": "Bachelors accounts for 30% of Total Children (9,913 of 33,458); lowest is Partial High School (2,594).",
+            "severity": "info",
+            "score": 44.403800000000004,
+            "column": "Total Children",
+            "dimension": "Education Level"
+          },
+          {
+            "category": "growth",
+            "title": "Total Children led by $70,000  (18%)",
+            "detail": "$70,000  accounts for 18% of Total Children (6,175 of 33,458); lowest is $160,000  (179).",
+            "severity": "info",
+            "score": 38.935399999999994,
+            "column": "Total Children",
+            "dimension": "Annual Income"
+          }
+        ],
+        "diversityScore": 0.667,
+        "polarity": "positive",
+        "headline": "Sales Has Plateaued"
+      },
+      "forecast_present": false,
+      "headline": "Sales Has Plateaued",
+      "industry": "Business",
+      "governanceVerdict": {
+        "direction": "none",
+        "passed": true,
+        "quarantined": false,
+        "consistencyScore": 99,
+        "criticalContradictions": 0,
+        "reason": "",
+        "changes": {
+          "dashboard": [
+            "decision: canonicalDecision realigned to 'insufficient evidence'",
+            "removed 1 non-renderable forecast block(s)",
+            "neutralised contradictory/banned legacy prose"
+          ],
+          "presentation": [
+            "decision: canonicalDecision realigned to 'insufficient evidence'",
+            "recommendations reconciled to decision",
+            "collapsed 3 empty scaffold slide(s)",
+            "pruned 1 vanity KPI tile(s)",
+            "removed manufactured 'Number to Watch' stat slide",
+            "reconciled hero subtitle/description to the headline"
+          ],
+          "memo": [
+            "decision: canonicalDecision realigned to 'insufficient evidence'",
+            "nulled empty elaboration blocks",
+            "neutralised contradictory/banned legacy prose"
+          ]
+        }
+      },
+      "title": "adventureworks Analytics"
+    },
+    "presentation": {
+      "present": true,
+      "slide_count": 7,
+      "slide_types": [
+        "hero",
+        "kpi",
+        "insight",
+        "narrative",
+        "decisionRecommendation",
+        "recommendation",
+        "summary"
+      ],
+      "story_roles": [
+        "opening",
+        "situation",
+        "evidence",
+        "evidence",
+        "decision",
+        "action",
+        "close"
+      ],
+      "storyPlan_present": true,
+      "storyArc": [
+        "opening"
+      ],
+      "has_focal_stat": false,
+      "hero": "Business Analytics Report",
+      "qualityAudit": {
+        "descriptive": 4,
+        "diagnostic": 2,
+        "predictive": 0,
+        "prescriptive": 1,
+        "quality_score": 0.429,
+        "valid_slides": 3,
+        "total_slides": 7,
+        "slides": [
+          {
+            "id": "decision",
+            "type": "decision",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_narrative",
+            "type": "narrative",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_stat",
+            "type": "stat",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_kpi",
+            "type": "kpi",
+            "class": "descriptive",
+            "valid": false,
+            "headline": true,
+            "evidence": true,
+            "implication": false,
+            "action": false
+          },
+          {
+            "id": "slide_insights",
+            "type": "insight",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          },
+          {
+            "id": "slide_recommendations",
+            "type": "recommendation",
+            "class": "prescriptive",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": true
+          },
+          {
+            "id": "slide_summary",
+            "type": "summary",
+            "class": "diagnostic",
+            "valid": true,
+            "headline": true,
+            "evidence": true,
+            "implication": true,
+            "action": false
+          }
+        ]
+      },
+      "headline": "Sales Has Plateaued",
+      "title": "Business Analytics Report"
+    },
+    "memo": {
+      "present": true,
+      "sections": [
+        "Executive Summary",
+        "Key Drivers",
+        "Emerging Risks",
+        "Growth Opportunities",
+        "Forecast Outlook",
+        "Strategic Recommendations",
+        "Decision Required",
+        "Expected Outcomes",
+        "Execution Plan",
+        "Supporting Evidence"
+      ],
+      "word_count": 268,
+      "summary": "Record Count moved within recent ranges; no statistically reliable root cause explains the change — the movement is within normal period-to-period variation. Honesty beats certainty here: the data does not support naming a cause.",
+      "recommendations": [],
+      "metrics": [
+        {
+          "label": "Record Count",
+          "value": "18.1K",
+          "change": null,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "record_count"
+        },
+        {
+          "label": "Total Children",
+          "value": "33.5K",
+          "change": null,
+          "format": "number",
+          "timeframe": "YoY",
+          "figureId": "total_children"
+        }
+      ],
+      "decision_present": true,
+      "headline": "Sales Has Plateaued",
+      "title": "Business: The Growth Story"
+    }
+  },
+  "ekl_resolve": {
+    "n_columns": 0,
+    "domain": null,
+    "mapped": 0
+  },
+  "status": "ok"
+}

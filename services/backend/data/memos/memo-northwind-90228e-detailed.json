@@ -1,0 +1,1399 @@
+{
+  "memoId": "memo-northwind-90228e-detailed",
+  "datasetId": "sqlite:/app/data/northwind.db",
+  "type": "memo",
+  "title": "A Mixed Picture Across customers and products",
+  "subtitle": "Business · Prepared July 20, 2026",
+  "audience": null,
+  "archetype": "steady_state",
+  "themeId": "boardroom_light",
+  "accent": "#a78bfa",
+  "generatedAt": "2026-07-20T15:22:08.599985",
+  "summary": "Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause.",
+  "metrics": [
+    {
+      "label": "Revenue",
+      "value": "$448.4M",
+      "change": -0.3,
+      "format": "currency",
+      "timeframe": "YoY",
+      "figureId": "revenue"
+    },
+    {
+      "label": "Customer Count",
+      "value": "93.00",
+      "change": 0.0,
+      "format": "number",
+      "timeframe": "YoY",
+      "figureId": "customer_count"
+    },
+    {
+      "label": "Record Count",
+      "value": "609.3K",
+      "change": null,
+      "format": "number",
+      "timeframe": "YoY",
+      "figureId": "record_count"
+    },
+    {
+      "label": "Product Count",
+      "value": "77.00",
+      "change": null,
+      "format": "number",
+      "timeframe": "YoY",
+      "figureId": "product_count"
+    },
+    {
+      "label": "Order Count",
+      "value": "16.3K",
+      "change": null,
+      "format": "number",
+      "timeframe": "YoY",
+      "figureId": "order_count"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Revenue held broadly flat year-over-year (-0.3%), essentially level with the prior period",
+      "detail": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "severity": "info"
+    },
+    {
+      "title": "Average Value Per Unit held broadly flat year-over-year (+0.3%), essentially level with the prior period",
+      "detail": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "severity": "info"
+    },
+    {
+      "title": "Customer Count held broadly flat year-over-year (+0.0%), essentially level with the prior period",
+      "detail": "No single factor moved the metric materially; the period reads as steady-state rather than a directional shift.",
+      "severity": "info"
+    }
+  ],
+  "recommendations": [],
+  "outlook": "This reflects sustained historical trend momentum as modelled by Mamba SSM. Forecast confidence is high — 136 periods of history support this projection. Use it as a reliable planning anchor.",
+  "footer": "Prepared by AI Analytics · Business · July 20, 2026",
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Business performance is stable with no material drivers, risks, or actions identified.",
+      "keyTakeaways": [
+        "Business performance is stable with no material drivers, risks, or actions identified.",
+        ""
+      ],
+      "confidence": 0.952
+    },
+    "drivers": [],
+    "risks": [],
+    "recommendations": [],
+    "forecastOutlook": {
+      "metric": "Revenue",
+      "statement": "The trajectory has been broadly flat; the projection shows no durable break from it. The task is to create growth, not to arrest a decline.",
+      "growthPct": 15.2,
+      "horizon": 12,
+      "confidence": 0.952,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 3493293.0,
+        "worst": 3245005.0,
+        "text": "Best case 3,493,293, worst case 3,245,005."
+      }
+    },
+    "fallback": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ],
+    "leadershipDecision": {
+      "recommendedAction": "Hold current allocation",
+      "why": "No single driver dominates; evidence is mixed.",
+      "expectedImpact": "Moves Revenue toward the best case (~3,493,293) and away from the worst (~3,245,005).",
+      "expectedDownside": "Cedes time — the window to act may narrow while monitoring. Forgoes the alternative: investigate before committing capital.",
+      "costOfInaction": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+      "confidence": 41.9,
+      "confidenceLabel": "Low",
+      "confidenceExplanation": {
+        "score": 41.9,
+        "label": "Low",
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (95/100), used only to corroborate.",
+          "No driver-engine confidence available for this metric — driver reliability held neutral.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ],
+        "evidenceStrength": [
+          {
+            "factor": "Causal evidence",
+            "score": 35.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Forecast evidence",
+            "score": 95.2,
+            "level": "Strong"
+          },
+          {
+            "factor": "Risk evidence",
+            "score": 50.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Opportunity evidence",
+            "score": 35.0,
+            "level": "Weak"
+          },
+          {
+            "factor": "Driver reliability",
+            "score": 50.0,
+            "level": "Moderate"
+          },
+          {
+            "factor": "Business traceability",
+            "score": 40.0,
+            "level": "Weak"
+          }
+        ],
+        "howToImprove": [
+          "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+          "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+          "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+        ]
+      },
+      "impact": "Moderate",
+      "urgency": "low",
+      "supportingEvidence": [
+        "largest base Western Europe",
+        "emerging Venezuela",
+        "",
+        "Lead opportunity: Venezuela (Customer Country) — Fastest sustained growth; small base."
+      ],
+      "alternativeAction": "Investigate before committing capital",
+      "sufficient": true,
+      "score": 6.48,
+      "opportunities": [
+        {
+          "entity": "Venezuela",
+          "dimension": "Customer Country",
+          "opportunityScore": 2.3,
+          "growthScore": 2.5,
+          "sizeScore": 1.82,
+          "durabilityScore": 5.0,
+          "riskScore": 6.0,
+          "confidence": 0.35,
+          "ranking": 1,
+          "reason": "Fastest sustained growth; small base"
+        }
+      ],
+      "explainabilityCard": {
+        "whatHappened": "A Mixed Picture Across customers and products",
+        "why": "No single driver dominates; evidence is mixed.",
+        "evidence": [
+          "largest base Western Europe",
+          "emerging Venezuela",
+          "",
+          "Lead opportunity: Venezuela (Customer Country) — Fastest sustained growth; small base."
+        ],
+        "confidence": {
+          "score": 41.9,
+          "label": "Low",
+          "reasons": [
+            "No statistically reliable entity-level cause — directional confidence is limited.",
+            "Forecast confidence is available (95/100), used only to corroborate.",
+            "No driver-engine confidence available for this metric — driver reliability held neutral.",
+            "Confidence label held at the diagnosis: no reliable cause caps it below High."
+          ],
+          "evidenceStrength": [
+            {
+              "factor": "Causal evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Forecast evidence",
+              "score": 95.2,
+              "level": "Strong"
+            },
+            {
+              "factor": "Risk evidence",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Opportunity evidence",
+              "score": 35.0,
+              "level": "Weak"
+            },
+            {
+              "factor": "Driver reliability",
+              "score": 50.0,
+              "level": "Moderate"
+            },
+            {
+              "factor": "Business traceability",
+              "score": 40.0,
+              "level": "Weak"
+            }
+          ],
+          "howToImprove": [
+            "Add dimensional/entity-level data (department, region, segment, product) so a root cause can be attributed instead of inferred.",
+            "Add more granular entity/segment data so opportunity scoring has a larger sample.",
+            "Author this metric as a KPI in the resolved knowledge pack so the decision traces to a curated business concept, not just a statistical read."
+          ]
+        },
+        "businessImpact": "Moves Revenue toward the best case (~3,493,293) and away from the worst (~3,245,005).",
+        "recommendedAction": "Hold current allocation",
+        "expectedOutcome": "Moves Revenue toward the best case (~3,493,293) and away from the worst (~3,245,005).",
+        "risk": "Cedes time — the window to act may narrow while monitoring. Forgoes the alternative: investigate before committing capital.",
+        "dataLimitations": "No material data limitations identified for this decision.",
+        "missingEvidence": [
+          "Causal evidence is weak (35.0/100).",
+          "Opportunity evidence is weak (35.0/100).",
+          "Business traceability is weak (40.0/100)."
+        ]
+      },
+      "evidenceCount": 3,
+      "evidenceChain": [
+        "Venezuela opportunity",
+        "Cost of inaction",
+        "",
+        "Leadership Decision"
+      ],
+      "evidenceItems": [
+        "Venezuela opportunity",
+        "Cost of inaction"
+      ],
+      "traceabilityScore": 100,
+      "confidenceTraceability": {
+        "available": true,
+        "score": 41.9,
+        "label": "Low",
+        "sources": [
+          {
+            "source": "Forecast Confidence",
+            "value": 95.2
+          },
+          {
+            "source": "Entity Confidence",
+            "value": 35.0
+          },
+          {
+            "source": "Risk Confidence",
+            "value": 50.0
+          },
+          {
+            "source": "Opportunity Confidence",
+            "value": 35.0
+          }
+        ],
+        "reasons": [
+          "No statistically reliable entity-level cause — directional confidence is limited.",
+          "Forecast confidence is available (95/100), used only to corroborate.",
+          "No driver-engine confidence available for this metric — driver reliability held neutral.",
+          "Confidence label held at the diagnosis: no reliable cause caps it below High."
+        ]
+      },
+      "challenge": {
+        "whyThis": "Recommended: Hold current allocation. Across customers, products and stores, sales shows no single direction over the period. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNotAlternative": "Why not investigate before committing capital? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+        "whatWouldChange": [
+          "A single dominant driver emerging from the currently mixed picture would sharpen the recommendation."
+        ],
+        "evidence": [
+          "largest base Western Europe",
+          "emerging Venezuela",
+          "",
+          "Lead opportunity: Venezuela (Customer Country) — Fastest sustained growth; small base."
+        ]
+      },
+      "expectedOutcome": "The picture stays mixed; targeted monitoring continues.",
+      "timeHorizon": "Ongoing",
+      "outcomeScenarios": {
+        "best": "Investigation surfaces a clear driver and sharpens the next move. (uncertain on current evidence)",
+        "base": "The picture stays mixed; targeted monitoring continues.",
+        "worst": "Ambiguity persists and the window to act narrows.",
+        "uncertain": true
+      },
+      "inactionExpansion": [
+        "The current Revenue trajectory persists.",
+        "The opportunity to shape the outcome is deferred.",
+        "The emerging Venezuela opportunity may weaken if it is not resourced."
+      ],
+      "executiveQuestions": {
+        "whyThis": "Recommended: Hold current allocation. Across customers, products and stores, sales shows no single direction over the period. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause.",
+        "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned. The emerging Venezuela opportunity is time-sensitive.",
+        "whatIfWeWait": "If we wait: The current Revenue trajectory persists. The opportunity to shape the outcome is deferred. The emerging Venezuela opportunity may weaken if it is not resourced.",
+        "whatIfAlternative": "Why not investigate before committing capital? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+        "whatToExpect": "Realistically: The picture stays mixed; targeted monitoring continues. (confidence Low, horizon Ongoing)."
+      },
+      "actionPlan": {
+        "nextStep": "Isolate the candidate drivers behind the mixed picture",
+        "owner": "Strategy",
+        "review": "30-day",
+        "validationFirst": false,
+        "actions": [
+          {
+            "title": "Isolate the candidate drivers behind the mixed picture",
+            "description": "Separate the offsetting / diffuse movements into testable drivers.",
+            "priority": "high",
+            "rationale": "No single driver currently dominates the data.",
+            "owner": "Strategy",
+            "phase": "0–30",
+            "linkedEvidence": [
+              "Venezuela opportunity",
+              "",
+              "Cost of inaction"
+            ]
+          },
+          {
+            "title": "Gather the missing evidence before committing capital",
+            "description": "Close the evidence gaps that keep the picture mixed.",
+            "priority": "high",
+            "rationale": "Acting on an inconclusive picture risks misallocation.",
+            "owner": "Strategy",
+            "phase": "0–30",
+            "linkedEvidence": []
+          },
+          {
+            "title": "Act on the clearest driver and define success",
+            "description": "Take a focused action on the strongest available signal.",
+            "priority": "medium",
+            "rationale": "Progress beats paralysis once a driver clears the noise.",
+            "owner": "Leadership",
+            "phase": "30–60",
+            "linkedEvidence": [
+              "Venezuela opportunity",
+              "",
+              "Cost of inaction"
+            ]
+          }
+        ],
+        "successMetrics": {
+          "leading": [
+            "Signal clarity (is a dominant driver emerging?)"
+          ],
+          "lagging": [
+            "Revenue movement"
+          ],
+          "note": "Leading indicator is provisional until the picture sharpens."
+        }
+      }
+    }
+  },
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "paragraphs": [
+        "Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause."
+      ]
+    },
+    {
+      "title": "Key Drivers",
+      "paragraphs": [
+        "No statistically reliable root cause identified.",
+        "No single entity explains recent movement.",
+        "Changes were distributed across multiple Ship Country with no dominant driver."
+      ]
+    },
+    {
+      "title": "Emerging Risks",
+      "paragraphs": [
+        "The data surfaces no concentration, deceleration, or volatility signals of sufficient magnitude to threaten the near-term outlook. The absence of a flagged risk is itself a data point: it reflects operational breadth and a lack of dangerous dependency on any single segment. This position of resilience should be actively maintained — not treated as a permanent condition — through disciplined monitoring of the leading indicators identified in the Drivers section."
+      ]
+    },
+    {
+      "title": "Growth Opportunities",
+      "paragraphs": [
+        "Venezuela (Customer Country): Venezuela grew +30% (1,389,490→1,810,335), but this is rapid growth from a small base (4% of the prior Customer Country total) — promising to watch, not yet a material opportunity. Confidence 35%."
+      ]
+    },
+    {
+      "title": "Forecast Outlook",
+      "paragraphs": [
+        "The projection reflects movement that stays within recent ranges, so the forward path should be treated with caution. Confidence in this outlook is low."
+      ]
+    },
+    {
+      "title": "Strategic Recommendations",
+      "paragraphs": [
+        "Monitor and validate Venezuela (Customer Country) with a small pilot before any investment — Venezuela grew +30% (1,389,490→1,810,335), but this is rapid growth from a small base (4% of the prior Customer Country total) — promising to watch, not yet a material opportunity."
+      ]
+    },
+    {
+      "title": "Decision Required",
+      "paragraphs": [
+        "Recommended Action: Hold current allocation.",
+        "Why: No single driver dominates; evidence is mixed.",
+        "Expected Impact: Moves Revenue toward the best case (~3,493,293) and away from the worst (~3,245,005).",
+        "Expected Downside: Cedes time — the window to act may narrow while monitoring. Forgoes the alternative: investigate before committing capital.",
+        "Cost Of Inaction: If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+        "Confidence: Low (42/100).",
+        "Lead opportunity: Venezuela (Customer Country) — Fastest sustained growth; small base."
+      ]
+    },
+    {
+      "title": "Expected Outcomes",
+      "paragraphs": [
+        "If we act:.",
+        "Best — Investigation surfaces a clear driver and sharpens the next move. (uncertain on current evidence).",
+        "Base — The picture stays mixed; targeted monitoring continues.",
+        "Worst — Ambiguity persists and the window to act narrows.",
+        "Expected — The picture stays mixed; targeted monitoring continues. (confidence Low, horizon Ongoing).",
+        "Confidence is low — treat these scenarios as directional, not point estimates.",
+        "If we do nothing: The current Revenue trajectory persists. The opportunity to shape the outcome is deferred. The emerging Venezuela opportunity may weaken if it is not resourced."
+      ]
+    },
+    {
+      "title": "Execution Plan",
+      "paragraphs": [
+        "Objective: Hold current allocation — The picture stays mixed; targeted monitoring continues.",
+        "What happens next: Isolate the candidate drivers behind the mixed picture; Gather the missing evidence before committing capital; Act on the clearest driver and define success.",
+        "Who owns it: Strategy (Leadership sponsors).",
+        "How success is measured: leading — Signal clarity (is a dominant driver emerging?); lagging — Revenue movement. (Leading indicator is provisional until the picture sharpens.).",
+        "When leadership reviews progress: 30-day (Execution check); 90-day (Early outcome check); 180-day (Strategy review)."
+      ]
+    },
+    {
+      "title": "Supporting Evidence",
+      "paragraphs": [
+        "1. Venezuela opportunity.",
+        "At the same time, 2.",
+        "Worth a closer look, 3. Cost of inaction."
+      ]
+    }
+  ],
+  "wordCount": 394,
+  "renderedFigures": [
+    {
+      "figure_id": "order_count",
+      "metric": "Order Count",
+      "value": 16282.0,
+      "delta_pct": null,
+      "forecast_value": 107.42,
+      "forecast_growth": 13.1,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 609283.0,
+      "delta_pct": null,
+      "forecast_value": 4400.18,
+      "forecast_growth": 12.8,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "customer_count",
+      "metric": "Customer Count",
+      "value": 93.0,
+      "delta_pct": 0.0,
+      "forecast_value": null,
+      "forecast_growth": null,
+      "forecast_horizon": null,
+      "role": "value"
+    },
+    {
+      "figure_id": "product_count",
+      "metric": "Product Count",
+      "value": 77.0,
+      "delta_pct": null,
+      "forecast_value": 77.0,
+      "forecast_growth": 0.0,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 448386633.1695,
+      "delta_pct": -0.3,
+      "forecast_value": 3369149.0,
+      "forecast_growth": 15.2,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 448386633.1695,
+      "delta_pct": -0.3,
+      "forecast_value": 3369149.0,
+      "forecast_growth": 15.2,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "bundleId": "774d06ec6aeb",
+  "consistency": {
+    "alignedToBundle": true,
+    "archetype": "steady_state",
+    "insightMetrics": [
+      "Revenue",
+      "Average Value Per Unit",
+      "Customer Count"
+    ],
+    "recommendationMetrics": [
+      "Revenue"
+    ],
+    "forecast": {
+      "metric": "Revenue",
+      "growthPct": 15.2,
+      "horizon": 12
+    },
+    "narrative": "Performance Review"
+  },
+  "entityRootCause": {
+    "metric": "Revenue",
+    "headline": "Revenue moved -6,687,576.18, but the change is broad-based across Ship City — no single entity is the cause.",
+    "stasis": {
+      "periods": 12,
+      "mean": 37365552.76,
+      "cv": 0.16,
+      "net_growth_pct": 75.6,
+      "is_stasis": false,
+      "headline": "",
+      "confidence": 0.0
+    },
+    "attributions": [
+      {
+        "dimension": "Ship City",
+        "stability": "diffuse",
+        "net_delta": -6687576.18,
+        "gross_movement": 12511210.44,
+        "confidence": 0.4,
+        "note": "Revenue movement is spread across 48 Ship City members with no dominant driver (largest 5% of gross). The shift is broad-based, not concentrated.",
+        "top_movers": [
+          {
+            "member": "Sao Paulo",
+            "delta": -682130.65,
+            "pct_change": -31.8,
+            "share_of_gross": 0.055,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "México D.F.",
+            "delta": -592042.81,
+            "pct_change": -27.2,
+            "share_of_gross": 0.047,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Portland",
+            "delta": -510058.36,
+            "pct_change": -47.3,
+            "share_of_gross": 0.041,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Bern",
+            "delta": 504304.45,
+            "pct_change": 193.6,
+            "share_of_gross": 0.04,
+            "direction": "improving"
+          },
+          {
+            "member": "Rio de Janeiro",
+            "delta": -460975.49,
+            "pct_change": -32.6,
+            "share_of_gross": 0.037,
+            "direction": "deteriorating"
+          }
+        ]
+      },
+      {
+        "dimension": "Ship Country",
+        "stability": "diffuse",
+        "net_delta": -6687576.18,
+        "gross_movement": 9055448.52,
+        "confidence": 0.4,
+        "note": "Revenue movement is spread across 12 Ship Country members with no dominant driver (largest 16% of gross). The shift is broad-based, not concentrated.",
+        "top_movers": [
+          {
+            "member": "Germany",
+            "delta": -1424565.52,
+            "pct_change": -25.3,
+            "share_of_gross": 0.157,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Brazil",
+            "delta": -1188552.08,
+            "pct_change": -27.7,
+            "share_of_gross": 0.131,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "USA",
+            "delta": -1143692.4,
+            "pct_change": -19.5,
+            "share_of_gross": 0.126,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Italy",
+            "delta": -996041.9,
+            "pct_change": -55.1,
+            "share_of_gross": 0.11,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Switzerland",
+            "delta": 640782.54,
+            "pct_change": 154.0,
+            "share_of_gross": 0.071,
+            "direction": "improving"
+          }
+        ]
+      },
+      {
+        "dimension": "Ship Region",
+        "stability": "diffuse",
+        "net_delta": -6687576.18,
+        "gross_movement": 6732624.58,
+        "confidence": 0.4,
+        "note": "Revenue movement is spread across 6 Ship Region members with no dominant driver (largest 23% of gross). The shift is broad-based, not concentrated.",
+        "top_movers": [
+          {
+            "member": "North America",
+            "delta": -1575705.76,
+            "pct_change": -21.4,
+            "share_of_gross": 0.234,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Southern Europe",
+            "delta": -1447144.6,
+            "pct_change": -31.6,
+            "share_of_gross": 0.215,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Western Europe",
+            "delta": -1125731.44,
+            "pct_change": -10.2,
+            "share_of_gross": 0.167,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "South America",
+            "delta": -1081538.45,
+            "pct_change": -14.7,
+            "share_of_gross": 0.161,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Central America",
+            "delta": -592042.81,
+            "pct_change": -27.2,
+            "share_of_gross": 0.088,
+            "direction": "deteriorating"
+          }
+        ]
+      },
+      {
+        "dimension": "Customer Country",
+        "stability": "diffuse",
+        "net_delta": -6668767.64,
+        "gross_movement": 8452584.04,
+        "confidence": 0.4,
+        "note": "Revenue movement is spread across 13 Customer Country members with no dominant driver (largest 15% of gross). The shift is broad-based, not concentrated.",
+        "top_movers": [
+          {
+            "member": "UK",
+            "delta": -1245304.86,
+            "pct_change": -37.6,
+            "share_of_gross": 0.147,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "France",
+            "delta": -1174260.03,
+            "pct_change": -21.7,
+            "share_of_gross": 0.139,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Spain",
+            "delta": -772497.82,
+            "pct_change": -33.7,
+            "share_of_gross": 0.091,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Finland",
+            "delta": -637622.07,
+            "pct_change": -51.1,
+            "share_of_gross": 0.075,
+            "direction": "deteriorating"
+          },
+          {
+            "member": "Portugal",
+            "delta": -473698.04,
+            "pct_change": -51.4,
+            "share_of_gross": 0.056,
+            "direction": "deteriorating"
+          }
+        ]
+      }
+    ],
+    "chain": {
+      "observation": "Revenue change is not attributable to a single entity.",
+      "causes": [],
+      "business_impact": "Revenue movement is spread across 48 Ship City members with no dominant driver (largest 5% of gross). The shift is broad-based, not concentrated.",
+      "confidence": 0.3,
+      "evidence_sufficient": false
+    },
+    "opportunities": [
+      {
+        "kind": "fastest_growing",
+        "entity": "Venezuela",
+        "dimension": "Customer Country",
+        "evidence": "Venezuela grew +30% (1,389,490→1,810,335), but this is rapid growth from a small base (4% of the prior Customer Country total) — promising to watch, not yet a material opportunity.",
+        "confidence": 0.35
+      }
+    ],
+    "recommendations": [
+      "Monitor and validate Venezuela (Customer Country) with a small pilot before any investment — Venezuela grew +30% (1,389,490→1,810,335), but this is rapid growth from a small base (4% of the prior Customer Country total) — promising to watch, not yet a material opportunity."
+    ]
+  },
+  "narrativeAuthority": {
+    "archetype": "mixed_picture",
+    "legacyArchetype": "steady_state",
+    "headline": "A Mixed Picture Across customers and products",
+    "executivePosition": "Across customers, products and stores, sales shows no single direction over the period. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause.",
+    "rootCauseSummary": "Revenue moved -6,687,576.18, but the change is broad-based across Ship City — no single entity is the cause.",
+    "decision": {
+      "optionA": "Investigate before committing capital",
+      "optionB": "Hold current allocation",
+      "chosen": "B",
+      "reason": "No single driver dominates; evidence is mixed.",
+      "supporting": [
+        "largest base Western Europe",
+        "emerging Venezuela"
+      ]
+    },
+    "confidence": 0.6,
+    "rationale": [
+      "diffuse attribution → mixed_picture (no single driver)."
+    ]
+  },
+  "canonicalDecision": {
+    "optionA": "Investigate before committing capital",
+    "optionB": "Hold current allocation",
+    "chosen": "B",
+    "reason": "No single driver dominates; evidence is mixed.",
+    "supporting": [
+      "largest base Western Europe",
+      "emerging Venezuela"
+    ]
+  },
+  "headline": "A Mixed Picture Across customers and products",
+  "narrativeConsistency": {
+    "archetype_consistent": true,
+    "headline_consistent": true,
+    "decision_consistent": true,
+    "root_cause_consistent": true,
+    "narrative_consistency_score": 100,
+    "surfaces": 3,
+    "passed": true,
+    "detail": []
+  },
+  "executiveRelevance": {
+    "executiveRelevanceScore": 0.609,
+    "signalDensity": 0.75,
+    "removedMetrics": [],
+    "removedSlides": [
+      "What This Means",
+      "The Current State",
+      "The Horizon",
+      "Key Business Insights",
+      "The Opportunity",
+      "Key Takeaways"
+    ],
+    "removedCharts": [],
+    "keptKpis": [
+      "Revenue",
+      "Customer Count",
+      "Order Count",
+      "Product Count"
+    ],
+    "finalSlideCount": 8
+  },
+  "decisionIntelligence": {
+    "metric": "Revenue",
+    "sufficient": true,
+    "recommendedAction": "Hold current allocation",
+    "alternativeAction": "Investigate before committing capital",
+    "costOfInaction": {
+      "metric": "Revenue",
+      "expectedErosion": "Limited near-term erosion expected; the main cost of inaction is the opportunity cost of not pursuing available Revenue upside.",
+      "forecastSupport": "",
+      "riskSupport": "",
+      "severity": "low",
+      "summary": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline."
+    },
+    "decisionConfidence": {
+      "score": 41.9,
+      "label": "Low",
+      "forecastConfidence": 95.2,
+      "entityConfidence": 35.0,
+      "riskCertainty": 50.0,
+      "opportunityQuality": 35.0,
+      "driverReliability": 50.0,
+      "traceability": 40.0,
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (95/100), used only to corroborate.",
+        "No driver-engine confidence available for this metric — driver reliability held neutral.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "decisionScore": {
+      "impact": 6.8,
+      "confidence": 4.19,
+      "urgency": 3.0,
+      "reversibility": 8.5,
+      "executionDifficulty": 8.0,
+      "strategicAlignment": 10.0,
+      "overall": 6.48
+    },
+    "expectedOutcome": "Moves Revenue toward the best case (~3,493,293) and away from the worst (~3,245,005).",
+    "supportingEvidence": [
+      "largest base Western Europe",
+      "emerging Venezuela",
+      "",
+      "Lead opportunity: Venezuela (Customer Country) — Fastest sustained growth; small base."
+    ],
+    "recommendedOption": {
+      "title": "Hold current allocation",
+      "description": "No single driver dominates; evidence is mixed.",
+      "expectedImpact": "Moves Revenue toward the best case (~3,493,293) and away from the worst (~3,245,005).",
+      "expectedDownside": "Cedes time — the window to act may narrow while monitoring. Forgoes the alternative: investigate before committing capital.",
+      "confidence": 0.42,
+      "urgency": "low",
+      "supportingEvidence": [
+        "largest base Western Europe",
+        "emerging Venezuela",
+        "",
+        "Lead opportunity: Venezuela (Customer Country) — Fastest sustained growth; small base."
+      ],
+      "score": 6.48,
+      "rationale": "Across customers, products and stores, sales shows no single direction over the period. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause."
+    },
+    "alternativeOption": {
+      "title": "Investigate before committing capital",
+      "description": "The path not taken on current evidence.",
+      "expectedImpact": "",
+      "expectedDownside": "Defers acting on: hold current allocation.",
+      "confidence": 0.22,
+      "urgency": "low",
+      "supportingEvidence": [],
+      "score": 0.0,
+      "rationale": "No single driver dominates; evidence is mixed."
+    },
+    "opportunities": [
+      {
+        "entity": "Venezuela",
+        "dimension": "Customer Country",
+        "opportunityScore": 2.3,
+        "growthScore": 2.5,
+        "sizeScore": 1.82,
+        "durabilityScore": 5.0,
+        "riskScore": 6.0,
+        "confidence": 0.35,
+        "ranking": 1,
+        "reason": "Fastest sustained growth; small base"
+      }
+    ],
+    "archetype": "mixed_picture",
+    "headline": "A Mixed Picture Across customers and products",
+    "insufficientReason": ""
+  },
+  "evidenceGraph": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "decision",
+          "type": "decision",
+          "title": "Leadership Decision",
+          "description": "A Mixed Picture Across customers and products",
+          "confidence": 0.42,
+          "source": "decision_package"
+        },
+        {
+          "id": "recommendation",
+          "type": "recommendation",
+          "title": "Hold current allocation",
+          "description": "No single driver dominates; evidence is mixed.",
+          "confidence": 0.42,
+          "source": "decision_package"
+        },
+        {
+          "id": "opportunity_0",
+          "type": "opportunity",
+          "title": "Venezuela opportunity",
+          "description": "Fastest sustained growth; small base",
+          "confidence": 0.35,
+          "source": "entity_opportunity"
+        },
+        {
+          "id": "risk_inaction",
+          "type": "risk",
+          "title": "Cost of inaction",
+          "description": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+          "confidence": null,
+          "source": "cost_of_inaction"
+        },
+        {
+          "id": "confidence",
+          "type": "confidence",
+          "title": "Confidence 42/100 (Low)",
+          "description": "No statistically reliable entity-level cause — directional confidence is limited.; Forecast confidence is available (95/100), used only to corroborate.; No driver-engine confidence available for this metric — driver reliability held neutral.; Confidence label held at the diagnosis: no reliable cause caps it below High.",
+          "confidence": 0.42,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_forecast_confidence",
+          "type": "confidence_source",
+          "title": "Forecast confidence: 95/100",
+          "description": "",
+          "confidence": 0.95,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_entity_confidence",
+          "type": "confidence_source",
+          "title": "Entity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_risk_certainty",
+          "type": "confidence_source",
+          "title": "Risk confidence: 50/100",
+          "description": "",
+          "confidence": 0.5,
+          "source": "decision_confidence"
+        },
+        {
+          "id": "conf_opportunity_quality",
+          "type": "confidence_source",
+          "title": "Opportunity confidence: 35/100",
+          "description": "",
+          "confidence": 0.35,
+          "source": "decision_confidence"
+        }
+      ],
+      "edges": [
+        {
+          "source": "recommendation",
+          "target": "decision",
+          "relationship": "derived_from"
+        },
+        {
+          "source": "opportunity_0",
+          "target": "recommendation",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "forecast",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "risk_inaction",
+          "target": "recommendation",
+          "relationship": "supports"
+        },
+        {
+          "source": "confidence",
+          "target": "decision",
+          "relationship": "supports"
+        },
+        {
+          "source": "conf_forecast_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_entity_confidence",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_risk_certainty",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        },
+        {
+          "source": "conf_opportunity_quality",
+          "target": "confidence",
+          "relationship": "contributes_to"
+        }
+      ],
+      "chain": {
+        "finding": null,
+        "driver": null,
+        "risk": "risk_inaction",
+        "forecast": "forecast",
+        "opportunity": "opportunity_0",
+        "decision": "decision",
+        "order": [
+          "opportunity_0",
+          "risk_inaction",
+          "forecast",
+          "decision"
+        ]
+      },
+      "sufficient": true,
+      "note": "",
+      "evidenceCount": 3,
+      "traceabilityScore": 100
+    },
+    "traceability": {
+      "overall": 100,
+      "recommendationCoverage": 1.0,
+      "forecastCoverage": 1.0,
+      "riskCoverage": 1.0,
+      "decisionCoverage": 1.0,
+      "evidenceCompleteness": 1.0,
+      "components": {
+        "recommendation": 1.0,
+        "evidence": 1.0,
+        "decision": 1.0,
+        "forecast": 1.0,
+        "risk": 1.0
+      }
+    },
+    "challenge": {
+      "whyThis": "Recommended: Hold current allocation. Across customers, products and stores, sales shows no single direction over the period. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNotAlternative": "Why not investigate before committing capital? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+      "whatWouldChange": [
+        "A single dominant driver emerging from the currently mixed picture would sharpen the recommendation."
+      ],
+      "evidence": [
+        "largest base Western Europe",
+        "emerging Venezuela",
+        "",
+        "Lead opportunity: Venezuela (Customer Country) — Fastest sustained growth; small base."
+      ]
+    },
+    "confidenceTraceability": {
+      "available": true,
+      "score": 41.9,
+      "label": "Low",
+      "sources": [
+        {
+          "source": "Forecast Confidence",
+          "value": 95.2
+        },
+        {
+          "source": "Entity Confidence",
+          "value": 35.0
+        },
+        {
+          "source": "Risk Confidence",
+          "value": 50.0
+        },
+        {
+          "source": "Opportunity Confidence",
+          "value": 35.0
+        }
+      ],
+      "reasons": [
+        "No statistically reliable entity-level cause — directional confidence is limited.",
+        "Forecast confidence is available (95/100), used only to corroborate.",
+        "No driver-engine confidence available for this metric — driver reliability held neutral.",
+        "Confidence label held at the diagnosis: no reliable cause caps it below High."
+      ]
+    },
+    "evidenceItems": [
+      "Venezuela opportunity",
+      "Cost of inaction"
+    ],
+    "chain": {
+      "finding": null,
+      "driver": null,
+      "risk": "risk_inaction",
+      "forecast": "forecast",
+      "opportunity": "opportunity_0",
+      "decision": "decision",
+      "order": [
+        "opportunity_0",
+        "risk_inaction",
+        "forecast",
+        "decision"
+      ]
+    },
+    "sufficient": true,
+    "note": ""
+  },
+  "outcomeModel": {
+    "metric": "Revenue",
+    "scenario": {
+      "name": "Hold current allocation",
+      "description": "A Mixed Picture Across customers and products",
+      "expectedOutcome": "The picture stays mixed; targeted monitoring continues.",
+      "bestCase": "Investigation surfaces a clear driver and sharpens the next move. (uncertain on current evidence)",
+      "baseCase": "The picture stays mixed; targeted monitoring continues.",
+      "worstCase": "Ambiguity persists and the window to act narrows.",
+      "confidence": "Low",
+      "timeHorizon": "Ongoing"
+    },
+    "cases": [
+      {
+        "label": "best",
+        "narrative": "Investigation surfaces a clear driver and sharpens the next move. (uncertain on current evidence)",
+        "upside": "A dominant driver emerges from the noise.",
+        "downside": "Resources are spent investigating with no clear payoff.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "No single driver currently dominates.",
+          "The evidence is presently inconclusive.",
+          "The opportunity signal is weak and may not materialise."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "base",
+        "narrative": "The picture stays mixed; targeted monitoring continues.",
+        "upside": "A dominant driver emerges from the noise.",
+        "downside": "Resources are spent investigating with no clear payoff.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "No single driver currently dominates.",
+          "The evidence is presently inconclusive.",
+          "The opportunity signal is weak and may not materialise."
+        ],
+        "likelihood": "uncertain"
+      },
+      {
+        "label": "worst",
+        "narrative": "Ambiguity persists and the window to act narrows.",
+        "upside": "A dominant driver emerges from the noise.",
+        "downside": "Resources are spent investigating with no clear payoff.",
+        "riskDrivers": [
+          "Confidence is low — treat these scenarios as directional only.",
+          "No single driver currently dominates.",
+          "The evidence is presently inconclusive.",
+          "The opportunity signal is weak and may not materialise."
+        ],
+        "likelihood": "uncertain"
+      }
+    ],
+    "impact": {
+      "recommendedAction": "Hold current allocation",
+      "expectedBenefit": "A dominant driver emerges from the noise.",
+      "costOfInaction": "If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+      "expectedTimeToEffect": "Ongoing",
+      "confidence": "Low",
+      "evidenceLinks": [
+        "Venezuela opportunity",
+        "",
+        "Cost of inaction"
+      ]
+    },
+    "inactionExpansion": [
+      "The current Revenue trajectory persists.",
+      "The opportunity to shape the outcome is deferred.",
+      "The emerging Venezuela opportunity may weaken if it is not resourced."
+    ],
+    "questions": {
+      "whyThis": "Recommended: Hold current allocation. Across customers, products and stores, sales shows no single direction over the period. Revenue moved within recent ranges; no statistically reliable root cause explains the change — the movement is broad-based across many entities with no dominant driver. Honesty beats certainty here: the data does not support naming a cause.",
+      "whyNow": "Now, because acting while the business is stable is cheaper than acting once the trajectory has already turned. The emerging Venezuela opportunity is time-sensitive.",
+      "whatIfWeWait": "If we wait: The current Revenue trajectory persists. The opportunity to shape the outcome is deferred. The emerging Venezuela opportunity may weaken if it is not resourced.",
+      "whatIfAlternative": "Why not investigate before committing capital? The evidence points to the recommended action; the alternative leaves the identified signal unaddressed. If no action is taken, performance likely holds in the near term — the cost is forgone upside rather than decline.",
+      "whatToExpect": "Realistically: The picture stays mixed; targeted monitoring continues. (confidence Low, horizon Ongoing)."
+    },
+    "uncertain": true,
+    "insufficient": false,
+    "card": {
+      "recommendedAction": "Hold current allocation",
+      "expectedOutcome": "The picture stays mixed; targeted monitoring continues.",
+      "confidence": "Low",
+      "timeHorizon": "Ongoing",
+      "uncertain": true,
+      "insufficient": false
+    }
+  },
+  "executionPlan": {
+    "decision": "Hold current allocation",
+    "objective": "Hold current allocation — The picture stays mixed; targeted monitoring continues.",
+    "ownerType": "Strategy",
+    "timeHorizon": "Ongoing",
+    "actions": [
+      {
+        "title": "Isolate the candidate drivers behind the mixed picture",
+        "description": "Separate the offsetting / diffuse movements into testable drivers.",
+        "priority": "high",
+        "rationale": "No single driver currently dominates the data.",
+        "owner": "Strategy",
+        "phase": "0–30",
+        "linkedEvidence": [
+          "Venezuela opportunity",
+          "",
+          "Cost of inaction"
+        ]
+      },
+      {
+        "title": "Gather the missing evidence before committing capital",
+        "description": "Close the evidence gaps that keep the picture mixed.",
+        "priority": "high",
+        "rationale": "Acting on an inconclusive picture risks misallocation.",
+        "owner": "Strategy",
+        "phase": "0–30",
+        "linkedEvidence": []
+      },
+      {
+        "title": "Act on the clearest driver and define success",
+        "description": "Take a focused action on the strongest available signal.",
+        "priority": "medium",
+        "rationale": "Progress beats paralysis once a driver clears the noise.",
+        "owner": "Leadership",
+        "phase": "30–60",
+        "linkedEvidence": [
+          "Venezuela opportunity",
+          "",
+          "Cost of inaction"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "window": "Days 0–30",
+        "focus": "Investigate",
+        "actions": [
+          "Isolate the candidate drivers behind the mixed picture",
+          "Gather the missing evidence before committing capital"
+        ],
+        "exitCriteria": "The drivers are isolated and the picture is sharpened."
+      },
+      {
+        "window": "Days 30–60",
+        "focus": "Target",
+        "actions": [
+          "Act on the clearest driver and define success"
+        ],
+        "exitCriteria": "A focused action on the clearest driver is launched."
+      },
+      {
+        "window": "Days 60–90",
+        "focus": "Review",
+        "actions": [
+          "Assess whether a dominant driver emerged",
+          "Decide the next move"
+        ],
+        "exitCriteria": "Whether a dominant driver has emerged is assessed."
+      }
+    ],
+    "successMetrics": {
+      "leading": [
+        "Signal clarity (is a dominant driver emerging?)"
+      ],
+      "lagging": [
+        "Revenue movement"
+      ],
+      "note": "Leading indicator is provisional until the picture sharpens."
+    },
+    "reviewSchedule": [
+      {
+        "at": "30-day",
+        "focus": "Execution check",
+        "questions": [
+          "Is execution actually happening?",
+          "Are the milestones on schedule?"
+        ]
+      },
+      {
+        "at": "90-day",
+        "focus": "Early outcome check",
+        "questions": [
+          "Is execution actually happening?",
+          "Is the expected outcome starting to appear?"
+        ]
+      },
+      {
+        "at": "180-day",
+        "focus": "Strategy review",
+        "questions": [
+          "Is the expected outcome starting to appear?",
+          "Should the strategy change based on what we've learned?"
+        ]
+      }
+    ],
+    "health": {
+      "status": "unknown",
+      "note": "Execution has not started — status will update from the first review as milestones report progress."
+    },
+    "validationFirst": false,
+    "sufficient": true,
+    "card": {
+      "recommendedAction": "Hold current allocation",
+      "nextStep": "Isolate the candidate drivers behind the mixed picture",
+      "owner": "Strategy",
+      "review": "30-day",
+      "validationFirst": false,
+      "sufficient": true
+    }
+  },
+  "canonicalConfidence": {
+    "score": 41.9,
+    "label": "Low"
+  },
+  "traceabilityReport": {
+    "checked": 0,
+    "supported": 0,
+    "suppressed": 0,
+    "traceabilityScore": 100
+  },
+  "governanceVerdict": {
+    "direction": "flat",
+    "passed": true,
+    "quarantined": false,
+    "consistencyScore": 97,
+    "criticalContradictions": 0,
+    "reason": "",
+    "changes": {
+      "presentation": [
+        "recommendations reconciled to decision",
+        "collapsed 1 empty scaffold slide(s)",
+        "neutralised contradictory/banned legacy prose",
+        "pruned 2 vanity KPI tile(s)",
+        "reconciled hero subtitle/description to the headline",
+        "traceability: -3 unsupported rec(s)"
+      ],
+      "memo": [
+        "forecast confidence capped to decision (Low)",
+        "neutralised contradictory/banned legacy prose"
+      ],
+      "dashboard": [
+        "neutralised contradictory/banned legacy prose"
+      ]
+    }
+  },
+  "storyThesis": {
+    "headline": "A Mixed Picture Across customers and products",
+    "situation": {
+      "currentState": "Business performance is stable with no material drivers, risks, or actions identified.",
+      "trendState": "growing",
+      "confidence": 0.952
+    },
+    "supportingPoints": [
+      "Revenue is projected to grow 15% over the next 12 months."
+    ],
+    "businessConsequence": "Revenue is projected to grow 15% over the next 12 months.",
+    "confidence": 0.952,
+    "whatIsHappening": "Business performance is stable with no material drivers, risks, or actions identified.",
+    "whyItMatters": "Revenue is projected to grow 15% over the next 12 months.",
+    "whatToDo": null,
+    "lead": "whyItMatters"
+  }
+}

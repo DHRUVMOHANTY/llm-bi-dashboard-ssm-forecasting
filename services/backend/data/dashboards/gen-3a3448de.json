@@ -1,0 +1,556 @@
+{
+    "dashboardId": "gen-3a3448de",
+    "title": "Oil & Gas / Retail Marketing Spend",
+    "description": "This Oil & Gas / Retail business dashboard shows the sales of petrol and diesel in the United Kingdom from 2013 to 2026.",
+    "industry": "Oil & Gas / Retail",
+    "theme": {
+        "themeId": "nvidia_ai"
+    },
+    "filters": [
+        {
+            "id": "date_filter",
+            "type": "date_range",
+            "field": "Date",
+            "label": "Date Range",
+            "value": {
+                "start": "2026-01-01",
+                "end": "2026-01-07"
+            }
+        },
+        {
+            "id": "filter_region",
+            "type": "dropdown",
+            "field": "Region",
+            "label": "Region",
+            "value": "All",
+            "options": [
+                "All",
+                "West",
+                "South",
+                "North"
+            ]
+        },
+        {
+            "id": "filter_city",
+            "type": "dropdown",
+            "field": "City",
+            "label": "City",
+            "value": "All",
+            "options": [
+                "All",
+                "Mumbai",
+                "Pune",
+                "Bangalore",
+                "Delhi"
+            ]
+        },
+        {
+            "id": "filter_fuel_type",
+            "type": "dropdown",
+            "field": "Fuel_Type",
+            "label": "Fuel Type",
+            "value": "All",
+            "options": [
+                "All",
+                "Petrol",
+                "Diesel",
+                "CNG"
+            ]
+        }
+    ],
+    "sections": [
+        {
+            "id": "executive_summary",
+            "title": "Executive KPI Overview",
+            "description": "Top-line performance metrics"
+        },
+        {
+            "id": "sales_section",
+            "title": "Sales, Revenue, And Order Analytics",
+            "description": "Trend and breakdown analysis"
+        }
+    ],
+    "widgets": [
+        {
+            "id": "kpi_sales_liters",
+            "type": "kpi",
+            "section": "executive_summary",
+            "title": "Sales Liters",
+            "metric": "Sales_Liters",
+            "aggregation": "SUM",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "changePercent": 111.9
+            },
+            "computedData": {
+                "value": 343000.0,
+                "previousValue": 161900.0,
+                "change": 181100.0,
+                "changePercent": 111.9,
+                "sparkline": [
+                    343000.0
+                ]
+            }
+        },
+        {
+            "id": "kpi_revenue_inr",
+            "type": "kpi",
+            "section": "executive_summary",
+            "title": "Revenue",
+            "metric": "Revenue_INR",
+            "aggregation": "SUM",
+            "format": "currency",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "changePercent": 111.8
+            },
+            "computedData": {
+                "value": 36255000.0,
+                "previousValue": 17119000.0,
+                "change": 19136000.0,
+                "changePercent": 111.8,
+                "sparkline": [
+                    36255000.0
+                ]
+            }
+        },
+        {
+            "id": "kpi_customers",
+            "type": "kpi",
+            "section": "executive_summary",
+            "title": "Customers",
+            "metric": "Customers",
+            "aggregation": "SUM",
+            "format": "compact",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "changePercent": 115.4
+            },
+            "computedData": {
+                "value": 11730.0,
+                "previousValue": 5445.0,
+                "change": 6285.0,
+                "changePercent": 115.4,
+                "sparkline": [
+                    11730.0
+                ]
+            }
+        },
+        {
+            "id": "kpi_profit_margin",
+            "type": "kpi",
+            "section": "executive_summary",
+            "title": "Profit Margin",
+            "metric": "Profit_Margin",
+            "aggregation": "AVG",
+            "format": "percent",
+            "comparison": {
+                "type": "percentage_change",
+                "previousPeriod": true,
+                "changePercent": 3.0
+            },
+            "computedData": {
+                "value": 12.48,
+                "previousValue": 12.11,
+                "change": 0.36,
+                "changePercent": 3.0,
+                "sparkline": [
+                    12.48
+                ]
+            }
+        },
+        {
+            "id": "chart_0",
+            "type": "chart",
+            "section": "sales_section",
+            "title": "Sales Liters Line",
+            "chartType": "line",
+            "aggregation": "SUM",
+            "filters": [
+                "date_filter",
+                "filter_region",
+                "filter_city",
+                "filter_fuel_type"
+            ],
+            "style": {
+                "showLegend": true,
+                "smoothLines": true
+            },
+            "computedData": {
+                "categories": [
+                    "2026-01-01",
+                    "2026-01-02",
+                    "2026-01-03",
+                    "2026-01-04",
+                    "2026-01-05",
+                    "2026-01-06",
+                    "2026-01-07"
+                ],
+                "series": [
+                    {
+                        "name": "Sales Liters",
+                        "data": [
+                            43800.0,
+                            45800.0,
+                            47300.0,
+                            49000.0,
+                            50600.0,
+                            52400.0,
+                            54100.0
+                        ]
+                    }
+                ]
+            },
+            "xAxis": "Date",
+            "yAxis": "Sales_Liters",
+            "summary": "Sales_Liters by date"
+        },
+        {
+            "id": "chart_1",
+            "type": "chart",
+            "section": "sales_section",
+            "title": "Revenue Inr Area",
+            "chartType": "area",
+            "aggregation": "SUM",
+            "filters": [
+                "date_filter",
+                "filter_region",
+                "filter_city",
+                "filter_fuel_type"
+            ],
+            "style": {
+                "showLegend": true,
+                "smoothLines": true
+            },
+            "computedData": {
+                "categories": [
+                    "2026-01-01",
+                    "2026-01-02",
+                    "2026-01-03",
+                    "2026-01-04",
+                    "2026-01-05",
+                    "2026-01-06",
+                    "2026-01-07"
+                ],
+                "series": [
+                    {
+                        "name": "Revenue Inr",
+                        "data": [
+                            4601000.0,
+                            4815000.0,
+                            4995000.0,
+                            5178000.0,
+                            5360000.0,
+                            5555000.0,
+                            5751000.0
+                        ]
+                    }
+                ]
+            },
+            "xAxis": "Date",
+            "yAxis": "Revenue_INR",
+            "summary": "The area of Revenue_INR by date is a second measure over time."
+        },
+        {
+            "id": "chart_2",
+            "type": "chart",
+            "section": "sales_section",
+            "title": "Sales Liters Bar",
+            "chartType": "bar",
+            "aggregation": "SUM",
+            "filters": [
+                "date_filter",
+                "filter_region",
+                "filter_city",
+                "filter_fuel_type"
+            ],
+            "style": {
+                "showLegend": true,
+                "smoothLines": false
+            },
+            "computedData": {
+                "categories": [
+                    "West",
+                    "South",
+                    "North"
+                ],
+                "series": [
+                    {
+                        "name": "Sales Liters",
+                        "data": [
+                            175100.0,
+                            110300.0,
+                            57600.0
+                        ]
+                    }
+                ]
+            },
+            "xAxis": "Region",
+            "yAxis": "Sales_Liters",
+            "summary": "Sales_Liters by region"
+        },
+        {
+            "id": "chart_3",
+            "type": "chart",
+            "section": "sales_section",
+            "title": "Sales Liters by Region and City",
+            "chartType": "stacked_bar",
+            "aggregation": "SUM",
+            "filters": [
+                "date_filter",
+                "filter_region",
+                "filter_city",
+                "filter_fuel_type"
+            ],
+            "style": {
+                "showLegend": true,
+                "smoothLines": false
+            },
+            "computedData": {
+                "categories": [
+                    "West",
+                    "South",
+                    "North"
+                ],
+                "series": [
+                    {
+                        "name": "Mumbai",
+                        "data": [
+                            98600.0,
+                            0.0,
+                            0.0
+                        ]
+                    },
+                    {
+                        "name": "Pune",
+                        "data": [
+                            76500.0,
+                            0.0,
+                            0.0
+                        ]
+                    },
+                    {
+                        "name": "Bangalore",
+                        "data": [
+                            0.0,
+                            110300.0,
+                            0.0
+                        ]
+                    },
+                    {
+                        "name": "Delhi",
+                        "data": [
+                            0.0,
+                            0.0,
+                            57600.0
+                        ]
+                    }
+                ]
+            },
+            "xAxis": "Region",
+            "yAxis": "Sales_Liters",
+            "groupBy": "City"
+        },
+        {
+            "id": "insight_0",
+            "type": "insight",
+            "section": "sales_section",
+            "title": "Growth Leader",
+            "text": "Sales Liters grew 11.9% in the second half of the dataset period.",
+            "severity": "positive",
+            "tags": [
+                "Sales_Liters"
+            ]
+        },
+        {
+            "id": "insight_1",
+            "type": "insight",
+            "section": "sales_section",
+            "title": "Top Performer",
+            "text": "Sales Liters peaked at 17,100 in Jan 2026.",
+            "severity": "positive",
+            "tags": [
+                "Sales_Liters",
+                "Jan 2026"
+            ]
+        },
+        {
+            "id": "insight_2",
+            "type": "insight",
+            "section": "sales_section",
+            "title": "Bottom Performer",
+            "text": "Sales Liters was lowest at 7,200 in Jan 2026.",
+            "severity": "negative",
+            "tags": [
+                "Sales_Liters",
+                "Jan 2026"
+            ]
+        },
+        {
+            "id": "table_summary",
+            "type": "table",
+            "section": "sales_section",
+            "title": "Top Region by Performance",
+            "columns": [
+                "Region",
+                "Sales_Liters",
+                "Revenue_INR",
+                "Customers"
+            ],
+            "sortable": true,
+            "pagination": true,
+            "pageSize": 10,
+            "computedData": {
+                "rows": [
+                    {
+                        "Region": "West",
+                        "Sales_Liters": 175100.0,
+                        "Revenue_INR": 18970000.0,
+                        "Customers": 5885.0
+                    },
+                    {
+                        "Region": "South",
+                        "Sales_Liters": 110300.0,
+                        "Revenue_INR": 11816000.0,
+                        "Customers": 3710.0
+                    },
+                    {
+                        "Region": "North",
+                        "Sales_Liters": 57600.0,
+                        "Revenue_INR": 5469000.0,
+                        "Customers": 2135.0
+                    }
+                ],
+                "total": 3
+            }
+        }
+    ],
+    "layouts": [
+        {
+            "widgetId": "__section_executive_summary",
+            "x": 0,
+            "y": 0,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "kpi_sales_liters",
+            "x": 0,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_revenue_inr",
+            "x": 3,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_customers",
+            "x": 6,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "kpi_profit_margin",
+            "x": 9,
+            "y": 1,
+            "w": 3,
+            "h": 3,
+            "minW": 2,
+            "minH": 2
+        },
+        {
+            "widgetId": "__section_sales_section",
+            "x": 0,
+            "y": 4,
+            "w": 12,
+            "h": 1
+        },
+        {
+            "widgetId": "chart_0",
+            "x": 0,
+            "y": 5,
+            "w": 8,
+            "h": 5,
+            "minW": 4,
+            "minH": 3
+        },
+        {
+            "widgetId": "chart_1",
+            "x": 8,
+            "y": 5,
+            "w": 4,
+            "h": 5,
+            "minW": 3,
+            "minH": 3
+        },
+        {
+            "widgetId": "chart_2",
+            "x": 0,
+            "y": 10,
+            "w": 6,
+            "h": 5,
+            "minW": 3,
+            "minH": 3
+        },
+        {
+            "widgetId": "chart_3",
+            "x": 6,
+            "y": 10,
+            "w": 6,
+            "h": 5,
+            "minW": 3,
+            "minH": 3
+        },
+        {
+            "widgetId": "insight_0",
+            "x": 0,
+            "y": 15,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "insight_1",
+            "x": 4,
+            "y": 15,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "insight_2",
+            "x": 8,
+            "y": 15,
+            "w": 4,
+            "h": 3,
+            "minW": 3,
+            "minH": 2
+        },
+        {
+            "widgetId": "table_summary",
+            "x": 0,
+            "y": 18,
+            "w": 12,
+            "h": 7,
+            "minW": 6,
+            "minH": 4
+        }
+    ]
+}

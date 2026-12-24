@@ -1,0 +1,836 @@
+{
+  "presentationId": "pres-chinook-2f3dbf-minimal",
+  "title": "Business Analytics Report",
+  "subtitle": "Risk Briefing",
+  "theme": {
+    "themeId": "luxury_corporate",
+    "accentOverride": "#ef4444"
+  },
+  "archetype": "risk_alert",
+  "verbosity": "minimal",
+  "density": "spacious",
+  "slideCount": 8,
+  "slides": [
+    {
+      "id": "slide_hero",
+      "type": "hero",
+      "title": "Business Analytics Report",
+      "subtitle": "Risk Briefing",
+      "description": "This Business review spanning 59 months of monthly data centres on revenue down 50.9%, with supporting indicators across 3 dimensions.",
+      "backgroundVisual": "executive_gradient",
+      "date": "June 18, 2026",
+      "speakerNotes": "",
+      "density": "spacious",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "urgent",
+        "hierarchy": "hero",
+        "density": "spacious",
+        "pacingRole": "open",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "title_left",
+        "cinematicLevel": 0.94
+      },
+      "act": "situation"
+    },
+    {
+      "id": "decision",
+      "type": "decision",
+      "title": "What This Means",
+      "subtitle": "Drivers, risks and recommended actions",
+      "decision": {
+        "briefing": {
+          "summary": "Revenue shows adverse movement that needs attention. Revenue decline was driven primarily by volume (Total), which accounts for 100% of the change YoY. Revenue movement relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+          "keyTakeaways": [
+            "Revenue shows adverse movement that needs attention.",
+            "Revenue decline was driven primarily by volume (Total), which accounts for 100% of the change YoY.",
+            "Revenue movement relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+            "Recommended: Build secondary Revenue drivers so the outlook does not rest on volume.",
+            "Revenue is projected to decline 11% over the next 12 months."
+          ],
+          "confidence": 0.917
+        },
+        "drivers": [
+          {
+            "title": "Revenue decline driven by volume",
+            "type": "volume",
+            "contributionPct": 100.0,
+            "direction": "negative",
+            "confidence": 0.9,
+            "evidence": "Revenue decline was driven primarily by volume (Total), which accounts for 100% of the change YoY.",
+            "metric": "Revenue",
+            "dimensionValue": null
+          }
+        ],
+        "risks": [
+          {
+            "title": "Revenue change depends almost entirely on volume",
+            "type": "dependency",
+            "severity": 0.8,
+            "severityLabel": "high",
+            "confidence": 0.9,
+            "impact": "Revenue movement relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+            "timeframe": "over the next 12 months",
+            "evidence": [
+              "Revenue decline was driven primarily by volume (Total), which accounts for 100% of the change YoY.",
+              "volume accounts for 100% of the Revenue change."
+            ],
+            "metric": "Revenue"
+          }
+        ],
+        "recommendations": [
+          {
+            "title": "Diversify Revenue beyond volume",
+            "type": "diversification",
+            "action": "Build secondary Revenue drivers so the outlook does not rest on volume.",
+            "rationale": "Revenue movement relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it. Revenue is projected to decline 11% over the next 12 months (high confidence); best case 35, worst case 34.",
+            "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+            "urgency": "high",
+            "confidence": 0.9,
+            "metric": "Revenue",
+            "supportingDrivers": [],
+            "supportingRisks": [
+              "Revenue change depends almost entirely on volume"
+            ],
+            "supportingForecasts": [
+              "Revenue is projected to decline 11% over the next 12 months (high confidence); best case 35, worst case 34."
+            ]
+          },
+          {
+            "title": "Mitigate fading Revenue momentum",
+            "type": "mitigation",
+            "action": "Investigate what powered recent Revenue performance and reinforce the repeatable drivers before the trajectory cools further.",
+            "rationale": "Revenue is projected to decline 11% — momentum is deteriorating. Revenue is projected to decline 11% over the next 12 months (high confidence); best case 35, worst case 34.",
+            "expectedImpact": "Moves Revenue toward the best case (~35) and away from the worst (~34).",
+            "urgency": "critical",
+            "confidence": 0.6,
+            "metric": "Revenue",
+            "supportingDrivers": [],
+            "supportingRisks": [
+              "Revenue is projected to decline"
+            ],
+            "supportingForecasts": [
+              "Revenue is projected to decline 11% over the next 12 months (high confidence); best case 35, worst case 34."
+            ]
+          }
+        ],
+        "forecastOutlook": {
+          "metric": "Revenue",
+          "statement": "Revenue is projected to decline 11% over the next 12 months.",
+          "growthPct": -10.7,
+          "horizon": 12,
+          "confidence": 0.969,
+          "confidenceLabel": "high",
+          "scenarioRange": {
+            "best": 34.56,
+            "worst": 34.4,
+            "text": "Best case 35, worst case 34."
+          }
+        },
+        "fallback": null,
+        "emptyMessages": {
+          "drivers": "No material drivers identified.",
+          "risks": "No material risks identified.",
+          "recommendations": "No high-confidence strategic actions identified."
+        },
+        "order": [
+          "briefing",
+          "drivers",
+          "risks",
+          "recommendations",
+          "forecast"
+        ]
+      },
+      "narrative": {
+        "headline": "What the numbers mean for the decisions ahead",
+        "evidence": "Revenue decline was driven primarily by volume (Total), which accounts for 100% of the change YoY.",
+        "implication": "Revenue movement relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+        "action": "Build secondary Revenue drivers so the outlook does not rest on volume."
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_situation",
+      "act": "situation",
+      "label": "The Context",
+      "title": "The Context",
+      "headline": "The baseline — where things stood before the risk emerged.",
+      "hook": "Here is what changed.",
+      "points": [
+        "Revenue moved 22.5% year-over-year — a notable shift from the prior period."
+      ]
+    },
+    {
+      "id": "slide_stat",
+      "type": "stat",
+      "layout": "spotlight",
+      "emphasis": "hero",
+      "title": "The Number to Watch",
+      "label": "Revenue",
+      "value": "$3.9K",
+      "trend": "negative",
+      "context": "Revenue moved -50.9% across the analysed period.",
+      "supporting": [
+        "Total down 52.3%",
+        "Quantity down 52.4%"
+      ],
+      "unit": "USD",
+      "change": -50.9,
+      "timeframe": "YoY",
+      "density": "spacious",
+      "visualIntent": {
+        "visualWeight": 0.87,
+        "mood": "urgent",
+        "hierarchy": "hero",
+        "density": "spacious",
+        "pacingRole": "climax",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "stat_reveal",
+        "cinematicLevel": 1.0
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What The Number to Watch tells us",
+        "evidence": "Revenue moved -50.9% across the analysed period.",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "id": "slide_kpi",
+      "type": "kpi",
+      "layout": "spotlight",
+      "emphasis": "normal",
+      "title": "Executive KPI Summary",
+      "subtitle": "Revenue -3.7% — requires attention",
+      "kpis": [
+        {
+          "label": "Revenue",
+          "value": "$2.3K",
+          "trend": "negative",
+          "unit": "USD",
+          "changePercent": -3.7,
+          "timeframe": "YoY",
+          "figureId": "revenue"
+        },
+        {
+          "label": "Total",
+          "value": "22.0K",
+          "trend": "negative",
+          "changePercent": -52.3,
+          "timeframe": "YoY",
+          "sparkline": [
+            626.67,
+            313.83,
+            221.76,
+            217.8,
+            39.6,
+            37.62,
+            50.53,
+            71.48,
+            63.57,
+            71.38,
+            68.31,
+            37.62,
+            37.62,
+            27.72,
+            37.62,
+            33.66,
+            37.62,
+            37.62,
+            37.62,
+            37.62,
+            37.62,
+            37.62,
+            75.48,
+            38.62
+          ]
+        },
+        {
+          "label": "Quantity",
+          "value": "3.7K",
+          "trend": "negative",
+          "changePercent": -52.4,
+          "timeframe": "YoY",
+          "sparkline": [
+            108.0,
+            69.0,
+            31.0,
+            20.0,
+            8.0,
+            7.0,
+            8.0,
+            8.0,
+            7.0,
+            10.0,
+            28.0,
+            7.0,
+            7.0,
+            5.0,
+            7.0,
+            5.0,
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            7.0,
+            8.0,
+            7.0
+          ]
+        },
+        {
+          "label": "Record Count",
+          "value": "2.2K",
+          "trend": "neutral",
+          "figureId": "record_count"
+        }
+      ],
+      "speakerNotes": "",
+      "density": "spacious",
+      "visualIntent": {
+        "visualWeight": 0.52,
+        "mood": "urgent",
+        "hierarchy": "supporting",
+        "density": "spacious",
+        "pacingRole": "build",
+        "layoutStyle": "editorial",
+        "attentionFlow": "spotlight_to_grid",
+        "cinematicLevel": 0.55
+      },
+      "act": "situation",
+      "narrative": {
+        "headline": "What Executive KPI Summary tells us",
+        "evidence": "Revenue -3.7% — requires attention",
+        "implication": "",
+        "action": ""
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_complication",
+      "act": "complication",
+      "label": "The Risk",
+      "title": "The Risk",
+      "headline": "This is the pattern that requires immediate leadership attention.",
+      "hook": "The window for response is narrowing.",
+      "points": [],
+      "drivers": []
+    },
+    {
+      "id": "slide_chart_0",
+      "type": "chart",
+      "layout": "full",
+      "emphasis": "hero",
+      "title": "Revenue Analysis",
+      "chartType": "line",
+      "summary": "Revenue trend over time",
+      "computedData": {
+        "categories": [
+          "2021-01",
+          "2021-02",
+          "2021-03",
+          "2021-04",
+          "2021-05",
+          "2021-06",
+          "2021-07",
+          "2021-08",
+          "2021-09",
+          "2021-10",
+          "2021-11",
+          "2021-12",
+          "2022-01",
+          "2022-02",
+          "2022-03",
+          "2022-04",
+          "2022-05",
+          "2022-06",
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2022-11",
+          "2022-12",
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-01",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-11",
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12"
+        ],
+        "series": [
+          {
+            "name": "Revenue",
+            "data": [
+              74.25,
+              79.2,
+              73.26,
+              119.79,
+              94.05,
+              105.93,
+              80.19,
+              103.95,
+              70.29,
+              77.22,
+              114.84,
+              92.07,
+              127.99,
+              118.02,
+              157.92,
+              61.38,
+              77.22,
+              95.04,
+              64.35,
+              58.41,
+              127.71,
+              86.13,
+              80.19,
+              99.99,
+              54.45,
+              93.06,
+              86.13,
+              162.69,
+              113.02,
+              191.8,
+              91.08,
+              100.98,
+              119.79,
+              107.91,
+              76.23,
+              92.07,
+              106.92,
+              68.31,
+              30.69,
+              19.8,
+              7.92,
+              6.93,
+              8.92,
+              8.92,
+              12.93,
+              11.9,
+              27.72,
+              6.93,
+              6.93,
+              4.95,
+              6.93,
+              4.95,
+              6.93,
+              6.93,
+              6.93,
+              6.93,
+              6.93,
+              6.93,
+              8.92,
+              7.93
+            ]
+          }
+        ]
+      },
+      "speakerNotes": "",
+      "insight": "Revenue moved -50.9% across the analysed period.",
+      "density": "spacious",
+      "visualIntent": {
+        "visualWeight": 0.85,
+        "mood": "urgent",
+        "hierarchy": "hero",
+        "density": "spacious",
+        "pacingRole": "close",
+        "layoutStyle": "cinematic",
+        "attentionFlow": "chart_dominant",
+        "cinematicLevel": 0.84
+      },
+      "act": "complication",
+      "narrative": {
+        "headline": "Revenue is contracting and the decline is deepening, with the forecast pointing to further decline of about 11% ahead",
+        "evidence": "Revenue trend over time",
+        "implication": "The business relies heavily on volume to drive Revenue, but that driver is now weakening. The Revenue forecast projects further deterioration of approximately 11%.",
+        "action": "Investigate what powered recent Revenue performance and reinforce the repeatable drivers before the trajectory cools further."
+      }
+    },
+    {
+      "type": "section",
+      "id": "section_resolution",
+      "act": "resolution",
+      "label": "The Path Forward",
+      "title": "The Path Forward",
+      "headline": "Forecast and recommended actions to contain the risk.",
+      "hook": "",
+      "points": [
+        "Average Value Per Unit moved 21.0% year-over-year — a notable shift from the prior period."
+      ],
+      "forecastOutlook": "Revenue is projected to decline 10.7% over the next 12 months — a material headwind requiring active intervention.",
+      "forecastBase": "The base-case projection calls for continued decline over the next 12 months, putting Revenue at $34 at the horizon. Stress-test the worst-case bound in financial planning — the base case is not the floor.",
+      "recommendations": [
+        {
+          "action": "Double down on the segments driving Revenue's 22.5% gain — fund capacity and lock in the conditions producing it before competitors respond.",
+          "expectedImpact": "Sustaining momentum tracks toward $35; capturing it converts the 22.5% gain into durable upside in the annual plan.",
+          "urgency": "high"
+        },
+        {
+          "action": "Double down on the segments driving Average Value Per Unit's 21.0% gain — fund capacity and lock in the conditions producing it before competitors respond.",
+          "expectedImpact": "Sustained, this 21.0% strengthens the performance base heading into the next planning cycle and creates room for strategic investment.",
+          "urgency": "medium"
+        }
+      ]
+    }
+  ],
+  "branding": {},
+  "animations": {
+    "transition": "fade",
+    "duration": 300,
+    "chartAnimations": true,
+    "kpiReveal": true
+  },
+  "speakerNotes": false,
+  "narrativeArc": {
+    "archetype_id": "risk_alert",
+    "title": "Risk Briefing",
+    "total_insights": 2,
+    "acts": [
+      {
+        "act_id": "situation",
+        "label": "The Context",
+        "headline": "The baseline — where things stood before the risk emerged.",
+        "insights": [
+          {
+            "metric": "Revenue",
+            "observation": "Revenue moved 22.5% year-over-year — a notable shift from the prior period.",
+            "driver": "Volume grew 22.5%, but confirm the gain is not masking margin compression — isolate unit economics per segment before scaling investment.",
+            "impact": "This positions the business to outperform full-year targets if momentum is sustained through the remainder of the period.",
+            "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Revenue for demand or margin reversals that could erode gains quickly.",
+            "opportunity": "Identifying the segments contributing most to this performance and reinforcing those conditions can create a durable, compounding advantage.",
+            "recommendation": "Prioritize capacity planning and resource allocation to sustain this 22.5% growth rate into the next period. Identify the top-performing segments and double down on what is working.",
+            "severity": "high",
+            "confidence": 0.684,
+            "polarity": "positive",
+            "category": "growth",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": 22.46242377394144,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": "Here is what changed."
+      },
+      {
+        "act_id": "complication",
+        "label": "The Risk",
+        "headline": "This is the pattern that requires immediate leadership attention.",
+        "insights": [],
+        "narrative_hook": "The window for response is narrowing."
+      },
+      {
+        "act_id": "resolution",
+        "label": "The Path Forward",
+        "headline": "Forecast and recommended actions to contain the risk.",
+        "insights": [
+          {
+            "metric": "Average Value Per Unit",
+            "observation": "Average Value Per Unit moved 21.0% year-over-year — a notable shift from the prior period.",
+            "driver": "Volume grew 21.0%, but confirm the gain is not masking margin compression — isolate unit economics per segment before scaling investment.",
+            "impact": "This positions the business to outperform full-year targets if momentum is sustained through the remainder of the period.",
+            "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Average Value Per Unit for demand or margin reversals that could erode gains quickly.",
+            "opportunity": "Identifying the segments contributing most to this performance and reinforcing those conditions can create a durable, compounding advantage.",
+            "recommendation": "Prioritize capacity planning and resource allocation to sustain this 21.0% growth rate into the next period. Identify the top-performing segments and double down on what is working.",
+            "severity": "medium",
+            "confidence": 0.489,
+            "polarity": "positive",
+            "category": "growth",
+            "archetype_hints": [
+              "growth_story",
+              "turnaround"
+            ],
+            "magnitude_pct": 20.99958000839984,
+            "source_kind": "signal"
+          }
+        ],
+        "narrative_hook": ""
+      }
+    ]
+  },
+  "executiveInsights": [
+    {
+      "metric": "Revenue",
+      "observation": "Revenue moved 22.5% year-over-year — a notable shift from the prior period.",
+      "driver": "Volume grew 22.5%, but confirm the gain is not masking margin compression — isolate unit economics per segment before scaling investment.",
+      "impact": "This positions the business to outperform full-year targets if momentum is sustained through the remainder of the period.",
+      "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Revenue for demand or margin reversals that could erode gains quickly.",
+      "opportunity": "Identifying the segments contributing most to this performance and reinforcing those conditions can create a durable, compounding advantage.",
+      "recommendation": "Prioritize capacity planning and resource allocation to sustain this 22.5% growth rate into the next period. Identify the top-performing segments and double down on what is working.",
+      "severity": "high",
+      "confidence": 0.684,
+      "polarity": "positive",
+      "category": "growth",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": 22.46242377394144,
+      "source_kind": "signal"
+    },
+    {
+      "metric": "Average Value Per Unit",
+      "observation": "Average Value Per Unit moved 21.0% year-over-year — a notable shift from the prior period.",
+      "driver": "Volume grew 21.0%, but confirm the gain is not masking margin compression — isolate unit economics per segment before scaling investment.",
+      "impact": "This positions the business to outperform full-year targets if momentum is sustained through the remainder of the period.",
+      "risk": "Sustaining this trajectory requires defending the conditions that drove it. Monitor Average Value Per Unit for demand or margin reversals that could erode gains quickly.",
+      "opportunity": "Identifying the segments contributing most to this performance and reinforcing those conditions can create a durable, compounding advantage.",
+      "recommendation": "Prioritize capacity planning and resource allocation to sustain this 21.0% growth rate into the next period. Identify the top-performing segments and double down on what is working.",
+      "severity": "medium",
+      "confidence": 0.489,
+      "polarity": "positive",
+      "category": "growth",
+      "archetype_hints": [
+        "growth_story",
+        "turnaround"
+      ],
+      "magnitude_pct": 20.99958000839984,
+      "source_kind": "signal"
+    }
+  ],
+  "recommendations": [
+    {
+      "metric": "Revenue",
+      "action": "Double down on the segments driving Revenue's 22.5% gain — fund capacity and lock in the conditions producing it before competitors respond.",
+      "rationale": "Revenue rose 22.5% year-over-year, and the forecast projects further decline of 10.7% over the next 12 months (high confidence).",
+      "expected_impact": "Sustaining momentum tracks toward $35; capturing it converts the 22.5% gain into durable upside in the annual plan.",
+      "urgency": "high",
+      "confidence": 0.77,
+      "confidence_label": "high",
+      "category": "growth",
+      "polarity": "positive"
+    },
+    {
+      "metric": "Average Value Per Unit",
+      "action": "Double down on the segments driving Average Value Per Unit's 21.0% gain — fund capacity and lock in the conditions producing it before competitors respond.",
+      "rationale": "Average Value Per Unit rose 21.0% year-over-year — a signal material enough to warrant a decision.",
+      "expected_impact": "Sustained, this 21.0% strengthens the performance base heading into the next planning cycle and creates room for strategic investment.",
+      "urgency": "medium",
+      "confidence": 0.49,
+      "confidence_label": "moderate",
+      "category": "growth",
+      "polarity": "positive"
+    }
+  ],
+  "decisionLayer": {
+    "briefing": {
+      "summary": "Revenue shows adverse movement that needs attention. Revenue decline was driven primarily by volume (Total), which accounts for 100% of the change YoY. Revenue movement relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+      "keyTakeaways": [
+        "Revenue shows adverse movement that needs attention.",
+        "Revenue decline was driven primarily by volume (Total), which accounts for 100% of the change YoY.",
+        "Revenue movement relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+        "Recommended: Build secondary Revenue drivers so the outlook does not rest on volume.",
+        "Revenue is projected to decline 11% over the next 12 months."
+      ],
+      "confidence": 0.917
+    },
+    "drivers": [
+      {
+        "title": "Revenue decline driven by volume",
+        "type": "volume",
+        "contributionPct": 100.0,
+        "direction": "negative",
+        "confidence": 0.9,
+        "evidence": "Revenue decline was driven primarily by volume (Total), which accounts for 100% of the change YoY.",
+        "metric": "Revenue",
+        "dimensionValue": null
+      }
+    ],
+    "risks": [
+      {
+        "title": "Revenue change depends almost entirely on volume",
+        "type": "dependency",
+        "severity": 0.8,
+        "severityLabel": "high",
+        "confidence": 0.9,
+        "impact": "Revenue movement relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it.",
+        "timeframe": "over the next 12 months",
+        "evidence": [
+          "Revenue decline was driven primarily by volume (Total), which accounts for 100% of the change YoY.",
+          "volume accounts for 100% of the Revenue change."
+        ],
+        "metric": "Revenue"
+      }
+    ],
+    "recommendations": [
+      {
+        "title": "Diversify Revenue beyond volume",
+        "type": "diversification",
+        "action": "Build secondary Revenue drivers so the outlook does not rest on volume.",
+        "rationale": "Revenue movement relies on volume; a reversal in volume would directly erode Revenue over the next 12 months with no second lever to absorb it. Revenue is projected to decline 11% over the next 12 months (high confidence); best case 35, worst case 34.",
+        "expectedImpact": "Reduces the exposure of projected Revenue performance to a single point of failure, narrowing downside risk.",
+        "urgency": "high",
+        "confidence": 0.9,
+        "metric": "Revenue",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Revenue change depends almost entirely on volume"
+        ],
+        "supportingForecasts": [
+          "Revenue is projected to decline 11% over the next 12 months (high confidence); best case 35, worst case 34."
+        ]
+      },
+      {
+        "title": "Mitigate fading Revenue momentum",
+        "type": "mitigation",
+        "action": "Investigate what powered recent Revenue performance and reinforce the repeatable drivers before the trajectory cools further.",
+        "rationale": "Revenue is projected to decline 11% — momentum is deteriorating. Revenue is projected to decline 11% over the next 12 months (high confidence); best case 35, worst case 34.",
+        "expectedImpact": "Moves Revenue toward the best case (~35) and away from the worst (~34).",
+        "urgency": "critical",
+        "confidence": 0.6,
+        "metric": "Revenue",
+        "supportingDrivers": [],
+        "supportingRisks": [
+          "Revenue is projected to decline"
+        ],
+        "supportingForecasts": [
+          "Revenue is projected to decline 11% over the next 12 months (high confidence); best case 35, worst case 34."
+        ]
+      }
+    ],
+    "forecastOutlook": {
+      "metric": "Revenue",
+      "statement": "Revenue is projected to decline 11% over the next 12 months.",
+      "growthPct": -10.7,
+      "horizon": 12,
+      "confidence": 0.969,
+      "confidenceLabel": "high",
+      "scenarioRange": {
+        "best": 34.56,
+        "worst": 34.4,
+        "text": "Best case 35, worst case 34."
+      }
+    },
+    "fallback": null,
+    "emptyMessages": {
+      "drivers": "No material drivers identified.",
+      "risks": "No material risks identified.",
+      "recommendations": "No high-confidence strategic actions identified."
+    },
+    "order": [
+      "briefing",
+      "drivers",
+      "risks",
+      "recommendations",
+      "forecast"
+    ]
+  },
+  "presentationQualityAudit": {
+    "descriptive": 2,
+    "diagnostic": 0,
+    "predictive": 0,
+    "prescriptive": 2,
+    "quality_score": 0.5,
+    "valid_slides": 2,
+    "total_slides": 4,
+    "slides": [
+      {
+        "id": "decision",
+        "type": "decision",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      },
+      {
+        "id": "slide_stat",
+        "type": "stat",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_kpi",
+        "type": "kpi",
+        "class": "descriptive",
+        "valid": false,
+        "headline": true,
+        "evidence": true,
+        "implication": false,
+        "action": false
+      },
+      {
+        "id": "slide_chart_0",
+        "type": "chart",
+        "class": "prescriptive",
+        "valid": true,
+        "headline": true,
+        "evidence": true,
+        "implication": true,
+        "action": true
+      }
+    ]
+  },
+  "renderedFigures": [
+    {
+      "figure_id": "record_count",
+      "metric": "Record Count",
+      "value": 2240.0,
+      "delta_pct": null,
+      "forecast_value": 35.28,
+      "forecast_growth": -7.2,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 2328.6,
+      "delta_pct": -3.7,
+      "forecast_value": 34.48,
+      "forecast_growth": -10.7,
+      "forecast_horizon": 12,
+      "role": "value"
+    },
+    {
+      "figure_id": "revenue",
+      "metric": "Revenue",
+      "value": 2328.6,
+      "delta_pct": -3.7,
+      "forecast_value": 34.48,
+      "forecast_growth": -10.7,
+      "forecast_horizon": 12,
+      "role": "forecast"
+    }
+  ],
+  "source": {
+    "semantic": true
+  }
+}

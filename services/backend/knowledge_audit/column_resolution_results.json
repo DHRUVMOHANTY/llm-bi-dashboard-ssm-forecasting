@@ -1,0 +1,2817 @@
+[
+  {
+    "dataset": "HPCL Retail",
+    "domain": "hpcl_retail",
+    "domainConfidence": 1.0,
+    "knowledgePack": "generic/hpcl_retail",
+    "error": null,
+    "total": 16,
+    "resolved": 15,
+    "partial": 1,
+    "unresolved": 0,
+    "resolvedPct": 93.8,
+    "columns": [
+      {
+        "column": "Sales Volume Liters",
+        "status": "resolved",
+        "closestConcept": "sales_volume_liters",
+        "closestConceptName": "Sales Volume",
+        "confidence": 0.99,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Revenue",
+        "status": "resolved",
+        "closestConcept": "revenue",
+        "closestConceptName": "Revenue",
+        "confidence": 0.995,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Realisation Per Litre",
+        "status": "resolved",
+        "closestConcept": "realisation_per_litre",
+        "closestConceptName": "Realisation",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Gross Margin",
+        "status": "resolved",
+        "closestConcept": "gross_margin",
+        "closestConceptName": "Gross Margin",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Station Uptime",
+        "status": "resolved",
+        "closestConcept": "station_uptime",
+        "closestConceptName": "Station Uptime",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Station Downtime",
+        "status": "resolved",
+        "closestConcept": "station_downtime",
+        "closestConceptName": "Downtime",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Marketing Spend",
+        "status": "resolved",
+        "closestConcept": "marketing_spend",
+        "closestConceptName": "Marketing Spend",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Digital Payment Share",
+        "status": "resolved",
+        "closestConcept": "digital_payment_share",
+        "closestConceptName": "Digital Payments Percent",
+        "confidence": 0.95,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Customer Satisfaction",
+        "status": "resolved",
+        "closestConcept": "customer_satisfaction",
+        "closestConceptName": "Customer Satisfaction",
+        "confidence": 0.955,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Anomaly Flag",
+        "status": "resolved",
+        "closestConcept": "anomaly_flag",
+        "closestConceptName": "Anomaly Flag",
+        "confidence": 0.95,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Record Count",
+        "status": "resolved",
+        "closestConcept": "customers_served",
+        "closestConceptName": "Customers Served",
+        "confidence": 0.7622,
+        "similarity": 0.6033,
+        "reason": "embedding match at confidence 0.76"
+      },
+      {
+        "column": "Average Value per Unit",
+        "status": "partial",
+        "closestConcept": "realisation_per_litre",
+        "closestConceptName": "Realisation",
+        "confidence": 0.7313,
+        "similarity": 0.5,
+        "reason": "closest candidate 'realisation_per_litre' via token_overlap at confidence 0.73 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Retail Station",
+        "status": "resolved",
+        "closestConcept": "retail_station",
+        "closestConceptName": "Retail Outlet",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Fuel Type",
+        "status": "resolved",
+        "closestConcept": "fuel_type",
+        "closestConceptName": "Fuel Type",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Region",
+        "status": "resolved",
+        "closestConcept": "region",
+        "closestConceptName": "Region",
+        "confidence": 0.95,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Marketing Campaign",
+        "status": "resolved",
+        "closestConcept": "marketing_campaign",
+        "closestConceptName": "Campaign",
+        "confidence": 0.955,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      }
+    ]
+  },
+  {
+    "dataset": "HPCL Marketing",
+    "domain": "marketing",
+    "domainConfidence": 1.0,
+    "knowledgePack": "generic/marketing",
+    "error": null,
+    "total": 13,
+    "resolved": 13,
+    "partial": 0,
+    "unresolved": 0,
+    "resolvedPct": 100.0,
+    "columns": [
+      {
+        "column": "Ad Spend",
+        "status": "resolved",
+        "closestConcept": "ad_spend",
+        "closestConceptName": "Advertising Spend",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Ad Impressions",
+        "status": "resolved",
+        "closestConcept": "ad_impressions",
+        "closestConceptName": "Impressions",
+        "confidence": 0.955,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Ad Clicks",
+        "status": "resolved",
+        "closestConcept": "ad_clicks",
+        "closestConceptName": "Clicks",
+        "confidence": 0.955,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Click Through Rate",
+        "status": "resolved",
+        "closestConcept": "click_through_rate",
+        "closestConceptName": "Click Through Rate",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Return On Ad Spend",
+        "status": "resolved",
+        "closestConcept": "return_on_ad_spend",
+        "closestConceptName": "Return On Ad Spend",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Customer Acquisition Cost",
+        "status": "resolved",
+        "closestConcept": "customer_acquisition_cost",
+        "closestConceptName": "Customer Acquisition Cost",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Campaign Conversion Rate",
+        "status": "resolved",
+        "closestConcept": "campaign_conversion_rate",
+        "closestConceptName": "Conversion Rate",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Marketing Roi",
+        "status": "resolved",
+        "closestConcept": "marketing_roi",
+        "closestConceptName": "Marketing ROI",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Cost Per Click",
+        "status": "resolved",
+        "closestConcept": "cost_per_click",
+        "closestConceptName": "Cost Per Click",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Brand Awareness",
+        "status": "resolved",
+        "closestConcept": "brand_awareness",
+        "closestConceptName": "Brand Awareness",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Record Count",
+        "status": "resolved",
+        "closestConcept": "sales_qualified_leads",
+        "closestConceptName": "Sales Qualified Leads",
+        "confidence": 0.8035,
+        "similarity": 0.6384,
+        "reason": "embedding match at confidence 0.80"
+      },
+      {
+        "column": "Campaign",
+        "status": "resolved",
+        "closestConcept": "campaign",
+        "closestConceptName": "Campaign",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Marketing Channel",
+        "status": "resolved",
+        "closestConcept": "marketing_channel",
+        "closestConceptName": "Marketing Channel",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      }
+    ]
+  },
+  {
+    "dataset": "HPCL Pipeline",
+    "domain": "hpcl_pipeline",
+    "domainConfidence": 1.0,
+    "knowledgePack": "generic/hpcl_pipeline",
+    "error": null,
+    "total": 14,
+    "resolved": 13,
+    "partial": 1,
+    "unresolved": 0,
+    "resolvedPct": 92.9,
+    "columns": [
+      {
+        "column": "Pipeline Throughput",
+        "status": "resolved",
+        "closestConcept": "pipeline_throughput",
+        "closestConceptName": "Pipeline Throughput",
+        "confidence": 0.99,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Flow Rate",
+        "status": "resolved",
+        "closestConcept": "flow_rate",
+        "closestConceptName": "Flow Rate",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Pressure",
+        "status": "resolved",
+        "closestConcept": "pressure",
+        "closestConceptName": "Pressure",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Pipeline Loss",
+        "status": "resolved",
+        "closestConcept": "pipeline_loss",
+        "closestConceptName": "Pipeline Loss",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Leak Rate",
+        "status": "resolved",
+        "closestConcept": "leak_rate",
+        "closestConceptName": "Leak Rate",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Pipeline Downtime",
+        "status": "resolved",
+        "closestConcept": "pipeline_downtime",
+        "closestConceptName": "Pipeline Downtime",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Pipeline Utilization",
+        "status": "resolved",
+        "closestConcept": "pipeline_utilization",
+        "closestConceptName": "Pipeline Utilization",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Energy Consumption",
+        "status": "resolved",
+        "closestConcept": "energy_consumption",
+        "closestConceptName": "Energy Consumption",
+        "confidence": 0.965,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Pump Efficiency",
+        "status": "resolved",
+        "closestConcept": "pump_efficiency",
+        "closestConceptName": "Pump Efficiency",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Inspection Compliance",
+        "status": "resolved",
+        "closestConcept": "inspection_compliance",
+        "closestConceptName": "Inspection Compliance",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Maintenance Cost",
+        "status": "resolved",
+        "closestConcept": "maintenance_cost",
+        "closestConceptName": "Maintenance Cost",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Record Count",
+        "status": "partial",
+        "closestConcept": "leak_rate",
+        "closestConceptName": "Leak Rate",
+        "confidence": 0.7313,
+        "similarity": 0.5,
+        "reason": "closest candidate 'leak_rate' via token_overlap at confidence 0.73 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Pipeline Section",
+        "status": "resolved",
+        "closestConcept": "pipeline_section",
+        "closestConceptName": "Pipeline Section",
+        "confidence": 0.965,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Commodity",
+        "status": "resolved",
+        "closestConcept": "commodity",
+        "closestConceptName": "Commodity",
+        "confidence": 0.955,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      }
+    ]
+  },
+  {
+    "dataset": "HPCL LPG",
+    "domain": "hpcl_lpg",
+    "domainConfidence": 1.0,
+    "knowledgePack": "generic/hpcl_lpg",
+    "error": null,
+    "total": 13,
+    "resolved": 13,
+    "partial": 0,
+    "unresolved": 0,
+    "resolvedPct": 100.0,
+    "columns": [
+      {
+        "column": "Dispatch Volume",
+        "status": "resolved",
+        "closestConcept": "dispatch_volume",
+        "closestConceptName": "Dispatch Volume",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Cylinder Turnaround Time",
+        "status": "resolved",
+        "closestConcept": "cylinder_turnaround_time",
+        "closestConceptName": "Cylinder Turnaround Time",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Cylinder Utilization",
+        "status": "resolved",
+        "closestConcept": "cylinder_utilization",
+        "closestConceptName": "Cylinder Utilization",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Delivery Time",
+        "status": "resolved",
+        "closestConcept": "delivery_time",
+        "closestConceptName": "Delivery Time",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "On Time Delivery",
+        "status": "resolved",
+        "closestConcept": "on_time_delivery",
+        "closestConceptName": "On-Time Delivery",
+        "confidence": 0.965,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Plant Utilization",
+        "status": "resolved",
+        "closestConcept": "plant_utilization",
+        "closestConceptName": "Plant Utilization",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Truck Utilization",
+        "status": "resolved",
+        "closestConcept": "truck_utilization",
+        "closestConceptName": "Truck Utilization",
+        "confidence": 0.955,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Quality Pass Rate",
+        "status": "resolved",
+        "closestConcept": "quality_pass_rate",
+        "closestConceptName": "Quality Pass Rate",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Customer Complaints",
+        "status": "resolved",
+        "closestConcept": "customer_complaints",
+        "closestConceptName": "Customer Complaints",
+        "confidence": 0.955,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Cylinder Loss",
+        "status": "resolved",
+        "closestConcept": "cylinder_loss",
+        "closestConceptName": "Cylinder Loss",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Record Count",
+        "status": "resolved",
+        "closestConcept": "safety_incidents",
+        "closestConceptName": "Safety Incidents",
+        "confidence": 0.7712,
+        "similarity": 0.6075,
+        "reason": "embedding match at confidence 0.77"
+      },
+      {
+        "column": "Lpg Plant",
+        "status": "resolved",
+        "closestConcept": "lpg_plant",
+        "closestConceptName": "LPG Plant",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Distributor",
+        "status": "resolved",
+        "closestConcept": "distributor",
+        "closestConceptName": "Distributor",
+        "confidence": 0.965,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      }
+    ]
+  },
+  {
+    "dataset": "Supply Chain",
+    "domain": "hpcl_supply_chain",
+    "domainConfidence": 1.0,
+    "knowledgePack": "generic/hpcl_supply_chain",
+    "error": null,
+    "total": 13,
+    "resolved": 13,
+    "partial": 0,
+    "unresolved": 0,
+    "resolvedPct": 100.0,
+    "columns": [
+      {
+        "column": "Inventory Turnover",
+        "status": "resolved",
+        "closestConcept": "inventory_turnover",
+        "closestConceptName": "Inventory Turnover",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Inventory Days",
+        "status": "resolved",
+        "closestConcept": "inventory_days",
+        "closestConceptName": "Inventory Days",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Order Fill Rate",
+        "status": "resolved",
+        "closestConcept": "order_fill_rate",
+        "closestConceptName": "Order Fill Rate",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Otif",
+        "status": "resolved",
+        "closestConcept": "otif",
+        "closestConceptName": "OTIF (On-Time In-Full)",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "On Time Delivery",
+        "status": "resolved",
+        "closestConcept": "on_time_delivery",
+        "closestConceptName": "On-Time Delivery",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Transportation Cost",
+        "status": "resolved",
+        "closestConcept": "transportation_cost",
+        "closestConceptName": "Transportation Cost",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Warehouse Utilization",
+        "status": "resolved",
+        "closestConcept": "warehouse_utilization",
+        "closestConceptName": "Warehouse Utilization",
+        "confidence": 0.955,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Backorder Rate",
+        "status": "resolved",
+        "closestConcept": "backorder_rate",
+        "closestConceptName": "Backorder Rate",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Demand Forecast Accuracy",
+        "status": "resolved",
+        "closestConcept": "demand_forecast_accuracy",
+        "closestConceptName": "Demand Forecast Accuracy",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Stockout Rate",
+        "status": "resolved",
+        "closestConcept": "stockout_rate",
+        "closestConceptName": "Stockout Rate",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Carrying Cost",
+        "status": "resolved",
+        "closestConcept": "carrying_cost",
+        "closestConceptName": "Inventory Carrying Cost",
+        "confidence": 0.965,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Record Count",
+        "status": "resolved",
+        "closestConcept": "inventory_accuracy",
+        "closestConceptName": "Inventory Accuracy",
+        "confidence": 0.873,
+        "similarity": 1.0,
+        "reason": "token_overlap match at confidence 0.87"
+      },
+      {
+        "column": "Warehouse",
+        "status": "resolved",
+        "closestConcept": "warehouse",
+        "closestConceptName": "Warehouse / Distribution Center",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      }
+    ]
+  },
+  {
+    "dataset": "CRM",
+    "domain": "crm",
+    "domainConfidence": 1.0,
+    "knowledgePack": "generic/crm",
+    "error": null,
+    "total": 14,
+    "resolved": 14,
+    "partial": 0,
+    "unresolved": 0,
+    "resolvedPct": 100.0,
+    "columns": [
+      {
+        "column": "Customer Retention Rate",
+        "status": "resolved",
+        "closestConcept": "customer_retention_rate",
+        "closestConceptName": "Customer Retention",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Customer Churn Rate",
+        "status": "resolved",
+        "closestConcept": "customer_churn_rate",
+        "closestConceptName": "Customer Churn",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Net Promoter Score",
+        "status": "resolved",
+        "closestConcept": "net_promoter_score",
+        "closestConceptName": "Net Promoter Score",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Customer Satisfaction",
+        "status": "resolved",
+        "closestConcept": "customer_satisfaction",
+        "closestConceptName": "Customer Satisfaction",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Customer Lifetime Value",
+        "status": "resolved",
+        "closestConcept": "customer_lifetime_value",
+        "closestConceptName": "Customer Lifetime Value",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Conversion Rate",
+        "status": "resolved",
+        "closestConcept": "conversion_rate",
+        "closestConceptName": "Conversion Rate",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Complaint Rate",
+        "status": "resolved",
+        "closestConcept": "complaint_rate",
+        "closestConceptName": "Complaint Rate",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Sales Win Rate",
+        "status": "resolved",
+        "closestConcept": "sales_win_rate",
+        "closestConceptName": "Sales Win Rate",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Lead Conversion",
+        "status": "resolved",
+        "closestConcept": "lead_conversion",
+        "closestConceptName": "Lead Conversion",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Upsell Rate",
+        "status": "resolved",
+        "closestConcept": "upsell_rate",
+        "closestConceptName": "Upsell Rate",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Cross Sell Rate",
+        "status": "resolved",
+        "closestConcept": "cross_sell_rate",
+        "closestConceptName": "Cross Sell Rate",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Record Count",
+        "status": "resolved",
+        "closestConcept": "customer_acquisition",
+        "closestConceptName": "Customer Acquisition",
+        "confidence": 0.777,
+        "similarity": 0.6091,
+        "reason": "embedding match at confidence 0.78"
+      },
+      {
+        "column": "Customer Segment",
+        "status": "resolved",
+        "closestConcept": "customer_segment",
+        "closestConceptName": "Customer Segment",
+        "confidence": 0.955,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Channel",
+        "status": "resolved",
+        "closestConcept": "channel_partner",
+        "closestConceptName": "Channel Partner",
+        "confidence": 0.95,
+        "similarity": 0.8169,
+        "reason": "embedding match at confidence 0.95"
+      }
+    ]
+  },
+  {
+    "dataset": "Finance",
+    "domain": "hpcl_finance",
+    "domainConfidence": 1.0,
+    "knowledgePack": "generic/hpcl_finance",
+    "error": null,
+    "total": 12,
+    "resolved": 11,
+    "partial": 0,
+    "unresolved": 1,
+    "resolvedPct": 91.7,
+    "columns": [
+      {
+        "column": "Revenue",
+        "status": "resolved",
+        "closestConcept": "revenue",
+        "closestConceptName": "Revenue",
+        "confidence": 0.995,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Operating Profit",
+        "status": "resolved",
+        "closestConcept": "operating_profit",
+        "closestConceptName": "Operating Profit (EBIT)",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Net Income",
+        "status": "resolved",
+        "closestConcept": "net_profit_pat",
+        "closestConceptName": "Net Profit (PAT)",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Operating Margin",
+        "status": "resolved",
+        "closestConcept": "operating_margin",
+        "closestConceptName": "Operating Margin",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Ebitda Margin",
+        "status": "resolved",
+        "closestConcept": "ebitda_margin",
+        "closestConceptName": "EBITDA Margin",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Net Profit Margin",
+        "status": "resolved",
+        "closestConcept": "net_profit_margin",
+        "closestConceptName": "Net Profit Margin",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Revenue Growth",
+        "status": "resolved",
+        "closestConcept": "revenue_growth",
+        "closestConceptName": "Revenue Growth",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Roce",
+        "status": "resolved",
+        "closestConcept": "roce",
+        "closestConceptName": "ROCE",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Record Count",
+        "status": "unresolved",
+        "closestConcept": "period",
+        "closestConceptName": "Period",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'period' at similarity 0.38 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Margin %",
+        "status": "resolved",
+        "closestConcept": "gross_margin",
+        "closestConceptName": "Gross Margin",
+        "confidence": 0.98,
+        "similarity": 0.9397,
+        "reason": "embedding match at confidence 0.98"
+      },
+      {
+        "column": "Business Unit",
+        "status": "resolved",
+        "closestConcept": "business_unit",
+        "closestConceptName": "Business Unit / Segment",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Profit Centre",
+        "status": "resolved",
+        "closestConcept": "profit_centre",
+        "closestConceptName": "Profit Centre",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      }
+    ]
+  },
+  {
+    "dataset": "HR",
+    "domain": "hr",
+    "domainConfidence": 1.0,
+    "knowledgePack": "generic/hr",
+    "error": null,
+    "total": 14,
+    "resolved": 13,
+    "partial": 1,
+    "unresolved": 0,
+    "resolvedPct": 92.9,
+    "columns": [
+      {
+        "column": "Employee Attrition Rate",
+        "status": "resolved",
+        "closestConcept": "employee_attrition_rate",
+        "closestConceptName": "Attrition Rate",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Employee Retention Rate",
+        "status": "resolved",
+        "closestConcept": "employee_retention_rate",
+        "closestConceptName": "Retention Rate",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Employee Engagement Score",
+        "status": "resolved",
+        "closestConcept": "employee_engagement_score",
+        "closestConceptName": "Employee Engagement Score",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Time To Hire",
+        "status": "resolved",
+        "closestConcept": "time_to_hire",
+        "closestConceptName": "Time To Hire",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Training Hours",
+        "status": "resolved",
+        "closestConcept": "training_hours",
+        "closestConceptName": "Training Hours",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Performance Rating",
+        "status": "resolved",
+        "closestConcept": "performance_rating",
+        "closestConceptName": "Performance Rating",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Absenteeism Rate",
+        "status": "resolved",
+        "closestConcept": "absenteeism_rate",
+        "closestConceptName": "Absenteeism Rate",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Payroll Cost",
+        "status": "resolved",
+        "closestConcept": "payroll_cost",
+        "closestConceptName": "Payroll Cost",
+        "confidence": 0.965,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Cost Per Hire",
+        "status": "resolved",
+        "closestConcept": "cost_per_hire",
+        "closestConceptName": "Cost Per Hire",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Offer Acceptance Rate",
+        "status": "resolved",
+        "closestConcept": "offer_acceptance_rate",
+        "closestConceptName": "Offer Acceptance Rate",
+        "confidence": 0.965,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Productivity Index",
+        "status": "resolved",
+        "closestConcept": "productivity_index",
+        "closestConceptName": "Productivity Index",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Record Count",
+        "status": "partial",
+        "closestConcept": "headcount",
+        "closestConceptName": "Headcount",
+        "confidence": 0.7125,
+        "similarity": 0.5,
+        "reason": "closest candidate 'headcount' via token_overlap at confidence 0.71 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Business Unit",
+        "status": "resolved",
+        "closestConcept": "business_unit",
+        "closestConceptName": "Business Unit",
+        "confidence": 0.955,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Job Family",
+        "status": "resolved",
+        "closestConcept": "job_family",
+        "closestConceptName": "Job Family",
+        "confidence": 0.95,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      }
+    ]
+  },
+  {
+    "dataset": "Northwind",
+    "domain": "retail",
+    "domainConfidence": 1.0,
+    "knowledgePack": "generic/retail",
+    "error": null,
+    "total": 61,
+    "resolved": 32,
+    "partial": 9,
+    "unresolved": 20,
+    "resolvedPct": 52.5,
+    "columns": [
+      {
+        "column": "Order Detail Unit Price",
+        "status": "partial",
+        "closestConcept": "units_sold",
+        "closestConceptName": "Units Sold",
+        "confidence": 0.735,
+        "similarity": 0.5,
+        "reason": "closest candidate 'units_sold' via token_overlap at confidence 0.73 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Quantity",
+        "status": "resolved",
+        "closestConcept": "units_sold",
+        "closestConceptName": "Units Sold",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Discount",
+        "status": "resolved",
+        "closestConcept": "discount",
+        "closestConceptName": "Discount",
+        "confidence": 0.955,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Revenue",
+        "status": "resolved",
+        "closestConcept": "revenue",
+        "closestConceptName": "Revenue",
+        "confidence": 0.995,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Record Count",
+        "status": "partial",
+        "closestConcept": "footfall",
+        "closestConceptName": "Footfall",
+        "confidence": 0.72,
+        "similarity": 0.5,
+        "reason": "closest candidate 'footfall' via token_overlap at confidence 0.72 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Order Count",
+        "status": "resolved",
+        "closestConcept": "units_sold",
+        "closestConceptName": "Units Sold",
+        "confidence": 0.9204,
+        "similarity": 0.7298,
+        "reason": "embedding match at confidence 0.92"
+      },
+      {
+        "column": "Product Count",
+        "status": "resolved",
+        "closestConcept": "product_category",
+        "closestConceptName": "Product Category",
+        "confidence": 0.7853,
+        "similarity": 0.6369,
+        "reason": "embedding match at confidence 0.79"
+      },
+      {
+        "column": "Customer Count",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.8067,
+        "similarity": 0.6483,
+        "reason": "embedding match at confidence 0.81"
+      },
+      {
+        "column": "Supplier Count",
+        "status": "partial",
+        "closestConcept": "footfall",
+        "closestConceptName": "Footfall",
+        "confidence": 0.72,
+        "similarity": 0.5,
+        "reason": "closest candidate 'footfall' via token_overlap at confidence 0.72 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Freight",
+        "status": "unresolved",
+        "closestConcept": "footfall",
+        "closestConceptName": "Footfall",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'footfall' at similarity 0.42 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Product Unit Price",
+        "status": "resolved",
+        "closestConcept": "units_sold",
+        "closestConceptName": "Units Sold",
+        "confidence": 0.8872,
+        "similarity": 0.7019,
+        "reason": "embedding match at confidence 0.89"
+      },
+      {
+        "column": "Units In Stock",
+        "status": "resolved",
+        "closestConcept": "units_sold",
+        "closestConceptName": "Units Sold",
+        "confidence": 0.9245,
+        "similarity": 0.7333,
+        "reason": "embedding match at confidence 0.92"
+      },
+      {
+        "column": "Units On Order",
+        "status": "resolved",
+        "closestConcept": "inventory_on_hand",
+        "closestConceptName": "Inventory On Hand",
+        "confidence": 0.96,
+        "similarity": 0.7861,
+        "reason": "embedding match at confidence 0.96"
+      },
+      {
+        "column": "Reorder Level",
+        "status": "partial",
+        "closestConcept": "inventory_on_hand",
+        "closestConceptName": "Inventory On Hand",
+        "confidence": 0.72,
+        "similarity": 0.5,
+        "reason": "closest candidate 'inventory_on_hand' via token_overlap at confidence 0.72 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Average Value per Unit",
+        "status": "unresolved",
+        "closestConcept": "units_sold",
+        "closestConceptName": "Units Sold",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'units_sold' at similarity 0.48 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Category Name",
+        "status": "resolved",
+        "closestConcept": "product_category",
+        "closestConceptName": "Product Category",
+        "confidence": 0.95,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Description",
+        "status": "unresolved",
+        "closestConcept": "product",
+        "closestConceptName": "Product",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'product' at similarity 0.44 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Customer Desc",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.8279,
+        "similarity": 0.6665,
+        "reason": "embedding match at confidence 0.83"
+      },
+      {
+        "column": "Customer Company Name",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.96,
+        "similarity": 0.8677,
+        "reason": "embedding match at confidence 0.96"
+      },
+      {
+        "column": "Customer Contact Name",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.96,
+        "similarity": 0.8577,
+        "reason": "embedding match at confidence 0.96"
+      },
+      {
+        "column": "Customer Contact Title",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.8401,
+        "similarity": 0.677,
+        "reason": "embedding match at confidence 0.84"
+      },
+      {
+        "column": "Customer Address",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.9318,
+        "similarity": 0.7557,
+        "reason": "embedding match at confidence 0.93"
+      },
+      {
+        "column": "Customer City",
+        "status": "resolved",
+        "closestConcept": "city",
+        "closestConceptName": "City",
+        "confidence": 0.8551,
+        "similarity": 0.7135,
+        "reason": "embedding match at confidence 0.86"
+      },
+      {
+        "column": "Customer Region",
+        "status": "resolved",
+        "closestConcept": "region",
+        "closestConceptName": "Region",
+        "confidence": 0.95,
+        "similarity": 0.818,
+        "reason": "embedding match at confidence 0.95"
+      },
+      {
+        "column": "Customer Country",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.778,
+        "similarity": 0.6236,
+        "reason": "embedding match at confidence 0.78"
+      },
+      {
+        "column": "Customer Phone",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.96,
+        "similarity": 0.7934,
+        "reason": "embedding match at confidence 0.96"
+      },
+      {
+        "column": "Customer Fax",
+        "status": "partial",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.72,
+        "similarity": 0.5,
+        "reason": "closest candidate 'customer' via token_overlap at confidence 0.72 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Last Name",
+        "status": "partial",
+        "closestConcept": "outlet",
+        "closestConceptName": "Outlet",
+        "confidence": 0.72,
+        "similarity": 0.5,
+        "reason": "closest candidate 'outlet' via token_overlap at confidence 0.72 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "First Name",
+        "status": "partial",
+        "closestConcept": "outlet",
+        "closestConceptName": "Outlet",
+        "confidence": 0.72,
+        "similarity": 0.5,
+        "reason": "closest candidate 'outlet' via token_overlap at confidence 0.72 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Title",
+        "status": "unresolved",
+        "closestConcept": "product",
+        "closestConceptName": "Product",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'product' at similarity 0.48 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Title Of Courtesy",
+        "status": "unresolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'customer' at similarity 0.35 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Employee Address",
+        "status": "resolved",
+        "closestConcept": "employee",
+        "closestConceptName": "Employee",
+        "confidence": 0.9007,
+        "similarity": 0.7372,
+        "reason": "embedding match at confidence 0.90"
+      },
+      {
+        "column": "Employee City",
+        "status": "resolved",
+        "closestConcept": "city",
+        "closestConceptName": "City",
+        "confidence": 0.8295,
+        "similarity": 0.6908,
+        "reason": "embedding match at confidence 0.83"
+      },
+      {
+        "column": "Employee Region",
+        "status": "resolved",
+        "closestConcept": "region",
+        "closestConceptName": "Region",
+        "confidence": 0.8183,
+        "similarity": 0.6656,
+        "reason": "embedding match at confidence 0.82"
+      },
+      {
+        "column": "Employee Country",
+        "status": "resolved",
+        "closestConcept": "employee",
+        "closestConceptName": "Employee",
+        "confidence": 0.7735,
+        "similarity": 0.6267,
+        "reason": "embedding match at confidence 0.77"
+      },
+      {
+        "column": "Home Phone",
+        "status": "unresolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'customer' at similarity 0.40 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Extension",
+        "status": "unresolved",
+        "closestConcept": "discount",
+        "closestConceptName": "Discount",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'discount' at similarity 0.36 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Notes",
+        "status": "unresolved",
+        "closestConcept": "quarter",
+        "closestConceptName": "Quarter",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'quarter' at similarity 0.42 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Photo Path",
+        "status": "unresolved",
+        "closestConcept": "city",
+        "closestConceptName": "City",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'city' at similarity 0.32 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Ship Name",
+        "status": "partial",
+        "closestConcept": "outlet",
+        "closestConceptName": "Outlet",
+        "confidence": 0.72,
+        "similarity": 0.5,
+        "reason": "closest candidate 'outlet' via token_overlap at confidence 0.72 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Ship Address",
+        "status": "unresolved",
+        "closestConcept": "outlet",
+        "closestConceptName": "Outlet",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'outlet' at similarity 0.40 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Ship City",
+        "status": "resolved",
+        "closestConcept": "city",
+        "closestConceptName": "City",
+        "confidence": 0.7612,
+        "similarity": 0.6302,
+        "reason": "embedding match at confidence 0.76"
+      },
+      {
+        "column": "Ship Region",
+        "status": "resolved",
+        "closestConcept": "region",
+        "closestConceptName": "Region",
+        "confidence": 0.8239,
+        "similarity": 0.6705,
+        "reason": "embedding match at confidence 0.82"
+      },
+      {
+        "column": "Ship Country",
+        "status": "unresolved",
+        "closestConcept": "region",
+        "closestConceptName": "Region",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'region' at similarity 0.46 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Product Name",
+        "status": "resolved",
+        "closestConcept": "product",
+        "closestConceptName": "Product",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Quantity Per Unit",
+        "status": "resolved",
+        "closestConcept": "units_sold",
+        "closestConceptName": "Units Sold",
+        "confidence": 0.9193,
+        "similarity": 0.7289,
+        "reason": "embedding match at confidence 0.92"
+      },
+      {
+        "column": "Discontinued",
+        "status": "unresolved",
+        "closestConcept": "brand",
+        "closestConceptName": "Brand",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'brand' at similarity 0.40 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Region Description",
+        "status": "resolved",
+        "closestConcept": "region",
+        "closestConceptName": "Region",
+        "confidence": 0.95,
+        "similarity": 0.7829,
+        "reason": "embedding match at confidence 0.95"
+      },
+      {
+        "column": "Shipper Company Name",
+        "status": "unresolved",
+        "closestConcept": "brand",
+        "closestConceptName": "Brand",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'brand' at similarity 0.46 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Shipper Phone",
+        "status": "unresolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'customer' at similarity 0.38 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Supplier Company Name",
+        "status": "resolved",
+        "closestConcept": "brand",
+        "closestConceptName": "Brand",
+        "confidence": 0.769,
+        "similarity": 0.6263,
+        "reason": "embedding match at confidence 0.77"
+      },
+      {
+        "column": "Supplier Contact Name",
+        "status": "unresolved",
+        "closestConcept": "brand",
+        "closestConceptName": "Brand",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'brand' at similarity 0.54 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Supplier Contact Title",
+        "status": "unresolved",
+        "closestConcept": "brand",
+        "closestConceptName": "Brand",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'brand' at similarity 0.48 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Supplier Address",
+        "status": "unresolved",
+        "closestConcept": "brand",
+        "closestConceptName": "Brand",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'brand' at similarity 0.50 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Supplier City",
+        "status": "resolved",
+        "closestConcept": "outlet",
+        "closestConceptName": "Outlet",
+        "confidence": 0.757,
+        "similarity": 0.6055,
+        "reason": "embedding match at confidence 0.76"
+      },
+      {
+        "column": "Supplier Region",
+        "status": "resolved",
+        "closestConcept": "region",
+        "closestConceptName": "Region",
+        "confidence": 0.9268,
+        "similarity": 0.7599,
+        "reason": "embedding match at confidence 0.93"
+      },
+      {
+        "column": "Supplier Country",
+        "status": "partial",
+        "closestConcept": "brand",
+        "closestConceptName": "Brand",
+        "confidence": 0.7331,
+        "similarity": 0.595,
+        "reason": "closest candidate 'brand' via embedding at confidence 0.73 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Supplier Phone",
+        "status": "unresolved",
+        "closestConcept": "brand",
+        "closestConceptName": "Brand",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'brand' at similarity 0.53 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Supplier Fax",
+        "status": "unresolved",
+        "closestConcept": "brand",
+        "closestConceptName": "Brand",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'brand' at similarity 0.39 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Home Page",
+        "status": "unresolved",
+        "closestConcept": "city",
+        "closestConceptName": "City",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'city' at similarity 0.37 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Territory Description",
+        "status": "resolved",
+        "closestConcept": "region",
+        "closestConceptName": "Region",
+        "confidence": 0.95,
+        "similarity": 0.8362,
+        "reason": "embedding match at confidence 0.95"
+      }
+    ]
+  },
+  {
+    "dataset": "Chinook",
+    "domain": "saas",
+    "domainConfidence": 1.0,
+    "knowledgePack": "generic/saas",
+    "error": null,
+    "total": 37,
+    "resolved": 28,
+    "partial": 6,
+    "unresolved": 3,
+    "resolvedPct": 75.7,
+    "columns": [
+      {
+        "column": "Total",
+        "status": "resolved",
+        "closestConcept": "revenue",
+        "closestConceptName": "Revenue",
+        "confidence": 0.8697,
+        "similarity": 0.6761,
+        "reason": "embedding match at confidence 0.87"
+      },
+      {
+        "column": "Record Count",
+        "status": "resolved",
+        "closestConcept": "active_customers",
+        "closestConceptName": "Active Customers",
+        "confidence": 0.7892,
+        "similarity": 0.616,
+        "reason": "embedding match at confidence 0.79"
+      },
+      {
+        "column": "Customer Count",
+        "status": "resolved",
+        "closestConcept": "active_customers",
+        "closestConceptName": "Active Customers",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Invoice Line Unit Price",
+        "status": "resolved",
+        "closestConcept": "billings",
+        "closestConceptName": "Billings",
+        "confidence": 0.9707,
+        "similarity": 0.7705,
+        "reason": "embedding match at confidence 0.97"
+      },
+      {
+        "column": "Track Unit Price",
+        "status": "unresolved",
+        "closestConcept": "subscription_plan",
+        "closestConceptName": "Subscription Plan",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'subscription_plan' at similarity 0.52 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Album Title",
+        "status": "unresolved",
+        "closestConcept": "product",
+        "closestConceptName": "Product",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'product' at similarity 0.42 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Artist Name",
+        "status": "partial",
+        "closestConcept": "subscription_plan",
+        "closestConceptName": "Subscription Plan",
+        "confidence": 0.7275,
+        "similarity": 0.5,
+        "reason": "closest candidate 'subscription_plan' via token_overlap at confidence 0.73 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Customer First Name",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.96,
+        "similarity": 0.8408,
+        "reason": "embedding match at confidence 0.96"
+      },
+      {
+        "column": "Customer Last Name",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.96,
+        "similarity": 0.8484,
+        "reason": "embedding match at confidence 0.96"
+      },
+      {
+        "column": "Company",
+        "status": "resolved",
+        "closestConcept": "customer_segment",
+        "closestConceptName": "Customer Segment",
+        "confidence": 0.8685,
+        "similarity": 1.0,
+        "reason": "token_overlap match at confidence 0.87"
+      },
+      {
+        "column": "Customer Address",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.9318,
+        "similarity": 0.7557,
+        "reason": "embedding match at confidence 0.93"
+      },
+      {
+        "column": "Customer City",
+        "status": "resolved",
+        "closestConcept": "city",
+        "closestConceptName": "City",
+        "confidence": 0.8551,
+        "similarity": 0.7135,
+        "reason": "embedding match at confidence 0.86"
+      },
+      {
+        "column": "Customer State",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.8302,
+        "similarity": 0.6685,
+        "reason": "embedding match at confidence 0.83"
+      },
+      {
+        "column": "Customer Country",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.778,
+        "similarity": 0.6236,
+        "reason": "embedding match at confidence 0.78"
+      },
+      {
+        "column": "Customer Phone",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.96,
+        "similarity": 0.7934,
+        "reason": "embedding match at confidence 0.96"
+      },
+      {
+        "column": "Customer Fax",
+        "status": "partial",
+        "closestConcept": "acv",
+        "closestConceptName": "Annual Contract Value",
+        "confidence": 0.7388,
+        "similarity": 0.5,
+        "reason": "closest candidate 'acv' via token_overlap at confidence 0.74 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Customer Email",
+        "status": "resolved",
+        "closestConcept": "customer",
+        "closestConceptName": "Customer",
+        "confidence": 0.7958,
+        "similarity": 0.6389,
+        "reason": "embedding match at confidence 0.80"
+      },
+      {
+        "column": "Employee Last Name",
+        "status": "resolved",
+        "closestConcept": "employee",
+        "closestConceptName": "Employee",
+        "confidence": 0.95,
+        "similarity": 0.863,
+        "reason": "embedding match at confidence 0.95"
+      },
+      {
+        "column": "Employee First Name",
+        "status": "resolved",
+        "closestConcept": "employee",
+        "closestConceptName": "Employee",
+        "confidence": 0.95,
+        "similarity": 0.8522,
+        "reason": "embedding match at confidence 0.95"
+      },
+      {
+        "column": "Employee Title",
+        "status": "resolved",
+        "closestConcept": "employee",
+        "closestConceptName": "Employee",
+        "confidence": 0.95,
+        "similarity": 0.8425,
+        "reason": "embedding match at confidence 0.95"
+      },
+      {
+        "column": "Employee Address",
+        "status": "resolved",
+        "closestConcept": "employee",
+        "closestConceptName": "Employee",
+        "confidence": 0.9007,
+        "similarity": 0.7372,
+        "reason": "embedding match at confidence 0.90"
+      },
+      {
+        "column": "Employee City",
+        "status": "resolved",
+        "closestConcept": "city",
+        "closestConceptName": "City",
+        "confidence": 0.8295,
+        "similarity": 0.6908,
+        "reason": "embedding match at confidence 0.83"
+      },
+      {
+        "column": "Employee State",
+        "status": "resolved",
+        "closestConcept": "state",
+        "closestConceptName": "State",
+        "confidence": 0.8275,
+        "similarity": 0.6812,
+        "reason": "embedding match at confidence 0.83"
+      },
+      {
+        "column": "Employee Country",
+        "status": "resolved",
+        "closestConcept": "employee",
+        "closestConceptName": "Employee",
+        "confidence": 0.7735,
+        "similarity": 0.6267,
+        "reason": "embedding match at confidence 0.77"
+      },
+      {
+        "column": "Employee Phone",
+        "status": "resolved",
+        "closestConcept": "employee",
+        "closestConceptName": "Employee",
+        "confidence": 0.8226,
+        "similarity": 0.6693,
+        "reason": "embedding match at confidence 0.82"
+      },
+      {
+        "column": "Employee Fax",
+        "status": "partial",
+        "closestConcept": "employee",
+        "closestConceptName": "Employee",
+        "confidence": 0.7125,
+        "similarity": 0.5,
+        "reason": "closest candidate 'employee' via token_overlap at confidence 0.71 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Employee Email",
+        "status": "resolved",
+        "closestConcept": "employee",
+        "closestConceptName": "Employee",
+        "confidence": 0.7806,
+        "similarity": 0.6329,
+        "reason": "embedding match at confidence 0.78"
+      },
+      {
+        "column": "Genre Name",
+        "status": "partial",
+        "closestConcept": "subscription_plan",
+        "closestConceptName": "Subscription Plan",
+        "confidence": 0.7275,
+        "similarity": 0.5,
+        "reason": "closest candidate 'subscription_plan' via token_overlap at confidence 0.73 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Billing Address",
+        "status": "resolved",
+        "closestConcept": "subscription_plan",
+        "closestConceptName": "Subscription Plan",
+        "confidence": 0.9184,
+        "similarity": 0.7361,
+        "reason": "embedding match at confidence 0.92"
+      },
+      {
+        "column": "Billing City",
+        "status": "resolved",
+        "closestConcept": "subscription_plan",
+        "closestConceptName": "Subscription Plan",
+        "confidence": 0.8205,
+        "similarity": 0.6528,
+        "reason": "embedding match at confidence 0.82"
+      },
+      {
+        "column": "Billing State",
+        "status": "resolved",
+        "closestConcept": "subscription_status",
+        "closestConceptName": "Subscription Status",
+        "confidence": 0.9185,
+        "similarity": 0.7403,
+        "reason": "embedding match at confidence 0.92"
+      },
+      {
+        "column": "Billing Country",
+        "status": "resolved",
+        "closestConcept": "subscription_plan",
+        "closestConceptName": "Subscription Plan",
+        "confidence": 0.7846,
+        "similarity": 0.6223,
+        "reason": "embedding match at confidence 0.78"
+      },
+      {
+        "column": "Quantity",
+        "status": "resolved",
+        "closestConcept": "revenue",
+        "closestConceptName": "Revenue",
+        "confidence": 0.8524,
+        "similarity": 0.6618,
+        "reason": "embedding match at confidence 0.85"
+      },
+      {
+        "column": "Media Type Name",
+        "status": "resolved",
+        "closestConcept": "customer_segment",
+        "closestConceptName": "Customer Segment",
+        "confidence": 0.772,
+        "similarity": 0.6667,
+        "reason": "token_overlap match at confidence 0.77"
+      },
+      {
+        "column": "Playlist Name",
+        "status": "partial",
+        "closestConcept": "subscription_plan",
+        "closestConceptName": "Subscription Plan",
+        "confidence": 0.7275,
+        "similarity": 0.5,
+        "reason": "closest candidate 'subscription_plan' via token_overlap at confidence 0.73 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Track Name",
+        "status": "partial",
+        "closestConcept": "subscription_plan",
+        "closestConceptName": "Subscription Plan",
+        "confidence": 0.7275,
+        "similarity": 0.5,
+        "reason": "closest candidate 'subscription_plan' via token_overlap at confidence 0.73 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Composer",
+        "status": "unresolved",
+        "closestConcept": "brand",
+        "closestConceptName": "Brand",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'brand' at similarity 0.34 (< 0.55 floor) \u2014 too weak to propose"
+      }
+    ]
+  },
+  {
+    "dataset": "Superstore",
+    "domain": "retail",
+    "domainConfidence": 1.0,
+    "knowledgePack": "generic/retail",
+    "error": null,
+    "total": 15,
+    "resolved": 11,
+    "partial": 1,
+    "unresolved": 3,
+    "resolvedPct": 73.3,
+    "columns": [
+      {
+        "column": "Sales",
+        "status": "resolved",
+        "closestConcept": "revenue",
+        "closestConceptName": "Revenue",
+        "confidence": 0.995,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Quantity",
+        "status": "resolved",
+        "closestConcept": "units_sold",
+        "closestConceptName": "Units Sold",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Discount",
+        "status": "resolved",
+        "closestConcept": "discount",
+        "closestConceptName": "Discount",
+        "confidence": 0.955,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Profit",
+        "status": "resolved",
+        "closestConcept": "gross_profit",
+        "closestConceptName": "Gross Profit",
+        "confidence": 0.99,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Record Count",
+        "status": "partial",
+        "closestConcept": "footfall",
+        "closestConceptName": "Footfall",
+        "confidence": 0.72,
+        "similarity": 0.5,
+        "reason": "closest candidate 'footfall' via token_overlap at confidence 0.72 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Margin %",
+        "status": "resolved",
+        "closestConcept": "gross_margin",
+        "closestConceptName": "Gross Margin",
+        "confidence": 0.98,
+        "similarity": 0.9397,
+        "reason": "embedding match at confidence 0.98"
+      },
+      {
+        "column": "Average Value per Unit",
+        "status": "unresolved",
+        "closestConcept": "units_sold",
+        "closestConceptName": "Units Sold",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'units_sold' at similarity 0.48 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Ship Mode",
+        "status": "unresolved",
+        "closestConcept": "inventory_on_hand",
+        "closestConceptName": "Inventory On Hand",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'inventory_on_hand' at similarity 0.34 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Segment",
+        "status": "unresolved",
+        "closestConcept": "region",
+        "closestConceptName": "Region",
+        "confidence": 0.0,
+        "similarity": null,
+        "reason": "best embedding candidate 'region' at similarity 0.50 (< 0.55 floor) \u2014 too weak to propose"
+      },
+      {
+        "column": "Country",
+        "status": "resolved",
+        "closestConcept": "city",
+        "closestConceptName": "City",
+        "confidence": 0.7714,
+        "similarity": 0.6393,
+        "reason": "embedding match at confidence 0.77"
+      },
+      {
+        "column": "City",
+        "status": "resolved",
+        "closestConcept": "city",
+        "closestConceptName": "City",
+        "confidence": 0.93,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.93"
+      },
+      {
+        "column": "State",
+        "status": "resolved",
+        "closestConcept": "state",
+        "closestConceptName": "State",
+        "confidence": 0.94,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.94"
+      },
+      {
+        "column": "Region",
+        "status": "resolved",
+        "closestConcept": "region",
+        "closestConceptName": "Region",
+        "confidence": 0.95,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.95"
+      },
+      {
+        "column": "Category",
+        "status": "resolved",
+        "closestConcept": "product_category",
+        "closestConceptName": "Product Category",
+        "confidence": 0.95,
+        "similarity": 0.8065,
+        "reason": "embedding match at confidence 0.95"
+      },
+      {
+        "column": "Sub Category",
+        "status": "resolved",
+        "closestConcept": "product_category",
+        "closestConceptName": "Product Category",
+        "confidence": 0.7936,
+        "similarity": 0.6442,
+        "reason": "embedding match at confidence 0.79"
+      }
+    ]
+  },
+  {
+    "dataset": "Manufacturing",
+    "domain": "manufacturing",
+    "domainConfidence": 1.0,
+    "knowledgePack": "generic/manufacturing",
+    "error": null,
+    "total": 24,
+    "resolved": 23,
+    "partial": 1,
+    "unresolved": 0,
+    "resolvedPct": 95.8,
+    "columns": [
+      {
+        "column": "Oee",
+        "status": "resolved",
+        "closestConcept": "oee",
+        "closestConceptName": "Overall Equipment Effectiveness",
+        "confidence": 0.995,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Machine Availability",
+        "status": "resolved",
+        "closestConcept": "machine_availability",
+        "closestConceptName": "Machine Availability",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Machine Performance",
+        "status": "resolved",
+        "closestConcept": "machine_performance",
+        "closestConceptName": "Machine Performance Rate",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Quality Rate",
+        "status": "resolved",
+        "closestConcept": "quality_rate",
+        "closestConceptName": "Quality Rate",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Production Yield",
+        "status": "resolved",
+        "closestConcept": "production_yield",
+        "closestConceptName": "Production Yield",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Scrap Rate",
+        "status": "resolved",
+        "closestConcept": "scrap_rate",
+        "closestConceptName": "Scrap Rate",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Defect Rate",
+        "status": "resolved",
+        "closestConcept": "defect_rate",
+        "closestConceptName": "Defect Rate",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Rework Rate",
+        "status": "resolved",
+        "closestConcept": "rework_rate",
+        "closestConceptName": "Rework Rate",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Production Cycle Time",
+        "status": "resolved",
+        "closestConcept": "production_cycle_time",
+        "closestConceptName": "Production Cycle Time",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Machine Utilization",
+        "status": "resolved",
+        "closestConcept": "machine_utilization",
+        "closestConceptName": "Machine Utilization",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Line Utilization",
+        "status": "resolved",
+        "closestConcept": "line_utilization",
+        "closestConceptName": "Production Line Utilization",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Capacity Utilization",
+        "status": "resolved",
+        "closestConcept": "capacity_utilization",
+        "closestConceptName": "Capacity Utilization",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Unplanned Downtime",
+        "status": "resolved",
+        "closestConcept": "unplanned_downtime",
+        "closestConceptName": "Unplanned Downtime",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Machine Mtbf",
+        "status": "resolved",
+        "closestConcept": "machine_mtbf",
+        "closestConceptName": "Mean Time Between Failures",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Machine Mttr",
+        "status": "resolved",
+        "closestConcept": "machine_mttr",
+        "closestConceptName": "Mean Time To Repair",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Production Schedule Adherence",
+        "status": "resolved",
+        "closestConcept": "production_schedule_adherence",
+        "closestConceptName": "Schedule Adherence",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Production Attainment",
+        "status": "resolved",
+        "closestConcept": "production_attainment",
+        "closestConceptName": "Production Attainment",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Wip Inventory Turns",
+        "status": "resolved",
+        "closestConcept": "wip_inventory_turns",
+        "closestConceptName": "WIP Inventory Turnover",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "First Pass Yield",
+        "status": "resolved",
+        "closestConcept": "first_pass_yield",
+        "closestConceptName": "First Pass Yield",
+        "confidence": 0.99,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Changeover Time",
+        "status": "resolved",
+        "closestConcept": "changeover_time",
+        "closestConceptName": "Changeover / Setup Time",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Record Count",
+        "status": "partial",
+        "closestConcept": "production_throughput",
+        "closestConceptName": "Production Throughput",
+        "confidence": 0.7425,
+        "similarity": 0.5,
+        "reason": "closest candidate 'production_throughput' via token_overlap at confidence 0.74 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Production Line",
+        "status": "resolved",
+        "closestConcept": "production_line",
+        "closestConceptName": "Production Line",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Machine",
+        "status": "resolved",
+        "closestConcept": "machine",
+        "closestConceptName": "Machine",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Shift",
+        "status": "resolved",
+        "closestConcept": "shift",
+        "closestConceptName": "Production Shift",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      }
+    ]
+  },
+  {
+    "dataset": "Logistics",
+    "domain": "logistics",
+    "domainConfidence": 1.0,
+    "knowledgePack": "generic/logistics",
+    "error": null,
+    "total": 22,
+    "resolved": 21,
+    "partial": 1,
+    "unresolved": 0,
+    "resolvedPct": 95.5,
+    "columns": [
+      {
+        "column": "Shipment On Time Rate",
+        "status": "resolved",
+        "closestConcept": "shipment_on_time_rate",
+        "closestConceptName": "On-Time Delivery Rate",
+        "confidence": 0.99,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Delivery Success Rate",
+        "status": "resolved",
+        "closestConcept": "delivery_success_rate",
+        "closestConceptName": "Delivery Success Rate",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Vehicle Utilization Rate",
+        "status": "resolved",
+        "closestConcept": "vehicle_utilization_rate",
+        "closestConceptName": "Fleet / Vehicle Utilization",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Route Efficiency",
+        "status": "resolved",
+        "closestConcept": "route_efficiency",
+        "closestConceptName": "Route Efficiency",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Shipment Volume",
+        "status": "resolved",
+        "closestConcept": "shipment_volume",
+        "closestConceptName": "Shipment Volume",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Freight Spend",
+        "status": "resolved",
+        "closestConcept": "freight_spend",
+        "closestConceptName": "Total Freight Spend",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Cost Per Shipment",
+        "status": "resolved",
+        "closestConcept": "cost_per_shipment",
+        "closestConceptName": "Cost Per Shipment",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Transit Time",
+        "status": "resolved",
+        "closestConcept": "transit_time",
+        "closestConceptName": "Transit Time",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Average Delivery Time",
+        "status": "resolved",
+        "closestConcept": "average_delivery_time",
+        "closestConceptName": "Average Delivery Time",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Hub Utilization",
+        "status": "resolved",
+        "closestConcept": "hub_utilization",
+        "closestConceptName": "Hub / Sort-Center Utilization",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Carrier Performance Score",
+        "status": "resolved",
+        "closestConcept": "carrier_performance_score",
+        "closestConceptName": "Carrier Performance Score",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Damage Rate",
+        "status": "resolved",
+        "closestConcept": "damage_rate",
+        "closestConceptName": "Damage Rate",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Shipment Loss Rate",
+        "status": "resolved",
+        "closestConcept": "shipment_loss_rate",
+        "closestConceptName": "Loss Rate",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Return Rate",
+        "status": "resolved",
+        "closestConcept": "return_rate",
+        "closestConceptName": "Return Rate",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Goods Turnover Rate",
+        "status": "resolved",
+        "closestConcept": "goods_turnover_rate",
+        "closestConceptName": "Goods Throughput Velocity",
+        "confidence": 0.965,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Perfect Delivery Rate",
+        "status": "resolved",
+        "closestConcept": "perfect_delivery_rate",
+        "closestConceptName": "Perfect Delivery Rate",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Load Fill Rate",
+        "status": "resolved",
+        "closestConcept": "load_fill_rate",
+        "closestConceptName": "Load Fill Rate",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Pickup To Delivery Time",
+        "status": "resolved",
+        "closestConcept": "pickup_to_delivery_time",
+        "closestConceptName": "Order Cycle Time (Logistics)",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Record Count",
+        "status": "partial",
+        "closestConcept": "shipment_volume",
+        "closestConceptName": "Shipment Volume",
+        "confidence": 0.735,
+        "similarity": 0.5,
+        "reason": "closest candidate 'shipment_volume' via token_overlap at confidence 0.73 (< 0.75 gate) \u2014 likely an alias gap"
+      },
+      {
+        "column": "Carrier",
+        "status": "resolved",
+        "closestConcept": "carrier",
+        "closestConceptName": "Carrier / 3PL",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Route",
+        "status": "resolved",
+        "closestConcept": "route",
+        "closestConceptName": "Route / Lane",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Delivery Zone",
+        "status": "resolved",
+        "closestConcept": "delivery_zone",
+        "closestConceptName": "Delivery Zone",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      }
+    ]
+  },
+  {
+    "dataset": "SaaS",
+    "domain": "saas",
+    "domainConfidence": 1.0,
+    "knowledgePack": "generic/saas",
+    "error": null,
+    "total": 23,
+    "resolved": 23,
+    "partial": 0,
+    "unresolved": 0,
+    "resolvedPct": 100.0,
+    "columns": [
+      {
+        "column": "Mrr",
+        "status": "resolved",
+        "closestConcept": "mrr",
+        "closestConceptName": "Monthly Recurring Revenue",
+        "confidence": 0.998,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 1.00"
+      },
+      {
+        "column": "Arr",
+        "status": "resolved",
+        "closestConcept": "arr",
+        "closestConceptName": "Annual Recurring Revenue",
+        "confidence": 0.996,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 1.00"
+      },
+      {
+        "column": "Bookings",
+        "status": "resolved",
+        "closestConcept": "bookings",
+        "closestConceptName": "Bookings",
+        "confidence": 0.99,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Saas Cac",
+        "status": "resolved",
+        "closestConcept": "saas_cac",
+        "closestConceptName": "Customer Acquisition Cost",
+        "confidence": 0.988,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Saas Ltv",
+        "status": "resolved",
+        "closestConcept": "saas_ltv",
+        "closestConceptName": "Customer Lifetime Value",
+        "confidence": 0.988,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Cac Payback Period",
+        "status": "resolved",
+        "closestConcept": "cac_payback_period",
+        "closestConceptName": "CAC Payback Period",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Nrr",
+        "status": "resolved",
+        "closestConcept": "nrr",
+        "closestConceptName": "Net Revenue Retention",
+        "confidence": 0.995,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Grr",
+        "status": "resolved",
+        "closestConcept": "grr",
+        "closestConceptName": "Gross Revenue Retention",
+        "confidence": 0.988,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Logo Churn Rate",
+        "status": "resolved",
+        "closestConcept": "logo_churn_rate",
+        "closestConceptName": "Logo Churn Rate",
+        "confidence": 0.992,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Revenue Churn Rate",
+        "status": "resolved",
+        "closestConcept": "revenue_churn_rate",
+        "closestConceptName": "Revenue Churn Rate",
+        "confidence": 0.988,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Expansion Mrr",
+        "status": "resolved",
+        "closestConcept": "expansion_mrr",
+        "closestConceptName": "Expansion Revenue",
+        "confidence": 0.985,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Contraction Mrr",
+        "status": "resolved",
+        "closestConcept": "contraction_mrr",
+        "closestConceptName": "Contraction Revenue",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Renewal Rate",
+        "status": "resolved",
+        "closestConcept": "renewal_rate",
+        "closestConceptName": "Renewal Rate",
+        "confidence": 0.988,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.99"
+      },
+      {
+        "column": "Trial Conversion Rate",
+        "status": "resolved",
+        "closestConcept": "trial_conversion_rate",
+        "closestConceptName": "Trial Conversion Rate",
+        "confidence": 0.982,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Activation Rate",
+        "status": "resolved",
+        "closestConcept": "activation_rate",
+        "closestConceptName": "Activation Rate",
+        "confidence": 0.98,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Feature Adoption Rate",
+        "status": "resolved",
+        "closestConcept": "feature_adoption_rate",
+        "closestConceptName": "Feature Adoption Rate",
+        "confidence": 0.978,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Product Stickiness",
+        "status": "resolved",
+        "closestConcept": "product_stickiness",
+        "closestConceptName": "Product Stickiness",
+        "confidence": 0.978,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.98"
+      },
+      {
+        "column": "Support Resolution Time",
+        "status": "resolved",
+        "closestConcept": "support_resolution_time",
+        "closestConceptName": "Support Resolution Time",
+        "confidence": 0.975,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Record Count",
+        "status": "resolved",
+        "closestConcept": "active_customers",
+        "closestConceptName": "Active Customers",
+        "confidence": 0.7892,
+        "similarity": 0.616,
+        "reason": "embedding match at confidence 0.79"
+      },
+      {
+        "column": "ARPU",
+        "status": "resolved",
+        "closestConcept": "arr",
+        "closestConceptName": "Annual Recurring Revenue",
+        "confidence": 0.8445,
+        "similarity": 0.6545,
+        "reason": "embedding match at confidence 0.84"
+      },
+      {
+        "column": "Subscription Plan",
+        "status": "resolved",
+        "closestConcept": "subscription_plan",
+        "closestConceptName": "Subscription Plan",
+        "confidence": 0.97,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.97"
+      },
+      {
+        "column": "Customer Segment",
+        "status": "resolved",
+        "closestConcept": "customer_segment",
+        "closestConceptName": "Customer Segment",
+        "confidence": 0.965,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      },
+      {
+        "column": "Acquisition Channel",
+        "status": "resolved",
+        "closestConcept": "acquisition_channel",
+        "closestConceptName": "Acquisition Channel",
+        "confidence": 0.96,
+        "similarity": 1.0,
+        "reason": "exact_alias_or_concept match at confidence 0.96"
+      }
+    ]
+  }
+]
